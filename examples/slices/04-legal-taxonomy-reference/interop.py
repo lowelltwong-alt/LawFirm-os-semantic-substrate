@@ -196,7 +196,7 @@ class Crosswalk:
         return {"status": "needs-review", "candidates": sorted(candidates)}
 
     def search(self, concept, view, narrower=False, known_by=None):
-        cutoff = date.fromisoformat(known_by).isoformat() if known_by else view.as_of
+        cutoff = date.fromisoformat(known_by).isoformat() if known_by is not None else view.known_by
         target = self.vocabulary.concepts.get(concept)
         if not target or target["status"] != "active":
             return []

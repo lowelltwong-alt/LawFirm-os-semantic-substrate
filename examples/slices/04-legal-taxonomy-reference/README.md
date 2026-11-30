@@ -13,15 +13,13 @@ existence of an identifier and its parent does not validate legal equivalence.
 
 ## Run the example
 
-Use Python 3.12 and the repository's jsonschema dependency. Obtain the exact
-LMSS.owl from the commit linked in sali-alignment.proposed.json. Keep the upstream
-license with a downloaded copy. The runner checks the source checksum. Place the
-file outside the checkout and set LAWFIRM_TAXONOMY_SALI_OWL to its path.
+Use Python 3.12 with `jsonschema` installed. From this directory:
 
-From this example directory:
+```text
+python -B verify_review.py --sali-owl /path/to/LMSS.owl
+```
 
-    python -B -m unittest discover -s . -v
-    python -B interop.py
+Or run `python -B verify_review.py --download` to fetch the official immutable revision for this run. The runner checks the SHA-256, then runs the example suite and prints the demonstration results. See [SALI pin and upstream license](sali-alignment.proposed.json). If `jsonschema` is missing, install it with `python -m pip install jsonschema` in your Python environment.
 
 Candidate version 0.1.0 keeps a fictional transcript mapping. Version 0.1.1 is
 a rollback exercise that withdraws that mapping. It preserves source codes and
@@ -40,3 +38,11 @@ search benchmark remain future work.
 This review candidate uses the two prior snapshots as reproducibility examples.
 It preserves the vocabulary and crosswalk truth of 0.1.0. The 0.1.1 snapshot
 is a separate synthetic withdrawal exercise. The 0.2.1 packaging revision adds the repository's example addresses. No canonical concept changes.
+
+## Version 0.2.2
+
+This package retains the 0.2.1 vocabulary and mappings. Crosswalk search now inherits the evidence view's knowledge cutoff. An explicit cutoff argument still selects the assignment-search cutoff. The new regression checks the day before and the day of an observed assignment.
+
+Read the reviewer guides below for worked examples, verification commands, and evidence limits.
+
+[KM director brief](review/KM_REVIEW.md) · [AI reviewer guide](review/ai/START_HERE.md) · [QA and limits](review/ai/QA.md).

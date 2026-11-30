@@ -174,3 +174,11 @@ External legal data and PassageRef spans are **evidence**, not canon. Provider-s
 | `.digital-asset/mail/` | Candidate-only DAD inbox/outbox/archive. | mail, suggestions, daily | Read or send cross-repo suggestions without mutating source authority. |
 | `.digital-asset/assets/index.jsonl` | Repo-local metadata-only digital asset cards using compact DAD address layers. | assets, address-model, learning | Record source-owned asset pointers, workflow refs, validation refs, and learning deltas without copying private content. |
 <!-- END DIGITAL_ASSET_DIRECTORY_TOC_ROWS -->
+
+## Legal matter taxonomy reference candidate
+
+The synthetic 0.2.2 example includes matter-finding, a fictional-code crosswalk, proposed SALI links, and a reproducible QA walkthrough. Canonical authority follows [the source-of-truth registry](registry/source-of-truth.json).
+
+- [KM director brief](examples/slices/04-legal-taxonomy-reference/review/KM_REVIEW.md)
+- [AI review guide and endpoint map](examples/slices/04-legal-taxonomy-reference/review/ai/START_HERE.md)
+- [QA and scope limits](examples/slices/04-legal-taxonomy-reference/review/ai/QA.md)
