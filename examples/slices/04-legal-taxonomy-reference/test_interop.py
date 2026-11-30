@@ -113,6 +113,14 @@ class InteropTests(unittest.TestCase):
         self.assertEqual(["underlying-defense"], local.search("document-deposition", self.view("2026-06-05")))
         self.assertEqual([], local.search("document-deposition", self.view(), known_by="2026-06-04"))
 
+    def test_search_inherits_view_knowledge_cutoff(self):
+        model = self.model()
+        early = EngagementView(self.bundle, DATE, known_by="2026-06-04")
+        observed = EngagementView(self.bundle, DATE, known_by="2026-06-05")
+        self.assertEqual([], model.search("document-deposition", early))
+        self.assertEqual(["underlying-defense"], model.search("document-deposition", observed))
+        self.assertEqual([], model.search("document-deposition", observed, known_by="2026-06-04"))
+
     def test_mapped_component_cannot_claim_party_or_different_facet(self):
         self.rule("CARR-COV")["unmapped"] = []
         self.rule("CARR-COV")["components"].append(

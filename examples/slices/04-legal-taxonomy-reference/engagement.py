@@ -182,8 +182,8 @@ class EngagementView:
             raise ValueError("\n".join(errors))
         self.data = data
         self.as_of = date.fromisoformat(as_of).isoformat()
-        cutoff = date.fromisoformat(known_by or as_of).isoformat()
-        self.sources = {row["id"] for row in data["evidence"] if row["date"] <= cutoff}
+        self.known_by = date.fromisoformat(known_by or as_of).isoformat()
+        self.sources = {row["id"] for row in data["evidence"] if row["date"] <= self.known_by}
         self.engagements = {row["id"]: row for row in data["engagements"] if active(row["period"], self.as_of)}
 
     def known_period(self, row):

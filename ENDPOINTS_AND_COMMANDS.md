@@ -85,3 +85,12 @@ Orchestrator and Exception Lake consumers may read these files to validate and r
 - `classify-exception` - synthetic/local Orchestrator command surface governed by agent identity, prompt, tool, endpoint, and revocation contracts.
 - `registry/endpoint-authority-registry.json` - canonical endpoint authority entry for the local classify-exception surface.
 - `governance/AGENT_HOSTILE_CONTROL_BOUNDARY.md` - runtime-control boundary for identity, prompt, tool, endpoint, and revocation policy meaning.
+
+## Legal matter taxonomy reference candidate
+
+The synthetic 0.2.2 example includes matter-finding, a fictional-code crosswalk, proposed SALI links, and a reproducible QA walkthrough. Canonical authority follows [the source-of-truth registry](registry/source-of-truth.json).
+
+- [KM director brief](examples/slices/04-legal-taxonomy-reference/review/KM_REVIEW.md)
+- [AI review guide and endpoint map](examples/slices/04-legal-taxonomy-reference/review/ai/START_HERE.md)
+- [QA and scope limits](examples/slices/04-legal-taxonomy-reference/review/ai/QA.md)
+- [Review runner](examples/slices/04-legal-taxonomy-reference/verify_review.py) — from the example directory, run `python -B verify_review.py --sali-owl /path/to/LMSS.owl`.

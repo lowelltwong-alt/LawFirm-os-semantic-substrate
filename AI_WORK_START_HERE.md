@@ -171,3 +171,11 @@ Pytest runtime policy: use `config/validation-runtime-policy.yaml`. Full and foc
 - [governance/CONTEXT_QUALITY_DOCTRINE.md](governance/CONTEXT_QUALITY_DOCTRINE.md) defines Legal Context Bundles and context-quality controls.
 - [governance/INSTITUTIONAL_KNOWLEDGE_ENCODING_STANDARD.md](governance/INSTITUTIONAL_KNOWLEDGE_ENCODING_STANDARD.md) defines how institutional knowledge must be scoped, sourced, reviewed, and governed.
 - None of these files are canon until approved through this repo's governance process.
+
+## Legal matter taxonomy reference candidate
+
+The synthetic 0.2.2 example includes matter-finding, a fictional-code crosswalk, proposed SALI links, and a reproducible QA walkthrough. Canonical authority follows [the source-of-truth registry](registry/source-of-truth.json).
+
+- [KM director brief](examples/slices/04-legal-taxonomy-reference/review/KM_REVIEW.md)
+- [AI review guide and endpoint map](examples/slices/04-legal-taxonomy-reference/review/ai/START_HERE.md)
+- [QA and scope limits](examples/slices/04-legal-taxonomy-reference/review/ai/QA.md)
