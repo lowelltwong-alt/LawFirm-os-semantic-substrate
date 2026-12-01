@@ -1,0 +1,143 @@
+[
+  {
+    "id": "Q01",
+    "expected": [
+      "R73"
+    ],
+    "near_misses": [
+      "R12"
+    ]
+  },
+  {
+    "id": "Q02",
+    "expected": [
+      "R91"
+    ],
+    "near_misses": [
+      "R34"
+    ]
+  },
+  {
+    "id": "Q03",
+    "expected": [
+      "R05"
+    ],
+    "near_misses": [
+      "R88"
+    ]
+  },
+  {
+    "id": "Q04",
+    "expected": [
+      "R46"
+    ],
+    "near_misses": [
+      "R21",
+      "R44"
+    ]
+  },
+  {
+    "id": "Q05",
+    "expected": [
+      "R62"
+    ],
+    "near_misses": [
+      "R09"
+    ]
+  },
+  {
+    "id": "Q06",
+    "expected": [
+      "R57"
+    ],
+    "near_misses": [
+      "R30"
+    ]
+  },
+  {
+    "id": "Q07",
+    "expected": [
+      "R84"
+    ],
+    "near_misses": [
+      "R17"
+    ]
+  },
+  {
+    "id": "Q08",
+    "expected": [
+      "R40",
+      "R81"
+    ],
+    "near_misses": [
+      "R96",
+      "R44"
+    ]
+  },
+  {
+    "id": "Q09",
+    "expected": [
+      "R25"
+    ],
+    "near_misses": [
+      "R68"
+    ]
+  },
+  {
+    "id": "Q10",
+    "expected": [
+      "R14"
+    ],
+    "near_misses": [
+      "R79"
+    ]
+  },
+  {
+    "id": "Q11",
+    "expected": [
+      "R52"
+    ],
+    "near_misses": [
+      "R03"
+    ]
+  },
+  {
+    "id": "Q12",
+    "expected": [
+      "R66"
+    ],
+    "near_misses": [
+      "R38"
+    ]
+  },
+  {
+    "id": "Q13",
+    "expected": [
+      "R11"
+    ],
+    "near_misses": [
+      "R94"
+    ]
+  },
+  {
+    "id": "Q14",
+    "expected": [
+      "R44"
+    ],
+    "near_misses": [
+      "R46",
+      "R81"
+    ]
+  },
+  {
+    "id": "Q15",
+    "expected": [
+      "R40",
+      "R81"
+    ],
+    "near_misses": [
+      "R44",
+      "R96"
+    ]
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "digests": {
+    "inputs_sha256": "7b1749622f6a6c9c043d0bbe2bc0f98664de74a7a251dd90ee45ecfcc29beea7",
+    "judgments_sha256": "19eb7492d7c089da23d75a8e22dee5b0371db5c6e638b2424f8866b3d0b7830d",
+    "predictions_sha256": "ddc661a4db0f364819672fe420aba50ffdb5b58027d36898ee51d491e1e95ba8",
+    "code_sha256": "fe3c67b0ba81b4d6f854dcd64dbeda9cefcf5efebb516a13abd177a78e75478d",
+    "lexicon_sha256": "1f4be211536c5824e96c66e229e53f46d8216025581bcee3d9eaa4ea9bc0d7af"
+  },
+  "counts": {
+    "cases": 90,
+    "queries": 120,
+    "labeled_pairs": 360,
+    "cross_family_labeled_pairs": 0
+  },
+  "limitations": "Recall is relative to labeled relevant pairs only. Precision excludes uncertain and unjudged results. Labels may be confined to a query family; cross-family unjudged hits cannot be treated as wrong. No universal P@5 is claimed. Empty-query and output counts describe abstention separately. Comparisons are descriptive, not causal.",
+  "methods": {
+    "lexical": {
+      "counts": {
+        "relevant": 60,
+        "nonrelevant": 56,
+        "uncertain": 5,
+        "unjudged": 329,
+        "predictions": 450,
+        "empty_queries": 30,
+        "relevant_pool": 90,
+        "queries_with_unjudged": 90,
+        "judged_recall_micro": 0.6666666666666666,
+        "judged_only_precision_micro": 0.5172413793103449
+      },
+      "ranked_counts": [
+        {
+          "rank": 1,
+          "relevant": 56,
+          "nonrelevant": 1,
+          "uncertain": 1,
+          "unjudged": 32
+        },
+        {
+          "rank": 2,
+          "relevant": 2,
+          "nonrelevant": 51,
+          "uncertain": 1,
+          "unjudged": 36
+        },
+        {
+          "rank": 3,
+          "relevant": 0,
+          "nonrelevant": 4,
+          "uncertain": 1,
+          "unjudged": 85
+        },
+        {
+          "rank": 4,
+          "relevant": 0,
+          "nonrelevant": 0,
+          "uncertain": 1,
+          "unjudged": 89
+        },
+        {
+          "rank": 5,
+          "relevant": 2,
+          "nonrelevant": 0,
+          "uncertain": 1,
+          "unjudged": 87
+        }
+      ]
+    },
+    "sali_only": {
+      "counts": {
+        "relevant": 25,
+        "nonrelevant": 0,
+        "uncertain": 0,
+        "unjudged": 145,
+        "predictions": 170,
+        "empty_queries": 70,
+        "relevant_pool": 90,
+        "queries_with_unjudged": 30,
+        "judged_recall_micro": 0.2777777777777778,
+        "judged_only_precision_micro": 1.0
+      },
+      "ranked_counts": [
+        {
+          "rank": 1,
+          "relevant": 21,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 2,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 3,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 4,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 5,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        }
+      ]
+    },
+    "sali_with_context": {
+      "counts": {
+        "relevant": 35,
+        "nonrelevant": 0,
+        "uncertain": 0,
+        "unjudged": 145,
+        "predictions": 180,
+        "empty_queries": 60,
+        "relevant_pool": 90,
+        "queries_with_unjudged": 30,
+        "judged_recall_micro": 0.3888888888888889,
+        "judged_only_precision_micro": 1.0
+      },
+      "ranked_counts": [
+        {
+          "rank": 1,
+          "relevant": 31,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 2,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 3,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 4,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        },
+        {
+          "rank": 5,
+          "relevant": 1,
+          "nonrelevant": 0,
+          "uncertain": 0,
+          "unjudged": 29
+        }
+      ]
+    }
+  },
+  "comparison_to_lexical": {
+    "sali_only": {
+      "fewer_known_wrong_hits_than_lexical": true,
+      "could_reflect_more_empty_queries": true,
+      "could_reflect_fewer_predictions": true,
+      "could_reflect_lower_judged_recall": true
+    },
+    "sali_with_context": {
+      "fewer_known_wrong_hits_than_lexical": true,
+      "could_reflect_more_empty_queries": true,
+      "could_reflect_fewer_predictions": true,
+      "could_reflect_lower_judged_recall": true
+    }
+  }
+}

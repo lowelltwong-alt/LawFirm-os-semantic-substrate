@@ -1,0 +1,22 @@
+Command: python -B -m unittest optional_depth.test_scoped_proof -v
+Input: local release v2 OWL sha256 6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04
+Exit: 0
+test_explicit_verified_entrypoint_and_legacy_contract (optional_depth.test_scoped_proof.ScopedProofTests.test_explicit_verified_entrypoint_and_legacy_contract) ... ok
+test_foreign_pleading_baseline_reproducer (optional_depth.test_scoped_proof.ScopedProofTests.test_foreign_pleading_baseline_reproducer) ... ok
+test_future_dispute_cannot_suppress_as_known_result (optional_depth.test_scoped_proof.ScopedProofTests.test_future_dispute_cannot_suppress_as_known_result) ... ok
+test_future_representation_dispute_and_proof_status_do_not_rewrite_past (optional_depth.test_scoped_proof.ScopedProofTests.test_future_representation_dispute_and_proof_status_do_not_rewrite_past) ... ok
+test_future_role_dispute_and_future_authenticity_version (optional_depth.test_scoped_proof.ScopedProofTests.test_future_role_dispute_and_future_authenticity_version) ... ok
+test_future_termination_is_not_used_before_its_effective_date (optional_depth.test_scoped_proof.ScopedProofTests.test_future_termination_is_not_used_before_its_effective_date) ... ok
+test_missing_and_conflicting_attestations_fail_closed (optional_depth.test_scoped_proof.ScopedProofTests.test_missing_and_conflicting_attestations_fail_closed) ... ok
+test_missing_proof_mode_payload (optional_depth.test_scoped_proof.ScopedProofTests.test_missing_proof_mode_payload) ... ok
+test_no_applicable_historical_proof_abstains (optional_depth.test_scoped_proof.ScopedProofTests.test_no_applicable_historical_proof_abstains) ... ok
+test_other_firm_letter_cannot_support_representation (optional_depth.test_scoped_proof.ScopedProofTests.test_other_firm_letter_cannot_support_representation) ... ok
+test_public_example_with_attested_proof (optional_depth.test_scoped_proof.ScopedProofTests.test_public_example_with_attested_proof) ... ok
+test_scope_and_proof_states_fail_closed (optional_depth.test_scoped_proof.ScopedProofTests.test_scope_and_proof_states_fail_closed) ... ok
+test_unverified_end_evidence_cannot_hide_a_conflict (optional_depth.test_scoped_proof.ScopedProofTests.test_unverified_end_evidence_cannot_hide_a_conflict) ... ok
+test_unverified_known_termination_cannot_hide_conflicting_fact (optional_depth.test_scoped_proof.ScopedProofTests.test_unverified_known_termination_cannot_hide_conflicting_fact) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.175s
+
+OK

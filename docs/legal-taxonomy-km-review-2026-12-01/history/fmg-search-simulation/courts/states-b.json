@@ -1,0 +1,189 @@
+[
+  {
+    "state": "LA",
+    "apex": "Louisiana Supreme Court",
+    "apex_url": "https://www.lasc.org/",
+    "trial": "District Courts",
+    "trial_url": "https://www.louisiana.gov/government/judicial-branch/",
+    "local_note": "The state identifies 43 district courts and separate family/juvenile courts; jurisdiction and local rules vary by court.",
+    "doc": "Petition",
+    "doc_url": "https://www.legis.la.gov/Legis/Law.aspx?d=112286",
+    "doc_meaning": "Louisiana Code of Civil Procedure art. 891 requires a petition to identify parties, state causes of action and material facts, and conclude with a prayer for relief; these requirements describe the pleading, not service or a merits outcome."
+  },
+  {
+    "state": "ME",
+    "apex": "Supreme Judicial Court",
+    "apex_url": "https://www.courts.maine.gov/courts/sjc/",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.maine.gov/courts/superior/index.html",
+    "local_note": "Superior Court is the general-jurisdiction trial court and Maine's jury-trial court; District Court also hears civil matters but is nonjury.",
+    "doc": "Summons",
+    "doc_url": "https://www.courts.maine.gov/rules/rules-civil.html",
+    "doc_meaning": "Maine Rule of Civil Procedure 4 governs summons and service; summons is process for notice/service, not a judgment or proof that service occurred."
+  },
+  {
+    "state": "MD",
+    "apex": "Supreme Court of Maryland",
+    "apex_url": "https://www.mdcourts.gov/scm",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.mdcourts.gov/courts/about",
+    "local_note": "Maryland has two trial levels: circuit courts generally handle major civil cases and jury trials; District Court has limited civil jurisdiction and no jury trials.",
+    "doc": "DC-002 Motion/Certificate of Service/Order",
+    "doc_url": "https://www.mdcourts.gov/district/forms",
+    "doc_meaning": "The court's form index describes a motion as a request for court action and includes certificate-of-service use; filing a motion does not itself establish service or grant the requested order."
+  },
+  {
+    "state": "MA",
+    "apex": "Supreme Judicial Court",
+    "apex_url": "https://www.mass.gov/info-details/about-the-supreme-judicial-court",
+    "trial": "Superior Court",
+    "trial_url": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+    "local_note": "Superior Court is one of seven Trial Court departments; its civil jurisdiction includes cases over $25,000 and equitable relief.",
+    "doc": "Certificate of service",
+    "doc_url": "https://www.mass.gov/rules-of-civil-procedure/civil-procedure-rule-5-service-and-filing-of-pleadings-and-other-papers",
+    "doc_meaning": "Mass. R. Civ. P. 5 addresses service of pleadings/papers separately from filing and requires a certificate of service under Rule 7; filing alone should not be treated as proof of service."
+  },
+  {
+    "state": "MI",
+    "apex": "Michigan Supreme Court",
+    "apex_url": "https://www.courts.michigan.gov/courts/supreme-court",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.courts.michigan.gov/courts",
+    "local_note": "The statewide court roster distinguishes circuit, district, and probate trial courts; circuit courts are the general-jurisdiction trial level. Local court rules may vary.",
+    "doc": "Complaint",
+    "doc_url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm?rhtocid=_3_0_2",
+    "doc_meaning": "MCR 2.101 says a civil action is commenced by filing a complaint; the clerk issues summons on filing under MCR 2.102. Commencement by filing is distinct from completing service."
+  },
+  {
+    "state": "MN",
+    "apex": "Minnesota Supreme Court",
+    "apex_url": "https://mncourts.gov/supremecourt",
+    "trial": "District Courts",
+    "trial_url": "https://mncourts.gov/about-the-courts/fast-facts",
+    "local_note": "Minnesota district courts are the trial courts, organized into judicial districts and county locations; local administration can vary.",
+    "doc": "Affidavit of Service",
+    "doc_url": "https://mncourts.gov/help-topics/civil-actions/forms",
+    "doc_meaning": "The civil forms include an affidavit of service to record service. It is evidence/documentation of service, not the summons itself or a merits decision."
+  },
+  {
+    "state": "MS",
+    "apex": "Mississippi Supreme Court",
+    "apex_url": "https://courts.ms.gov/appellatecourts/sc/sc.php",
+    "trial": "Circuit Courts",
+    "trial_url": "https://courts.ms.gov/trialcourts/circuitcourt/circuitcourt.php",
+    "local_note": "Circuit Courts hear civil lawsuits and felonies and review specified lower-court matters; county and circuit court responsibilities differ.",
+    "doc": "Certificate of service",
+    "doc_url": "https://courts.ms.gov/research/rules/msrulesofcourt/UCRCCC%20Post-070117.pdf",
+    "doc_meaning": "Uniform Circuit and County Court Rule 2.06 addresses service of later filings and certificate of service, except the initial pleading; do not infer the initial pleading follows that same later-paper requirement."
+  },
+  {
+    "state": "MO",
+    "apex": "Supreme Court of Missouri",
+    "apex_url": "https://www.courts.mo.gov/page.jsp?id=103114",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.courts.mo.gov/page.jsp?id=103114",
+    "local_note": "Missouri has three court levels; cases begin in circuit courts, whose divisions include associate circuit, civil, family, juvenile, probate, and municipal matters.",
+    "doc": "Petition",
+    "doc_url": "https://www.courts.mo.gov/page.jsp?id=676",
+    "doc_meaning": "Missouri Rule 53 governs commencement of civil action and Rule 55 pleading form; the official rules page is for circuit-court civil procedure. Petition is an initial pleading term, not a ruling or proof of service."
+  },
+  {
+    "state": "MT",
+    "apex": "Montana Supreme Court",
+    "apex_url": "https://www.courts.mt.gov/courts/Supreme/",
+    "trial": "District Courts",
+    "trial_url": "https://www.courts.mt.gov/Courts/",
+    "local_note": "District Courts are general-jurisdiction courts spread across 22 judicial districts, some encompassing multiple counties; local rules differ.",
+    "doc": "Complaint",
+    "doc_url": "https://courts.mt.gov/Forms/CivilForms",
+    "doc_meaning": "Montana court guidance says a civil suit generally starts by filing a complaint (with exceptions including certain family proceedings); a motion asks for a ruling after suit and does not itself start it."
+  },
+  {
+    "state": "NE",
+    "apex": "Nebraska Supreme Court",
+    "apex_url": "https://supremecourt.nebraska.gov/courts/supreme-court",
+    "trial": "District Courts",
+    "trial_url": "https://supremecourt.nebraska.gov/courts/district-court",
+    "local_note": "District Courts are general-jurisdiction trial courts and also hear appeals from county and juvenile courts.",
+    "doc": "Answer",
+    "doc_url": "https://supremecourt.nebraska.gov/supreme-court-rules/chapter-6-trial-courts/article-11-nebraska-court-rules-pleading-civil-cases/%C2%A7-6-1112-defenses-objections-when-how-presented-pleading-or-motion-motion-judgment-pleadings",
+    "doc_meaning": "The civil pleading rule generally gives a defendant 30 days after service of summons and complaint to serve an answer, unless another time is specified; answer deadline runs from service, not simply filing."
+  },
+  {
+    "state": "NV",
+    "apex": "Nevada Supreme Court",
+    "apex_url": "https://nvcourts.gov/supreme/court_information/overview_of_the_supreme_court_and_court_of_appeals",
+    "trial": "District Courts",
+    "trial_url": "https://nvcourts.gov/find_a_court/district_courts",
+    "local_note": "Nevada also has an intermediate Court of Appeals; the Supreme Court may assign a portion of appeals to it. District Courts exercise general jurisdiction.",
+    "doc": "Summons",
+    "doc_url": "https://selfhelp.nvcourts.gov/images/misc/summons-pdf.pdf",
+    "doc_meaning": "The official form tells a defendant to respond within 21 days after service. It is the service-triggered response window stated on this form, not a general rule for every case type."
+  },
+  {
+    "state": "NH",
+    "apex": "New Hampshire Supreme Court",
+    "apex_url": "https://www.courts.nh.gov/our-courts/supreme-court",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.nh.gov/our-courts/superior-court",
+    "local_note": "Superior Court is the statewide general-jurisdiction court and conducts jury trials; Circuit Court District Division handles other civil matters including specified money-damages claims.",
+    "doc": "Summons",
+    "doc_url": "https://www.courts.nh.gov/rules-superior-court-state-new-hampshire/civil-rules/rule-4-preliminary-process",
+    "doc_meaning": "Rule 4 says the summons identifies the complaint filing date, court-ordered service deadline, and hearing date if appropriate; the summons itself is not proof of completed service."
+  },
+  {
+    "state": "NJ",
+    "apex": "Supreme Court of New Jersey",
+    "apex_url": "https://www.njcourts.gov/courts/supreme",
+    "trial": "Superior Court",
+    "trial_url": "https://www.njcourts.gov/sites/default/files/forms/12246_guide_judicial_process.pdf",
+    "local_note": "The Superior Court is the trial court and includes Law Division Civil, Chancery, and other divisions; venue and division matter.",
+    "doc": "Civil Action Complaint",
+    "doc_url": "https://www.njcourts.gov/sites/default/files/forms/11210_civil_action_complaint.pdf",
+    "doc_meaning": "This is the Superior Court Civil Part complaint form used to commence the described civil action; its filing does not establish service or determine jurisdiction/merits."
+  },
+  {
+    "state": "NM",
+    "apex": "New Mexico Supreme Court",
+    "apex_url": "https://supremecourt.nmcourts.gov/",
+    "trial": "District Courts",
+    "trial_url": "https://firstdistrict.nmcourts.gov/",
+    "local_note": "District courts are general-jurisdiction trial courts; civil appeals commonly proceed first to the Court of Appeals, so an appeal reference alone does not identify Supreme Court review.",
+    "doc": "Civil Summons (Form 4-206) - District Court",
+    "doc_url": "https://nmcourts.gov/forms-files/civil/",
+    "doc_meaning": "The statewide civil forms page identifies Form 4-206 as a district-court summons; it gives notice/process to a defendant, not proof of service or a judgment."
+  },
+  {
+    "state": "NY",
+    "apex": "New York Court of Appeals",
+    "apex_url": "https://www.nycourts.gov/appellate-courts",
+    "trial": "Supreme Court (statewide trial court)",
+    "trial_url": "https://www.nycourts.gov/courts/8th-judicial-district/court-structure",
+    "local_note": "Despite its name, Supreme Court is a trial court; county/local courts have different jurisdiction. Court of Appeals is the apex and most cases reach it after intermediate review and leave requirements.",
+    "doc": "Summons with Notice",
+    "doc_url": "https://www.nycourts.gov/node/159766",
+    "doc_meaning": "New York guidance says a summons with notice may commence a civil action as an alternative to summons and complaint; it briefly describes nature of case and relief sought and has no accompanying complaint. Guidance is venue/context specific."
+  },
+  {
+    "state": "NC",
+    "apex": "North Carolina Supreme Court",
+    "apex_url": "https://www.nccourts.gov/courts/supreme-court",
+    "trial": "Superior Courts",
+    "trial_url": "https://www.nccourts.gov/courts/superior-court",
+    "local_note": "Superior Court is a trial-level court; District Court and small-claims magistrate matters are distinct. Superior Court's civil docket includes cases above the stated monetary threshold and specified categories.",
+    "doc": "Civil Summons (AOC-CV-100)",
+    "doc_url": "https://www.nccourts.gov/documents/forms/civil-summons",
+    "doc_meaning": "The statewide form is a civil summons under Rules 3 and 4; it is process/notice associated with a civil action, not a complaint, proof that service succeeded, or disposition."
+  },
+  {
+    "state": "ND",
+    "apex": "North Dakota Supreme Court",
+    "apex_url": "https://www.ndcourts.gov/about-us",
+    "trial": "District Courts",
+    "trial_url": "https://www.ndcourts.gov/about-us",
+    "local_note": "The state identifies District Court as its sole general-jurisdiction trial court; Supreme Court is appellate. A district-court reference is not necessarily a trial if the court is reviewing a lower-court matter.",
+    "doc": "Summons and Complaint",
+    "doc_url": "https://www.ndcourts.gov/legal-self-help/answering-a-civil-action",
+    "doc_meaning": "State self-help guidance says a civil action starts with service of summons and complaint (or petition); filing may occur after service, and the initial service documents need not yet display a case number. This is general guidance, not every special proceeding."
+  }
+]

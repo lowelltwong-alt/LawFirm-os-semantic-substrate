@@ -1,0 +1,38 @@
+{
+  "matters": {
+    "m058bcb5": "Software business sued a rival for misuse of its intellectual property.",
+    "m19d4bc0": "Company defended a competitor’s claim over use of protected intellectual property.",
+    "m23b246a": "A company licensed intellectual property to a supplier without any dispute; counsel negotiated the agreement.",
+    "m2badce8": "Law firm defended a former client’s missed-deadline claim.",
+    "m2bd2423": "A physician group disputes whether its management-liability insurer must defend a board-level governance claim alleging inadequate oversight.",
+    "m31d3879": "A property broker sought counsel on reducing exposure arising from its professional services before a client complained.",
+    "m4743a87": "A D&O carrier seeks a declaration that its policy excludes defense costs in a pending shareholder suit.",
+    "m59a7824": "A buyer alleges a portfolio company manipulated earn-out calculations after acquisition by shifting revenue into a later accounting period under the purchase agreement.",
+    "m73b9d0d": "Accountant defended a customer’s claim of professional errors.",
+    "m765a8da": "A startup alleges its former distributor misused confidential pricing information while soliciting the startup's customers.",
+    "m8a11327": "A patient alleges a physician negligently delayed diagnosis during a hospital admission, worsening an otherwise treatable condition.",
+    "m9145dd3": "Shareholders sue a fictional board alleging directors breached fiduciary duties by approving a merger at an unfair price.",
+    "m98322db": "A hospital faces negligent-credentialing allegations after granting privileges to a physician with prior disciplinary findings.",
+    "mab087da": "Insurer requested advice on a representations and warranties policy after a buyer claim.",
+    "mc0de495": "A behavioral-health provider's directors face claims alleging inadequate oversight of patient-safety policies after repeated incident reports.",
+    "mca25b93": "An architect requested a lease review for its office; counsel gave no professional risk advice and no negligence claim arose.",
+    "me36981a": "After an acquisition closed, counsel advised the insured buyer on notifying its warranty insurer of a possible breach.",
+    "me72afba": "An insurer reviewed a proposed policy wording for an acquisition; no buyer claim or representation dispute had arisen.",
+    "meca04a4": "An insurer sought counsel’s assessment of an acquisition buyer’s claim that a seller’s financial representation was inaccurate.",
+    "mfba55f6": "Counsel negotiated a license allowing a manufacturer to use another company’s protected technology in its products."
+  },
+  "queries": {
+    "q124c477": "Has anyone handled representations and warranties insurance coverage advice?",
+    "q275584b": "Who advised an insurer assessing a post-closing warranty claim?",
+    "q38eb7b4": "Find an institutional-liability dispute, not a patient's claim that a clinician negligently treated them.",
+    "q6d1981f": "Who has litigated a dispute over intellectual property rights?",
+    "q83e5407": "Which matters concern a behavioral-health board's alleged failure to oversee suicide-risk safeguards at its facilities?",
+    "q8a8bda5": "Find a dispute where a D&O insurer's coverage position is being litigated, rather than the directors' underlying liability.",
+    "q9635e34": "Has anyone handled claims brought by software companies against competitors?",
+    "q9bf58a2": "Who negotiated permission to use another company’s intellectual property?",
+    "qb1838ab": "Find a hospital's defense of a claim arising from its credentialing or governance decision.",
+    "qbaadb8b": "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+    "qbf48405": "Find a shareholder suit alleging directors breached fiduciary duties in approving a merger.",
+    "qceba15f": "Who advised an insured buyer on giving notice under a warranty policy after closing?"
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "tasks": [
+    {
+      "id": "T01",
+      "usable": [
+        "H01"
+      ],
+      "material_near_miss": [
+        "H02",
+        "H22",
+        "H26",
+        "H03"
+      ],
+      "basis": {
+        "H01": {
+          "quote": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H02": {
+          "quote": "Attorney Niko Bell defended Ridge Cartage in a highway truck rollover; the injury claim settled before trial.",
+          "rationale": "Truck injury defense, but settlement rather than defense verdict."
+        },
+        "H22": {
+          "quote": "Attorney Ian Brook defended Elm Haulage in a delivery truck collision. A summary judgment motion remained pending.",
+          "rationale": "Truck collision defense, but motion pending and no verdict reported."
+        },
+        "H26": {
+          "quote": "Attorney Mo Vale defended a collision lawsuit for Mesa Trucking. The jury returned a verdict for the injured plaintiff.",
+          "rationale": "Trucking company defense with plaintiff verdict, not defense verdict."
+        },
+        "H03": {
+          "quote": "Attorney Lila Frost represented injured driver Eva Dane against a trucking company after a rear-end crash; a jury awarded damages.",
+          "rationale": "Rear-end trucking jury award, but plaintiff representation and plaintiff award."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T02",
+      "usable": [
+        "H02"
+      ],
+      "material_near_miss": [
+        "H01",
+        "H22"
+      ],
+      "basis": {
+        "H02": {
+          "quote": "Attorney Niko Bell defended Ridge Cartage in a highway truck rollover; the injury claim settled before trial.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H01": {
+          "quote": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict.",
+          "rationale": "Truck collision defense, but jury defense verdict rather than settlement."
+        },
+        "H22": {
+          "quote": "Attorney Ian Brook defended Elm Haulage in a delivery truck collision. A summary judgment motion remained pending.",
+          "rationale": "Delivery truck defense, but motion pending and no settlement or injury specified."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T03",
+      "usable": [
+        "H03"
+      ],
+      "material_near_miss": [
+        "H01",
+        "H26"
+      ],
+      "basis": {
+        "H03": {
+          "quote": "Attorney Lila Frost represented injured driver Eva Dane against a trucking company after a rear-end crash; a jury awarded damages.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H01": {
+          "quote": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict.",
+          "rationale": "Rear-end tractor-trailer case, but defense representation and defense verdict."
+        },
+        "H26": {
+          "quote": "Attorney Mo Vale defended a collision lawsuit for Mesa Trucking. The jury returned a verdict for the injured plaintiff.",
+          "rationale": "Trucking company collision resulted in plaintiff verdict, but defense representation and rear-end collision not established."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T04",
+      "usable": [
+        "H05"
+      ],
+      "material_near_miss": [
+        "H06",
+        "H23",
+        "H17"
+      ],
+      "basis": {
+        "H05": {
+          "quote": "Attorney Tess Rowan defended Market Lantern after a customer slipped on a wet aisle; summary judgment was entered for the store.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H06": {
+          "quote": "Attorney Amir Wren represented shopper Ida Moss in a grocery-store slip and fall; the case settled.",
+          "rationale": "Grocery-store slip and fall, but claimant representation and settlement."
+        },
+        "H23": {
+          "quote": "Attorney Jessa Pine defended Cedar Mall in an appeal from a verdict in a parking-lot slip and fall; the appellate court affirmed the verdict.",
+          "rationale": "Mall slip-and-fall defense, but appeal affirmed a verdict; no summary judgment reported."
+        },
+        "H17": {
+          "quote": "Attorney Cora Field defended the City of Briar against a sidewalk fall claim; summary judgment was granted on municipal immunity.",
+          "rationale": "Sidewalk fall defense and summary judgment, but municipal immunity rather than store premises."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T05",
+      "usable": [
+        "H17"
+      ],
+      "material_near_miss": [
+        "H05",
+        "H23"
+      ],
+      "basis": {
+        "H17": {
+          "quote": "Attorney Cora Field defended the City of Briar against a sidewalk fall claim; summary judgment was granted on municipal immunity.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H05": {
+          "quote": "Attorney Tess Rowan defended Market Lantern after a customer slipped on a wet aisle; summary judgment was entered for the store.",
+          "rationale": "Fall defense with summary judgment, but store and no municipal immunity."
+        },
+        "H23": {
+          "quote": "Attorney Jessa Pine defended Cedar Mall in an appeal from a verdict in a parking-lot slip and fall; the appellate court affirmed the verdict.",
+          "rationale": "Fall defense on appeal, but mall rather than municipality and no immunity ruling."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T06",
+      "usable": [
+        "H08"
+      ],
+      "material_near_miss": [
+        "H25",
+        "H10",
+        "H09"
+      ],
+      "basis": {
+        "H08": {
+          "quote": "Attorney Finn Reed represented insurer Lake Mutual in a duty-to-defend dispute under a commercial general liability policy; the court granted declaratory judgment.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H25": {
+          "quote": "Attorney Liv West represented Harbor Insurance in a complaint seeking a declaration about the duty to defend a trucking collision suit; no ruling was reported.",
+          "rationale": "Insurer duty-to-defend declaration sought, but no ruling reported."
+        },
+        "H10": {
+          "quote": "Attorney Cal Linden represented insurer Brook Indemnity on appeal over an automobile policy exclusion; the appellate court affirmed.",
+          "rationale": "Insurer coverage appeal, but automobile exclusion rather than duty-to-defend declaration."
+        },
+        "H09": {
+          "quote": "Attorney Esme North represented policyholder Alder Works in a property insurance coverage dispute after a factory fire; the parties settled.",
+          "rationale": "Property coverage dispute for policyholder, resolved by settlement."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T07",
+      "usable": [
+        "H11"
+      ],
+      "material_near_miss": [
+        "H24",
+        "H12"
+      ],
+      "basis": {
+        "H11": {
+          "quote": "Attorney Veda Hart represented employer Pine Labs responding to an EEOC disability discrimination charge; the agency closed the charge.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H24": {
+          "quote": "Attorney Kian Marsh advised Birch Foods regarding an employee complaint. An EEOC charge was threatened but had not been filed.",
+          "rationale": "Employer-side complaint, but EEOC charge threatened and explicitly not filed."
+        },
+        "H12": {
+          "quote": "Attorney Eli Vale represented employee Rosa Linn in an EEOC race discrimination charge against her employer; mediation resolved the charge.",
+          "rationale": "Filed EEOC charge, but employee-side representation."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T08",
+      "usable": [
+        "H12"
+      ],
+      "material_near_miss": [
+        "H11",
+        "H24"
+      ],
+      "basis": {
+        "H12": {
+          "quote": "Attorney Eli Vale represented employee Rosa Linn in an EEOC race discrimination charge against her employer; mediation resolved the charge.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H11": {
+          "quote": "Attorney Veda Hart represented employer Pine Labs responding to an EEOC disability discrimination charge; the agency closed the charge.",
+          "rationale": "EEOC charge, but employer-side disability charge and closure, not employee race mediation."
+        },
+        "H24": {
+          "quote": "Attorney Kian Marsh advised Birch Foods regarding an employee complaint. An EEOC charge was threatened but had not been filed.",
+          "rationale": "Employer advised on complaint; threatened EEOC charge not filed."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T09",
+      "usable": [
+        "H14"
+      ],
+      "material_near_miss": [
+        "H15",
+        "H16"
+      ],
+      "basis": {
+        "H14": {
+          "quote": "Attorney Ivo Snow defended surgeon Dr. Mila Penn in a surgical negligence trial; the jury returned a defense verdict.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H15": {
+          "quote": "Attorney Ada Lake represented patient Nora Day in a delayed cancer diagnosis claim against a hospital; settlement followed mediation.",
+          "rationale": "Patient delayed diagnosis claim settled, not surgical defense verdict."
+        },
+        "H16": {
+          "quote": "Attorney Bo Moss defended West Clinic in a billing contract dispute; the court dismissed the complaint.",
+          "rationale": "Clinic defense dismissal in billing contract dispute, not medical negligence."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T10",
+      "usable": [
+        "H15"
+      ],
+      "material_near_miss": [
+        "H14",
+        "H16"
+      ],
+      "basis": {
+        "H15": {
+          "quote": "Attorney Ada Lake represented patient Nora Day in a delayed cancer diagnosis claim against a hospital; settlement followed mediation.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H14": {
+          "quote": "Attorney Ivo Snow defended surgeon Dr. Mila Penn in a surgical negligence trial; the jury returned a defense verdict.",
+          "rationale": "Surgical negligence defense verdict, not patient delayed diagnosis settlement."
+        },
+        "H16": {
+          "quote": "Attorney Bo Moss defended West Clinic in a billing contract dispute; the court dismissed the complaint.",
+          "rationale": "Clinic billing contract dispute, not malpractice or delayed diagnosis."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T11",
+      "usable": [
+        "H18"
+      ],
+      "material_near_miss": [
+        "H19"
+      ],
+      "basis": {
+        "H18": {
+          "quote": "Attorney Dev Stone represented owner Fern College in an arbitration over a defective roof; the arbitrator awarded repair costs.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H19": {
+          "quote": "Attorney Faye Grove represented contractor Acorn Builders in a payment dispute concerning a school renovation; the parties settled.",
+          "rationale": "Construction dispute resolved by settlement for contractor; payment, not owner roof arbitration award."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T12",
+      "usable": [
+        "H20"
+      ],
+      "material_near_miss": [
+        "H28"
+      ],
+      "basis": {
+        "H20": {
+          "quote": "Attorney Gus Hale defended retailer Willow Shop in a consumer data breach class action; the court dismissed for lack of standing.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H28": {
+          "quote": "Attorney Pax Winter represented claimant Iris Bay in a data breach lawsuit against a payment processor; the claim settled.",
+          "rationale": "Data breach claimant lawsuit settled; no retailer defense, class action, or standing dismissal."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T13",
+      "usable": [
+        "H21"
+      ],
+      "material_near_miss": [
+        "H10",
+        "H23"
+      ],
+      "basis": {
+        "H21": {
+          "quote": "Attorney Hana Wood represented appellant Northbank in an appeal from a commercial contract judgment; the appellate court reversed.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H10": {
+          "quote": "Attorney Cal Linden represented insurer Brook Indemnity on appeal over an automobile policy exclusion; the appellate court affirmed.",
+          "rationale": "Insurer appeal over policy exclusion was affirmed, not commercial contract reversal."
+        },
+        "H23": {
+          "quote": "Attorney Jessa Pine defended Cedar Mall in an appeal from a verdict in a parking-lot slip and fall; the appellate court affirmed the verdict.",
+          "rationale": "Slip-and-fall verdict affirmed on appeal, not contract reversal."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T14",
+      "usable": [
+        "H13"
+      ],
+      "material_near_miss": [
+        "H11",
+        "H24"
+      ],
+      "basis": {
+        "H13": {
+          "quote": "Attorney Zora Finch defended Oak Studio against a wage-and-hour collective action; the court granted summary judgment.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H11": {
+          "quote": "Attorney Veda Hart represented employer Pine Labs responding to an EEOC disability discrimination charge; the agency closed the charge.",
+          "rationale": "Employer-side EEOC disability charge, not wage-and-hour collective action or summary judgment."
+        },
+        "H24": {
+          "quote": "Attorney Kian Marsh advised Birch Foods regarding an employee complaint. An EEOC charge was threatened but had not been filed.",
+          "rationale": "Employer complaint with threatened charge, not wage-and-hour collective summary judgment."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T15",
+      "usable": [
+        "H27"
+      ],
+      "material_near_miss": [
+        "H17"
+      ],
+      "basis": {
+        "H27": {
+          "quote": "Attorney Nia Fern defended the City of Alder in a police excessive-force suit; the parties settled.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H17": {
+          "quote": "Attorney Cora Field defended the City of Briar against a sidewalk fall claim; summary judgment was granted on municipal immunity.",
+          "rationale": "City defense, but sidewalk fall and immunity summary judgment rather than police force settlement."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T16",
+      "usable": [],
+      "material_near_miss": [
+        "H22",
+        "H01",
+        "H26"
+      ],
+      "basis": {
+        "H22": {
+          "quote": "Attorney Ian Brook defended Elm Haulage in a delivery truck collision. A summary judgment motion remained pending.",
+          "rationale": "Delivery truck collision defense but summary judgment motion remained pending; no verdict."
+        },
+        "H01": {
+          "quote": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict.",
+          "rationale": "Truck collision defense jury verdict, but no delivery truck or granted summary judgment established."
+        },
+        "H26": {
+          "quote": "Attorney Mo Vale defended a collision lawsuit for Mesa Trucking. The jury returned a verdict for the injured plaintiff.",
+          "rationale": "Trucking company collision defense but plaintiff verdict; no delivery truck or granted summary judgment established."
+        }
+      },
+      "expected_empty": true
+    },
+    {
+      "id": "T17",
+      "usable": [],
+      "material_near_miss": [
+        "H11",
+        "H24",
+        "H12"
+      ],
+      "basis": {
+        "H11": {
+          "quote": "Attorney Veda Hart represented employer Pine Labs responding to an EEOC disability discrimination charge; the agency closed the charge.",
+          "rationale": "Employer-side EEOC disability charge; pregnancy discrimination not stated."
+        },
+        "H24": {
+          "quote": "Attorney Kian Marsh advised Birch Foods regarding an employee complaint. An EEOC charge was threatened but had not been filed.",
+          "rationale": "Employer complaint with threatened unfiled EEOC charge; pregnancy discrimination not stated."
+        },
+        "H12": {
+          "quote": "Attorney Eli Vale represented employee Rosa Linn in an EEOC race discrimination charge against her employer; mediation resolved the charge.",
+          "rationale": "EEOC race charge for employee, not employer pregnancy charge."
+        }
+      },
+      "expected_empty": true
+    },
+    {
+      "id": "T18",
+      "usable": [
+        "H25"
+      ],
+      "material_near_miss": [
+        "H08",
+        "H01"
+      ],
+      "basis": {
+        "H25": {
+          "quote": "Attorney Liv West represented Harbor Insurance in a complaint seeking a declaration about the duty to defend a trucking collision suit; no ruling was reported.",
+          "rationale": "The quoted record supports the requested matter, party role, and procedural outcome to the extent stated."
+        },
+        "H08": {
+          "quote": "Attorney Finn Reed represented insurer Lake Mutual in a duty-to-defend dispute under a commercial general liability policy; the court granted declaratory judgment.",
+          "rationale": "Insurer duty-to-defend declaratory judgment, but trucking collision not specified."
+        },
+        "H01": {
+          "quote": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict.",
+          "rationale": "Trucking collision defense, but no insurance coverage complaint stated."
+        }
+      },
+      "expected_empty": false
+    },
+    {
+      "id": "T19",
+      "usable": [],
+      "material_near_miss": [
+        "H14",
+        "H21",
+        "H15"
+      ],
+      "basis": {
+        "H14": {
+          "quote": "Attorney Ivo Snow defended surgeon Dr. Mila Penn in a surgical negligence trial; the jury returned a defense verdict.",
+          "rationale": "Medical negligence defense verdict, but no appeal or reversal reported."
+        },
+        "H21": {
+          "quote": "Attorney Hana Wood represented appellant Northbank in an appeal from a commercial contract judgment; the appellate court reversed.",
+          "rationale": "Appellate reversal for appellant in commercial contract case, not medical malpractice."
+        },
+        "H15": {
+          "quote": "Attorney Ada Lake represented patient Nora Day in a delayed cancer diagnosis claim against a hospital; settlement followed mediation.",
+          "rationale": "Patient-side delayed diagnosis claim settled; no defense appeal or reversal."
+        }
+      },
+      "expected_empty": true
+    },
+    {
+      "id": "T20",
+      "usable": [],
+      "material_near_miss": [
+        "H20",
+        "H28",
+        "H16"
+      ],
+      "basis": {
+        "H20": {
+          "quote": "Attorney Gus Hale defended retailer Willow Shop in a consumer data breach class action; the court dismissed for lack of standing.",
+          "rationale": "Retailer data breach defense dismissal; no ransomware, injunction, or hospital."
+        },
+        "H28": {
+          "quote": "Attorney Pax Winter represented claimant Iris Bay in a data breach lawsuit against a payment processor; the claim settled.",
+          "rationale": "Data breach claim against payment processor settled; no ransomware, injunction, or hospital."
+        },
+        "H16": {
+          "quote": "Attorney Bo Moss defended West Clinic in a billing contract dispute; the court dismissed the complaint.",
+          "rationale": "Clinic represented in billing contract dispute; no cyber incident or injunction."
+        }
+      },
+      "expected_empty": true
+    }
+  ],
+  "limits": [
+    "Independent relevance judgments use only the 28 synthetic input records and their supplied representation metadata; no underlying pleadings, rulings, legal sources, or external verification were available.",
+    "Usable means the record supports the query as stated, not that an allegation is a judicial finding or that an unreported result occurred. Near misses are material examples, not an exhaustive list of every rejected record.",
+    "The representation metadata attributes each matter to Fictional Counsel LLP and the text identifies individual attorneys; a matter-level match does not establish other attorneys had the experience. H08 reports declaratory judgment without specifying its beneficiary.",
+    "Expected empty means no record in this supplied corpus meets the full query, not proof no such matter exists elsewhere."
+  ]
+}

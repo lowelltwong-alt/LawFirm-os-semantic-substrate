@@ -1,0 +1,137 @@
+[
+  {
+    "state": "AS",
+    "system": "American Samoa local judiciary",
+    "apex": "High Court, Appellate Division",
+    "trial": "High Court trial divisions; District Court; village courts",
+    "local_note": "Local District Court is not a U.S. federal district court. Federal appellate routing is not asserted.",
+    "doc": null,
+    "doc_meaning": null,
+    "doc_url": null,
+    "apex_url": "https://www.justice.gov/jmd/ls/state/american-samoa",
+    "trial_url": "https://guides.loc.gov/american-samoa-local-history-genealogy/courthouse-records",
+    "wc_body": null,
+    "wc_step": null,
+    "wc_url": null,
+    "adr_program": null,
+    "adr_scope": null,
+    "adr_url": null,
+    "other_agency_or_forum": null,
+    "source": [
+      "https://www.gao.gov/assets/ogc-98-5.pdf"
+    ]
+  },
+  {
+    "state": "GU",
+    "system": "Judiciary of Guam",
+    "apex": "Supreme Court of Guam",
+    "trial": "Superior Court of Guam",
+    "local_note": "Local courts distinct from federal District Court of Guam; federal appeals are not inferred from local court identity.",
+    "doc": "Judiciary of Guam Electronic Filing Rules",
+    "doc_meaning": "Electronic filing rules govern eligible court case types.",
+    "doc_url": "https://justiceweb.guamcourts.org/",
+    "apex_url": "https://justiceweb.guamcourts.org/",
+    "trial_url": "https://justiceweb.guamcourts.org/",
+    "wc_body": "Guam Workers’ Compensation Commission",
+    "wc_step": "Employee claim form GWC-203 and injury notice are identified by the commission.",
+    "wc_url": "https://dol.guam.gov/safety-and-health/wcc/",
+    "adr_program": null,
+    "adr_scope": null,
+    "adr_url": null,
+    "other_agency_or_forum": "District Court of Guam (federal, separate)",
+    "source": [
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts"
+    ]
+  },
+  {
+    "state": "MP",
+    "system": "Commonwealth of the Northern Mariana Islands judiciary",
+    "apex": null,
+    "trial": "CNMI Superior Court",
+    "local_note": "Local Superior Court distinct from federal District Court for the Northern Mariana Islands; no local appellate path inferred without further verification.",
+    "doc": "Commonwealth Rules of Civil Procedure, Rule 1",
+    "doc_meaning": "Rules govern civil suits in CNMI Superior Court subject to stated exceptions.",
+    "doc_url": "https://cnmilaw.org/pdf/courtrules/R05.pdf",
+    "apex_url": null,
+    "trial_url": "https://cnmilaw.org/pdf/courtrules/R05.pdf",
+    "wc_body": "CNMI Workers’ Compensation Commission",
+    "wc_step": "Employee claim for compensation WCC-204 may be filed with administrator after a denial.",
+    "wc_url": "https://www.commerce.gov.mp/sites/default/files/employees-benefits.pdf",
+    "adr_program": null,
+    "adr_scope": null,
+    "adr_url": null,
+    "other_agency_or_forum": "District Court for the Northern Mariana Islands (federal, separate)",
+    "source": [
+      "https://commerce.gov.mp/divisions/workers-compensation-commission",
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts"
+    ]
+  },
+  {
+    "state": "PR",
+    "system": "Poder Judicial de Puerto Rico",
+    "apex": "Tribunal Supremo de Puerto Rico",
+    "trial": "Tribunal de Primera Instancia",
+    "local_note": "Tribunal de Apelaciones is a separate local appellate tribunal; federal district court is distinct.",
+    "doc": "Regla 36 de Procedimiento Civil",
+    "doc_meaning": "Rule addresses summary judgment, as discussed in an official court decision.",
+    "doc_url": "https://tribunalelectronico.ramajudicial.pr/sumac/PdfPreview.aspx?param=0I6yLRF0idgq1TV8Cb1pEg%3D%3D",
+    "apex_url": "https://www.pr.gov/gobierno-2/gobierno",
+    "trial_url": "https://www.pr.gov/gobierno-2/gobierno",
+    "wc_body": "Corporación del Fondo del Seguro del Estado; Comisión Industrial",
+    "wc_step": null,
+    "wc_url": "https://www.dol.gov/agencies/owcp/wc",
+    "adr_program": "Centros de Mediación de Conflictos",
+    "adr_scope": "Judiciary mediation services, including workplace harassment as described by the court.",
+    "adr_url": "https://ramajudicial.pr/index.php/iniciativas-y-proyectos/centros-de-mediacion-de-conflictos/",
+    "other_agency_or_forum": "Tribunal de Apelaciones; U.S. District Court for the District of Puerto Rico",
+    "source": [
+      "https://www.trabajo.pr.gov/docs/Boletines/Guias_Legislacion_Laboral.pdf",
+      "https://www.pr.gov/gobierno-2/gobierno"
+    ]
+  },
+  {
+    "state": "VI",
+    "system": "Judiciary of the U.S. Virgin Islands",
+    "apex": "Supreme Court of the Virgin Islands",
+    "trial": "Superior Court of the Virgin Islands",
+    "local_note": "Local courts are separate from the federal District Court of the Virgin Islands.",
+    "doc": "Virgin Islands Rule of Civil Procedure 90",
+    "doc_meaning": "Court FAQ describes referral of eligible civil cases to mediation and specified exclusions.",
+    "doc_url": "https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs",
+    "apex_url": "https://www.vicourts.org/forms",
+    "trial_url": "https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs",
+    "wc_body": "Virgin Islands Department of Labor Workers’ Compensation Administration",
+    "wc_step": "Administration identifies injury reporting and an employee claim for compensation.",
+    "wc_url": "https://www.vidol.gov/injured-on-the-job-2/",
+    "adr_program": "Superior Court civil mediation",
+    "adr_scope": "Civil cases may be referred or parties may stipulate; stated exclusions apply.",
+    "adr_url": "https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs",
+    "other_agency_or_forum": "District Court of the Virgin Islands (federal, separate)",
+    "source": [
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts"
+    ]
+  },
+  {
+    "state": "DC",
+    "system": "District of Columbia local courts",
+    "apex": "District of Columbia Court of Appeals",
+    "trial": "Superior Court of the District of Columbia",
+    "local_note": "Local Court of Appeals is distinct from the federal D.C. Circuit; local Superior Court differs from U.S. District Court.",
+    "doc": "Superior Court civil forms",
+    "doc_meaning": "Official civil resources identify forms for starting or responding to civil cases.",
+    "doc_url": "https://www.dccourts.gov/superior-court/superior-court-divisions/civil-division/additional-civil-resources",
+    "apex_url": "https://oca.dc.gov/page/dc-government-organization",
+    "trial_url": "https://oca.dc.gov/page/dc-government-organization",
+    "wc_body": "Department of Employment Services, Office of Workers’ Compensation and Administrative Hearings Division",
+    "wc_step": "Formal hearing before AHD ALJ; Compensation Review Board review and D.C. Court of Appeals review are described by DOES.",
+    "wc_url": "https://does.dc.gov/page/administrative-hearings-division_5",
+    "adr_program": "Multi-Door Dispute Resolution Division",
+    "adr_scope": "Superior Court mediation; separate appellate mediation program also exists.",
+    "adr_url": "https://www.dccourts.gov/superior-court/superior-court-divisions/multi-door-dispute-resolution-division",
+    "other_agency_or_forum": "Compensation Review Board; U.S. District Court for the District of Columbia",
+    "source": [
+      "https://does.dc.gov/page/workers-compensation-legal-process-general-information",
+      "https://www.dccourts.gov/court-of-appeals/court-of-appeals-resources/appellate-mediation"
+    ]
+  }
+]

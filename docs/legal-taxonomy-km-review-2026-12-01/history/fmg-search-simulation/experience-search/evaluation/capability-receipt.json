@@ -1,0 +1,47 @@
+{
+  "fixture": "candidate/optional_depth/experience.example.json (development smoke; not blind benchmark)",
+  "fixture_sha256": "a6c2f8725bc318e93b9c1660e053abeb2c7e63f509eaa81cad56990806412a5c",
+  "positive_exit": 0,
+  "positive_results": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "vocabulary": {
+      "id": "lawfirm-reference-demo",
+      "version": "0.1.1+depth.3"
+    },
+    "results": {
+      "example": [
+        {
+          "claim_id": "claim-1",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker",
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "claimant": "carrier",
+          "respondent": "broker",
+          "firm": "our-firm",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2026-01-10",
+          "claim_evidence": [
+            "actual-pleading"
+          ],
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "status_filter": "any"
+        }
+      ]
+    }
+  },
+  "negative_changed_field": "first evidence kind engagement-letter to engagement-record",
+  "negative_exit": 1,
+  "negative_error": "engagement bundle: schema:evidence.0.kind:'engagement-record' is not one of ['engagement-letter', 'client-confirmation', 'appearance', 'invoice', 'assignment', 'court-docket', 'pleading', 'carrier-notice', 'judgment', 'stipulation']",
+  "meaning": "The unsupported evidence-kind control tests schema compatibility, not truth or falsehood of the neutral facts."
+}

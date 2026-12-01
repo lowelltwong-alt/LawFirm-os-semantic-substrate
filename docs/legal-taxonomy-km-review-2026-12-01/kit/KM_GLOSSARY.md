@@ -1,0 +1,36 @@
+# A KM director’s guide to the taxonomy terms
+
+**KM** means knowledge management, **QA** means quality assurance, and **AI** means artificial intelligence. Here the practical question is whether a lawyer or an AI assistant can find prior work and show which source supports its answer.
+
+## Follow one code
+
+Open the fictional firm crosswalk and look for `DOC-17`. The firm defines it as a written deposition transcript. Its `map-doc` row maps the document component exactly to the local concept `document-deposition`. The same file gives the act of taking a deposition a separate code, `WORK-DEP`. This distinction matters to someone looking for a transcript they can read. [Fictional codebook and mappings](reference/fictional-firm-crosswalk.json)
+
+The SALI alignment file proposes linking `document-deposition` to the official LMSS concept *Deposition Transcript*, identified by `http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB`. Each step has its own review status. The first is verified within the fictional exercise. The second is a proposed mapping to a concept that exists in the pinned standard. A real firm decides whether its code has that meaning. [Proposed SALI alignment](reference/sali-alignment.proposed.json)
+
+## Vocabulary and mapping
+
+| Term | Meaning for this project |
+| --- | --- |
+| **Taxonomy and facet** | A taxonomy organizes concepts for consistent description and retrieval. A facet is one question you can answer about a matter, such as “Which service?”, “Which court?” or “Whom did we represent?” One matter can have answers in several facets. |
+| **SALI and LMSS** | The SALI Alliance develops the Legal Matter Specification Standard, a shared vocabulary for describing legal work. This package pins the upstream **v2.0.0** OWL file to an exact revision and fingerprint for reproducible tests. SALI’s public viewer separately describes its **v3 attribute-by-attribute release**. When considering an upgrade, compare the relevant attribute, version and effective date with the pin. [Package pin](reference/sali-alignment.proposed.json) · [SALI release and viewer information](https://sali.org/explore-the-standard/) |
+| **Crosswalk** | A versioned translation between two named vocabularies. Read in the stated direction. An **exact** target has the same meaning for the mapped component. A **close** target is similar enough for some uses. A **broader target** loses detail going from source to target, and a **narrower target** adds specificity that may require evidence. A **related** target has an association. Record any source component left unmapped. The package stores these decisions in JSON. [Mapping contract](reference/interop.schema.json) · [W3C SKOS mapping relations](https://www.w3.org/TR/skos-reference/#mapping) |
+| **Local concept, proposed mapping and approval** | A firm owns the identity and definition of its local code. A reviewer can propose how it relates to SALI and explain why. An upstream identifier confirms the target exists. Treat the translation as approved only when its own review record identifies the approving authority and decision. [Worked dispositions](coverage/legacy-migration-review.json) |
+| **Ontology, OWL and IRI** | An ontology describes types of things and their relationships. **OWL** is a standard language for expressing that model. An **IRI** is an identifier, such as the SALI transcript identifier above, that lets software refer to a concept across files. The package reads the pinned ontology and checks identifiers and named parents. [W3C OWL](https://www.w3.org/TR/owl2-overview/) · [W3C identifiers in RDF](https://www.w3.org/TR/rdf11-concepts/#section-IRIs) |
+| **SKOS** | The Simple Knowledge Organization System supplies terms for concept labels, broader and narrower concepts, and links between different vocabularies. A practice’s association with an industry, for example, does not make the practice a subtype of that industry. [W3C SKOS](https://www.w3.org/TR/skos-reference/) |
+
+## The evidence graph and its files
+
+In full, **SALI** is Standards Advancement for the Legal Industry. **RDF** is Resource Description Framework, **OWL** is Web Ontology Language, **IRI** is Internationalized Resource Identifier, **PROV-O** is the W3C Provenance Ontology, and **SHACL** is Shapes Constraint Language. **JSON** is JavaScript Object Notation, **JSON-LD** represents linked data in JSON, and **SPARQL** is SPARQL Protocol and RDF Query Language. The table below explains when each matters.
+
+| Term | What it helps a reviewer do |
+| --- | --- |
+| **Knowledge graph, RDF and triple** | Follow named relationships between records. RDF expresses each statement as a subject, a relationship and an object. For example, “Order O1 → decides → Motion M1.” Check the source for that particular relationship before relying on it. [Fictional order example](reference/matter-proof-example.json) · [W3C RDF](https://www.w3.org/TR/rdf11-concepts/) |
+| **PROV-O and SHACL** | **PROV-O** supplies terms for tracing a statement to its source and how it was produced. **SHACL** tests whether graph data follows stated rules, such as requiring a source link. A graph can pass a structural check even when a reviewer linked the wrong order. The package also tests the evidence against source records. [Graph guide](GRAPH_VIEW.md) · [W3C PROV-O](https://www.w3.org/TR/prov-o/) · [W3C SHACL](https://www.w3.org/TR/shacl/) |
+| **Turtle, JSON-LD and SPARQL** | Turtle is a readable way to write RDF. JSON-LD expresses linked data in JSON. The proof example can export either format. SPARQL is a language for asking questions of RDF graphs, useful if a future system loads an export into a graph store. [Package exporter](reference/proof_graph.py.txt) · [Turtle](https://www.w3.org/TR/turtle/) · [JSON-LD](https://www.w3.org/TR/json-ld11/) · [SPARQL](https://www.w3.org/TR/sparql11-overview/) |
+| **JSONL and SHA-256** | JSON Lines places one JSON value on each line. The AI handoff uses it to replay an envelope and its search hits. A SHA-256 digest fingerprints exact bytes so a changed input can be detected. Checking a digest establishes byte consistency. Checking permission and whether a quotation supports the claim takes additional work. [Handoff implementation](reference/ai_handoff.py.txt) · [JSON Lines](https://jsonlines.org/) · [Secure Hash Standard](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) |
+| **Semantic Web and blockchain** | Semantic Web standards give records shared identifiers and machine-readable relationships. They work in local files or ordinary databases. Blockchain is a separate approach to maintaining a ledger. The evidence graph runs locally using the source records and export formats above. [Graph walkthrough](GRAPH_VIEW.md) |
+
+## Billing
+
+**UTBMS** stands for Uniform Task-Based Management System. Its codes describe tasks, activities or expenses on legal bills. **LEDES** stands for Legal Electronic Data Exchange Standard. Its billing formats can carry those codes in electronic invoices. A billed deposition task can help locate work. A request for the actual transcript still needs document evidence. [UTBMS resources](https://utbms.com/) · [LEDES Oversight Committee](https://ledes.org/)

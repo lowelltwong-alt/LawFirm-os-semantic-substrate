@@ -1,0 +1,66 @@
+"""Synthetic same-proceeding qualifier conformance; not legal or jurisdiction advice."""
+import hashlib, json, sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+BASE=ROOT/'taxonomy-depth-3-preview/examples/slices/04-legal-taxonomy-reference'
+sys.path.insert(0,str(BASE))
+from interop import Vocabulary
+from optional_depth.option import load_vocabulary, retrieve
+
+# USPS abbreviations manually transcribed; compared below with the saved official-source transcription.
+STATES=dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(),'''Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming'''.split('|')))
+assert len(STATES)==50 and len(set(STATES.values()))==50 and 'DC' not in STATES
+usps=json.loads(Path(__file__).with_name('usps-states.json').read_text(encoding='utf-8'))['states']
+assert STATES == usps, 'State codes or names differ from saved USPS transcription'
+FAMILIES={'premises':'issue-premises-condition','wages':'issue-wage-hour','medical':'issue-med-mal','design':'issue-design-defect','contract':'issue-breach-contract','coverage':'issue-policy-exclusion'}
+model=Vocabulary(load_vocabulary(True))
+rows=[]; queries=[]; expected={}; qualifiers={}; states=list(STATES)
+def proc(system, state, stage, start, end, issues):
+ return dict(system=system,state=state,stage=stage,start=start,end=end,issues=issues)
+def add(id, term, proceedings, text):
+ rows.append(dict(id=id,terms=[term],proceedings=proceedings,text=text))
+for i,state in enumerate(states):
+ other=states[(i+1)%50]
+ for family,term in FAMILIES.items():
+  stem=f'{state}-{family}'
+  def p(sys='state',loc=state,stage='trial',start='2020-01-01',end=None,issues=None):
+   return proc(sys,loc,stage,start,end,[term] if issues is None else issues)
+  add(stem+'-current',term,[p()],f'{STATES[state]} state trial proceeding')
+  add(stem+'-past',term,[p(end='2022-01-01')],f'{STATES[state]} historical state proceeding')
+  add(stem+'-federal',term,[p(sys='federal')],f'Federal court in {STATES[state]}')
+  add(stem+'-other',term,[p(loc=other)],f'State proceeding in {STATES[other]}')
+  add(stem+'-appeal',term,[p(stage='appeal')],f'{STATES[state]} appeal')
+  add(stem+'-law',term,[p(loc=other)],f'{STATES[state]} governing law; office in {STATES[state]}')
+  add(stem+'-removed',term,[p(end='2022-01-01'),p(sys='federal',start='2022-01-01')],f'Removed from {STATES[state]} state court to federal court')
+  add(stem+'-split',term,[p(issues=[]),p(sys='federal')],f'{STATES[state]} state and federal proceedings; issue only in federal proceeding')
+  add(stem+'-unknown',term,[p(sys=None,loc=None)],f'{STATES[state]} Supreme appears in narrative; court unknown')
+  add(stem+'-advice',term,[],f'Advice under {STATES[state]} law; no tribunal')
+  for name,date in [('current','2024-01-01'),('historical','2021-01-01')]:
+   qid=stem+'-'+name
+   queries.append(dict(id=qid,terms=[term])); qualifiers[qid]=(state,'state','trial',date,term)
+   previous=states[(i-1)%50]+'-'+family
+   expected[qid]={stem+'-current',previous+'-other',previous+'-law'} | ({stem+'-past',stem+'-removed'} if name=='historical' else set())
+
+def qualify(row,q):
+ state,system,stage,date,term=q
+ return any(p['state']==state and p['system']==system and p['stage']==stage and p['start']<=date and (p['end'] is None or date<p['end']) and term in p['issues'] for p in row['proceedings'])
+def run(records,qs):
+ native,unmapped=retrieve(model,records,qs)
+ assert not unmapped
+ byid={r['id']:r for r in records}
+ filtered={q['id']:sorted(k for k in native[q['id']] if qualify(byid[k],qualifiers[q['id']])) for q in qs}
+ return native,filtered
+native,actual=run(rows,queries)
+_,reverse=run(list(reversed(rows)),list(reversed(queries)))
+errors={k:{'missing':sorted(v-set(actual[k])),'unexpected':sorted(set(actual[k])-v)} for k,v in expected.items() if set(actual[k])!=v}
+assert actual==reverse
+# Keyword false positives: narrative contains state and Supreme but no court known.
+negative=[r['id'] for r in rows if r['id'].endswith('-unknown') and 'Supreme' in r['text'] and not qualify(r,qualifiers[r['id'].rsplit('-',1)[0]+'-current'])]
+assert len(negative)==300
+result={'test':'synthetic state-case qualifier against native depth.3 retrieval','states':len(STATES),'families':len(FAMILIES),'records':len(rows),'queries':len(queries),'current_queries':300,'historical_queries':300,'native_matches_total':sum(map(len,native.values())),'qualified_matches_total':sum(map(len,actual.values())),'expected_matches_total':sum(map(len,expected.values())),'failed_queries':len(errors),'errors':errors,'reverse_order_invariant':actual==reverse,'keyword_false_positives':len(negative),'example':{'query':'AL-premises-current','native_count':len(native['AL-premises-current']),'qualified':actual['AL-premises-current'],'historical':actual['AL-premises-historical']},'limitations':['Synthetic fixture conformance only; state repetitions are not legal validations or deployment.','State abbreviation/name list matches all 50 pairs in the saved USPS-source transcription; no fresh independent download was performed.','No claim jurisdiction or filing rules modeled.','Experimental qualifier uses structured facts; venue unknown and advice abstain.','Native record-wide tags can combine proceedings; same-proceeding issue filter prevents this in the fixture.']}
+out=Path(__file__).with_name('state-case-results.json')
+out.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
+print(json.dumps(result,indent=2))
+print('test_sha256',hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+print('results_sha256',hashlib.sha256(out.read_bytes()).hexdigest())
+if errors: raise SystemExit(1)

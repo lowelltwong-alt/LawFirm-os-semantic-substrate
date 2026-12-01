@@ -1,0 +1,33 @@
+{
+  "input": "reference/matter-proof-example.json",
+  "input_sha256": "3711fd9058025692c729896eb799c92fa2a3a83e1e263e5d0e08cd8360c178c0",
+  "exports": {
+    "shore-hotel-order.ttl": {
+      "argv": [
+        "python",
+        "-B",
+        "reference/proof_graph.py",
+        "--cases",
+        "reference/matter-proof-example.json",
+        "--format",
+        "turtle"
+      ],
+      "sha256": "83567b51b91981289cb396d740e686b923198d233d5e48f6da5b88ffcfb778aa",
+      "triples": 104
+    },
+    "shore-hotel-order.jsonld": {
+      "argv": [
+        "python",
+        "-B",
+        "reference/proof_graph.py",
+        "--cases",
+        "reference/matter-proof-example.json",
+        "--format",
+        "json-ld"
+      ],
+      "sha256": "981f5e42d5a35c2bd231feb0aacb2f8c1aaa1727f2274926cea64c0b123af0ab",
+      "triples": 104
+    }
+  },
+  "isomorphic": true
+}

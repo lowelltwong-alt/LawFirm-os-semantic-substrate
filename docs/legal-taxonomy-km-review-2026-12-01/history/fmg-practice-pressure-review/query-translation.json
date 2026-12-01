@@ -1,0 +1,226 @@
+[
+  {
+    "id": "Q01",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "document-appellate-brief"
+      ]
+    ],
+    "missing": "Amicus role and preparation are unencoded.",
+    "text_all": [
+      "\\bamic(?:us|i)\\b|friend[- ]of[- ]the[- ]court",
+      "brief"
+    ]
+  },
+  {
+    "id": "Q02",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-commercial"
+      ]
+    ],
+    "missing": "Proposed class posture.",
+    "text_all": [
+      "class action|class certification|classwide|on behalf of a class",
+      "commerc|contract|purchas|business|merchant"
+    ]
+  },
+  {
+    "id": "Q03",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "issue-design-defect"
+      ]
+    ],
+    "missing": "Designer profession; the issue includes engineering design.",
+    "text_all": [
+      "architect",
+      "design|drawing|plan",
+      "error|defect|omission|alleg|claim"
+    ]
+  },
+  {
+    "id": "Q04",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "work-breach-notification"
+      ],
+      [
+        "work-incident-investigation"
+      ]
+    ],
+    "missing": "These activities cover part of breach response; investigation alone also covers suspected incidents.",
+    "text_all": [
+      "breach|intrusion|exfiltrat|compromis|unauthori",
+      "respond|respons|investigat|forensic|notif"
+    ]
+  },
+  {
+    "id": "Q05",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-commercial"
+      ]
+    ],
+    "missing": "Banking transaction and contested litigation.",
+    "text_all": [
+      "\\bbank\\b|banking|lender",
+      "loan|credit|account|payment|transaction|financ",
+      "litigat|sued|suit|dispute|claim"
+    ]
+  },
+  {
+    "id": "Q06",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-government"
+      ]
+    ],
+    "missing": "Public-school party and education dispute.",
+    "text_all": [
+      "school|district",
+      "public|municipal|district",
+      "dispute|litigat|sued|hearing|defen"
+    ]
+  },
+  {
+    "id": "Q07",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-healthcare"
+      ]
+    ],
+    "missing": "Assisted living context and advisory engagement.",
+    "text_all": [
+      "assisted[- ]living|aging services|long[- ]term care",
+      "advi|counsel|regulat"
+    ]
+  },
+  {
+    "id": "Q08",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-property"
+      ]
+    ],
+    "missing": "Represented insurer and delivery of an opinion.",
+    "text_all": [
+      "property|building|warehouse|roof",
+      "insurer|carrier",
+      "opinion|advi|counsel"
+    ]
+  },
+  {
+    "id": "Q09",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "issue-wage-hour"
+      ]
+    ],
+    "missing": "Overtime subtype and employer-side representation.",
+    "text_all": [
+      "overtime",
+      "employ|compan",
+      "defen|represent"
+    ]
+  },
+  {
+    "id": "Q10",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-professional"
+      ]
+    ],
+    "missing": "Accountant profession, claim and represented side.",
+    "text_all": [
+      "accountant|audit firm|accounting firm",
+      "defen|represent",
+      "claim|negligen|malpractice|liabil"
+    ]
+  },
+  {
+    "id": "Q11",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-products"
+      ]
+    ],
+    "missing": "Injury to a consumer and product defect.",
+    "text_all": [
+      "consumer|customer|buyer|purchaser",
+      "product|device|defect",
+      "injur|burn|hurt|fractur"
+    ]
+  },
+  {
+    "id": "Q12",
+    "mode": "unavailable",
+    "clauses": [],
+    "missing": "Consulting alongside trial counsel differs from taking over a trial.",
+    "text_all": [
+      "trial",
+      "on[- ]call|consult|assist|support|advis"
+    ]
+  },
+  {
+    "id": "Q13",
+    "mode": "exact",
+    "clauses": [
+      [
+        "work-policy-monitoring"
+      ]
+    ],
+    "missing": "",
+    "text_all": [
+      "track|monitor|follow",
+      "bill|legislat|ordinance|measure"
+    ]
+  },
+  {
+    "id": "Q14",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-coverage",
+        "practice-cyber"
+      ],
+      [
+        "practice-coverage",
+        "practice-privacy"
+      ]
+    ],
+    "missing": "Cyber insurance product, represented carrier, breach and advice.",
+    "text_all": [
+      "cyber|privacy|data breach",
+      "polic|coverage",
+      "insurer|carrier",
+      "advi|opinion|counsel"
+    ]
+  },
+  {
+    "id": "Q15",
+    "mode": "proxy",
+    "clauses": [
+      [
+        "practice-property"
+      ]
+    ],
+    "missing": "Property policy, represented carrier and coverage advice are partly encoded.",
+    "text_all": [
+      "property|building|warehouse|roof",
+      "insur|carrier",
+      "advi|coverage opinion|counsel"
+    ]
+  }
+]

@@ -1,0 +1,165 @@
+"""Run the frozen section challenge and the team contrast pairs using depth.3 retrieval."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import sys
+from collections import Counter
+
+HERE = Path(__file__).resolve().parent
+SLICE = HERE.parent / "taxonomy-depth-3-preview/examples/slices/04-legal-taxonomy-reference"
+sys.path.insert(0, str(SLICE))
+from engagement import read_bundle
+from interop import Vocabulary
+from optional_depth.option import load_vocabulary, retrieve
+
+
+def index(rows, key="id"):
+    result = {r[key]: r for r in rows}
+    if len(rows) != len(result):
+        raise ValueError(f"duplicate {key}")
+    return result
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_tags(model, terms):
+    if any(model.concepts.get(t, {}).get("status") != "active" for t in terms):
+        raise ValueError(f"unresolved or inactive term: {terms}")
+
+
+def run_terms(model, tagged, clauses):
+    for row in tagged:
+        check_tags(model, row["terms"])
+    for clause in clauses:
+        check_tags(model, clause)
+    if not clauses:
+        return set()
+    queries = [dict(id=str(i), terms=clause) for i, clause in enumerate(clauses)]
+    results, unknown = retrieve(model, tagged, queries)
+    backward, reverse_unknown = retrieve(model, tagged[::-1], queries[::-1])
+    if results != backward or unknown or reverse_unknown:
+        raise ValueError("unexpected order dependence or unknown term")
+    return set().union(*map(set, results.values()))
+
+
+def outcome(actual, expected):
+    return dict(hits=sorted(actual), included_in_error=sorted(actual - expected),
+                missed=sorted(expected - actual), exact_set=actual == expected)
+
+
+def sections(model):
+    challenge = HERE / "challenge"
+    for line in (challenge / "SHA256SUMS").read_text().splitlines():
+        sha, filename = line.split()
+        if digest(challenge / filename) != sha:
+            raise ValueError(f"challenge changed: {filename}")
+    fixed = {"record-tags.json": "cea887a5962b9a06b9a318eb3e84b41e9a8a53d083c72e3efeafad9c98c3c7c9",
+             "query-translation.json": "bf11331a24aab523af95823d5fb4b4bf0e306ab7bb64a6eba1128dcf5f6ba50a"}
+    for f, sha in fixed.items():
+        if digest(HERE / f) != sha:
+            raise ValueError(f"frozen input changed: {f}")
+    records = index(read_bundle(challenge / "records.json"))
+    tagged = read_bundle(HERE / "record-tags.json")
+    questions = index(read_bundle(challenge / "queries.json"))
+    expected = index(read_bundle(challenge / "key.json"))
+    translations = index(read_bundle(HERE / "query-translation.json"))
+    if index(tagged).keys() != records.keys() or not questions.keys() == expected.keys() == translations.keys():
+        raise ValueError("input identity mismatch")
+    rows = []
+    for key, q in questions.items():
+        plan = translations[key]
+        gold = set(expected[key]["expected"])
+        decoys = set(expected[key]["near_misses"])
+        if gold & decoys or (gold | decoys) - records.keys():
+            raise ValueError(f"invalid relevance labels for {key}")
+        tagged_hits = run_terms(model, tagged, plan["clauses"])
+        words = [re.compile(expr, re.I) for expr in plan["text_all"]]
+        text_hits = {i for i, r in records.items() if all(word.search(r["text"]) for word in words)}
+        # With no tag expression there is no intersection to apply. Report text-only separately.
+        combined = tagged_hits & text_hits if plan["clauses"] else text_hits
+        rows.append(dict(**q, mode=plan["mode"], missing=plan["missing"], expected=sorted(gold),
+                         terms=outcome(tagged_hits, gold), text=outcome(text_hits, gold),
+                         combined=outcome(combined, gold)))
+    return rows
+
+
+def teams(model):
+    rows = read_bundle(HERE / "team-pairs.json")
+    review = read_bundle(HERE / "team-review.json")
+    names = {d["name"] for d in read_bundle(HERE / "directory.json")["entries"] if d["kind"] == "team"}
+    if set(index(rows, "team")) != names or review.keys() - names:
+        raise ValueError(f"team coverage mismatch: {names.symmetric_difference(index(rows,'team'))}")
+    results = []
+    for row in rows:
+        row = {**row, **review.get(row["team"], {})}
+        tags = [dict(id="target", terms=row["target_tags"]), dict(id="near-miss", terms=row["near_miss_tags"])]
+        if "hard" in row:
+            tags.append(dict(id="closer-near-miss", terms=row["hard"]["terms"]))
+        unavailable = row["mode"] == "unavailable"
+        if unavailable != (not row["query_terms"]) or row["mode"] not in {"exact","proxy","unavailable"}:
+            raise ValueError(f"invalid team mode: {row['team']}")
+        hits = run_terms(model, tags, [row["query_terms"]] if not unavailable else [])
+        results.append(dict(team=row["team"], question=row["question"], mode=row["mode"],
+                            missing=row["missing"], fixture_count=len(tags), **outcome(hits, {"target"})))
+    return results
+
+
+def counts(rows, method):
+    views = [r[method] for r in rows]
+    return dict(queries=len(rows), exact_answer_sets=sum(r["exact_set"] for r in views),
+                false_inclusions=sum(len(r["included_in_error"]) for r in views),
+                missed_relevant_pairs=sum(len(r["missed"]) for r in views),
+                relevant_pairs=sum(len(r["expected"]) for r in rows))
+
+
+def write_matrix(sections, teams):
+    lines = ["# FMG practice pressure tests", "",
+             "Each section question ran against the same 28 synthetic records. A check mark means the returned IDs exactly matched the sealed synthetic answer for that question. A broad proxy can pass on a small corpus.", "",
+             "| Section / search question | Tags | Text | Combined | What the tags cannot guarantee |",
+             "| --- | --- | --- | --- | --- |"]
+    for row in sections:
+        flags = ["Yes" if row[k]["exact_set"] else "No" for k in ("terms", "text", "combined")]
+        lines.append("| " + " | ".join([row["section"] + " — " + row["question"], *flags,
+                                         row["missing"] or "Direct concept"])+ " |")
+    lines.extend(["", "## Interdisciplinary teams", "",
+                  "Each row tests one representative search in its own synthetic contrast set. Direct means the query expresses the distinction. Broad indicates missing meaning or scope. Unavailable indicates no defensible search was used. Wrong inclusions and misses are counted against that team's target.", "",
+                  "| Public team and question | Translation | Records | Wrong inclusions | Missed target | Missing distinction |",
+                  "| --- | --- | ---: | ---: | ---: | --- |"])
+    for row in teams:
+        mode = {"proxy":"Broad", "unavailable":"Unavailable", "exact":"Direct"}[row["mode"]]
+        lines.append("| " + " | ".join([row["team"] + " — " + row["question"], mode, str(row["fixture_count"]),
+                                        str(len(row["included_in_error"])), str(len(row["missed"])),
+                                        row["missing"] or "Direct concept"]) + " |")
+    (HERE / "matrix.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sections-only", action="store_true")
+    opts = parser.parse_args()
+    model = Vocabulary(load_vocabulary(True))
+    if model.version != "0.1.1+depth.3" or len(model.concepts) != 53:
+        raise ValueError("wrong package revision")
+    s = sections(model)
+    t = [] if opts.sections_only else teams(model)
+    summary = {mode: counts(s, mode) for mode in ("terms", "text", "combined")}
+    summary["section_only"] = {mode: counts([r for r in s if r["section"] != "Cross-practice"], mode)
+                               for mode in ("terms", "text", "combined")}
+    summary["team_by_mode"] = {mode: dict(queries=sum(r["mode"] == mode for r in t),
+                                           exact_sets=sum(r["mode"] == mode and r["exact_set"] for r in t))
+                               for mode in ("exact", "proxy", "unavailable")}
+    summary["query_modes"] = dict(Counter(r["mode"] for r in s))
+    path = HERE / ("section-results.json" if opts.sections_only else "results.json")
+    path.write_text(json.dumps(dict(version=model.version, summary=summary, sections=s, teams=t),
+                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if t:
+        write_matrix(s, t)
+    print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    main()

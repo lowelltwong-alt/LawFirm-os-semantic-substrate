@@ -1,0 +1,102 @@
+"""Portable, read-only RDF projection of the synthetic SALI search results."""
+
+from argparse import ArgumentParser
+from hashlib import sha256
+import json
+from pathlib import Path
+
+from rdflib import Graph, Literal, Namespace, URIRef
+from rdflib.namespace import PROV, RDF, RDFS, XSD
+
+from sali_default import EngagementView, SaliDefault
+
+EX = Namespace("urn:lawfirm-os:example:legal-search:v1:")
+
+
+def node(kind, identifier):
+    return EX[f"{kind}/{identifier}"]
+
+
+def project(model, view):
+    graph = Graph()
+    graph.bind("legal", EX)
+    graph.bind("prov", PROV)
+    snapshot = node("snapshot", f"{view.as_of}-{view.known_by}")
+    commit = model.catalog.profile["source_commit"]
+    graph.add((snapshot, RDF.type, PROV.Entity))
+    graph.add((snapshot, EX.effectiveDate, Literal(view.as_of, datatype=XSD.date)))
+    graph.add((snapshot, EX.knownBy, Literal(view.known_by, datatype=XSD.date)))
+    graph.add((snapshot, EX.saliRelease, Literal(model.release)))
+    graph.add((snapshot, PROV.wasDerivedFrom,
+               URIRef(f"https://github.com/sali-legal/LMSS/blob/{commit}/LMSS.owl")))
+    def add_scope(engagement, proceeding):
+        row = view.engagements[engagement]
+        subject = node("engagement", engagement)
+        graph.add((subject, RDF.type, EX.Engagement))
+        graph.add((subject, EX.matter, node("matter", row["matter"])))
+        graph.add((subject, EX.service, Literal(row["service"])))
+        if proceeding is not None:
+            graph.add((node("proceeding", proceeding), EX.engagement, subject))
+
+    for iri in sorted(set(model.assignments) | set(model.catalog.direct_by_iri)):
+        result = model.search(iri, view)
+        for row in result["matches"]:
+            add_scope(row["engagement"], row["proceeding"])
+            subject = node("assignment", row["id"])
+            graph.add((subject, RDF.type, EX.ScopedAssignment))
+            graph.add((subject, EX["term"], URIRef(iri)))
+            graph.add((URIRef(iri), RDFS.label, Literal(result["term"]["label"])))
+            graph.add((subject, EX.engagement, node("engagement", row["engagement"])))
+            graph.add((subject, EX.facet, Literal(row["facet"])))
+            if row["proceeding"] is not None:
+                graph.add((subject, EX.proceeding, node("proceeding", row["proceeding"])))
+            for evidence in row["evidence"]:
+                graph.add((subject, PROV.wasDerivedFrom, node("evidence", evidence)))
+    for engagement, proceeding, firm, client in sorted(model.representation, key=repr):
+        proof = model._scope_roles({"engagement": engagement, "proceeding": proceeding},
+                                   view, firm, client)
+        if proof is None:
+            continue
+        add_scope(engagement, proceeding)
+        role = node("representation", f"{engagement}/{proceeding or 'engagement'}/{firm}/{client}")
+        graph.add((role, RDF.type, EX.Representation))
+        graph.add((role, EX.engagement, node("engagement", engagement)))
+        graph.add((role, EX.firm, node("party", firm)))
+        graph.add((role, EX.client, node("party", client)))
+        if proceeding is not None:
+            graph.add((role, EX.proceeding, node("proceeding", proceeding)))
+        for evidence in proof:
+            graph.add((role, PROV.wasDerivedFrom, node("evidence", evidence)))
+    code_sources = {row["id"]: row for row in model.catalog.crosswalk.data["assignments"]}
+    if code_sources.keys() & model.evidence.keys():
+        raise ValueError("evidence ID collision between source records and code assignments")
+    sources = {**code_sources, **model.evidence}
+    for evidence in set(graph.objects(None, PROV.wasDerivedFrom)):
+        if not str(evidence).startswith(str(EX["evidence/"])):
+            continue
+        graph.add((evidence, RDF.type, PROV.Entity))
+        record = sources[str(evidence).split("/")[-1]]
+        source_type = record.get("kind", "source-code-assignment")
+        observed = record.get("date", record.get("observed"))
+        frozen = json.dumps(record, sort_keys=True, separators=(",", ":")).encode()
+        graph.add((evidence, RDF.type, EX.EvidenceRecord))
+        graph.add((evidence, RDFS.label, Literal(source_type)))
+        graph.add((evidence, EX.recordedDate, Literal(observed, datatype=XSD.date)))
+        graph.add((evidence, EX.sourceRecordSHA256, Literal(sha256(frozen).hexdigest())))
+    return graph
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    parser.add_argument("--as-of", default="2026-06-20")
+    parser.add_argument("--known-by")
+    parser.add_argument("--format", choices=("turtle", "json-ld"), default="turtle")
+    args = parser.parse_args()
+    model = SaliDefault(args.sali_owl)
+    view = EngagementView(model.bundle, args.as_of, known_by=args.known_by)
+    print(project(model, view).serialize(format=args.format))
+
+
+if __name__ == "__main__":
+    main()

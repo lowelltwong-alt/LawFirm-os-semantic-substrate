@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-25",
+  "commands": [
+    {
+      "command": "python fmg-search-simulation/courts/test_state_case_search.py",
+      "exit": 0,
+      "result": "600 synthetic queries, 0 failures; reverse-order invariant; 3000 records"
+    },
+    {
+      "command": "python fmg-search-simulation/courts/test_federal_search.py",
+      "exit": 0,
+      "result": "9 synthetic queries, 0 failures; reverse-order invariant; 16 records"
+    },
+    {
+      "command": "python courts/sali_inventory.py --check",
+      "exit": 0,
+      "result": "Pinned ledger matches; 50 state roots, 1889 classes, 1 named individual, 97 ambiguous cross-state short labels"
+    }
+  ],
+  "usps_comparison": {
+    "method": "AST evaluate only the STATES assignment and compare exact dictionary against saved usps-states.json states mapping",
+    "result": "50/50 exact code-name pairs equal",
+    "source": "../fmg-search-simulation/courts/usps-states.json",
+    "qualification": "Comparison to saved source transcription; no fresh independent download performed."
+  },
+  "wc_adr_check_statuses": {
+    "wc_partial_original": [
+      "AR",
+      "CO",
+      "LA",
+      "ND",
+      "OK",
+      "WY"
+    ],
+    "adr_partial_original": [
+      "CO",
+      "KS",
+      "TN",
+      "TX",
+      "WY"
+    ],
+    "qualification": "Status from check artifacts, not proof recovery resolved each issue. Review wc-adr-a-recovery.json and jurisdiction fields for later patches; partial evidence remains bounded."
+  },
+  "limitations": [
+    "Native retrieval is exercised for issue tags, while state and named-court same-proceeding filters are synthetic postfilters with supplied facts.",
+    "No actual court-name extraction, legal jurisdiction, venue, aliases, case status, deployed capability or comprehensive current court audit is established.",
+    "50 existing blind responses graded; six supplemental answers separately graded against saved official-source evidence."
+  ],
+  "supplement_review": {
+    "responses": 6,
+    "pass": 6,
+    "evidence": "../fmg-search-simulation/courts/document-recovery.json",
+    "answers": "../fmg-search-simulation/courts/blind-document-supplement-answers.json",
+    "qualification": "Retrospective review against saved source descriptions; Delaware answer is broad and its qualifying entity/public body context should be preserved. Source text was not freshly reverified in this grading pass."
+  }
+}

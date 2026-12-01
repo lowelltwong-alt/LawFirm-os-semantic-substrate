@@ -1,0 +1,181 @@
+"""Replay SALI-default evidence isolation and summarize the checked coverage inventory."""
+import argparse
+from collections import Counter
+from hashlib import sha256
+from itertools import product
+import json
+from pathlib import Path
+import sys
+
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "reference"))
+from sali_default import EngagementView, SaliDefault
+
+SALI = "http://lmss.sali.org/"
+CASES = [
+    ("R9lGDb8R7BEFaHDwz4Qe1vB", "a-transcript", None, "our-firm", "hotel", "06-01", "06-05"),
+    ("RCnTNVCQ1VndGxskbMoaLr8", "a-deposition", None, "outside-firm", "carrier", "06-01", "06-05"),
+    ("RYXueB4WkoL1GFxKIrWyQ5", "hotel-negligent-security", "tort-trial", "our-firm", "hotel", "02-03", "02-03"),
+    ("RBluMnjS1pikwQisQrzYrOn", "carrier-defense-obligation", "coverage-trial", "outside-firm", "carrier",
+     "02-12", "02-12"),
+    ("R8hJCf4Ih6iuFXsxeK7e6zU", "retailer-privacy-advice", None, "our-firm", "retailer", "03-01", "03-01"),
+    ("RBKT1I6J8ce2Gs6xwwFcUTr", "hotel-appellate-work", "tort-appeal", "our-firm", "hotel", "06-04", "06-04"),
+]
+DAYS = ["02-02", "02-03", "02-12", "03-01", "06-01", "06-04", "06-05", "06-20"]
+PAIRS = [(None, None), ("our-firm", "hotel"), ("outside-firm", "carrier"), ("our-firm", "carrier"),
+         ("our-firm", "retailer"), ("outside-firm", "hotel"), ("successor", "hotel")]
+PROCEEDINGS = [None, "tort-trial", "tort-appeal", "coverage-trial"]
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def current_holdout(model):
+    predictions_path = HERE / "interop-predictions-final.json"
+    score_path = HERE / "interop-score-final.json"
+    if not predictions_path.is_file() or not score_path.is_file():
+        return False
+    predictions = read(predictions_path)
+    score = read(score_path)
+    expected = {
+        "inputs_sha256": sha256((HERE / "interop-holdout/inputs.json").read_bytes()).hexdigest(),
+        "judgments_sha256": sha256((HERE / "interop-holdout/judgments.json").read_bytes()).hexdigest(),
+        "predictions_sha256": sha256(predictions_path.read_bytes()).hexdigest(),
+        "code_sha256": sha256((ROOT / "reference/evidence_search.py").read_bytes()).hexdigest(),
+        "lexicon_sha256": sha256((ROOT / "reference/sali-search-lexicon.json").read_bytes()).hexdigest(),
+    }
+    anchor_sha = sha256((ROOT / "reference/evidence_anchors.py").read_bytes()).hexdigest()
+    runner_sha = sha256((HERE / "replay_blind.py").read_bytes()).hexdigest()
+    return (
+        score["digests"] == expected
+        and predictions["inputs_sha256"] == expected["inputs_sha256"]
+        and predictions["code_sha256"] == expected["code_sha256"]
+        and predictions["lexicon_sha256"] == expected["lexicon_sha256"]
+        and predictions["evidence_code_sha256"] == anchor_sha
+        and predictions["runner_sha256"] == runner_sha
+        and predictions["sali_sha256"] == model.catalog.profile["sha256"]
+    )
+
+
+def matrix(model, reverse=False):
+    views = {
+        (day, known): EngagementView(model.bundle, f"2026-{day}", known_by=f"2026-{known}")
+        for day, known in product(DAYS, repeat=2)
+    }
+    digest = sha256()
+    differences = []
+    total = 0
+    for case, (day, known), pair, scope in product(
+            reversed(CASES) if reverse else CASES, views, PAIRS, PROCEEDINGS):
+        iri, hit, filed, firm, client, effective, observed = case
+        expected = [hit] if (day >= effective and known >= observed and
+                             (pair[0] is None or pair == (firm, client)) and
+                             (scope is None or scope == filed)) else []
+        result = model.search(SALI + iri, views[(day, known)], firm=pair[0], client=pair[1], proceeding=scope)
+        actual = [row["id"] for row in result["matches"]]
+        row = [iri, day, known, pair, scope, expected, actual]
+        digest.update(json.dumps(row, separators=(",", ":")).encode() + b"\n")
+        total += 1
+        if expected != actual:
+            differences.append(row)
+    return {"queries": total, "mismatches": len(differences), "first_mismatches": differences[:12],
+            "trace_sha256": digest.hexdigest()}
+
+
+def normalize(label):
+    return " ".join(label.split()).casefold()
+
+
+def inventory(model):
+    fmg = read(ROOT / "coverage/fmg-directory.json")["entries"]
+    named = read(ROOT / "coverage/federal-forums.json")["entities"]
+    locations = read(ROOT / "coverage/state-forums.json")["jurisdictions"]
+    corpus = read(HERE / "synthetic-matters.json")["cases"]
+    gold_input = read(HERE / "interop-holdout/inputs.json")
+    fmgs = Counter(row["kind"] for row in fmg)
+    state_ids = [row["jurisdiction"] for row in locations]
+    groups = Counter(normalize(label) for case in corpus for label in set(case["practice_labels"]))
+    known = {
+        "fmg_directory": dict(fmgs),
+        "fmg_entries_with_focus_navigation": sum(bool(e.get("focus_areas")) for e in fmg),
+        "fmg_entries_with_public_evidence_candidates": sum(bool(e.get("public_evidence")) for e in fmg),
+        "state_dc_territory_profiles": len(set(state_ids)),
+        "state_profiles_with_workers_comp_pointer": sum(bool(row.get("workers_comp_source")) for row in locations),
+        "state_profiles_with_employment_pointer": sum(bool(row.get("employment_source")) for row in locations),
+        "federal_and_adr_entities": len(named),
+        "federal_inventory_by_kind": dict(Counter(row["kind"] for row in named)),
+        "synthetic_distinct_narratives": len({normalize(case["text"]) for case in corpus}),
+        "synthetic_ids": len({case["id"] for case in corpus}),
+        "fmg_groups_with_five_synthetic_cases": sum(groups[normalize(row["label"])] >= 5 for row in fmg),
+        "sealed_holdout_queries": len(gold_input["queries"]),
+        "sealed_holdout_matters": len(gold_input["cases"]),
+        "sealed_holdout_scored_for_this_engine": current_holdout(model),
+    }
+    for key, records in [("FMG", fmg), ("federal", named), ("synthetic", corpus)]:
+        assert len({r["id"] for r in records}) == len(records), f"duplicate IDs in {key}"
+    assert len(set(state_ids)) == len(state_ids), "duplicate jurisdictions"
+    assert len({q["id"] for q in gold_input["queries"]}) == len(gold_input["queries"]), "duplicate holdout queries"
+    assert all(row["source_url"].startswith("https://") for row in named), "missing federal sources"
+
+    labels = {}
+    for iri, term in model.catalog.terms.items():
+        labels.setdefault(normalize(term["label"]), []).append(iri)
+    suggestions = []
+    for entry in fmg:
+        keys = [entry["label"]]+[row["label"] for row in entry.get("focus_areas", [])]
+        lexical_matches = [
+            {"source_label": name, "sali_iris": sorted(labels[normalize(name)])}
+            for name in dict.fromkeys(keys) if name and normalize(name) in labels
+        ]
+        suggestions.append({"public_directory_id": entry["id"], "label": entry["label"], "source": entry["url"],
+                            "status": "lexical-candidates-for-review" if lexical_matches else "needs-semantic-review",
+                            "candidate_targets": lexical_matches})
+    return known, suggestions
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    parser.add_argument("--write-receipt", action="store_true")
+    parser.add_argument("--require-complete", action="store_true")
+    args = parser.parse_args()
+    model = SaliDefault(args.sali_owl)
+    forward = matrix(model)
+    reverse = matrix(model, reverse=True)
+    counts, suggestions = inventory(model)
+    blockers = [
+        "Production relevance, attorney validation, and a fully judged global top-five pool are unverified.",
+        "FMG focus-area mapping and complete suitable public collection coverage still require review.",
+        "The state, territory, local agency and procedure inventory contains evidence gaps.",
+        "All 22 legacy dispositions have proposals. Their canonical promotion is pending human review.",
+        "No successful DAD release preflight or full repository release gate for this candidate."
+    ]
+    files = [HERE / "verify_candidate.py", HERE / "interop-holdout/inputs.json", HERE / "interop-holdout/judgments.json"] + list(
+        (ROOT / "coverage").glob("*.json")
+    ) + list((ROOT / "reference").glob("sali-default*")) + [ROOT / "reference/sali_default.py"]
+    if counts["sealed_holdout_scored_for_this_engine"]:
+        files.extend((HERE / "interop-predictions-final.json", HERE / "interop-score-final.json"))
+    files = [p for p in files if p.name != "fmg-sali-candidates.json"]
+    report = {
+        "mode": "synthetic local candidate",
+        "pin": {"release": model.release, "sha256": model.catalog.profile["sha256"]},
+        "matrix_scope": "six exact sample terms, dates, roles and proceedings; independent of national procedure coverage",
+        "forward": forward, "reverse": reverse, "inventory": counts,
+        "complete_handoff": not blockers, "blockers": blockers,
+        "input_sha256": {p.relative_to(ROOT).as_posix(): sha256(p.read_bytes()).hexdigest() for p in sorted(files)},
+    }
+    if args.write_receipt:
+        (HERE / "qa-receipt.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
+        (ROOT / "coverage/fmg-sali-candidates.json").write_text(
+            json.dumps({"method": "literal official labels only; review proposals", "entries": suggestions}, indent=2)+"\n",
+            encoding="utf-8",
+        )
+    print(json.dumps(report, indent=2))
+    return int(bool(forward["mismatches"] or reverse["mismatches"] or (args.require_complete and blockers)))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

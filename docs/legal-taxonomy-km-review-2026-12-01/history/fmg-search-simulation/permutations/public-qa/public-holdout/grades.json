@@ -1,0 +1,104 @@
+{
+  "method": "Independent response graded against frozen challenge and expected facets, not fresh source verification. Pass means all requested supported IDs and material facets are accurate; unknown is not negative proof.",
+  "hash_verification": {
+    "challenge.json": true,
+    "expected.json": true,
+    "provenance.json": true
+  },
+  "questions": {
+    "Q1": {
+      "grade": "pass",
+      "expected": [
+        "R8Q2"
+      ],
+      "observed": [
+        "R8Q2"
+      ],
+      "rationale": "Insurer denial and declaratory duty-to-defend ruling; indemnity is not determined in this excerpt. P3D5 involves insurer disclosure in compensation, not a duty-to-defend coverage determination."
+    },
+    "Q2": {
+      "grade": "pass",
+      "expected": [
+        "K4M7"
+      ],
+      "observed": [
+        "K4M7"
+      ],
+      "rationale": "Passage expressly says counsel appeared for defendants; insurer engagement is unknown. Other passages do not themselves establish counsel appearances, though the full opinions may."
+    },
+    "Q3": {
+      "grade": "pass",
+      "expected": [
+        "K4M7",
+        "T9B3",
+        "V2J8"
+      ],
+      "observed": [
+        "K4M7",
+        "T9B3",
+        "V2J8"
+      ],
+      "rationale": "Motor collision, premises injury and medical malpractice claims are torts; absence of an established insurance dispute in the passages is not proof no insurance exists."
+    },
+    "Q4": {
+      "grade": "pass",
+      "expected": [
+        "P3D5"
+      ],
+      "observed": [
+        "P3D5"
+      ],
+      "rationale": "Agency reconsideration addresses disclosure and returns matter; it is not a new benefits award."
+    },
+    "Q5": {
+      "grade": "pass",
+      "expected": [
+        "H6N1"
+      ],
+      "observed": [
+        "H6N1"
+      ],
+      "rationale": "Commercial nondelivery and refund contract claim; not a coverage ruling."
+    }
+  },
+  "record_grades": {
+    "R8Q2": {
+      "questions": "Q1",
+      "grade": "pass",
+      "reason": "Correctly identifies denied insurer defense and duty-to-defend holding; leaves indemnity unknown."
+    },
+    "K4M7": {
+      "questions": "Q2,Q3",
+      "grade": "pass",
+      "reason": "Correctly identifies represented liability defendants and motor-vehicle tort, without inferring insurer engagement."
+    },
+    "T9B3": {
+      "questions": "Q3",
+      "grade": "pass",
+      "reason": "Correctly identifies premises injury and preserves absence of evidence of coverage dispute."
+    },
+    "V2J8": {
+      "questions": "Q3",
+      "grade": "pass",
+      "reason": "Correctly identifies malpractice and wrongful death and preserves insurance and representation unknown in passage."
+    },
+    "P3D5": {
+      "questions": "Q4",
+      "grade": "pass",
+      "reason": "Correctly identifies agency disclosure issue, rescission and remand; does not infer a coverage ruling."
+    },
+    "H6N1": {
+      "questions": "Q5",
+      "grade": "pass",
+      "reason": "Correctly identifies nondelivery contract dispute and disposition; does not infer insurance."
+    }
+  },
+  "counts": {
+    "questions": 5,
+    "evidence_units": 6,
+    "distinct_underlying_cases": 6,
+    "unit_pass": 6,
+    "unit_partial": 0
+  },
+  "limits": "Small convenience sample; paraphrase-based classification, not complete matter retrieval, source extraction, or proof of production performance."
+}

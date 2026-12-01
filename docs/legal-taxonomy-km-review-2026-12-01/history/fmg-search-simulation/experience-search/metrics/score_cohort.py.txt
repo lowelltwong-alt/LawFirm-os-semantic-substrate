@@ -1,0 +1,14 @@
+"""Score a separately frozen closed-world cohort; caller supplies exact pinned hashes."""
+import argparse,json,pathlib
+from blind_score import score,sha,rd
+P=pathlib.Path(__file__).resolve().parent
+p=argparse.ArgumentParser();p.add_argument('--key',required=True,type=pathlib.Path);p.add_argument('--fixture',required=True,type=pathlib.Path);p.add_argument('--key-sha256',required=True);p.add_argument('--fixture-sha256',required=True);p.add_argument('--output',required=True,type=pathlib.Path);p.add_argument('predictions',nargs='+',type=pathlib.Path);a=p.parse_args()
+assert sha(a.key)==a.key_sha256.lower() and sha(a.fixture)==a.fixture_sha256.lower();key=rd(a.key);fixture=rd(a.fixture);ids={r['id'] for r in fixture['records']};assert ids and key
+out={'key_sha256':sha(a.key),'fixture_sha256':sha(a.fixture),'query_count':len(key),'record_count':len(ids),'prediction_sha256':{},'methods':{}}
+for f in a.predictions:
+ assert f.stem not in out['methods'];out['prediction_sha256'][f.name]=sha(f);out['methods'][f.stem]=score(rd(f),key,ids)
+names=list(out['methods']);out['pairwise_second_minus_first']={}
+for i,x in enumerate(names):
+ for y in names[i+1:]:
+  out['pairwise_second_minus_first'][y+' minus '+x]={k:(out['methods'][y][k]-out['methods'][x][k] if out['methods'][y][k] is not None and out['methods'][x][k] is not None else None) for k in ('precision','recall','query_coverage','conditional_mutual_information_bits')}
+a.output.write_text(json.dumps(out,indent=2,sort_keys=True)+'\n',encoding='utf-8');print('scored',len(names),'methods,',len(key),'queries,',len(ids),'records')

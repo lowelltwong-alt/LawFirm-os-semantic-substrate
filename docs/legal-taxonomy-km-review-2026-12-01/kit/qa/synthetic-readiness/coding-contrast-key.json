@@ -1,0 +1,8 @@
+{
+  "purpose":"Prewritten development expectations for explicit statements about retention and decision status only.",
+  "expected":{
+    "SX1":{"defense_counsel_retained_by_carrier":"established","indemnity_obligation_decided":"contradicted"},
+    "SX2":{"defense_counsel_retained_by_carrier":"contradicted","indemnity_obligation_decided":"unknown"},
+    "SX3":{"defense_counsel_retained_by_carrier":"unknown","indemnity_obligation_decided":"established"}
+  }
+}

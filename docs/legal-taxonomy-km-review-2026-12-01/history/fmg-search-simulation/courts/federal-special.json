@@ -1,0 +1,194 @@
+{
+  "scope": "Official primary-source taxonomy of named specialized federal courts and relevant boundary entities. Public sources establish structure and selected historical status, not comprehensive statutory exhaustion, current case activity, or filing advice. Arbitration, mediation, settlement conferences, and other ADR are processes rather than court families; designation of a panel or division does not by itself establish a separate court.",
+  "entries": [
+    {
+      "name": "U.S. Tax Court",
+      "classification": "Article I court",
+      "distinction": "Nationwide taxpayer\u2013IRS disputes; it is a judicial court, not the IRS.",
+      "source": "https://www.ustaxcourt.gov/",
+      "limit": "Current court website; no inference about particular docket."
+    },
+    {
+      "name": "U.S. Court of Federal Claims",
+      "classification": "Article I court",
+      "distinction": "Hears specified monetary and other statutory claims against the United States; it is not a general court for private-party disputes.",
+      "source": "https://www.uscfc.uscourts.gov/frequently-asked-questions",
+      "limit": "Congressional jurisdiction and exceptions control individual matters."
+    },
+    {
+      "name": "U.S. Court of Appeals for Veterans Claims",
+      "classification": "Article I court",
+      "distinction": "Reviews final Board of Veterans Appeals decisions; it is distinct from that VA administrative board.",
+      "source": "https://www.uscourts.cavc.gov/documents/CourtProcess.pdf",
+      "limit": "No inference about an individual appeal."
+    },
+    {
+      "name": "U.S. Court of Appeals for the Armed Forces",
+      "classification": "Article I military appellate court",
+      "distinction": "Exercises appellate jurisdiction under the UCMJ; unlike service courts of criminal appeals, it is staffed by civilian judges.",
+      "source": "https://www.armfor.uscourts.gov/",
+      "limit": "Scope governed by UCMJ."
+    },
+    {
+      "name": "Army Court of Criminal Appeals",
+      "classification": "military intermediate appellate court",
+      "distinction": "Reviews eligible courts-martial; distinct from the civilian-judged Court of Appeals for the Armed Forces.",
+      "source": "https://www.armfor.uscourts.gov/appell_review.htm",
+      "limit": "Current service-court list on court page."
+    },
+    {
+      "name": "Navy-Marine Corps Court of Criminal Appeals",
+      "classification": "military intermediate appellate court",
+      "distinction": "Reviews eligible courts-martial; not the Court of Military Commission Review.",
+      "source": "https://www.armfor.uscourts.gov/appell_review.htm",
+      "limit": "Current service-court list on court page."
+    },
+    {
+      "name": "Air Force Court of Criminal Appeals",
+      "classification": "military intermediate appellate court",
+      "distinction": "Reviews eligible courts-martial; distinct from a court-martial trial.",
+      "source": "https://www.armfor.uscourts.gov/appell_review.htm",
+      "limit": "Current service-court list on court page."
+    },
+    {
+      "name": "Coast Guard Court of Criminal Appeals",
+      "classification": "military intermediate appellate court",
+      "distinction": "Reviews eligible courts-martial; distinct from the higher Armed Forces appellate court.",
+      "source": "https://www.armfor.uscourts.gov/appell_review.htm",
+      "limit": "Current service-court list on court page."
+    },
+    {
+      "name": "U.S. Court of Military Commission Review",
+      "classification": "statutory military commission appellate court",
+      "distinction": "Reviews military commission proceedings; it is distinct from the service courts reviewing courts-martial.",
+      "source": "https://www.mc.mil/About-Us/USCMCR-Information",
+      "limit": "The official history contains superseded and current appointment descriptions; no assertion about particular appointments."
+    },
+    {
+      "name": "U.S. Court of International Trade",
+      "classification": "Article III specialized trial court",
+      "distinction": "Has nationwide statutory jurisdiction over specified customs and international trade civil actions; not an administrative trade agency.",
+      "source": "https://www.cit.uscourts.gov/about-court",
+      "limit": "Statutes define subject-matter jurisdiction."
+    },
+    {
+      "name": "U.S. Foreign Intelligence Surveillance Court",
+      "classification": "Article III specialized court",
+      "distinction": "Reviews applications under FISA; its designated district judges serve part time rather than creating ordinary district-court civil jurisdiction.",
+      "source": "https://fisc.uscourts.gov/about-foreign-intelligence-surveillance-court",
+      "limit": "No inference about nonpublic matters."
+    },
+    {
+      "name": "U.S. Foreign Intelligence Surveillance Court of Review",
+      "classification": "specialized review court with designated federal judges",
+      "distinction": "Reviews FISC decisions; distinct from FISC applications court.",
+      "source": "https://fisc.uscourts.gov/FISCR",
+      "limit": "Public filings do not establish all activity."
+    },
+    {
+      "name": "Alien Terrorist Removal Court",
+      "classification": "statutory specialized court",
+      "distinction": "Designated district judges review qualifying removal applications; it is distinct from ordinary immigration agency adjudication.",
+      "source": "https://www.atrc.uscourts.gov/about-court",
+      "limit": "Court reports its first government application in July 2026; not proof of continuing docket activity."
+    },
+    {
+      "name": "U.S. Court of Appeals for the Federal Circuit",
+      "classification": "Article III national subject-matter appellate court",
+      "distinction": "Hears specified nationwide appeals including from the Court of International Trade and Court of Federal Claims; not an all-purpose national appellate court.",
+      "source": "https://www.cafc.uscourts.gov/home/the-court/about-the-court/federal-circuit-case-types/",
+      "limit": "Included as a specialized circuit notwithstanding exclusion of ordinary circuits."
+    },
+    {
+      "name": "Courts-martial and military commissions",
+      "classification": "military trial tribunals",
+      "distinction": "Courts-martial and military commissions are distinct military trial processes; neither is the Court of Military Commission Review.",
+      "source": "https://www.mc.mil/About-Us/Legal-System-Comparison",
+      "limit": "Categories of proceedings, not claims that each proceeding is a permanent named court."
+    },
+    {
+      "name": "Judicial Panel on Multidistrict Litigation",
+      "classification": "statutory judicial panel",
+      "distinction": "Selects transfer and transferee court for coordinated pretrial proceedings; not the district court conducting the case.",
+      "source": "https://www.jpml.uscourts.gov/about-panel",
+      "limit": "Panel included as a boundary, not a separate trial-court family."
+    },
+    {
+      "name": "Bankruptcy appellate panels",
+      "classification": "circuit-designated panels",
+      "distinction": "Three-judge panels may hear qualifying bankruptcy appeals in circuits that establish them; not independently named nationwide trial courts.",
+      "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-bankruptcy-courts",
+      "limit": "Their availability and route depend on circuit and statute."
+    },
+    {
+      "name": "Office of Special Masters, Court of Federal Claims",
+      "classification": "office and adjudicator roles",
+      "distinction": "Special masters adjudicate vaccine petitions filed in the Court of Federal Claims; they are an office within that court, not a separate court.",
+      "source": "https://www.uscfc.uscourts.gov/frequently-asked-questions",
+      "limit": "Court review and statutory appeal procedures apply."
+    },
+    {
+      "name": "Patent Trial and Appeal Board and Trademark Trial and Appeal Board",
+      "classification": "federal agency adjudicative boards",
+      "distinction": "Agency boards whose decisions may be reviewed by the Federal Circuit; not Article III courts.",
+      "source": "https://www.cafc.uscourts.gov/home/the-court/about-the-court/federal-circuit-case-types/",
+      "limit": "Review routes vary by decision and statute."
+    },
+    {
+      "name": "District of Columbia Superior Court and D.C. Court of Appeals",
+      "classification": "District of Columbia local courts",
+      "distinction": "D.C. Superior Court handles local matters and D.C. Court of Appeals is the District\u2019s highest court; neither is the U.S. Court of Appeals for the D.C. Circuit.",
+      "source": "https://www.dccourts.gov/dc-courts",
+      "limit": "Local court system, separate from federal courts located in D.C."
+    },
+    {
+      "name": "Tribal courts and Courts of Indian Offenses",
+      "classification": "tribal and CFR justice systems",
+      "distinction": "Tribal justice systems protect tribal sovereignty and are not managed by BIA; CFR courts can provide service on behalf of tribes without their own systems.",
+      "source": "https://www.bia.gov/CFRCourts/tribal-justice-support-directorate",
+      "limit": "Do not treat distinct tribal and CFR courts as interchangeable or assert universal jurisdiction."
+    },
+    {
+      "name": "District Courts of Guam, the Virgin Islands, and the Northern Mariana Islands",
+      "classification": "territorial federal district courts",
+      "distinction": "These three territorial federal district courts have term-appointed Article I judges; they are not mislabeled as Article III courts.",
+      "source": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "limit": "They are included for status distinction; ordinary district courts otherwise excluded."
+    },
+    {
+      "name": "U.S. District Court for the District of Puerto Rico",
+      "classification": "federal district court",
+      "distinction": "Puerto Rico has a federal district court; the judiciary identifies only Guam, Virgin Islands, and Northern Mariana Islands as the three territorial districts with term-appointed judges.",
+      "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts",
+      "limit": "Distinguish from the three Article I territorial district courts."
+    },
+    {
+      "name": "Temporary Emergency Court of Appeals",
+      "classification": "historical court",
+      "distinction": "The judiciary reports that the court was abolished in 1993; it is not an operating present-day emergency court.",
+      "source": "https://www.uscourts.gov/sites/default/files/third_branch_75th_-_final_with_bookmarks_0.pdf",
+      "limit": "Historical source."
+    },
+    {
+      "name": "Special Court under Regional Rail Reorganization Act of 1973",
+      "classification": "historical court",
+      "distinction": "The judiciary reports that this reorganization court was abolished in 1996; it is not a current specialist court.",
+      "source": "https://www.uscourts.gov/sites/default/files/third_branch_75th_-_final_with_bookmarks_0.pdf",
+      "limit": "Historical source."
+    },
+    {
+      "name": "U.S. Customs Court and Court of Customs and Patent Appeals",
+      "classification": "historical predecessors",
+      "distinction": "The Customs Court is a predecessor in the development of today\u2019s Court of International Trade; the federal records schedule separately identifies the former Court of Customs and Patent Appeals.",
+      "source": "https://www.cit.uscourts.gov/about-court",
+      "limit": "The linked court history establishes the Customs Court lineage; current docket status of the other former court is not inferred beyond the records schedule: https://www.uscourts.gov/court-records/court-record-schedules."
+    },
+    {
+      "name": "Magistrate judges",
+      "classification": "judicial officers",
+      "distinction": "Perform functions delegated by statute and district courts; they are judge roles, not a standalone national court family.",
+      "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts",
+      "limit": "Specific authorities depend on statute and referral."
+    }
+  ]
+}

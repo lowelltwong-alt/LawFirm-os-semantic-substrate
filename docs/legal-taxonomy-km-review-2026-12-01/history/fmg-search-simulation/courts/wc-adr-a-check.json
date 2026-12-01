@@ -1,0 +1,224 @@
+[
+  {
+    "state": "AL",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Ala. Code \u00c2\u00a725-5-81(a)(1) routes disputed compensation claims to circuit court. This differs from the administrative Ombudsman mediation.",
+      "adr": "Rules of Appellate Mediation Rules 2 and 6 confirm civil screening and neutral facilitation. The 1993 trial report is historical only."
+    },
+    "patch": {
+      "wc_body": "Under Ala. Code \u00a725-5-81(a)(1), disputed compensation claims proceed to the circuit court; the judge who would hear the corresponding tort action hears and determines the dispute.",
+      "wc_step": "A party submits the compensation controversy to the circuit court; the judge determines the disputed claim and enters a decision.",
+      "wc_limit": "The statute's circuit-court adjudication is distinct from Workers' Compensation Division administration or ombudsman assistance; the agency does not decide the court claim.",
+      "wc_url": "https://alison.legislature.state.al.us/code-of-alabama?section=25-5-81",
+      "adr_program": "Alabama Appellate Mediation Program",
+      "adr_kind": "mediation",
+      "adr_scope": "Alabama appellate rules make represented civil matters within the jurisdiction of the Supreme Court or Court of Civil Appeals eligible for referral; the program screens cases and handles referred appeals.",
+      "adr_limit": "Eligibility is not proof that a particular appeal was referred or settled. A mediator cannot impose settlement; an agreement may lead to a stipulated disposition, while impasse returns the appeal to the docket. \u00a76-6-20 is titled Mandatory Mediation Prior to Trial, but this entry does not infer that any specific case is subject to an order.",
+      "adr_url": "https://judicial.alabama.gov/docs/mediation/rules.pdf"
+    }
+  },
+  {
+    "state": "AK",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Labor Board Adjudications and Workers' Compensation and You identify hearing structure and ARH Form 07-6107 after a claim; scheduling supplies no entitlement.",
+      "adr": "Official Anchorage District Court Materials at bare host lists Small Claims Volunteer Mediation Program, local scope."
+    },
+    "patch": {
+      "adr_url": "https://courts.alaska.gov/trialcourts/ancdist.htm",
+      "wc_forms_url": "https://labor.alaska.gov/wc/documents/WC_and_You_032425.pdf"
+    }
+  },
+  {
+    "state": "AZ",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Indexed ICA ALJ FAQ identifies Claims Division forwarding hearing requests to ALJs and written determination; direct endpoint 403.",
+      "adr": "AZ Courts virtual-hearing instructions list Maricopa justice court civil mediations. Local procedures and eligibility are separate."
+    }
+  },
+  {
+    "state": "AR",
+    "wc_status": "partial",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Arkansas AWCC official About Us establishes ALJ hearings and Full Commission appellate review. The cited rule endpoint did not furnish the stated 'affirm, modify, reverse' language or the mediation scope in this pass.",
+      "adr": "Arkansas Courts official \u00c2\u00a716-7-202 PDF expressly authorizes discretionary referral across listed case types; participation does not settle."
+    },
+    "patch": {
+      "wc_url": "https://labor.arkansas.gov/workers-comp/awcc-about-us/basic-facts/",
+      "wc_body": "The Arkansas Workers' Compensation Commission adjudicates claims through ALJs and provides Full Commission review of ALJ decisions.",
+      "adr_url": "https://arcourts.gov/sites/default/files/Mediation_Statute.pdf"
+    }
+  },
+  {
+    "state": "CA",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "8 CCR \u00c2\u00a710759(a)\u00e2\u20ac\u201c(c) distinguishes mandatory settlement conference, settlement authority and cases proceeding to hearing. Reconsideration is separate.",
+      "adr": "Official Los Angeles Superior Court Civil Division mediation materials corroborate named local program; statewide directory direct endpoint blocked."
+    },
+    "patch": {
+      "adr_program": "Los Angeles Superior Court civil mediation resources",
+      "adr_scope": "Los Angeles Superior Court Civil Division provides civil mediation resources; confirm program eligibility with the court.",
+      "adr_url": "https://www.lacourt.org/division/civil/ci0109.aspx"
+    }
+  },
+  {
+    "state": "CO",
+    "wc_status": "partial",
+    "adr_status": "partial",
+    "evidence": {
+      "wc": "Cited prehearings URL is a development host that returned 502. OAC state adjudication and prehearing procedural authority warrant a primary production URL.",
+      "adr": "Official ODR roster lists district mediators; roster does not establish universal voluntariness because court referral is distinct from agreeing to settle."
+    },
+    "patch": {
+      "adr_limit": "Roster listing does not show a case-specific referral. Mediation seeks agreement; it does not itself issue a ruling."
+    }
+  },
+  {
+    "state": "CT",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "CT WCC Workers Comp Hearings Process guide distinguishes informal and formal hearings; listed WC-77 and CRB appellate track are separate from merits.",
+      "adr": "Official current CGA Chapter 846 \u00c2\u00a7\u00c2\u00a749-31k through 49-31n expressly describe the named foreclosure program, categories, and statutory period ending for new coverage after June 30, 2029."
+    },
+    "patch": {
+      "adr_program": "Ezequiel Santiago Foreclosure Mediation Program (Connecticut statute)",
+      "adr_kind": "court-connected mediation",
+      "adr_scope": "Connecticut General Statutes \u00a7\u00a749-31k to 49-31n provide mediation in qualifying foreclosure actions involving defined residential property/owner-occupant mortgagors and religious-organization property; the statutory objective is to seek an agreement to avoid or facilitate foreclosure.",
+      "adr_limit": "This is a foreclosure-specific process with statutory eligibility and period limitations, not general civil mediation. The mediator facilitates parties' effort to agree; referral/participation alone does not vacate the foreclosure claim or itself determine liability or impose settlement.",
+      "adr_url": "https://cga.ct.gov/Current/pub/chap_846.htm#sec_49-31l"
+    }
+  },
+  {
+    "state": "DE",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "19 Del. C. \u00c2\u00a7\u00c2\u00a72345 and 2348A distinguish consent hearing officers, findings/conclusions, and nonbinding mediation/settlement approval.",
+      "adr": "Superior Court ADR page expressly identifies Civil Rule 16.1 mandatory nonbinding arbitration within its scope."
+    }
+  },
+  {
+    "state": "FL",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Fla. Stat. \u00c2\u00a7\u00c2\u00a7440.25 and 440.45 distinguish petition, hearing before JCC, written decision, and Office of Judges of Compensation Claims.",
+      "adr": "Official Eleventh Judicial Circuit Mediation/Arbitration Division lists county civil, family, dependency and circuit civil mediation distinctions."
+    },
+    "patch": {
+      "adr_program": "Eleventh Judicial Circuit Court Mediation Program",
+      "adr_kind": "mediation",
+      "adr_scope": "The court's program covers in-house family, dependency and County Court Civil mediation, including landlord-tenant and small-claims matters; Circuit Civil matters may be referred to private mediation.",
+      "adr_limit": "Mediator facilitates; does not decide the case. Any resolution depends on party agreement, and an impasse returns the matter to court. The page separately describes private arbitration as an option in some circuit civil cases; arbitration is not mediation.",
+      "adr_url": "https://www.jud11.flcourts.org/Mediation"
+    }
+  },
+  {
+    "state": "GA",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "SBWC ADR Division describes screening and WC-100 mutually consensual settlement mediation; it is an agency process distinct from ALJ adjudication.",
+      "adr": "Georgia Office of Dispute Resolution Fulton County ADR directory entry lists Superior and State Court mediation."
+    },
+    "patch": {
+      "adr_program": "Fulton County Superior Court ADR Program",
+      "adr_kind": "mediation",
+      "adr_scope": "The Fulton County Superior Court ADR Program provides mediation for Superior and State Court matters, as listed by the Georgia Office of Dispute Resolution.",
+      "adr_limit": "The directory supports the program and listed court types/service, not that every case is referred or settles. Mediation facilitates resolution; it is not an arbitrator's binding award or a court judgment.",
+      "adr_url": "https://godr.org/find-a-program/"
+    }
+  },
+  {
+    "state": "HI",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "DCD FAQ's hearing and appeal questions identify WC-77, hearing officer decision, and appeal to Labor and Industrial Relations Appeals Board.",
+      "adr": "Judiciary Appellate Mediation Program states most civil appeals eligible, with mandatory notice for selected cases. Selection differs from settlement."
+    }
+  },
+  {
+    "state": "ID",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Industrial Commission FAQ cites \u00c2\u00a772-706 Complaint for denied claim and Request for Calendaring. Factfinding/decision are separate from filing.",
+      "adr": "Official Idaho Rules of Civil Procedure Rule 37.1(a)\u00e2\u20ac\u201c(e) explicitly defines civil mediation and referral, and preserves party decision-making."
+    },
+    "patch": {
+      "adr_program": "Idaho Rules of Civil Procedure Rule 37.1, Mediation of Civil Cases",
+      "adr_kind": "mediation",
+      "adr_scope": "Rule 37.1 applies to civil cases in Idaho district courts and permits referral to mediation, including by party motion, at a Rule 16 conference, or by the court when appropriate with notice.",
+      "adr_limit": "Mediation is neutral-assisted, and any agreement rests on the parties' decisions. A referral does not itself resolve the merits; the court retains case-management authority.",
+      "adr_url": "https://isc.idaho.gov/ircp60-new"
+    }
+  },
+  {
+    "state": "IL",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Official 820 ILCS 305/19 identifies arbitrator hearing, Commission review and judicial enforcement/review, replacing secondary citation.",
+      "adr": "Official Illinois Supreme Court rule directory identifies Rule 99 mediation programs and circuit rules."
+    },
+    "patch": {
+      "wc_url": "https://www.ilga.gov/documents/legislation/ilcs/documents/082003050K19.htm"
+    }
+  },
+  {
+    "state": "IN",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Indiana WCB Disputed Claims guide identifies SF 29109, Single Hearing Member award, and Full Board review.",
+      "adr": "Steuben local rules p. 8, Mediation, explicitly sends civil plenary and civil tort cases unless waived."
+    }
+  },
+  {
+    "state": "IA",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Iowa DIAL Workers' Compensation Hearings identifies deputy commissioners and the published agency appeal route.",
+      "adr": "Iowa Judicial District 5 page Family Law Mediation lists resources and roster for district; no judicial disposition inferred."
+    }
+  },
+  {
+    "state": "KS",
+    "wc_status": "supported",
+    "adr_status": "partial",
+    "evidence": {
+      "wc": "Indexed KDOL Judicial Services and Mediation plus Appeals Board Decisions establish ALJ dispute process and review. Direct primary endpoint blocked.",
+      "adr": "Cited 11th Judicial District local-rules PDF returned 403 and the specific custody mandate/waiver was not independently recovered; retain as provisional."
+    },
+    "patch": {
+      "wc_review_url": "https://www.dol.ks.gov/workers-compensation/mediation-and-judicial-services/appeals-board-decisions"
+    }
+  },
+  {
+    "state": "KY",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Kentucky DWC ALJ statutory function and agency page support adjudicative hearings and settlement approval as separate processes.",
+      "adr": "KY S.Ct. Order 2022-04, CR 99.01\u00e2\u20ac\u201c.04 supports case-specific trial court referral, no blanket referral, and facilitation with party control."
+    },
+    "patch": {
+      "adr_program": "Kentucky Rules of Civil Procedure CR 99 Mediation",
+      "adr_kind": "mediation",
+      "adr_scope": "CR 99 applies to mediation ordered by a Kentucky trial court; the court may refer a case or part of a case on its own motion or a party's motion after case-specific consideration.",
+      "adr_limit": "The rule bars blanket referral policies and says the mediator facilitates while decision-making remains with parties. Referral is not a judgment, binding arbitration award, automatic stay, or proof of settlement.",
+      "adr_url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202204.pdf"
+    }
+  }
+]

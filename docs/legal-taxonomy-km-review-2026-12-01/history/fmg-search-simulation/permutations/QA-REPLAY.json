@@ -1,0 +1,215 @@
+{
+  "utc": "2026-11-25T19:53:05.469318+00:00",
+  "commands": [
+    {
+      "name": "unit-engine",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "fmg-search-simulation/permutations/engine",
+        "-v"
+      ],
+      "exit": 0,
+      "log": "qa-logs/unit-engine.txt",
+      "sha256": "2ff06a36b2f31dedf923ab61b030e2b9858112099222601868e0eb2425aacca8"
+    },
+    {
+      "name": "unit-eeoc",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "fmg-search-simulation/permutations/eeoc",
+        "-v"
+      ],
+      "exit": 0,
+      "log": "qa-logs/unit-eeoc.txt",
+      "sha256": "b4a79bc3ac26b18f07070229196891be04cdfaf319761f2e83aa80379418b82f"
+    },
+    {
+      "name": "unit-sali",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "fmg-search-simulation/permutations/sali",
+        "-v"
+      ],
+      "exit": 0,
+      "log": "qa-logs/unit-sali.txt",
+      "sha256": "70f6cc78aadaed628336396a2326a28a5c60968fe16e0810271509a2c47b17a3"
+    },
+    {
+      "name": "unit-sali-screening",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "fmg-search-simulation/permutations/sali/screening",
+        "-v"
+      ],
+      "exit": 0,
+      "log": "qa-logs/unit-sali-screening.txt",
+      "sha256": "aaaa05c67231b714df659a3f53d01d57fa5bfbd9b46b313b9ba7691a6a4f7397"
+    },
+    {
+      "name": "unit-scenarios",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "fmg-search-simulation/permutations/scenarios",
+        "-v"
+      ],
+      "exit": 0,
+      "log": "qa-logs/unit-scenarios.txt",
+      "sha256": "2436949cffc2762bfc1e9bb8fcd3ad3710bd6ba48c5bf80ab01e18c95668c098"
+    },
+    {
+      "name": "geography-products",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/query_index.py",
+        "--report"
+      ],
+      "exit": 0,
+      "log": "qa-logs/geography-products.txt",
+      "sha256": "7d6d908979fbc3876597e961047d776478841cda8d42a75a4379b8d608000343"
+    },
+    {
+      "name": "rank-independent",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/independent/check-index.py"
+      ],
+      "exit": 0,
+      "log": "qa-logs/rank-independent.txt",
+      "sha256": "911865da8c47cbf74e1cf3a88372cda6cdc5513ddaa3046ce45cd29c0d14e07e"
+    },
+    {
+      "name": "pair-decoder",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/query_index.py",
+        "--geography-basis",
+        "place-county",
+        "--show",
+        "23780"
+      ],
+      "exit": 0,
+      "log": "qa-logs/pair-decoder.txt",
+      "sha256": "0059caf1d1618e77d43f4347324db8488f5fba56d1c294ff3c57193bce443d42"
+    },
+    {
+      "name": "public-practice-research",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/public-qa/practice-sources/build_index.py"
+      ],
+      "exit": 0,
+      "log": "qa-logs/public-practice-research.txt",
+      "sha256": "f4cc83885112b2b4c482522c78d1db8e514f838c10f5b82a842d5168a307ac8b"
+    },
+    {
+      "name": "public-sector-tables",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/public-qa/sector-tests/replay.py"
+      ],
+      "exit": 0,
+      "log": "qa-logs/public-sector-tables.txt",
+      "sha256": "33b698fac7bc03b8ff48c211ab7fcb0774b3c6b7a42675ddddeb7ad22948078e"
+    },
+    {
+      "name": "public-claims",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/public-qa/claims/verify.py"
+      ],
+      "exit": 0,
+      "log": "qa-logs/public-claims.txt",
+      "sha256": "19689eaff2371087a4fbc99a8aea15b1ce4cbab7c1ae97c8539cf3082c086153"
+    },
+    {
+      "name": "structured-query-challenge",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/probe/search.py"
+      ],
+      "exit": 0,
+      "log": "qa-logs/structured-query-challenge.txt",
+      "sha256": "67a1bd2f80aa30cd60511fac44bfbfbd4bdf8ad28af91f784682139a4d5b3569"
+    },
+    {
+      "name": "geographic-federal",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "fmg-search-simulation/permutations/engine/generate.py",
+        "counts",
+        "--lane",
+        "court",
+        "--court-system",
+        "federal",
+        "--jurisdiction",
+        "GA"
+      ],
+      "exit": 0,
+      "log": "qa-logs/geographic-federal.txt",
+      "sha256": "797af3ae3401df7a7da20992323228bcc34fe896ba300db8e8062eedc9dbc289"
+    }
+  ],
+  "original_archive_sha256": "fe87c7dfeec468f7d0bf22a4c949cd9b181bbdef3813d7888c716401825f42a9",
+  "original_files_checked": 47,
+  "different_or_missing": [],
+  "scope": "Offline local research; public court fetches and candidate role suites have separate execution receipts."
+}

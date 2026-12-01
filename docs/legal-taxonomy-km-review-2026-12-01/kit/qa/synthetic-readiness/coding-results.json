@@ -1,0 +1,51 @@
+{
+  "public_paraphrases": {
+    "records": 6,
+    "field_decisions": 36,
+    "agreed": 36,
+    "agreed_by_field": {
+      "issue": 6,
+      "deciding_body": 6,
+      "decision_effect": 6,
+      "beneficiary_of_decided_issue": 6,
+      "defense_counsel_retained_by_carrier": 6,
+      "indemnity_obligation_decided": 6
+    },
+    "agreed_unknown_by_field": {
+      "issue": 0,
+      "deciding_body": 0,
+      "decision_effect": 0,
+      "beneficiary_of_decided_issue": 0,
+      "defense_counsel_retained_by_carrier": 6,
+      "indemnity_obligation_decided": 6
+    },
+    "disagreements": [],
+    "key_mismatches": null
+  },
+  "synthetic_contrasts": {
+    "records": 3,
+    "field_decisions": 6,
+    "agreed": 6,
+    "agreed_by_field": {
+      "defense_counsel_retained_by_carrier": 3,
+      "indemnity_obligation_decided": 3
+    },
+    "agreed_unknown_by_field": {
+      "defense_counsel_retained_by_carrier": 1,
+      "indemnity_obligation_decided": 1
+    },
+    "disagreements": [],
+    "key_mismatches": []
+  },
+  "limit": "Agreement on selected short passages measures reader consistency. Two model readers can agree on an omission. The contrast key was written by a model; it is not attorney adjudication.",
+  "sha256": {
+    "challenge.json": "b1ba7dc0d5f407dedbdfb47d40749e0684ab119db7735a49a2f88b1dffb92244",
+    "coding-guide.json": "3064a9e5263b1e023dbc0695cb17de0a5051e3a1cecaefe9bbc17a7146d33920",
+    "reader-a.json": "975c9a71f301cc93edf53018849de3e26b9dd17971e67f2b807ffd06273545f1",
+    "reader-b.json": "d1e6588514f6388795de4b6ec7d8401eaf7d6e27ec77f1149c2c511c290f357d",
+    "coding-contrast.json": "3107c748d61aa6435db6a60ba38cbcf55812dc78f686e40e012f9e7d1a83f09f",
+    "coding-contrast-key.json": "4d76a90b3cedc2a844f6ce8448dfe2e7071052cd2d046409f9148457f3bd8614",
+    "reader-a-contrast.json": "b2da51f8029c1e400a14a86a4052d5fd57cecce2d4758071e1a58d4456a679af",
+    "reader-b-contrast.json": "57ba03d13583eef9f1b844bfee1893df248b31e91a6b16c2b03efd53a56e3b71"
+  }
+}

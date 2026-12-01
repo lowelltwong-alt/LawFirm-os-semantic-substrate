@@ -1,0 +1,272 @@
+{
+  "record_order": [
+    "ce-001",
+    "ce-002",
+    "ce-003",
+    "ce-004",
+    "ce-005",
+    "ce-006",
+    "ce-007",
+    "ce-008",
+    "ce-009",
+    "ce-010",
+    "ce-011",
+    "ce-012",
+    "ce-013",
+    "ce-014",
+    "ce-015",
+    "ce-016",
+    "ce-017",
+    "ce-018",
+    "ce-019",
+    "ce-020",
+    "ce-021",
+    "ce-022",
+    "ce-023",
+    "ce-024",
+    "th-001",
+    "th-002",
+    "th-003",
+    "th-004",
+    "th-005",
+    "th-006",
+    "th-007",
+    "th-008",
+    "th-009",
+    "th-010",
+    "th-011",
+    "th-012",
+    "th-013",
+    "th-014",
+    "th-015",
+    "th-016",
+    "th-017",
+    "th-018",
+    "th-019",
+    "th-020",
+    "th-021"
+  ],
+  "rubric_version": "1",
+  "tasks": [
+    {
+      "id": "T01",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNLNNLLNNNNNLNNNNNNNNNN",
+      "reasons": {
+        "th-001": "Employee collision and contested business purpose, but no motion for summary judgment. Evidence: “employee struck a cyclist while driving home”.",
+        "th-004": "Employee collision with uncertain business purpose, but no motion. Evidence: “driver off duty and the vehicle was privately owned”.",
+        "th-005": "Collision allegation, but no requested motion. Evidence: “represented the injured pedestrian against the delivery company”.",
+        "th-011": "Collision defense, but no identified summary judgment motion. Evidence: “represented Cedar Haul in a collision suit”."
+      }
+    },
+    {
+      "id": "T02",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNLNNLHLNNNNLNNNNNNNNNN",
+      "reasons": {
+        "th-001": "Company defense and employee collision; an actual delivery is not established. Evidence: “employee struck a cyclist while driving home”.",
+        "th-004": "Employer representation and accident, but driver off duty and delivery unestablished. Evidence: “driver off duty and the vehicle was privately owned”.",
+        "th-006": "Freight collision and broker defense; not an employee delivery driver. Evidence: “a freight broker accused of negligently selecting a motor carrier”.",
+        "th-011": "Company collision defense, without evidence of employee making a delivery. Evidence: “represented Cedar Haul in a collision suit”.",
+        "th-005": "Represented the injured pedestrian against the delivery company, not company defense. Evidence: “represented the injured pedestrian against the delivery company”."
+      }
+    },
+    {
+      "id": "T03",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNLNLLNLNNNNNNNNNN",
+      "reasons": {
+        "th-006": "Atlas handled a tractor-trailer collision for broker; no individual attorney identified. Evidence: “a freight broker accused of negligently selecting a motor carrier”.",
+        "th-008": "Barton handled carrier and driver collision defense; no individual attorney identified. Evidence: “represented Riverline Transport and its driver”.",
+        "th-009": "Preservation material in a trucking proceeding; no individual lawyer identified in this record. Evidence: “electronic logging device data, dash-camera footage”.",
+        "th-011": "Atlas handled a carrier collision; no individual attorney identified. Evidence: “represented Cedar Haul in a collision suit”."
+      }
+    },
+    {
+      "id": "T04",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNLNNNNNLLNLNNNNNNNNNN",
+      "reasons": {
+        "th-008": "Truck driver negligence in collision is discussed, but no causation brief. Evidence: “represented Riverline Transport and its driver”.",
+        "th-009": "Truck data preservation letter, not causation briefing. Evidence: “electronic logging device data, dash-camera footage”.",
+        "th-011": "Collision with driver distraction disputed, but no causation brief. Evidence: “represented Cedar Haul in a collision suit”.",
+        "th-002": "Draft addresses future care and causation of damages, not truck collision causation briefing. Evidence: “no expert conference has occurred”."
+      }
+    },
+    {
+      "id": "T05",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNRLNNHNNNNN",
+      "reasons": {
+        "th-012": "Atlas represented store against customer slip-and-fall claim. Evidence: “represented Lantern Market against a slip and fall negligence allegation”.",
+        "th-013": "Same fall proceeding and surveillance note, but this record does not identify the represented store. Evidence: “retain the full surveillance interval before and after the fall”.",
+        "th-016": "Post-fall landlord-contractor dispute; visitor has not sued. Evidence: “The visitor has not sued either party”."
+      }
+    },
+    {
+      "id": "T06",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLNNNNNN",
+      "reasons": {
+        "th-012": "Premises fall defense, but no deposition outline. Evidence: “represented Lantern Market against a slip and fall negligence allegation”.",
+        "th-013": "Manager and premises fall are mentioned, but note is not deposition outline. Evidence: “retain the full surveillance interval before and after the fall”.",
+        "th-014": "Property injury case, but no manager deposition outline. Evidence: “visitor was assaulted in the parking lot and alleged negligent security”.",
+        "th-015": "Draft discovery response, not deposition outline. Evidence: “Draft discovery response: security footage was overwritten”."
+      }
+    },
+    {
+      "id": "T07",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNHNLLNNNNNN",
+      "reasons": {
+        "th-014": "Assault and negligent security at an arcade, but apartment complex not supported. Evidence: “visitor was assaulted in the parking lot and alleged negligent security”.",
+        "th-015": "Related security discovery response; no apartment context. Evidence: “Draft discovery response: security footage was overwritten”.",
+        "th-012": "Slip and fall rather than assault and negligent security. Evidence: “represented Lantern Market against a slip and fall negligence allegation”."
+      }
+    },
+    {
+      "id": "T08",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLNNNNNN",
+      "reasons": {
+        "th-014": "Owner defense and negligent-security assault, but shooting and individual lawyer not established. Evidence: “visitor was assaulted in the parking lot and alleged negligent security”.",
+        "th-015": "Related security discovery response, with no shooting or individual attorney identified. Evidence: “Draft discovery response: security footage was overwritten”."
+      }
+    },
+    {
+      "id": "L01",
+      "grades": "NNNNNNNNNNLLNLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-014": "Employer discrimination complaint, but no summary judgment motion. Evidence: “complaint alleges employment discrimination claims arising from a denied accommodation”.",
+        "ce-011": "Employer EEOC charge, not a summary judgment motion. Evidence: “An EEOC charge alleges the company terminated an employee”.",
+        "ce-012": "Draft position statement, not requested motion. Evidence: “draft position statement addresses the same EEOC charge”."
+      }
+    },
+    {
+      "id": "L02",
+      "grades": "NNNNNNNNNNNNNNRHNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-015": "Firm represented employer against unpaid overtime allegations. Evidence: “Former shift leads allege unpaid overtime”.",
+        "ce-016": "Duplicate service-fee dispute explicitly is not employee wage claim. Evidence: “pleadings do not assert an employee wage claim”."
+      }
+    },
+    {
+      "id": "L03",
+      "grades": "NNNNNNNNNNNNLNLHNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-015": "Counsel handled employer overtime litigation; compliance advice and individual lawyer not identified. Evidence: “Former shift leads allege unpaid overtime”.",
+        "ce-013": "Employer advice exists but concerns accommodation, not wage-hour compliance. Evidence: “employer seeks advice on accommodation discussions”.",
+        "ce-016": "Service-fee dispute expressly does not assert employee wage claim. Evidence: “pleadings do not assert an employee wage claim”."
+      }
+    },
+    {
+      "id": "L04",
+      "grades": "NNNNNNNNNNLLNHNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-011": "EEOC charge against employer, but response and race basis not established. Evidence: “An EEOC charge alleges the company terminated an employee”.",
+        "ce-012": "Draft position statement addresses same EEOC charge; race basis not identified. Evidence: “draft position statement addresses the same EEOC charge”.",
+        "ce-014": "Court complaint concerns denied accommodation, not an EEOC race-charge response. Evidence: “complaint alleges employment discrimination claims arising from a denied accommodation”."
+      }
+    },
+    {
+      "id": "C01",
+      "grades": "LRHLHLLNNNNNNNNNNNNLNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-002": "Coverage memorandum for insurer compares cause of water entry with policy exclusion; useful coverage analysis despite pending report. Evidence: “revised coverage memorandum compares wind-driven rain with the policy water exclusion”.",
+        "ce-001": "Insurer requested first-party property analysis, but no opinion shown. Evidence: “requests analysis of a first-party insurance policy claim”.",
+        "ce-004": "Insurer investigation but policy and report not yet supplied; no coverage opinion. Evidence: “policy and the plumber’s report have not been supplied”.",
+        "ce-006": "Insurer tender and endorsement, but no completed coverage opinion identified. Evidence: “tendered its defense as an additional insured”.",
+        "ce-007": "Coverage memorandum examines additional-insured issue but expressly defers duty-to-defend conclusion. Evidence: “requests the underlying pleadings before reaching a duty-to-defend conclusion”.",
+        "ce-020": "Insurer requests coverage analysis but wording and forensic report pending. Evidence: “insurer asks whether notice, business interruption, and privacy liability provisions apply”.",
+        "ce-003": "Underlying injury defense rather than insurer coverage opinion. Evidence: “complaint alleges falling roof material injured a delivery driver”.",
+        "ce-005": "Construction liability complaint, explicitly no coverage opinion requested. Evidence: “no coverage opinion is requested”."
+      }
+    },
+    {
+      "id": "C02",
+      "grades": "LNNNNLLNLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-001": "Insurer property coverage analysis, without a bad-faith claim. Evidence: “requests analysis of a first-party insurance policy claim”.",
+        "ce-006": "Insurer coverage dispute, without a bad-faith claim. Evidence: “tendered its defense as an additional insured”.",
+        "ce-007": "Insurer duty-to-defend analysis, without a bad-faith claim. Evidence: “requests the underlying pleadings before reaching a duty-to-defend conclusion”.",
+        "ce-009": "Time-limited demand addressed for insurer; no bad-faith claim stated. Evidence: “time-limited settlement demand after a collision”."
+      }
+    },
+    {
+      "id": "C03",
+      "grades": "LLNLNNNNNNNNNNNNNNNLNNNNNNLNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-001": "Aster Counsel represented property carrier and sought policy analysis; individual lawyer not identified. Evidence: “requests analysis of a first-party insurance policy claim”.",
+        "ce-002": "Aster Counsel represented insurer and prepared coverage memorandum; no individual lawyer identified. Evidence: “revised coverage memorandum compares wind-driven rain with the policy water exclusion”.",
+        "ce-004": "Aster Counsel represented insurer in property-loss investigation; no individual lawyer identified. Evidence: “policy and the plumber’s report have not been supplied”.",
+        "ce-020": "Kestrel Counsel represented insurer on coverage analysis; no individual lawyer identified. Evidence: “insurer asks whether notice, business interruption, and privacy liability provisions apply”.",
+        "th-003": "Coverage action for insurer, but this concerns collision rather than property coverage. Evidence: “separate insurance coverage action arising from the same collision”."
+      }
+    },
+    {
+      "id": "C04",
+      "grades": "NLNNNLLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-006": "Insurer additional-insured defense tender, but no reservation-of-rights letter. Evidence: “tendered its defense as an additional insured”.",
+        "ce-007": "Duty-to-defend coverage memorandum, not reservation-of-rights letter. Evidence: “requests the underlying pleadings before reaching a duty-to-defend conclusion”.",
+        "ce-002": "Coverage memorandum, but no reservation-of-rights letter or duty-to-defend advice shown. Evidence: “revised coverage memorandum compares wind-driven rain with the policy water exclusion”."
+      }
+    },
+    {
+      "id": "M01",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNRLHNN",
+      "reasons": {
+        "th-017": "Firm represented emergency physician facing delayed-diagnosis claim. Evidence: “represented an emergency physician in a medical negligence claim alleging delayed diagnosis”.",
+        "th-018": "Same diagnosis action and potential causation, but physician representation is not in this record. Evidence: “expert has not yet offered an opinion”.",
+        "th-019": "Hospital represented in treatment-delay matter; pleading says diagnosis not disputed. Evidence: “Diagnosis is not disputed in this pleading”."
+      }
+    },
+    {
+      "id": "M02",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLL",
+      "reasons": {
+        "th-020": "Firm represented long-term care facility in resident-fall matter; individual lawyer not identified. Evidence: “a long-term care facility, after an unwitnessed resident fall”.",
+        "th-021": "Related care-facility fall assessment, but no individual lawyer identified. Evidence: “review transfer records, staffing assignments, and prior fall assessments”."
+      }
+    },
+    {
+      "id": "M03",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLL",
+      "reasons": {
+        "th-020": "Long-term care resident fall, but no pressure injury or discovery requests identified. Evidence: “a long-term care facility, after an unwitnessed resident fall”.",
+        "th-021": "Care-facility fall assessment seeks records, but not pressure-injury discovery requests. Evidence: “review transfer records, staffing assignments, and prior fall assessments”."
+      }
+    },
+    {
+      "id": "O01",
+      "grades": "NNNNNNNNNNNNNNNNRHNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-017": "Counsel represented architect accused of deficient drainage design. Evidence: “architect’s drainage design contributed to ponding”.",
+        "ce-018": "Counsel represented contractor; architect was separate defendant with other counsel. Evidence: “Reed Studio Architects is a separate defendant represented by other counsel”."
+      }
+    },
+    {
+      "id": "O02",
+      "grades": "NNNNNNNNNNNNNNNNNNLLNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-019": "Client incident-response investigation of unauthorized access; ransomware and response plan not shown. Evidence: “coordinates forensic review after a vendor reported unauthorized access”.",
+        "ce-020": "Carrier coverage analysis for portal incident, not client ransomware response plan. Evidence: “insurer asks whether notice, business interruption, and privacy liability provisions apply”."
+      }
+    },
+    {
+      "id": "O03",
+      "grades": "NNNNNNNNNNNNNNNNNNNNRHNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-021": "Counsel represented legal group against allegation lawyer missed appellate filing deadline. Evidence: “lawyer missed an appellate filing deadline”.",
+        "ce-022": "Appeal and notice, but no allegation against lawyer for missed deadline. Evidence: “appellate counsel is assessing whether objections were preserved”."
+      }
+    },
+    {
+      "id": "O04",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNLNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-022": "Appellate counsel is assessing preservation of objections, but no memo or evidence-exclusion ruling is shown. Evidence: “appellate counsel is assessing whether objections were preserved”."
+      }
+    },
+    {
+      "id": "O05",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNLHNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-023": "Counsel represented fictional city against civil-rights lawsuit, but no individual lawyer is named. Evidence: “complaint asserts civil-rights claims arising from a police stop”.",
+        "ce-024": "Town sought meeting-procedure advice; no lawsuit appears. Evidence: “No lawsuit or insurance coverage position appears in the file”."
+      }
+    }
+  ]
+}

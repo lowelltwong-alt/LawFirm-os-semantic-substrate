@@ -1,0 +1,173 @@
+{
+  "scope": "synthetic codebook comparisons only; no official assignments or approvals",
+  "pin": {
+    "release": "v2.0.0",
+    "commit": "3f14749f5f24b207d6e8314443f02f6409ae8547",
+    "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+    "ontology": "https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LMSS.owl",
+    "license": "https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LICENSE"
+  },
+  "tested_source_assignments": 9,
+  "admitted_proposals": 3,
+  "additional_rejection_checks": [
+    "wrong dictionary version",
+    "in-place change to reviewed definition"
+  ],
+  "results": {
+    "a-transcript": {
+      "source_code": "DOC-17",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "mapped",
+      "local_targets": [
+        {
+          "part": "document-kind",
+          "target": "document-deposition",
+          "relation": "exact",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [
+        {
+          "iri": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "label": "Deposition Transcript",
+          "official_parent": "Transcripts and Recordings",
+          "status": "proposed-codebook-comparison",
+          "record_assignment": null,
+          "limitation": "Review the actual document and source identity before assigning the official document type."
+        }
+      ]
+    },
+    "a-dp-log": {
+      "source_code": "DP-LOG",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "mapped",
+      "local_targets": [
+        {
+          "part": "document-kind",
+          "target": "document-deposition",
+          "relation": "exact",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [
+        {
+          "iri": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "label": "Deposition Transcript",
+          "official_parent": "Transcripts and Recordings",
+          "status": "proposed-codebook-comparison",
+          "record_assignment": null,
+          "limitation": "Review the actual document and source identity before assigning the official document type."
+        }
+      ]
+    },
+    "a-deposition": {
+      "source_code": "WORK-DEP",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "mapped",
+      "local_targets": [
+        {
+          "part": "event-kind",
+          "target": "work-deposition",
+          "relation": "exact",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [
+        {
+          "iri": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "label": "Deposition",
+          "official_parent": "Discovery Events",
+          "status": "proposed-codebook-comparison",
+          "record_assignment": null,
+          "limitation": "Billing or logging does not independently establish that sworn testimony occurred. Review a properly scoped record of the examination before assigning its occurrence."
+        }
+      ]
+    },
+    "a-new-exam": {
+      "source_code": "DP-LOG",
+      "source_revision": "2027-01-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "needs-review",
+      "local_targets": [],
+      "official_comparison_proposals": [],
+      "reason": "Incomplete, unrecognized or mismatched source mapping."
+    },
+    "a-doc-alt": {
+      "source_code": "DOC-ALT",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "partial",
+      "local_targets": [
+        {
+          "part": "document-kind",
+          "target": "document-deposition",
+          "relation": "exact",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [],
+      "reason": "Incomplete, unrecognized or mismatched source mapping."
+    },
+    "a-carrier-code": {
+      "source_code": "CARR-COV",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "partial",
+      "local_targets": [
+        {
+          "part": "practice-kind",
+          "target": "practice-coverage",
+          "relation": "exact",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [],
+      "reason": "Incomplete, unrecognized or mismatched source mapping."
+    },
+    "a-practice": {
+      "source_code": "PREM-NSEC",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "mapped",
+      "local_targets": [
+        {
+          "part": "practice-kind",
+          "target": "practice-premises",
+          "relation": "broader-target",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [],
+      "reason": "A separate source-to-official scope decision is required."
+    },
+    "a-property": {
+      "source_code": "PROP-COV",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "mapped",
+      "local_targets": [
+        {
+          "part": "practice-kind",
+          "target": "practice-property",
+          "relation": "exact",
+          "usage": "search-only"
+        }
+      ],
+      "official_comparison_proposals": [],
+      "reason": "A separate source-to-official scope decision is required."
+    },
+    "a-delay-dx": {
+      "source_code": "DELAY-DX",
+      "source_revision": "2026-11-demo",
+      "mapping_version": "rehearsal-reviewed-1",
+      "source_status": "needs-review",
+      "local_targets": [],
+      "official_comparison_proposals": [],
+      "reason": "Incomplete, unrecognized or mismatched source mapping."
+    }
+  },
+  "limits": "The full bytes, labels and named parents were verified locally. The two external targets lack natural-language definitions in this pin. The comparison covers only the three listed source-version/code pairs. A billing entry alone does not establish a completed event; human semantic review and scoped record evidence are still needed."
+}

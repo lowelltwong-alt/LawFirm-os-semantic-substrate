@@ -1,0 +1,1193 @@
+{
+  "purpose": "Secondary open development diagnostic; results are unjudged observations, not accuracy claims.",
+  "adapter": "Narrative text only; neutral synthetic dates and unique placeholders; no labels, tags or representation supplied.",
+  "record_count": 300,
+  "task_count": 49,
+  "as_of": "2026-12-01",
+  "known_by": "2026-12-01",
+  "limit": 5,
+  "hashes_sha256": {
+    "sali-complete-candidate\\coverage\\fmg-directory.json": "5df91f33893f1502a7da9d33c02f1544f79375b065b8bdaa49aef67327a11785",
+    "sali-complete-candidate\\qa\\synthetic-matters.json": "255e0f45a91dfa02410f8df0a52bdd66aaf828a86c143349e44ec3358bd9525b",
+    "sali-complete-candidate\\qa\\practice-breadth-tasks.json": "8cb3910d555c0d2e9053eb909faddcc41888cfff6b5cf0734e65270f82409ab1",
+    "sali-v2.0.0-LMSS.owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+    "sali-complete-candidate\\qa\\practice_breadth.py": "cc58610e2bcf21f55d59c330909abad9d0bc4b0022826e2609783e2181488b91",
+    "sali-complete-candidate\\reference\\evidence_search.py": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8",
+    "sali-complete-candidate\\reference\\discovery_search.py": "3fa5aec76fa2a15d56a64dae0d84fa0f5be44859b9111359132b7aa6a254daf4",
+    "sali-complete-candidate\\reference\\matter_proof.py": "00db7f1c7103c6a212b1db92699196500fe80bb1a6751833ab1ece444422537a",
+    "sali-complete-candidate\\reference\\evidence_anchors.py": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+    "sali-complete-candidate\\reference\\sali-search-lexicon.json": "0c86658b1997fad0b52856f4013a8c1c33736c56c26c0f14b9e95f1184725d37"
+  },
+  "rankings": {
+    "section-appellate-advocacy": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-28-1",
+          "DEV-EVEN-38-3",
+          "DEV-EVEN-28-3",
+          "DEV-ODD-53-1",
+          "DEV-ODD-39-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-28-1",
+          "DEV-EVEN-28-3",
+          "NEW-020",
+          "DEV-EVEN-38-3",
+          "DEV-ODD-43-1"
+        ]
+      }
+    },
+    "section-banking-financial-services": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-29-3",
+          "SM019",
+          "DEV-ODD-29-4",
+          "DEV-ODD-29-1",
+          "DEV-ODD-53-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-29-3",
+          "SM019",
+          "DEV-ODD-29-4",
+          "DEV-ODD-29-1",
+          "DEV-ODD-53-1"
+        ]
+      }
+    },
+    "section-commercial-litigation-directors-officers": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-59-1",
+          "SM009",
+          "DEV-EVEN-58-2",
+          "DEV-EVEN-30-3",
+          "DEV-EVEN-46-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-59-1",
+          "SM009",
+          "DEV-EVEN-58-2",
+          "DEV-EVEN-30-3",
+          "DEV-EVEN-46-4"
+        ]
+      }
+    },
+    "section-construction-design": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-31-3",
+          "NEW-001",
+          "DEV-EVEN-28-4",
+          "DEV-EVEN-68-4",
+          "SM004"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-31-3",
+          "NEW-001",
+          "DEV-EVEN-28-4",
+          "NEW-052",
+          "DEV-ODD-67-1"
+        ]
+      }
+    },
+    "section-data-security-privacy-technology": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-044",
+          "NEW-018",
+          "DEV-EVEN-72-1",
+          "DEV-ODD-47-1",
+          "DEV-ODD-47-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-044",
+          "NEW-018",
+          "DEV-ODD-47-1",
+          "DEV-ODD-47-4",
+          "DEV-EVEN-72-1"
+        ]
+      }
+    },
+    "section-government": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-009",
+          "DEV-EVEN-34-3",
+          "NEW-027",
+          "DEV-EVEN-36-4",
+          "DEV-EVEN-48-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-34-3",
+          "DEV-ODD-59-1",
+          "DEV-ODD-45-4",
+          "NEW-037",
+          "DEV-EVEN-36-4"
+        ]
+      }
+    },
+    "section-government-relations-freeman-mathis-decisions": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-34-1",
+          "NEW-032",
+          "NEW-024",
+          "NEW-025",
+          "DEV-ODD-63-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-34-1",
+          "NEW-049",
+          "NEW-032",
+          "DEV-ODD-53-3",
+          "DEV-EVEN-52-3"
+        ]
+      }
+    },
+    "section-healthcare": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-43-2",
+          "DEV-EVEN-58-2",
+          "DEV-ODD-35-4",
+          "NEW-048",
+          "NEW-023"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-048",
+          "DEV-ODD-35-2",
+          "NEW-073",
+          "DEV-ODD-35-4",
+          "NEW-009"
+        ]
+      }
+    },
+    "section-insurance-coverage-extra-contractual-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-36-1",
+          "SM002",
+          "NEW-009",
+          "DEV-EVEN-58-4",
+          "DEV-EVEN-72-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-009",
+          "DEV-EVEN-36-1",
+          "DEV-EVEN-68-3",
+          "DEV-EVEN-72-4",
+          "DEV-EVEN-36-4"
+        ]
+      }
+    },
+    "section-labor-employment": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-70-4",
+          "SM019",
+          "DEV-EVEN-52-4",
+          "DEV-EVEN-46-2",
+          "DEV-ODD-59-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-70-4",
+          "SM019",
+          "DEV-EVEN-52-4",
+          "DEV-EVEN-46-2",
+          "DEV-ODD-59-1"
+        ]
+      }
+    },
+    "section-on-call-trial-advocacy": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-35-2",
+          "DEV-ODD-33-2",
+          "DEV-EVEN-38-1",
+          "NEW-047",
+          "DEV-EVEN-38-2"
+        ]
+      },
+      "discovery": {
+        "status": "unavailable",
+        "reason": "named proceeding is unavailable in this evidence view",
+        "ids": []
+      }
+    },
+    "section-professional-liability-e-o": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-003",
+          "NEW-016",
+          "DEV-ODD-39-1",
+          "DEV-ODD-41-4",
+          "DEV-ODD-69-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-003",
+          "DEV-ODD-39-1",
+          "DEV-ODD-41-4",
+          "DEV-ODD-69-3",
+          "NEW-016"
+        ]
+      }
+    },
+    "section-tort-catastrophic-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-74-1",
+          "SM006",
+          "DEV-EVEN-38-2",
+          "NEW-035",
+          "NEW-052"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-74-1",
+          "SM006",
+          "DEV-EVEN-38-2",
+          "NEW-035",
+          "NEW-052"
+        ]
+      }
+    },
+    "team-accountants-professional-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-071",
+          "DEV-ODD-75-2",
+          "NEW-073",
+          "DEV-ODD-53-1",
+          "DEV-ODD-41-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-073",
+          "NEW-071",
+          "DEV-ODD-75-2",
+          "DEV-ODD-53-1",
+          "NEW-026"
+        ]
+      }
+    },
+    "team-ada-accessibility": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "SM015",
+          "NEW-009",
+          "DEV-EVEN-68-1",
+          "DEV-EVEN-72-4",
+          "NEW-011"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-009",
+          "DEV-EVEN-68-1",
+          "DEV-EVEN-72-4",
+          "DEV-EVEN-52-4",
+          "SM015"
+        ]
+      }
+    },
+    "team-aging-services-long-term-care": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-35-4",
+          "DEV-ODD-43-3",
+          "DEV-ODD-43-2",
+          "DEV-EVEN-66-4",
+          "NEW-026"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-35-4",
+          "DEV-ODD-43-3",
+          "DEV-ODD-43-2",
+          "DEV-EVEN-66-4",
+          "NEW-026"
+        ]
+      }
+    },
+    "team-architects-engineers-design-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-44-2",
+          "DEV-ODD-31-1",
+          "SM005",
+          "DEV-EVEN-68-4",
+          "DEV-EVEN-58-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-44-2",
+          "DEV-ODD-31-1",
+          "SM005",
+          "DEV-EVEN-68-4",
+          "DEV-EVEN-58-2"
+        ]
+      }
+    },
+    "team-aviation": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-45-4",
+          "DEV-EVEN-62-3",
+          "DEV-ODD-45-3",
+          "DEV-ODD-45-1",
+          "DEV-ODD-65-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-45-4",
+          "DEV-ODD-45-1",
+          "DEV-ODD-45-3",
+          "DEV-EVEN-62-3",
+          "DEV-EVEN-58-2"
+        ]
+      }
+    },
+    "team-class-action": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-042",
+          "DEV-ODD-41-3",
+          "NEW-059",
+          "DEV-ODD-59-4",
+          "DEV-ODD-47-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-042",
+          "DEV-ODD-41-3",
+          "NEW-059",
+          "DEV-ODD-59-4",
+          "DEV-ODD-47-1"
+        ]
+      }
+    },
+    "team-compliance-cyber-risk-management": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-47-2",
+          "DEV-ODD-69-4",
+          "NEW-047",
+          "DEV-ODD-47-1",
+          "SM018"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-47-2",
+          "DEV-ODD-69-4",
+          "DEV-ODD-47-1",
+          "NEW-047",
+          "SM018"
+        ]
+      }
+    },
+    "team-cyber-risk-insurance-coverage": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-32-4",
+          "DEV-EVEN-72-4",
+          "NEW-009",
+          "DEV-EVEN-48-2",
+          "DEV-EVEN-48-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-32-4",
+          "DEV-EVEN-72-4",
+          "NEW-009",
+          "DEV-EVEN-48-2",
+          "DEV-EVEN-48-1"
+        ]
+      }
+    },
+    "team-data-breach-incident-response": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-72-1",
+          "DEV-EVEN-72-4",
+          "NEW-079",
+          "DEV-ODD-49-2",
+          "DEV-ODD-73-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-72-1",
+          "DEV-EVEN-72-4",
+          "NEW-079",
+          "DEV-ODD-49-2",
+          "DEV-ODD-49-1"
+        ]
+      }
+    },
+    "team-data-breach-privacy": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-037",
+          "DEV-ODD-47-3",
+          "NEW-023",
+          "DEV-ODD-53-1",
+          "DEV-ODD-61-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-037",
+          "DEV-ODD-47-3",
+          "DEV-ODD-53-1",
+          "NEW-023",
+          "DEV-ODD-47-1"
+        ]
+      }
+    },
+    "team-ediscovery-records-management": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-51-1",
+          "DEV-ODD-51-3",
+          "NEW-052",
+          "DEV-ODD-49-2",
+          "DEV-ODD-51-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-51-3",
+          "NEW-052",
+          "SM016",
+          "DEV-ODD-51-1",
+          "DEV-EVEN-76-1"
+        ]
+      }
+    },
+    "team-education": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-62-3",
+          "DEV-EVEN-52-1",
+          "DEV-ODD-65-3",
+          "DEV-ODD-39-1",
+          "DEV-ODD-33-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-52-1",
+          "DEV-EVEN-62-3",
+          "DEV-ODD-65-3",
+          "DEV-ODD-33-4",
+          "DEV-ODD-39-1"
+        ]
+      }
+    },
+    "team-employer-restrictive-covenants": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-076",
+          "DEV-ODD-37-1",
+          "DEV-EVEN-76-1",
+          "DEV-ODD-53-3",
+          "NEW-018"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-53-3",
+          "NEW-066",
+          "DEV-ODD-37-1",
+          "DEV-ODD-75-1",
+          "NEW-076"
+        ]
+      }
+    },
+    "team-environment": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-040",
+          "DEV-EVEN-36-4",
+          "NEW-027",
+          "DEV-EVEN-60-2",
+          "DEV-EVEN-58-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-040",
+          "DEV-EVEN-64-1",
+          "NEW-052",
+          "DEV-EVEN-34-2",
+          "DEV-EVEN-54-3"
+        ]
+      }
+    },
+    "team-erisa-employee-benefits": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-55-3",
+          "NEW-054",
+          "NEW-007",
+          "DEV-ODD-55-2",
+          "NEW-037"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-55-3",
+          "NEW-007",
+          "NEW-054",
+          "DEV-ODD-55-2",
+          "NEW-037"
+        ]
+      }
+    },
+    "team-fair-housing": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-52-4",
+          "SM015",
+          "DEV-EVEN-70-4",
+          "SM019",
+          "DEV-ODD-37-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-52-4",
+          "SM015",
+          "DEV-EVEN-70-4",
+          "SM019",
+          "DEV-ODD-37-3"
+        ]
+      }
+    },
+    "team-financial-services": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-52-3",
+          "DEV-ODD-67-3",
+          "DEV-ODD-29-3",
+          "NEW-042",
+          "DEV-ODD-35-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-52-3",
+          "DEV-ODD-67-3",
+          "DEV-ODD-29-3",
+          "NEW-042",
+          "DEV-ODD-35-4"
+        ]
+      }
+    },
+    "team-healthcare-management-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-009",
+          "DEV-ODD-59-1",
+          "DEV-ODD-35-2",
+          "DEV-ODD-59-4",
+          "DEV-EVEN-36-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-59-1",
+          "DEV-ODD-35-2",
+          "NEW-009",
+          "DEV-ODD-51-2",
+          "DEV-EVEN-32-3"
+        ]
+      }
+    },
+    "team-homeowners-associations-hoa": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-062",
+          "DEV-ODD-53-4",
+          "DEV-ODD-53-2",
+          "NEW-055",
+          "NEW-054"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-58-4",
+          "NEW-062",
+          "DEV-ODD-53-4",
+          "DEV-EVEN-42-4",
+          "DEV-ODD-59-1"
+        ]
+      }
+    },
+    "team-insurance-premium-deductible-collection": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-60-3",
+          "DEV-EVEN-70-2",
+          "DEV-ODD-75-3",
+          "NEW-042",
+          "DEV-ODD-53-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-60-3",
+          "DEV-EVEN-70-2",
+          "NEW-042",
+          "DEV-ODD-53-2",
+          "DEV-ODD-37-1"
+        ]
+      }
+    },
+    "team-intellectual-property": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-064",
+          "DEV-ODD-75-2",
+          "NEW-060",
+          "DEV-ODD-29-3",
+          "DEV-ODD-61-4"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-064",
+          "DEV-ODD-75-2",
+          "NEW-060",
+          "DEV-ODD-29-3",
+          "DEV-ODD-61-4"
+        ]
+      }
+    },
+    "team-lawyers-professional-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-39-4",
+          "DEV-EVEN-62-1",
+          "DEV-EVEN-62-3",
+          "DEV-ODD-65-4",
+          "DEV-EVEN-58-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-39-4",
+          "DEV-EVEN-62-1",
+          "DEV-EVEN-62-3",
+          "DEV-ODD-65-4",
+          "DEV-EVEN-58-2"
+        ]
+      }
+    },
+    "team-life-sciences": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-63-1",
+          "NEW-007",
+          "DEV-ODD-63-3",
+          "NEW-052",
+          "SM023"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-63-1",
+          "NEW-007",
+          "DEV-ODD-63-3",
+          "NEW-052",
+          "SM023"
+        ]
+      }
+    },
+    "team-mass-tort-litigation": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-64-3",
+          "DEV-EVEN-64-4",
+          "NEW-042",
+          "DEV-EVEN-64-1",
+          "DEV-ODD-39-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-64-3",
+          "DEV-EVEN-64-4",
+          "NEW-042",
+          "DEV-EVEN-58-2",
+          "DEV-ODD-49-2"
+        ]
+      }
+    },
+    "team-media": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-62-3",
+          "DEV-ODD-65-3",
+          "DEV-ODD-39-1",
+          "NEW-067",
+          "DEV-EVEN-56-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-62-3",
+          "NEW-067",
+          "DEV-ODD-65-3",
+          "DEV-EVEN-56-2",
+          "DEV-ODD-65-1"
+        ]
+      }
+    },
+    "team-medical-malpractice": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-58-3",
+          "NEW-037",
+          "DEV-ODD-35-1",
+          "SM013",
+          "DEV-EVEN-62-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-58-3",
+          "NEW-037",
+          "DEV-ODD-35-1",
+          "SM013",
+          "DEV-EVEN-62-3"
+        ]
+      }
+    },
+    "team-products-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "SM005",
+          "NEW-076",
+          "NEW-042",
+          "DEV-ODD-67-1",
+          "NEW-001"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "SM005",
+          "NEW-042",
+          "NEW-076",
+          "NEW-064",
+          "SM006"
+        ]
+      }
+    },
+    "team-property-insurance-coverage": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-045",
+          "DEV-EVEN-68-1",
+          "DEV-ODD-67-4",
+          "DEV-ODD-45-2",
+          "NEW-007"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-045",
+          "DEV-EVEN-68-1",
+          "DEV-ODD-67-4",
+          "DEV-ODD-45-2",
+          "NEW-007"
+        ]
+      }
+    },
+    "team-real-estate-professional-liability": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-69-2",
+          "DEV-ODD-69-1",
+          "DEV-ODD-69-3",
+          "SM007",
+          "NEW-068"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-69-2",
+          "DEV-ODD-69-3",
+          "DEV-ODD-69-1",
+          "NEW-044",
+          "NEW-068"
+        ]
+      }
+    },
+    "team-retail-hospitality-beverage": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-71-4",
+          "DEV-EVEN-36-3",
+          "SM001",
+          "SM023",
+          "DEV-ODD-71-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-71-4",
+          "DEV-EVEN-36-3",
+          "SM001",
+          "SM023",
+          "DEV-ODD-71-2"
+        ]
+      }
+    },
+    "team-sexual-misconduct-human-trafficking": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "SM012",
+          "DEV-EVEN-36-4",
+          "DEV-EVEN-60-2",
+          "DEV-ODD-71-3",
+          "NEW-017"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "SM012",
+          "DEV-EVEN-36-4",
+          "DEV-EVEN-60-2",
+          "DEV-ODD-71-3",
+          "NEW-017"
+        ]
+      }
+    },
+    "team-tech-e-o-litigation": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "NEW-002",
+          "DEV-EVEN-50-4",
+          "DEV-ODD-69-1",
+          "DEV-EVEN-48-2",
+          "DEV-EVEN-44-2"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-50-4",
+          "DEV-EVEN-28-1",
+          "DEV-EVEN-48-2",
+          "DEV-EVEN-44-2",
+          "DEV-EVEN-72-2"
+        ]
+      }
+    },
+    "team-transactional-risks-representations-warranties": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-73-2",
+          "DEV-ODD-73-1",
+          "DEV-ODD-73-3",
+          "DEV-EVEN-70-3",
+          "NEW-007"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-73-2",
+          "NEW-007",
+          "DEV-ODD-47-2",
+          "NEW-080",
+          "NEW-018"
+        ]
+      }
+    },
+    "team-transportation": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-40-2",
+          "DEV-EVEN-74-1",
+          "DEV-EVEN-36-4",
+          "NEW-052",
+          "NEW-051"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-EVEN-40-2",
+          "DEV-EVEN-74-1",
+          "DEV-EVEN-36-4",
+          "NEW-052",
+          "NEW-051"
+        ]
+      }
+    },
+    "team-wage-hour": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-37-1",
+          "DEV-EVEN-42-4",
+          "DEV-ODD-75-1",
+          "DEV-ODD-75-2",
+          "DEV-ODD-75-3"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-37-1",
+          "DEV-EVEN-42-4",
+          "DEV-ODD-75-1",
+          "DEV-ODD-75-2",
+          "DEV-ODD-75-3"
+        ]
+      }
+    },
+    "team-workplace-health-safety": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-37-2",
+          "DEV-EVEN-52-4",
+          "NEW-052",
+          "DEV-EVEN-76-1",
+          "DEV-EVEN-74-1"
+        ]
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "DEV-ODD-37-2",
+          "DEV-EVEN-52-4",
+          "NEW-052",
+          "DEV-EVEN-76-1",
+          "DEV-EVEN-74-1"
+        ]
+      }
+    }
+  }
+}

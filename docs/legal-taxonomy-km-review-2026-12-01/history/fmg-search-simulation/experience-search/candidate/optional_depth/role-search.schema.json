@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional evidenced defense search for a synthetic engagement bundle",
+  "$comment": "The validator combines these definitions with the pinned engagement schema's id, date and period definitions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["bundle", "representations", "assertions", "queries"],
+  "properties": {
+    "bundle": {"type": "object"},
+    "proof_mode": {"const": "scoped-v1"},
+    "proof": {"type": "array", "items": {"$ref": "#/$defs/proof"}},
+    "representations": {"type": "array", "items": {"$ref": "#/$defs/representation"}},
+    "assertions": {"type": "array", "items": {"$ref": "#/$defs/assertion"}},
+    "queries": {"type": "array", "items": {"$ref": "#/$defs/query"}}
+  },
+  "$defs": {
+    "proof": {
+      "type": "object", "additionalProperties": false,
+      "required": ["evidence", "engagement", "proceeding", "party", "firm", "purpose", "authenticity", "status", "reviewed_on", "reviewer", "effective_from"],
+      "properties": {
+        "evidence": {"$ref": "#/$defs/id"}, "engagement": {"$ref": "#/$defs/id"},
+        "proceeding": {"$ref": "#/$defs/id"}, "party": {"$ref": "#/$defs/id"},
+        "firm": {"$ref": "#/$defs/id"},
+        "purpose": {"enum": ["representation", "assertion", "client", "counsel", "litigation-role", "end-representation", "end-assertion", "end-client", "end-counsel", "end-litigation-role"]},
+        "issue": {"$ref": "#/$defs/id"},
+        "authenticity": {"enum": ["verified", "unknown", "contested"]},
+        "status": {"enum": ["current", "contested", "superseded"]},
+        "reviewed_on": {"$ref": "#/$defs/date"}, "reviewer": {"$ref": "#/$defs/id"},
+        "effective_from": {"$ref": "#/$defs/date"}, "effective_until": {"$ref": "#/$defs/date"}
+      }
+    },
+    "subtype": {"enum": ["freight-broker", "motor-carrier", "shipper"]},
+    "scopedEvidence": {
+      "type": "object",
+      "required": ["engagement", "proceeding", "party", "state", "period", "evidence"],
+      "properties": {
+        "engagement": {"$ref": "#/$defs/id"},
+        "proceeding": {"$ref": "#/$defs/id"},
+        "party": {"$ref": "#/$defs/id"},
+        "state": {"enum": ["affirmed", "disputed"]},
+        "period": {"$ref": "#/$defs/period"},
+        "evidence": {"$ref": "#/$defs/id"},
+        "end_evidence": {"$ref": "#/$defs/id"}
+      }
+    },
+    "representation": {
+      "$ref": "#/$defs/scopedEvidence",
+      "unevaluatedProperties": false,
+      "required": ["firm", "client_subtype"],
+      "properties": {
+        "firm": {"$ref": "#/$defs/id"},
+        "client_subtype": {"$ref": "#/$defs/subtype"}
+      }
+    },
+    "assertion": {
+      "$ref": "#/$defs/scopedEvidence",
+      "unevaluatedProperties": false,
+      "required": ["issue"],
+      "properties": {"issue": {"$ref": "#/$defs/id"}}
+    },
+    "query": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "firm", "client_subtype", "issue", "as_of"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "firm": {"$ref": "#/$defs/id"},
+        "client_subtype": {"$ref": "#/$defs/subtype"},
+        "issue": {"$ref": "#/$defs/id"},
+        "as_of": {"$ref": "#/$defs/date"},
+        "known_by": {"$ref": "#/$defs/date"},
+        "proceeding": {"$ref": "#/$defs/id"}
+      }
+    }
+  }
+}

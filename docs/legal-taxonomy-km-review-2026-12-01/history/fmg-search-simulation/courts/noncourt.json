@@ -1,0 +1,146 @@
+[
+  {
+    "input": "A private employer responds to an EEOC charge alleging disability discrimination; the EEOC requests a position statement.",
+    "context": "Private-sector charge investigation",
+    "expected": "EEOC administrative charge; investigation",
+    "wrong": "A federal lawsuit already filed",
+    "source": "https://www.eeoc.gov/employers/what-you-can-expect-after-charge-filed",
+    "rule": "Record only the agency proceeding; a charge and investigation do not establish a court case."
+  },
+  {
+    "input": "EEOC asks a private employer to provide documents while investigating a worker\u2019s retaliation charge.",
+    "context": "Private-sector investigation",
+    "expected": "EEOC charge under investigation",
+    "wrong": "A finding of liability or issued judicial judgment",
+    "source": "https://www.eeoc.gov/what-you-can-expect-after-you-file-charge",
+    "rule": "Information requests establish investigation, not an adjudicated violation."
+  },
+  {
+    "input": "A worker and private employer both agree to EEOC mediation of a charge.",
+    "context": "Voluntary agency mediation",
+    "expected": "EEOC mediation linked to charge",
+    "wrong": "A judge-directed trial or binding decision on fault",
+    "source": "https://www.eeoc.gov/what-you-can-expect-after-you-file-charge",
+    "rule": "A mediator helps parties seek voluntary settlement and does not decide who is right."
+  },
+  {
+    "input": "The EEOC determines there is reasonable cause on an employee charge and invites the employer to conciliate.",
+    "context": "Cause determination and conciliation",
+    "expected": "EEOC determination and conciliation",
+    "wrong": "A court finding or already-filed suit",
+    "source": "https://www.eeoc.gov/employers/what-you-can-expect-after-charge-filed",
+    "rule": "Agency cause determination and conciliation are distinct procedural events from a lawsuit."
+  },
+  {
+    "input": "The EEOC closes a charge and sends a notice of right to sue; no complaint in court is identified.",
+    "context": "Administrative closure",
+    "expected": "Right-to-sue notice; no named court case established",
+    "wrong": "Federal district court lawsuit",
+    "source": "https://www.eeoc.gov/what-you-can-expect-after-you-file-charge",
+    "rule": "A notice permits a possible court action in applicable circumstances; it does not itself establish filing."
+  },
+  {
+    "input": "After an EEOC notice, the worker files a complaint in the United States District Court for the District of Colorado; the court caption identifies the case.",
+    "context": "Linked subsequent civil suit",
+    "expected": "EEOC matter linked to separately evidenced federal district court case",
+    "wrong": "Treat the agency charge as the court or infer a court without the caption",
+    "source": "https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases",
+    "rule": "Use the identified parent court only when separate court-filing evidence exists."
+  },
+  {
+    "input": "A Colorado Civil Rights Division charge is expressly dual-filed with EEOC under a worksharing arrangement and remains with the state agency for processing.",
+    "context": "FEPA dual filing",
+    "expected": "Linked state FEPA and EEOC charge, state processing",
+    "wrong": "Two lawsuits or two unrelated charges merely because two agencies are named",
+    "source": "https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing",
+    "rule": "Record the stated linkage and processing agency; do not assume every FEPA charge is dual-filed."
+  },
+  {
+    "input": "EEOC receives a private-sector charge and explicitly dual-files a copy with a state FEPA while retaining processing.",
+    "context": "FEPA dual filing",
+    "expected": "Linked EEOC and state FEPA charge, EEOC processing",
+    "wrong": "A state court complaint",
+    "source": "https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing",
+    "rule": "Dual filing sends a charge copy to the participating agency; it is not a court case."
+  },
+  {
+    "input": "A federal employee requests an EEOC administrative judge hearing after the employing agency investigates a formal EEO complaint.",
+    "context": "Federal-sector administrative hearing",
+    "expected": "EEOC federal-sector administrative hearing",
+    "wrong": "Private-sector EEOC mediation or Article III judicial hearing",
+    "source": "https://www.eeoc.gov/federal-sector/hearings",
+    "rule": "The hearing is before an EEOC administrative judge, distinct from an agency charge against a private employer."
+  },
+  {
+    "input": "A worker files an unfair labor practice charge at an NLRB regional office; investigators request employer records.",
+    "context": "NLRB charge",
+    "expected": "NLRB administrative charge and investigation",
+    "wrong": "A complaint already issued by the Regional Director",
+    "source": "https://www.nlrb.gov/reports/nlrb-case-activity-reports/unfair-labor-practice-cases/intake/unfair-labor-practice-charges",
+    "rule": "A charge prompts investigation and does not itself establish an agency complaint."
+  },
+  {
+    "input": "The NLRB Regional Director issues an unfair labor practice complaint after finding probable merit and an unsuccessful settlement effort.",
+    "context": "NLRB complaint",
+    "expected": "NLRB agency-issued complaint",
+    "wrong": "An employee-filed federal court complaint",
+    "source": "https://www.nlrb.gov/reports/nlrb-case-activity-reports/unfair-labor-practice-cases/intake/unfair-labor-practice-charges",
+    "rule": "Separate the investigated charge from the later agency complaint."
+  },
+  {
+    "input": "OSHA issues an employer a machine-guarding citation and proposed penalty; no contest or hearing is mentioned.",
+    "context": "OSHA inspection and citation",
+    "expected": "OSHA citation",
+    "wrong": "A Review Commission adjudication or court judgment",
+    "source": "https://www.osha.gov/abatement",
+    "rule": "Citation issuance alone is not proof of a contested hearing or final finding."
+  },
+  {
+    "input": "An employer contests an OSHA citation and the independent Occupational Safety and Health Review Commission assigns it to an administrative law judge.",
+    "context": "Contested safety citation",
+    "expected": "OSHRC administrative adjudication linked to OSHA citation",
+    "wrong": "An OSHA investigator acting as the adjudicating court",
+    "source": "https://www.osha.gov/fom/chapter-7",
+    "rule": "Record the Commission separately from the enforcement agency and link the citation."
+  },
+  {
+    "input": "An injured worker and carrier dispute benefits before a New York Workers\u2019 Compensation Board law judge.",
+    "context": "State workers compensation",
+    "expected": "New York Workers\u2019 Compensation Board administrative proceeding",
+    "wrong": "A New York Supreme Court personal-injury lawsuit",
+    "source": "https://www.wcb.ny.gov/content/main/Workers/IssueResolution.jsp",
+    "rule": "The Board and its law judges resolve compensation issues; no separate court case is established."
+  },
+  {
+    "input": "The Georgia Composite Medical Board investigates a complaint about a physician\u2019s professional conduct.",
+    "context": "Professional licensing",
+    "expected": "Georgia Composite Medical Board licensing investigation",
+    "wrong": "A patient\u2019s malpractice damages lawsuit",
+    "source": "https://medicalboard.georgia.gov/consumers/frequently-asked-questions-about-complaints",
+    "rule": "A board complaint concerns the practitioner\u2019s license; the board does not award monetary damages."
+  },
+  {
+    "input": "A brokerage customer files a statement of claim in FINRA arbitration about investment recommendations.",
+    "context": "Private securities arbitration",
+    "expected": "FINRA arbitration",
+    "wrong": "A FINRA court or an NLRB labor charge",
+    "source": "https://syndication.finra.org/content/securities-arbitration-should-you-hire-attorney",
+    "rule": "FINRA arbitration is a dispute-resolution forum with arbitrators, not a court."
+  },
+  {
+    "input": "A California policyholder asks the California Department of Insurance to investigate an insurer\u2019s claim handling.",
+    "context": "Insurance regulatory complaint",
+    "expected": "California Department of Insurance consumer complaint",
+    "wrong": "A filed lawsuit or an already-established regulatory violation",
+    "source": "https://www.insurance.ca.gov/0250-insurers/0500-legal-info/0200-regulations/justified-complaint-regulations.cfm",
+    "rule": "A regulator complaint may be investigated; its filing does not establish a judicial action or outcome."
+  },
+  {
+    "input": "Counsel sends a pre-suit settlement demand and the insured tenders the demand to its carrier; no tribunal or court filing is identified.",
+    "context": "Pre-suit demand and insurance tender",
+    "expected": "No identified tribunal; pre-suit claim and coverage handling",
+    "wrong": "A court case or agency proceeding",
+    "source": "https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases",
+    "rule": "Do not infer a forum from a demand or tender; a subsequent federal lawsuit requires evidence of a court complaint."
+  }
+]

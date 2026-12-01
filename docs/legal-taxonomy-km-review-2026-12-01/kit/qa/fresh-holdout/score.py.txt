@@ -1,0 +1,85 @@
+"""Score sealed predictions: python score.py EXPECTED_PREDICTION_SHA256."""
+import hashlib
+import json
+import pathlib
+import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+INPUT_SHA = '0b6dd37fc2ae189e75e209c00b066c35ada5fa6e7b8b45f2e8ca6d019d6a4aef'
+JUDGMENT_SHA = '3f0670d36d9b814f7e2bac32e30a967aeb8b723969147bca3fc8a8b6d11b44d9'
+ARMS = ('lexical', 'sali_only', 'sali_with_context')
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+def load_verified(path, expected):
+    data = path.read_bytes()
+    actual = digest(data)
+    if actual != expected:
+        raise ValueError(f'{path.name}: SHA-256 mismatch: {actual}')
+    return json.loads(data), actual
+
+def ratio(numerator, denominator):
+    return numerator / denominator if denominator else None
+
+def main():
+    if len(sys.argv) != 2 or len(sys.argv[1]) != 64 or any(c not in '0123456789abcdef' for c in sys.argv[1]):
+        raise ValueError('Supply the expected prediction SHA-256 as one lowercase hexadecimal argument')
+    inputs, ih = load_verified(HERE / 'inputs.json', INPUT_SHA)
+    judgments, jh = load_verified(HERE / 'judgments.json', JUDGMENT_SHA)
+    # Verify bytes before parsing or inspecting any prediction contents.
+    predictions, ph = load_verified(HERE.parent / 'fresh-predictions.json', sys.argv[1])
+    if predictions.get('inputs_sha256') != ih:
+        raise ValueError('Prediction input provenance does not match sealed inputs')
+    for name in ('code_sha256', 'lexicon_sha256'):
+        value = predictions.get(name)
+        if not isinstance(value, str) or len(value) != 64 or any(c not in '0123456789abcdef' for c in value):
+            raise ValueError(f'Invalid {name}')
+    case_ids = {x['id'] for x in inputs['cases']}
+    qids = {x['id'] for x in inputs['queries']}
+    labels = judgments['queries']
+    if set(labels) != qids or set(predictions['methods']) != set(ARMS):
+        raise ValueError('Query or method set mismatch')
+    totals = {}
+    for arm in ARMS:
+        ranking = predictions['methods'][arm]
+        if set(ranking) != qids:
+            raise ValueError(f'{arm}: query set mismatch')
+        sums = dict(relevant_retrieved=0, relevant_in_pool=0, judged_retrieved=0,
+                    nonrelevant_retrieved=0, uncertain_retrieved=0, unjudged_retrieved=0,
+                    predictions=0, empty_queries=0, queries_with_unjudged=0)
+        for qid in sorted(qids):
+            result = ranking[qid]
+            if not isinstance(result, list) or len(result) > 5 or any(not isinstance(x, str) for x in result) or len(set(result)) != len(result) or not set(result) <= case_ids:
+                raise ValueError(f'{arm}/{qid}: invalid predictions')
+            label = labels[qid]
+            rel, non, uncertain = (set(label[x]) for x in ('relevant', 'nonrelevant', 'uncertain'))
+            if (rel & non) or (rel & uncertain) or (non & uncertain) or not (rel | non | uncertain) <= case_ids:
+                raise ValueError(f'{qid}: invalid judgments')
+            found = set(result)
+            known = found & (rel | non)
+            unjudged = found - (rel | non | uncertain)
+            sums['relevant_retrieved'] += len(found & rel)
+            sums['relevant_in_pool'] += len(rel)
+            sums['judged_retrieved'] += len(known)
+            sums['nonrelevant_retrieved'] += len(found & non)
+            sums['uncertain_retrieved'] += len(found & uncertain)
+            sums['unjudged_retrieved'] += len(unjudged)
+            sums['predictions'] += len(result)
+            sums['empty_queries'] += not result
+            sums['queries_with_unjudged'] += bool(unjudged)
+        sums['judged_recall_micro'] = ratio(sums['relevant_retrieved'], sums['relevant_in_pool'])
+        sums['judged_only_precision_micro'] = ratio(sums['relevant_retrieved'], sums['judged_retrieved'])
+        totals[arm] = sums
+    output = {
+        'digests': {'inputs_sha256': ih, 'judgments_sha256': jh, 'predictions_sha256': ph,
+                    'code_sha256': predictions['code_sha256'], 'lexicon_sha256': predictions['lexicon_sha256']},
+        'queries': len(qids), 'cases': len(case_ids),
+        'label_pool_limit': 'Only explicitly labeled pairs are judged. Recall is relative to labeled relevant pairs, not all relevant corpus records. Precision excludes unjudged and uncertain predictions; no P@5 is reported. Empty-query counts describe abstention separately from relevance.',
+        'methods': totals,
+    }
+    (HERE / 'score.json').write_text(json.dumps(output, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(output, indent=2))
+
+if __name__ == '__main__':
+    main()

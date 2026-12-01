@@ -1,0 +1,198 @@
+import os
+from copy import deepcopy
+from pathlib import Path
+import unittest
+
+from evidence_search import EvidenceSearch
+from interop import HERE, read_bundle
+
+
+TRANSCRIPT = "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB"
+
+
+def record(identity, proceeding, role, *, observed="2026-06-05", access="public-synthetic", event=False):
+    word = "Deposition" if event else "Deposition Transcript"
+    text = f"{word}. Firm Atlas linked to Client Shore. {identity}."
+    return {"id": identity, "engagement": "shore-hotel", "proceeding": proceeding, "text": text,
+            "effective": "2026-06-01", "observed": observed, "access": access,
+            "tags": [{"facet": "work-event" if event else "document", "label": word, "quote": word}],
+            "representation": [{"firm": "Firm Atlas", "client": "Client Shore",
+                                "status": role, "quote": "Firm Atlas linked to Client Shore"}]}
+
+
+class EvidenceSearchTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.owl = Path(os.environ["LAWFIRM_TAXONOMY_SALI_OWL"])
+        cls.cases = [
+            record("test-transcript", "Tort Trial", "affirmed"),
+            record("test-event", "Coverage Trial", "denied", event=True),
+            record("test-late", "Separate Appeal", "affirmed", observed="2026-07-01"),
+            record("test-private", "Private Arbitration", "affirmed", access="restricted"),
+        ]
+        cls.engine = EvidenceSearch(cls.owl, cls.cases)
+
+    def search(self, text, **kwargs):
+        return self.engine.search(text, as_of=kwargs.pop("as_of", "2026-06-20"),
+                                  known_by=kwargs.pop("known_by", "2026-06-20"), **kwargs)
+
+    def test_context_resolves_sali_id_and_source_spans(self):
+        out = self.search("Find a deposition transcript in Tort Trial where Firm Atlas represented Client Shore.")
+        hit, = out["matches"]
+        self.assertEqual("test-transcript", hit["id"])
+        self.assertEqual([TRANSCRIPT], out["query_iris"])
+        proof, = hit["terms"][0]["evidence"]
+        self.assertEqual("test-transcript", proof["source_id"])
+        self.assertEqual("Deposition Transcript", self.cases[0]["text"][proof["start"]:proof["end"]])
+        self.assertEqual(64, len(proof["source_sha256"]))
+
+    def test_depo_transcript_shorthand_does_not_match_event(self):
+        for question in ("Find a depo transcript", "Show depo transcripts"):
+            with self.subTest(question=question):
+                result = self.search(question)
+                self.assertEqual([TRANSCRIPT], result["query_iris"])
+                self.assertEqual(["test-transcript"], [row["id"] for row in result["matches"]])
+        self.assertEqual([], self.search("depo")["matches"])
+
+    def test_explicit_filters_are_enforced_in_all_modes(self):
+        scope = {"firm": "Firm Atlas", "client": "Client Shore", "proceeding": "Tort Trial"}
+        for mode in ("lexical", "sali_only", "sali_with_context"):
+            with self.subTest(mode=mode):
+                result = self.search("deposition transcript", mode=mode, **scope)
+                self.assertEqual(["test-transcript"], [row["id"] for row in result["matches"]])
+                wrong = {"proceeding": "Coverage Trial", "firm": "Firm Atlas", "client": "Client Shore"}
+                self.assertEqual([], self.search("deposition", mode=mode, **wrong)["matches"])
+                self.assertEqual("unavailable", self.search("deposition", mode=mode,
+                                                           firm="Firm Atlas")["status"])
+
+    def test_conflicting_text_and_explicit_representation_are_rejected(self):
+        other = record("other-transcript", "Coverage Trial", "affirmed")
+        other["text"] = other["text"].replace("Firm Atlas linked to Client Shore", "Other Counsel linked to Other Client")
+        other["representation"] = [{"firm": "Other Counsel", "client": "Other Client", "status": "affirmed",
+                                    "quote": "Other Counsel linked to Other Client"}]
+        engine = EvidenceSearch(self.owl, [*self.cases, other])
+        for question in ("deposition transcript where Other Counsel represented Other Client",
+                         "deposition transcript where Unknown Counsel represented Unknown Client",
+                         "deposition transcript where Firm Atlas represented Client Shore "
+                         "and Unknown Counsel represented Unknown Client"):
+            with self.subTest(question=question):
+                outcome = engine.search(question, as_of="2026-06-20", known_by="2026-06-20",
+                                        firm="Firm Atlas", client="Client Shore")
+                self.assertEqual("unavailable", outcome["status"])
+                self.assertEqual([], outcome["matches"])
+
+    def test_scoping_candidates_does_not_drop_a_known_fact_from_the_query(self):
+        other = deepcopy(self.cases[1])
+        other["text"] += " The report describes a fluid control pump."
+        other["tags"].append({"facet": "subject", "label": "fluid control pump",
+                              "quote": "fluid control pump"})
+        engine = EvidenceSearch(self.owl, [self.cases[0], other])
+        outcome = engine.search("Deposition transcript and a fluid control pump",
+                                as_of="2026-06-20", known_by="2026-06-20", proceeding="Tort Trial")
+        self.assertEqual([{"facet": "subject", "label": "fluid control pump"}], outcome["requested_facts"])
+        self.assertEqual([], outcome["matches"])
+
+    def test_payer_and_wrong_scope_are_withheld(self):
+        out = self.search("Find a deposition where Firm Atlas represented Client Shore in Coverage Trial.")
+        self.assertEqual([], out["matches"])
+        out = self.search("Find a deposition paid by the insurer.")
+        self.assertEqual("unavailable", out["status"])
+        self.assertEqual([], self.search("Find deposition transcripts", proceeding="Coverage Trial")["matches"])
+
+    def test_unsupported_exclusion_and_qualifier_never_broaden_search(self):
+        for question in ("Find a deposition transcript except those in Tort Trial.",
+                         "Find a deposition transcript with an unindexed special endorsement."):
+            with self.subTest(question=question):
+                report = self.search(question)
+                self.assertEqual("unavailable", report["status"])
+                self.assertEqual([], report["matches"])
+
+    def test_do_not_infer_an_unread_or_restricted_proceeding(self):
+        out = self.search("Find a deposition transcript", known_by="2026-06-04")
+        self.assertEqual([], out["matches"])
+        out = self.search("Find a deposition transcript", proceeding="Private Arbitration")
+        self.assertEqual([], out["matches"])
+        self.assertNotIn("test-private", str(self.search("transcript", mode="lexical")))
+        self.assertEqual([], self.search("Find a deposition transcript in Private Arbitration.")["matches"])
+        self.assertEqual([], self.search("Find a deposition transcript in Separate Appeal.")["matches"])
+
+    def test_conflicting_role_blocks_even_when_other_row_supported_it(self):
+        conflict = record("late-dispute", "Tort Trial", "disputed", observed="2026-06-12")
+        engine = EvidenceSearch(self.owl, [*self.cases, conflict])
+        question = "Find a deposition transcript where Firm Atlas represented Client Shore."
+        self.assertEqual([], engine.search(question, as_of="2026-06-20", known_by="2026-06-20")["matches"])
+        old = engine.search(question, as_of="2026-06-20", known_by="2026-06-11")
+        self.assertEqual(["test-transcript"], [row["id"] for row in old["matches"]])
+
+    def test_facet_mismatch_does_not_turn_event_into_document(self):
+        rows = deepcopy(self.cases)
+        rows[0]["tags"][0]["facet"] = "work-event"
+        engine = EvidenceSearch(self.owl, rows)
+        out = engine.search("deposition transcript", as_of="2026-06-20", known_by="2026-06-20")
+        self.assertEqual([], out["matches"])
+
+    def test_unverified_lexicon_mapping_or_quote_fails_closed(self):
+        rows = deepcopy(self.cases)
+        rows[0]["tags"][0]["quote"] = "Text not present."
+        with self.assertRaises(ValueError):
+            EvidenceSearch(self.owl, rows)
+        lexicon = read_bundle(HERE / "sali-search-lexicon.json")
+        lexicon["entries"][0]["label"] += " altered"
+        with self.assertRaises(ValueError):
+            EvidenceSearch(self.owl, self.cases, lexicon=lexicon)
+
+    def test_one_question_can_require_claim_and_document_in_same_scope(self):
+        rows = deepcopy(self.cases)
+        rows[0]["text"] += " Negligent Security on Property."
+        rows[0]["tags"].append({"facet": "issue", "label": "Negligent Security on Property",
+                                "quote": "Negligent Security on Property"})
+        corpus = EvidenceSearch(self.owl, rows)
+        out = corpus.search("Negligent security on property with a deposition transcript",
+                            as_of="2026-06-20", known_by="2026-06-20")
+        self.assertEqual(["test-transcript"], [row["id"] for row in out["matches"]])
+        self.assertEqual(2, len(out["query_iris"]))
+
+    def test_case_subject_and_local_event_are_anchored_facts(self):
+        active = record("facility", "Tort Trial", "affirmed")
+        active["text"] += " Pump calibration. Technician safety briefing."
+        active["tags"].extend([
+            {"facet": "subject", "label": "pump calibration", "quote": "Pump calibration"},
+            {"facet": "event", "label": "technician safety briefing", "quote": "Technician safety briefing"},
+        ])
+        engine = EvidenceSearch(self.owl, [active, *self.cases])
+        natural = "Find pump calibration with a technician safety briefing where Firm Atlas represented Client Shore"
+        found = engine.search(natural, as_of="2026-06-20", known_by="2026-06-20")
+        self.assertEqual([], found["query_iris"])
+        row, = found["matches"]
+        self.assertEqual("facility", row["id"])
+        self.assertEqual(["event", "subject"], [x["facet"] for x in row["source_facts"]])
+        self.assertEqual([], engine.search(natural, as_of="2026-06-20",
+                                           known_by="2026-06-20", mode="sali_only")["matches"])
+        earlier = engine.search("Find pump calibration observed by the end of 2025",
+                                as_of="2026-06-20", known_by="2026-06-20")
+        self.assertEqual("2025-12-31", earlier["known_by"])
+        self.assertEqual([], earlier["matches"])
+
+    def test_unobserved_longer_fact_does_not_leak_or_shadow_visible_fact(self):
+        old = record("old-pump", "Tort Trial", "affirmed")
+        future = record("new-fire-pump", "Tort Trial", "affirmed", observed="2026-08-01")
+        for row, tag in [(old, "pump"), (future, "fire pump")]:
+            prefix = " Finding: "
+            start = len(row["text"]) + len(prefix)
+            row["text"] += f"{prefix}{tag}."
+            row["tags"].append({"facet": "subject", "label": tag, "quote": tag, "start": start})
+        engine = EvidenceSearch(self.owl, [old, future])
+        before = engine.search("Find fire pump", as_of="2026-06-20", known_by="2026-06-20")
+        self.assertEqual([], before["requested_facts"])
+        self.assertEqual([], before["matches"])
+        past = engine.search("Find pump", as_of="2026-06-20", known_by="2026-06-20")
+        self.assertEqual(["old-pump"], [x["id"] for x in past["matches"]])
+        after = engine.search("Find fire pump", as_of="2026-08-01", known_by="2026-08-01")
+        self.assertEqual(["new-fire-pump"], [x["id"] for x in after["matches"]])
+
+    def test_unknown_roles_and_tags_are_review_candidates_only(self):
+        result = self.search("Find a deposition transcript where Atlas represented the insured.")
+        self.assertEqual("unavailable", result["status"])
+        proposals = self.engine.suggest("A deposition transcript is mentioned but unavailable.")
+        self.assertEqual("pending-review", proposals["status"])
+        self.assertIn(TRANSCRIPT, [x["iri"] for x in proposals["suggestions"]])

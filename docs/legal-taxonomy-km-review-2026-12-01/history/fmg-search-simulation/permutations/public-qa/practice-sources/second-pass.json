@@ -1,0 +1,143 @@
+{
+  "scope": "Eight bounded alternate-source checks across eight distinct practice groups; source-fit is qualitative against the same original question, not a measured dataset recall score.",
+  "date": "2026-11-25",
+  "limits": "Selected examples do not establish general public availability or prove absence when not found. First pass retained unchanged. Sources address subsets and some only context.",
+  "rows": [
+    {
+      "query_id": "qef5af30",
+      "group_id": 28,
+      "group_name": "Appellate Advocacy",
+      "original_query": "Which matters involve merits-stage amicus briefing before the U.S. Supreme Court after a circuit split?",
+      "first_grade": "partial",
+      "alternate_source": {
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/22-451.html",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "Supreme Court docket 22-451; May 1 2023 grant and July 24/September 2023 amicus filings"
+      },
+      "observable_fields": "Public docket lists grant, dated amicus filings and linked briefs; examine brief covers for counsel.",
+      "revised_source_fit": "partial",
+      "explanation": "Selected docket shows merits-stage amicus briefing. A circuit split is not established by the cited docket entries and needs separate verification.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "q6c8dfe6",
+      "group_id": 29,
+      "group_name": "Banking & Financial Services",
+      "original_query": "Who advised a lender on a workout after a borrower defaulted?",
+      "first_grade": "gap",
+      "alternate_source": {
+        "url": "https://www.nycourts.gov/reporter/3dseries/2014/2014_05533.htm",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "US Bank v Sarmiento, 2014 NY Slip Op 05533, discussion of February 2010 settlement conference"
+      },
+      "observable_fields": "A foreclosure court opinion describes an incomplete or pending loan modification process after default.",
+      "revised_source_fit": "partial",
+      "explanation": "The public opinion gives workout context; it does not establish who privately advised the lender on a workout.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "qbaadb8b",
+      "group_id": 30,
+      "group_name": "Commercial Litigation / Directors & Officers",
+      "original_query": "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+      "first_grade": "partial",
+      "alternate_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1434842/000143484218000015/ex101mergeragreement.htm",
+        "kind": "SEC filed agreement",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "SEC-filed merger agreement, section 1.12(c)–(d)"
+      },
+      "observable_fields": "Actual filed agreement states earn-out objection and accounting-firm dispute procedures.",
+      "revised_source_fit": "partial",
+      "explanation": "Contract terms make the mechanism observable, not an actual post-acquisition accounting manipulation suit or unfiled demand.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "q2df9c2a",
+      "group_id": 31,
+      "group_name": "Construction & Design",
+      "original_query": "Has anyone handled design professional claims?",
+      "first_grade": "partial",
+      "alternate_source": {
+        "url": "https://www.nycourts.gov/reporter/3dseries/2015/2015_51693.htm",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "2015 NY Slip Op 51693(U), architect claims and negligence discussion [*11]–[*12]"
+      },
+      "observable_fields": "One actual opinion describes claims about architectural plans, reports and construction defects.",
+      "revised_source_fit": "direct",
+      "explanation": "A particular filed design-professional claim is observable; this is no exhaustive design-claim database.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "qb7211eb",
+      "group_id": 35,
+      "group_name": "Healthcare",
+      "original_query": "Has anyone handled long-term care claims?",
+      "first_grade": "partial",
+      "alternate_source": {
+        "url": "https://www.nycourts.gov/reporter/pdfs/2021/2021_30463.pdf",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "Jackson v Northern Manhattan Nursing Home, 2021 NY Slip Op 30463(U), opinion discussion of Public Health Law section 2801-d"
+      },
+      "observable_fields": "One actual nursing-facility action concerns alleged resident-care failures and defenses.",
+      "revised_source_fit": "direct",
+      "explanation": "Shows a filed long-term care claim, not every care setting or private advisory engagement.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "qea72787",
+      "group_id": 36,
+      "group_name": "Insurance Coverage & Extra-Contractual Liability",
+      "original_query": "Find an insurer's excess-exposure dispute after it rejected a within-limits settlement demand despite clear liability.",
+      "first_grade": "gap",
+      "alternate_source": {
+        "url": "https://www.nycourts.gov/reporter/3dseries/2022/2022_05822.htm",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "Zurich American v Insurance Co. of State of Pennsylvania, 2022 NY Slip Op 05822, final two paragraphs"
+      },
+      "observable_fields": "One excess insurer sued a primary insurer over settlement handling, including a within-limits offer and excess verdict.",
+      "revised_source_fit": "partial",
+      "explanation": "Useful filed excess-exposure dispute; the court found significant causation and damages questions, so clear liability cannot be inferred.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "qea5ff74",
+      "group_id": 44,
+      "group_name": "Architects & Engineers Design Liability",
+      "original_query": "Find an architect's professional-liability claim over code-required fire separations in a public-school design.",
+      "first_grade": "gap",
+      "alternate_source": {
+        "url": "https://www.nycourts.gov/reporter/3dseries/2015/2015_51693.htm",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "2015 NY Slip Op 51693(U), architect design and building-code allegations [*11]–[*12]"
+      },
+      "observable_fields": "Court describes architectural design and code-related defect claims in a condominium.",
+      "revised_source_fit": "partial",
+      "explanation": "Evidence of design claims, but not the requested public school or specific fire-separation allegations.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    },
+    {
+      "query_id": "q462a0f8",
+      "group_id": 51,
+      "group_name": "eDiscovery & Records Management",
+      "original_query": "Who advised on preserving electronic evidence when litigation was anticipated?",
+      "first_grade": "gap",
+      "alternate_source": {
+        "url": "https://www.nycourts.gov/reporter/3dseries/2012/2012_00658.htm",
+        "kind": "official judicial opinion or docket",
+        "access": "actual public file opened with web reader",
+        "pinpoint": "VOOM HD Holdings v EchoStar, 2012 NY Slip Op 00658, litigation hold discussion [*6]–[*9]"
+      },
+      "observable_fields": "Opinion describes preservation duties, litigation hold timing, counsel supervision and electronic evidence.",
+      "revised_source_fit": "partial",
+      "explanation": "A later judicial assessment demonstrates public observability of preservation conduct; it does not establish a particular pre-litigation advice engagement.",
+      "unknown": "FMG-specific client engagement, private advice and insurer appointment remain unknown unless separately established by matter-specific evidence."
+    }
+  ]
+}

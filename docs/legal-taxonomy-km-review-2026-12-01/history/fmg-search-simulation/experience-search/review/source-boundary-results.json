@@ -1,0 +1,95 @@
+{
+  "method": "Public CLI from candidate; synthetic inputs only. The single-field test directly transfers only L01.kind.",
+  "date_of_original_review": "2026-11-25",
+  "sha256": {
+    "candidate/optional_depth/experience.example.json": "97e2f44b3fb72fc5d8ca93395879d3200fedb8c3f2ddb3df23d18ee2d1f3b15a",
+    "blind/input.json": "2bca7a11bd3d1c4d3803f527518c6abcf0b52a71953f733afe3108a5df764821",
+    "candidate/optional_depth/experience_search.py": "d67416fb9e28e974bef14c35b83cbcdf417eac1ac8dc7f618824c5bae3d8151a",
+    "candidate/optional_depth/experience.schema.json": "66eb5ba155b71e006534882c8fb1d4bddc90dbab98b1e552251f021ad8c5f0b5"
+  },
+  "cases": {
+    "unaltered_example": {
+      "exit": 0,
+      "error": "",
+      "results": {
+        "example": [
+          {
+            "claim_id": "claim-1",
+            "claim_kind": "original",
+            "direction": "defended",
+            "client": "broker",
+            "engagement": "actual-broker",
+            "proceeding": "actual-trial",
+            "claimant": "carrier",
+            "respondent": "broker",
+            "firm": "our-firm",
+            "issue": "issue-negligent-carrier-selection",
+            "witness_date": "2026-01-10",
+            "claim_evidence": [
+              "actual-pleading"
+            ],
+            "representation_evidence": [
+              "actual-letter"
+            ],
+            "client_evidence": [
+              "actual-letter"
+            ],
+            "counsel_evidence": [
+              "actual-letter"
+            ],
+            "status_filter": "any"
+          }
+        ],
+        "completed-example": [
+          {
+            "claim_id": "claim-1",
+            "claim_kind": "original",
+            "direction": "defended",
+            "client": "broker",
+            "engagement": "actual-broker",
+            "proceeding": "actual-trial",
+            "claimant": "carrier",
+            "respondent": "broker",
+            "firm": "our-firm",
+            "issue": "issue-negligent-carrier-selection",
+            "witness_date": "2026-01-10",
+            "claim_evidence": [
+              "actual-pleading"
+            ],
+            "representation_evidence": [
+              "actual-letter"
+            ],
+            "client_evidence": [
+              "actual-letter"
+            ],
+            "counsel_evidence": [
+              "actual-letter"
+            ],
+            "status_filter": "completed",
+            "status_as_of": "2026-04-01",
+            "status_evidence": [
+              "closing-example"
+            ]
+          }
+        ]
+      }
+    },
+    "unaltered_neutral": {
+      "exit": 1,
+      "error": "experience schema: : Additional properties are not allowed ('queries', 'records', 'schema_version' were unexpected); : 'packet' is a required property; : 'claims' is a required property; : 'claim_proof' is a required property; : 'experience_queries' is a required property",
+      "results": null
+    },
+    "native_example_with_L01_kind_only": {
+      "exit": 1,
+      "error": "engagement bundle: schema:evidence.0.kind:'engagement-record' is not one of ['engagement-letter', 'client-confirmation', 'appearance', 'invoice', 'assignment', 'court-docket', 'pleading', 'carrier-notice', 'judgment', 'stipulation']",
+      "results": null
+    },
+    "window_after_known_by": {
+      "exit": 0,
+      "error": "",
+      "results": {
+        "example": []
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "matters": {
+    "m058c89e": "A worker sought individual advice on a severance agreement; counsel did not represent the employer.",
+    "m0706c13": "School district handled a student dispute with administrators.",
+    "m09b4019": "An applicant alleges a landlord rejected her rental application because of national origin despite meeting its published income criteria.",
+    "m10f201a": "A worker alleges the employer demoted her after she sought a modified schedule returning from disability leave, then terminated her after she complained.",
+    "m1db70ce": "A professor sues a university alleging disability discrimination in employment and denial of workplace accommodation.",
+    "m27af0ab": "A charter school responds to a state education agency investigation concerning student services and recordkeeping.",
+    "m2cff243": "An employee alleges the employer refused a schedule adjustment recommended for a documented disability and then terminated her.",
+    "m4f6bccf": "A wheelchair user alleges a restaurant's entrance and restroom were inaccessible to customers with disabilities.",
+    "m5f36a8c": "A university retains counsel for a Title IX investigation after a student reports assault and alleges the school retaliated by restricting campus access.",
+    "m6497919": "A student sues a district alleging administrators violated civil rights by imposing discipline without required process.",
+    "m653efd2": "Employer sought advice on accommodating a worker’s disability.",
+    "m7721987": "Retailer defended an employee’s unpaid overtime allegations.",
+    "m788d2d7": "Counsel advised a manufacturer after a workplace safety inspector cited conditions at its plant.",
+    "m7ee6326": "County officials sought counsel on changes to a public benefit program before any recipient brought a lawsuit.",
+    "m8184ec0": "Counsel represented a city employee individually in a disciplinary hearing; the city retained separate counsel.",
+    "mbee5cba": "A tenant alleges a property manager refused an assistance-animal accommodation and threatened eviction after repeated written requests.",
+    "md151086": "A worker alleges unpaid overtime after answering work messages outside scheduled hours despite the employer's written timekeeping rules.",
+    "me0fd16c": "A tenant with mobility limitations alleges the owner refused a reasonable modification to an apartment entrance.",
+    "me59ffe7": "City defended a civil claim concerning a public recreational facility.",
+    "mf7a7870": "A visitor alleges a loose stair at the same apartment building caused a fall and bodily injury."
+  },
+  "queries": {
+    "q3f1e349": "Find a housing accessibility dispute under fair-housing law, not a premises-injury claim at the property.",
+    "q50e5346": "Has anyone handled local government civil disputes?",
+    "q51e5e98": "Find an ADA retaliation claim after an employee requested a modified return-to-work schedule following disability leave.",
+    "q6e56e82": "Find an employer defense involving a denied accommodation request under the ADA.",
+    "q786f63d": "Find a landlord defense involving an alleged refusal to make a disability-related housing accommodation.",
+    "qa228a23": "Has anyone handled public school disputes?",
+    "qa39b684": "Who advised a county on a public program before a lawsuit was filed?",
+    "qab7665a": "Which university matters involve a Title IX investigation and alleged retaliation against a reporting student?",
+    "qb16abce": "Find an education-sector dispute where the institution is responding to an agency investigation rather than a private lawsuit.",
+    "qb46d586": "Find a school district defense in a student civil-rights lawsuit over discipline.",
+    "qbe87039": "Which fair-housing matters challenge a landlord's blanket criminal-record screening policy in tenant selection?",
+    "qcf15dec": "Find an accommodation dispute brought by an employee, not a property owner's public-access claim."
+  }
+}

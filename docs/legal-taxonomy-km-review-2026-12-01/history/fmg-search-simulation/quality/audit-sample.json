@@ -1,0 +1,439 @@
+[
+  {
+    "q": "qd97a087",
+    "question": "Find an engagement limited to trial advocacy, distinct from ongoing appellate representation.",
+    "group": "On-Call / Trial Advocacy",
+    "pool": "p01",
+    "translation": [],
+    "matters": [
+      {
+        "id": "m5184dcb",
+        "text": "A manufacturer hires a trial team for a five-day bench trial while existing counsel continues handling discovery and settlement talks.",
+        "tags": [],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "m989d6fe",
+        "text": "New counsel assumes responsibility for a commercial jury trial three weeks before voir dire after lead counsel withdraws.",
+        "tags": [
+          "practice-commercial",
+          "work-trial-takeover"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "Replacement counsel assumed trial responsibility, but the engagement is not described as limited to advocacy."
+  },
+  {
+    "q": "q8bf7017",
+    "question": "Has anyone handled bank financing advice before closing?",
+    "group": "Banking & Financial Services",
+    "pool": "p02",
+    "translation": [],
+    "matters": [
+      {
+        "id": "m41ca140",
+        "text": "Counsel reviewed financing documents for a bank before closing.",
+        "tags": [],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "m31c730e",
+        "text": "After a borrower missed payments, counsel advised a bank on restructuring the outstanding commercial loan.",
+        "tags": [],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "The bank sought restructuring advice after missed payments."
+  },
+  {
+    "q": "qbaadb8b",
+    "question": "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+    "group": "Commercial Litigation / Directors & Officers",
+    "pool": "p03",
+    "translation": [
+      [
+        "practice-commercial",
+        "issue-breach-contract"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m59a7824",
+        "text": "A buyer alleges a portfolio company manipulated earn-out calculations after acquisition by shifting revenue into a later accounting period under the purchase agreement.",
+        "tags": [
+          "practice-commercial",
+          "issue-breach-contract"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "meca04a4",
+        "text": "An insurer sought counsel’s assessment of an acquisition buyer’s claim that a seller’s financial representation was inaccurate.",
+        "tags": [
+          "practice-insurance",
+          "practice-coverage"
+        ],
+        "judge": "no",
+        "author": "unjudged"
+      }
+    ],
+    "near_reason": "The acquisition dispute concerns an allegedly inaccurate seller representation, not earn-out accounting."
+  },
+  {
+    "q": "q3018bd8",
+    "question": "Has anyone handled real estate professional negligence claims?",
+    "group": "Real Estate Professional Liability",
+    "pool": "p04",
+    "translation": [
+      [
+        "practice-professional"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m5666aaf",
+        "text": "An agent defended a purchaser’s claim that the agent failed to disclose known property conditions during a sale.",
+        "tags": [
+          "practice-professional"
+        ],
+        "judge": "yes",
+        "author": "no"
+      },
+      {
+        "id": "me51e285",
+        "text": "Broker sought professional risk advice before any complaint.",
+        "tags": [
+          "practice-professional"
+        ],
+        "judge": "no",
+        "author": "no"
+      },
+      {
+        "id": "m84a1d4e",
+        "text": "Real estate agent defended a buyer’s claim of professional errors.",
+        "tags": [
+          "practice-professional"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      }
+    ],
+    "near_reason": "The broker sought preventive advice before any complaint."
+  },
+  {
+    "q": "qc9b6ecf",
+    "question": "Find a regulator investigation into a technology provider's security practices despite no reported breach.",
+    "group": "Tech E&O Litigation",
+    "pool": "p05",
+    "translation": [
+      [
+        "practice-cyber"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m15b2612",
+        "text": "A regulator investigates a cloud provider's system safeguards after complaints, although no data breach has been reported.",
+        "tags": [
+          "practice-cyber"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "md676911",
+        "text": "A technology company reports a confirmed breach and asks counsel to coordinate notices and forensic investigation.",
+        "tags": [
+          "practice-cyber",
+          "work-incident-investigation",
+          "work-breach-notification"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "The technology company reported a confirmed breach, with no regulator investigation stated."
+  },
+  {
+    "q": "qa39b684",
+    "question": "Who advised a county on a public program before a lawsuit was filed?",
+    "group": "Government",
+    "pool": "p06",
+    "translation": [
+      [
+        "practice-government"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m7ee6326",
+        "text": "County officials sought counsel on changes to a public benefit program before any recipient brought a lawsuit.",
+        "tags": [
+          "practice-government"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "me59ffe7",
+        "text": "City defended a civil claim concerning a public recreational facility.",
+        "tags": [
+          "practice-government"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "The city defended an existing civil claim rather than advising a county before suit."
+  },
+  {
+    "q": "q1c42bda",
+    "question": "Find an environmental dispute over CERCLA arranger liability for waste sent to an off-site disposal facility.",
+    "group": "Environment",
+    "pool": "p07",
+    "translation": [],
+    "matters": [
+      {
+        "id": "m466d429",
+        "text": "A former facility operator disputes CERCLA arranger liability, arguing its solvent waste was sent to a recycler rather than an off-site dump.",
+        "tags": [],
+        "judge": "no",
+        "author": "yes"
+      }
+    ],
+    "near_reason": "The former operator says the waste went to a recycler rather than an off-site dump."
+  },
+  {
+    "q": "q343465d",
+    "question": "Who has defended a hospital against a patient injury claim?",
+    "group": "Healthcare",
+    "pool": "p08",
+    "translation": [
+      [
+        "practice-healthcare",
+        "issue-negligence"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m881033f",
+        "text": "Hospital defended a patient injury suit alleging delayed treatment.",
+        "tags": [
+          "practice-tort",
+          "practice-healthcare",
+          "issue-med-mal"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "m8a11327",
+        "text": "A patient alleges a physician negligently delayed diagnosis during a hospital admission, worsening an otherwise treatable condition.",
+        "tags": [
+          "practice-tort",
+          "practice-healthcare",
+          "issue-negligence",
+          "issue-med-mal"
+        ],
+        "judge": "uncertain",
+        "author": "unjudged"
+      },
+      {
+        "id": "m7269bee",
+        "text": "A hospital faces a negligent-credentialing claim based on its review of a surgeon's prior privileges.",
+        "tags": [
+          "practice-healthcare",
+          "practice-professional",
+          "issue-negligence",
+          "issue-clinical-credentialing"
+        ],
+        "judge": "no",
+        "author": "unjudged"
+      }
+    ],
+    "near_reason": "The hospital faces a credentialing claim, not a described defense of a patient injury suit."
+  },
+  {
+    "q": "q9720101",
+    "question": "Which insurer matters require revising cyber policy wording for social-engineering losses and vendor outages?",
+    "group": "Cyber Risk Insurance Coverage",
+    "pool": "p09",
+    "translation": [
+      [
+        "practice-insurance",
+        "practice-cyber"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m0a99e54",
+        "text": "An insurer retains coverage counsel to revise cyber policy wording for social-engineering losses and vendor outages after claims exposed ambiguous terms.",
+        "tags": [
+          "practice-insurance"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "meec5fc7",
+        "text": "A cyber insurer asks whether a ransomware exclusion bars the policyholder's claim for lost revenue during system restoration.",
+        "tags": [
+          "practice-insurance",
+          "practice-coverage",
+          "issue-policy-exclusion",
+          "practice-cyber",
+          "issue-business-interruption"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "The insurer analyzes an exclusion in a claim rather than revising wording for social engineering and outages."
+  },
+  {
+    "q": "q41208e9",
+    "question": "Who advised an employer facing a workplace safety inspection?",
+    "group": "Labor & Employment",
+    "pool": "p10",
+    "translation": [],
+    "matters": [
+      {
+        "id": "m788d2d7",
+        "text": "Counsel advised a manufacturer after a workplace safety inspector cited conditions at its plant.",
+        "tags": [
+          "practice-employment"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "m653efd2",
+        "text": "Employer sought advice on accommodating a worker’s disability.",
+        "tags": [
+          "practice-employment"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "Employer advice concerned disability accommodation, not a safety inspection."
+  },
+  {
+    "q": "qfcd354e",
+    "question": "Has anyone handled accountant liability claims?",
+    "group": "Professional Liability / E&O",
+    "pool": "p11",
+    "translation": [
+      [
+        "practice-professional"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m302be7a",
+        "text": "An accounting firm defended allegations that an inaccurate audit caused a lender to suffer financial losses.",
+        "tags": [
+          "practice-professional"
+        ],
+        "judge": "yes",
+        "author": "unjudged"
+      },
+      {
+        "id": "m0a2757a",
+        "text": "An accounting practice retained counsel to respond to a regulator’s inquiry concerning its audit procedures.",
+        "tags": [
+          "practice-professional"
+        ],
+        "judge": "no",
+        "author": "unjudged"
+      },
+      {
+        "id": "m73b9d0d",
+        "text": "Accountant defended a customer’s claim of professional errors.",
+        "tags": [
+          "practice-professional"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      }
+    ],
+    "near_reason": "The accounting inquiry is regulatory; an accountant liability claim is not stated."
+  },
+  {
+    "q": "q18cd9cd",
+    "question": "Find mass tort coordination without assuming class certification or a single class action.",
+    "group": "Mass Tort Litigation",
+    "pool": "p12",
+    "translation": [
+      [
+        "practice-tort"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "m34013e2",
+        "text": "Residents in coordinated proceedings allege PFAS contamination from a chemical plant harmed private wells and caused illness.",
+        "tags": [
+          "practice-tort"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "m6720f1a",
+        "text": "One factory worker sues over solvent exposure from the same release; no coordinated proceedings or additional plaintiffs are involved.",
+        "tags": [
+          "practice-tort"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "Only one worker sues, with no coordinated proceedings."
+  },
+  {
+    "q": "q6984304",
+    "question": "Find a shipper's carrier-selection case where it allegedly ignored prior safety violations before tendering freight.",
+    "group": "Transportation",
+    "pool": "p13",
+    "translation": [
+      [
+        "practice-transport",
+        "issue-negligent-carrier-selection"
+      ]
+    ],
+    "matters": [
+      {
+        "id": "me9adb11",
+        "text": "A shipper is sued after a freight crash; plaintiffs allege it ignored a carrier's prior safety violations when selecting the motor carrier.",
+        "tags": [
+          "practice-transport",
+          "practice-tort",
+          "issue-negligence",
+          "issue-negligent-carrier-selection"
+        ],
+        "judge": "yes",
+        "author": "yes"
+      },
+      {
+        "id": "mf7fdf61",
+        "text": "A freight broker faces a claim alleging it negligently arranged a load with an unqualified carrier.",
+        "tags": [
+          "practice-transport",
+          "practice-tort",
+          "issue-negligence",
+          "issue-negligent-carrier-selection"
+        ],
+        "judge": "no",
+        "author": "no"
+      }
+    ],
+    "near_reason": "The defendant is a freight broker accused of arranging a load with an unqualified carrier, not a shipper accused of ignoring prior violations."
+  }
+]

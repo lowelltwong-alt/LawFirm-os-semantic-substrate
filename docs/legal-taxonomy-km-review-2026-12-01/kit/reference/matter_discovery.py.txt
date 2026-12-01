@@ -1,0 +1,85 @@
+"""Discover identities using structured reviewed synthetic facts, not free-text interpretation.
+
+Firm identity (including what "we" means) is supplied explicitly by the caller.
+Variables such as $client and $motion bind the same stable resource across all
+criteria in a single scope. Source identity, reviewed mappings and legal meaning
+remain the caller's responsibility; exact anchors establish text integrity only.
+"""
+import argparse
+import json
+from pathlib import Path
+from matter_proof import MatterProof, FIELDS, _day
+
+
+def discover(cases, request):
+    """Return verified subjects matching conjunctive typed criteria in one scope."""
+    _day(request['as_of']); _day(request['known_by'])
+    firm = request.get('firm')
+    criteria = request.get('criteria')
+    if not isinstance(firm, str) or not firm or not isinstance(criteria, list) or not criteria:
+        raise ValueError('explicit firm and nonempty criteria are required')
+    # Firm membership is mandatory and cannot be supplied by an unrelated role.
+    patterns = [{'type':'role', 'resource':firm, 'key':'works-for', 'value':firm}, *criteria]
+    for pattern in patterns:
+        if not isinstance(pattern, dict) or set(pattern) != {'type', 'resource', 'key', 'value'} or any(not isinstance(v, str) or not v for v in pattern.values()):
+            raise ValueError('criteria require type, resource, key and value strings')
+    scopes = set()
+    for row in cases:
+        if isinstance(row, dict) and isinstance(row.get('engagement'), str) and row['engagement'] and isinstance(row.get('proceeding'), str) and row['proceeding']:
+            scopes.add((row['engagement'], row['proceeding']))
+    proof = MatterProof(cases)
+    found = []
+    for engagement, proceeding in sorted(scopes):
+        facts = [f for row in cases if isinstance(row, dict) and
+                 (row.get('engagement'), row.get('proceeding')) == (engagement, proceeding) and
+                 isinstance(row.get('assertions'), list) for f in row['assertions'] if isinstance(f, dict)]
+        subjects = sorted({f['subject'] for f in facts if isinstance(f.get('subject'), str) and f['subject']})
+        for subject in subjects:
+            bindings = [{}]
+            for pattern in patterns:
+                next_bindings = []
+                for binding in bindings:
+                    for fact in facts:
+                        if fact.get('subject') != subject:
+                            continue
+                        candidate = dict(binding)
+                        for field, wanted in pattern.items():
+                            actual = fact.get(field)
+                            if not isinstance(actual, str) or not actual:
+                                break
+                            if wanted.startswith('$'):
+                                if len(wanted) == 1 or (wanted in candidate and candidate[wanted] != actual):
+                                    break
+                                candidate[wanted] = actual
+                            elif actual != wanted:
+                                break
+                        else:
+                            if candidate not in next_bindings:
+                                next_bindings.append(candidate)
+                bindings = next_bindings
+                if not bindings:
+                    break
+            for binding in bindings:
+                requirements = [{'subject':subject, **{k: binding[v] if v.startswith('$') else v for k,v in pattern.items()}} for pattern in patterns]
+                # A display name is itself reviewed and anchored, not inferred from a row label.
+                displays = sorted({f.get('value') for f in facts if f.get('subject') == subject and f.get('type') == 'role' and f.get('resource') == subject and f.get('key') == 'display' and isinstance(f.get('value'), str) and f['value']})
+                for display in displays:
+                    name_req = {'type':'role','subject':subject,'resource':subject,'key':'display','value':display}
+                    query = {'op':'AND','subject':subject,'requirements':requirements + [name_req]}
+                    result = proof.verify(engagement, proceeding, query, as_of=request['as_of'], known_by=request['known_by'])
+                    if result['status'] == 'verified':
+                        found.append({'subject':subject, 'display':display, 'engagement':engagement,
+                                      'proceeding':proceeding, 'bindings':binding, 'proof':result})
+    return {'matches':found, 'firm':firm, 'as_of':request['as_of'], 'known_by':request['known_by'],
+            'trust_boundary':'Caller supplies firm identity and reviewed synthetic mappings; evidence anchors prove exact quotation, not semantic truth or authenticity.'}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('fixture', type=Path, help='JSON with cases and structured request')
+    args = parser.parse_args()
+    data = json.loads(args.fixture.read_text(encoding='utf-8'))
+    print(json.dumps(discover(data['cases'], data['request']), indent=2))
+
+if __name__ == '__main__':
+    main()

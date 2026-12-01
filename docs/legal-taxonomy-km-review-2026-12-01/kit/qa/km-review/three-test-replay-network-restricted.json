@@ -1,0 +1,208 @@
+{
+  "started_utc": "2026-12-01T21:18:46.945135+00:00",
+  "scope": "Frozen coding, public retrieval, split-ruling evidence, and fictional migration with SALI proposals.",
+  "driver_sha256": "1036bab971bd4c816903276b85d5a5c2d51a7e23f79bab84da91b8b80c7a168f",
+  "copied_inputs_sha256": {
+    "qa/synthetic-readiness/score_coding.py": "be8c4964693da44422e87565bec63a158157bbe68fb4f3a878e770aa5991112d",
+    "qa/synthetic-readiness/public_search_probe.py": "f86f9d1aa1fdd3c35c25f3115576d2c151739bbb50bca83601dfafd6f990711d",
+    "qa/synthetic-readiness/migration_rehearsal.py": "0f19641fde2c6b8693c3c4c72de45b36d158c08bdfe132ba30ecc38005c7f820",
+    "qa/synthetic-readiness/migration_sali_probe.py": "e449119e5450d18ef1dbb5869610ea63b0470c93d415063a1f91d1f30e90022b",
+    "qa/synthetic-readiness/split_ruling_probe.py": "95bf65ef10a90fa26b9e34e533c6aedb4b18243859935d7a445791c03e9c5ff5",
+    "qa/synthetic-readiness/coding-guide.json": "3064a9e5263b1e023dbc0695cb17de0a5051e3a1cecaefe9bbc17a7146d33920",
+    "qa/synthetic-readiness/reader-a.json": "975c9a71f301cc93edf53018849de3e26b9dd17971e67f2b807ffd06273545f1",
+    "qa/synthetic-readiness/reader-b.json": "d1e6588514f6388795de4b6ec7d8401eaf7d6e27ec77f1149c2c511c290f357d",
+    "qa/synthetic-readiness/reader-a-contrast.json": "b2da51f8029c1e400a14a86a4052d5fd57cecce2d4758071e1a58d4456a679af",
+    "qa/synthetic-readiness/reader-b-contrast.json": "57ba03d13583eef9f1b844bfee1893df248b31e91a6b16c2b03efd53a56e3b71",
+    "qa/synthetic-readiness/coding-contrast.json": "3107c748d61aa6435db6a60ba38cbcf55812dc78f686e40e012f9e7d1a83f09f",
+    "qa/synthetic-readiness/coding-contrast-key.json": "4d76a90b3cedc2a844f6ce8448dfe2e7071052cd2d046409f9148457f3bd8614",
+    "qa/synthetic-readiness/public-coverage-review.json": "6bff918b57094470eb5422a555985af5023f0053b672bb96356929473cf97ed9",
+    "qa/synthetic-readiness/federal-questions.json": "ec7e4cac3c1679d8b586ff88125432875a61a903c35fe93e485f481134af6614",
+    "qa/synthetic-readiness/inputs/provenance.json": "2f78b1ea5d99b517e22b9c59e2c9617c6fb8c21666ce7072e7b6f8412bef0804",
+    "qa/synthetic-readiness/inputs/challenge.json": "b1ba7dc0d5f407dedbdfb47d40749e0684ab119db7735a49a2f88b1dffb92244",
+    "qa/synthetic-readiness/inputs/manifest.json": "eb4ce82ea687df06d3a22978fb06ec8bfb137770701e27ef354a94aa5ca13432",
+    "reference/engagement.py": "376d7dfa5c867538abaa9b93db396e5634f74253776e39035e8cbe0bc615f0bd",
+    "reference/engagement.schema.json": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+    "reference/evidence_anchors.py": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+    "reference/evidence_search.py": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8",
+    "reference/interop.py": "885cfca7d171be3006da2da5feb9d133d6aecb337de9deec6e146a36cff6123f",
+    "reference/interop.schema.json": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+    "reference/matter_proof.py": "00db7f1c7103c6a212b1db92699196500fe80bb1a6751833ab1ece444422537a",
+    "reference/sali_first.py": "3db5cac71722767b6d26bfef89c5c89a4eb8e3f4390f5f3b245a910e6e5c7860",
+    "reference/sali-first.profile.json": "60f66b501262600477195925b8e510a577e7d802c9f398daa18294f4b9bfbbf6",
+    "reference/worked-matters.json": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227",
+    "reference/practice-vocabulary.json": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+    "reference/fictional-firm-crosswalk.json": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+    "reference/sali-alignment.proposed.json": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9"
+  },
+  "checks": {
+    "coding": {
+      "command_argv": [
+        "python",
+        "-B",
+        "qa/synthetic-readiness/score_coding.py"
+      ],
+      "started_utc": "2026-12-01T21:18:47.717840+00:00",
+      "working_directory": "isolated candidate copy",
+      "frozen_receipt": "qa/synthetic-readiness/coding-results.json",
+      "passed": true,
+      "exit_code": 0,
+      "saved_sha256": "5a7e07f59a86a20e0b011629278b592a6520cde609d5ed2ab22fd941cf01fd2a",
+      "replay_sha256": "5a7e07f59a86a20e0b011629278b592a6520cde609d5ed2ab22fd941cf01fd2a",
+      "parsed_json_equal": true,
+      "counts": {
+        "public_paraphrases": {
+          "records": 6,
+          "field_decisions": 36,
+          "agreed": 36,
+          "agreed_unknown_by_field": {
+            "issue": 0,
+            "deciding_body": 0,
+            "decision_effect": 0,
+            "beneficiary_of_decided_issue": 0,
+            "defense_counsel_retained_by_carrier": 6,
+            "indemnity_obligation_decided": 6
+          },
+          "disagreements": [],
+          "key_mismatches": null
+        },
+        "synthetic_contrasts": {
+          "records": 3,
+          "field_decisions": 6,
+          "agreed": 6,
+          "agreed_unknown_by_field": {
+            "defense_counsel_retained_by_carrier": 1,
+            "indemnity_obligation_decided": 1
+          },
+          "disagreements": [],
+          "key_mismatches": []
+        }
+      },
+      "finished_utc": "2026-12-01T21:18:47.948278+00:00"
+    },
+    "public": {
+      "command_argv": [
+        "python",
+        "-B",
+        "qa/synthetic-readiness/public_search_probe.py"
+      ],
+      "started_utc": "2026-12-01T21:18:47.948278+00:00",
+      "working_directory": "isolated candidate copy",
+      "frozen_receipt": "qa/synthetic-readiness/public-search-results.json",
+      "passed": false,
+      "exit_code": 1,
+      "saved_sha256": "2902535f379f7bbd0e13c4e8932aad9260b6ee3d622fc3a432b542a048dda324",
+      "error": "0c76g0\\AC\\#!sandbox.{43667448-031c-42d8-9015-0fe63d441366}\\Temp\\km-replay-bq3w2ign\\candidate\\qa\\synthetic-readiness\\public_search_probe.py\", line 25, in fetch_public\r\n    with urlopen(record[\"url\"], timeout=30) as response:\r\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<python-runtime>\\Lib\\urllib\\request.py\", line 215, in urlopen\r\n    return opener.open(url, data, timeout)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<python-runtime>\\Lib\\urllib\\request.py\", line 515, in open\r\n    response = self._open(req, data)\r\n               ^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<python-runtime>\\Lib\\urllib\\request.py\", line 532, in _open\r\n    result = self._call_chain(self.handle_open, protocol, protocol +\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<python-runtime>\\Lib\\urllib\\request.py\", line 492, in _call_chain\r\n    result = func(*args)\r\n             ^^^^^^^^^^^\r\n  File \"<python-runtime>\\Lib\\urllib\\request.py\", line 1392, in https_open\r\n    return self.do_open(http.client.HTTPSConnection, req,\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<python-runtime>\\Lib\\urllib\\request.py\", line 1347, in do_open\r\n    raise URLError(err)\r\nurllib.error.URLError: <urlopen error [Errno 11001] getaddrinfo failed>\r\n",
+      "finished_utc": "2026-12-01T21:18:49.475400+00:00"
+    },
+    "migration": {
+      "command_argv": [
+        "python",
+        "-B",
+        "qa/synthetic-readiness/migration_rehearsal.py"
+      ],
+      "started_utc": "2026-12-01T21:18:49.475400+00:00",
+      "working_directory": "isolated candidate copy",
+      "frozen_receipt": "qa/synthetic-readiness/migration-results.json",
+      "passed": true,
+      "exit_code": 0,
+      "saved_sha256": "5851ac52f80fa6d7e4bbb12ec7791cc6bd76d4d258f13847cf0f8361f09e2e75",
+      "replay_sha256": "5851ac52f80fa6d7e4bbb12ec7791cc6bd76d4d258f13847cf0f8361f09e2e75",
+      "parsed_json_equal": true,
+      "counts": {
+        "distinct_code_strings": 21,
+        "dictionary_sizes": [
+          20,
+          20
+        ],
+        "assignments": 26,
+        "derived_statuses_original": {
+          "mapped": 12,
+          "partial": 7,
+          "needs-review": 7
+        },
+        "withdrawal_changed_target_sets": [
+          "a-fleet-tort",
+          "a-second-fleet"
+        ],
+        "projection_digests_before_withdrawn_restored": [
+          "792dca0bb404e5b4162558b02c910d61c7b35a58f263cb35289f4d39e03ab15f",
+          "9de5b0102e2b17866fa959795552872da8b646b4db66e251eb418bd3dca6a5d7",
+          "792dca0bb404e5b4162558b02c910d61c7b35a58f263cb35289f4d39e03ab15f"
+        ]
+      },
+      "finished_utc": "2026-12-01T21:18:50.315034+00:00"
+    },
+    "sali": {
+      "command_argv": [
+        "python",
+        "-B",
+        "qa/synthetic-readiness/migration_sali_probe.py",
+        "--sali-owl",
+        "../supplied/LMSS.owl"
+      ],
+      "started_utc": "2026-12-01T21:18:50.315034+00:00",
+      "working_directory": "isolated candidate copy",
+      "frozen_receipt": "qa/synthetic-readiness/migration-sali-results.json",
+      "passed": true,
+      "exit_code": 0,
+      "saved_sha256": "52276f2df08a0977fad0f36ac773720ed0ec2b345d909b318e2b0481c6bb2468",
+      "replay_sha256": "52276f2df08a0977fad0f36ac773720ed0ec2b345d909b318e2b0481c6bb2468",
+      "parsed_json_equal": true,
+      "counts": {
+        "tested_source_assignments": 9,
+        "admitted_proposals": 3,
+        "additional_rejection_checks": [
+          "wrong dictionary version",
+          "in-place change to reviewed definition"
+        ]
+      },
+      "pin": {
+        "release": "v2.0.0",
+        "commit": "3f14749f5f24b207d6e8314443f02f6409ae8547",
+        "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+        "ontology": "https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LMSS.owl",
+        "license": "https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LICENSE"
+      },
+      "finished_utc": "2026-12-01T21:18:52.117484+00:00"
+    },
+    "split": {
+      "command_argv": [
+        "python",
+        "-B",
+        "qa/synthetic-readiness/split_ruling_probe.py"
+      ],
+      "started_utc": "2026-12-01T21:18:52.117484+00:00",
+      "working_directory": "isolated candidate copy",
+      "frozen_receipt": "qa/synthetic-readiness/split-ruling-results.json",
+      "passed": true,
+      "exit_code": 0,
+      "saved_sha256": "b9ba214363c6280c82b32e097d4c292276c30c023b0b041599ad53d1b81fc734",
+      "replay_sha256": "b9ba214363c6280c82b32e097d4c292276c30c023b0b041599ad53d1b81fc734",
+      "parsed_json_equal": true,
+      "counts": {
+        "checks_per_scenario": 13,
+        "scenarios": 2,
+        "answers_changed": [
+          "fault-denial",
+          "fault-grant"
+        ]
+      },
+      "finished_utc": "2026-12-01T21:18:52.415392+00:00"
+    }
+  },
+  "external_dependencies": "Separately supplied pinned LMSS v2.0.0 OWL, Python with jsonschema and pypdf, and HTTPS access to two official GovInfo PDFs. No sibling checkout is required.",
+  "limits": [
+    "Reader votes and the synthetic contrast key were rescored; these are not newly recruited readers or attorney adjudication.",
+    "The public search check ranks two federal PDFs and two reviewer paraphrases in separate development panels.",
+    "The split-ruling proof relies on reviewed synthetic assertions. The migration covers a fictional codebook and proposed external concepts."
+  ],
+  "runtime": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "jsonschema": "4.26.0",
+    "pypdf": "6.12.1"
+  },
+  "supplied_owl_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "isolation": "Only listed package inputs and the supplied OWL were staged. Previously saved outputs remained outside the temporary tree.",
+  "all_passed": false,
+  "finished_utc": "2026-12-01T21:18:52.449268+00:00"
+}

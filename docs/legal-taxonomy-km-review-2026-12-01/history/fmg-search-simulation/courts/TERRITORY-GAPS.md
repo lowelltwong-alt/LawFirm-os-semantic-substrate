@@ -1,0 +1,12 @@
+# Territory and DC source gaps
+
+Snapshot: 2026-11-25. Null fields in `territories.json` mean not verified in this bounded search, not that a body or program does not exist.
+
+- American Samoa: the Library of Congress and DOJ describe the local courts; the historical GAO source distinguishes the absence of a federal court. Searches of American Samoa government and federal official sources did not establish a current workers’ compensation body or procedure, a local civil rule or form, or a court ADR program. Those fields remain null. No federal court or appeal route is inferred.
+- Guam: the Judiciary e-filing page and Department of Labor Commission page establish court names, an e-filing rule and compensation forms. Searches of the Judiciary and government sources did not recover an authoritative civil ADR program; it remains null. The e-filing rule is not asserted to be a substantive civil rule.
+- Northern Mariana Islands: the Commonwealth Law Revision Commission provides the Superior Court civil rules; the Department of Commerce supplies WCC forms and process. The bounded searches of the judiciary domain and Commission sources did not verify the apex name and court ADR program from a directly accessible primary source; those fields remain null.
+- Puerto Rico: DOL lists the Industrial Commission and the Labor Department guide identifies the State Insurance Fund; their exact sequence for disputes was not established, so the compensation step remains null. Rule 36 is evidenced by a court opinion discussing it rather than a consolidated rules publication.
+- Virgin Islands: the court FAQ references V.I. Rule of Civil Procedure 90; a separate court page labels an older mediation text Rule 40. No reconciliation or currency determination is inferred from these different pages.
+- DC: official court and Department of Employment Services sources substantiate the named local courts, civil resources, mediation and administrative hearing route; this describes the identified program and does not assume all workers follow it.
+
+Uninhabited minor outlying islands are not represented as additional statewide court systems. The Department of the Interior identifies [Navassa as effectively uninhabited](https://www.doi.gov/oia/islands/navassa) and distinguishes multiple [insular political statuses](https://www.doi.gov/oia/islands/politicatypes). Neither source establishes a uniform court route for those islands; no such route is inferred.

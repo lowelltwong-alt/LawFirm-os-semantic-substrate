@@ -1,0 +1,244 @@
+"""Default SALI retrieval for the synthetic, offline matter-search example."""
+
+import json
+from argparse import ArgumentParser
+from collections import defaultdict
+from datetime import date
+from hashlib import sha256
+from pathlib import Path
+
+from jsonschema import Draft202012Validator
+from interop import HERE, EngagementView, read_bundle, run as run_legacy
+from sali_first import SaliFirst
+
+FACET_ROOT_LABELS = {
+    "area-of-law": "Area of Law",
+    "claim": "Civil Claims",
+    "service": "Dispute Service",
+}
+
+
+def reviewed_fingerprint(row, evidence):
+    payload = {"assignment": row, "sources": [evidence[key] for key in sorted(row["evidence"])]}
+    return sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+class SaliDefault:
+    def __init__(self, owl_path, root=HERE, records=None, catalog=None):
+        self.catalog = catalog if catalog is not None else SaliFirst(owl_path, root=root)
+        self.bundle = self.catalog.bundle
+        records = records if records is not None else read_bundle(root / "sali-default.assignments.json")
+        schema = read_bundle(root / "sali-default.assignments.schema.json")
+        error = next(iter(Draft202012Validator(schema).iter_errors(records)), None)
+        if error:
+            raise ValueError(f"assignment schema at {error.json_path}: {error.message}")
+        if records["release"] != self.catalog.profile["release"]:
+            raise ValueError("assignment release does not match the pinned SALI catalog")
+        self.release = records["release"]
+        self.engagements = {row["id"]: row for row in self.bundle["engagements"]}
+        self.proceedings = {row["id"]: row for row in self.bundle["proceedings"]}
+        self.parties = {row["id"] for row in self.bundle["parties"]}
+        self.evidence = {row["id"]: row for row in self.bundle["evidence"]}
+        review = read_bundle(root / "sali-default.reviews.json")
+        if review["release"] != self.release or review["status"] != "synthetic-fixture-review":
+            raise ValueError("review bundle is outside the pinned synthetic scope")
+        self.reviewed = review["fingerprints"]
+        self.evidence_scopes = defaultdict(set)
+        self.binding_roles = defaultdict(set)
+        for collection in ("roles", "coverage", "filing"):
+            for row in self.bundle[collection]:
+                scope = (row["engagement"], row.get("proceeding"))
+                self.evidence_scopes[row["evidence"]].add(scope)
+                if collection == "roles" and row.get("state") == "affirmed":
+                    self.binding_roles[(row["engagement"], row["party"], row["role"])].add(
+                        (row.get("proceeding"), row["evidence"])
+                    )
+        label_roots = defaultdict(list)
+        for iri, term in self.catalog.terms.items():
+            label_roots[term["label"]].append(iri)
+        self.facet_roots = {}
+        for facet, label in FACET_ROOT_LABELS.items():
+            ids = label_roots[label]
+            if len(ids) != 1:
+                raise ValueError(f"the source release has no unique {facet} branch")
+            self.facet_roots[facet] = ids[0]
+        self.assignments = defaultdict(list)
+        self.representation = defaultdict(list)
+        ids = set()
+        for row in records["assignments"]:
+            self._scope(row)
+            if row["id"] in ids:
+                raise ValueError(f"duplicate SALI assignment ID: {row['id']}")
+            ids.add(row["id"])
+            self.catalog.lookup(row["iri"])
+            if not self._within_branch(row["iri"], self.facet_roots[row["facet"]]):
+                raise ValueError(f"SALI term outside its declared facet: {row['id']}")
+            if row["facet"] == "claim" and not row["proceeding"]:
+                raise ValueError(f"claim assignment requires a proceeding: {row['id']}")
+            if row["facet"] == "claim" and not any(
+                self.evidence[key]["kind"] in {"pleading", "court-docket"}
+                and (row["engagement"], row["proceeding"]) in self.evidence_scopes[key]
+                for key in row["evidence"]
+            ):
+                raise ValueError(f"claim assignment requires a pleading or court docket: {row['id']}")
+            self.assignments[row["iri"]].append(row)
+        for row in records["representation"]:
+            self._scope(row)
+            if not {row["firm"], row["client"]} <= self.parties or row["firm"] == row["client"]:
+                raise ValueError("representation link uses an invalid firm or client")
+            pair = []
+            for party, role in [(row["firm"], "counsel"), (row["client"], "client")]:
+                pair.append({
+                    source for proceeding, source in self.binding_roles[(row["engagement"], party, role)]
+                    if proceeding is None or proceeding == row["proceeding"]
+                })
+            if not (pair[0] & pair[1] & set(row["evidence"])):
+                raise ValueError("representation link lacks shared evidence for its exact firm/client pair")
+            self.representation[(row["engagement"], row["proceeding"], row["firm"], row["client"])].append(row)
+
+    def _scope(self, row):
+        engagement = self.engagements.get(row["engagement"])
+        if engagement is None or not set(row["evidence"]) <= self.evidence.keys():
+            raise ValueError("record has an unknown engagement or evidence reference")
+        if row["proceeding"] is not None:
+            proceeding = self.proceedings.get(row["proceeding"])
+            if proceeding is None or engagement["id"] not in proceeding["engagements"]:
+                raise ValueError("record proceeding is outside its engagement")
+        permitted = {(row["engagement"], row["proceeding"]), (row["engagement"], None)}
+        if any(not permitted & self.evidence_scopes[source] for source in row["evidence"]):
+            raise ValueError("record cites evidence outside its engagement or proceeding")
+        start = date.fromisoformat(row["effective"]).isoformat()
+        observed = date.fromisoformat(row["observed"]).isoformat()
+        end = row.get("until")
+        if start != row["effective"] or observed != row["observed"]:
+            raise ValueError("record dates must use YYYY-MM-DD")
+        if end is not None and (date.fromisoformat(end).isoformat() != end or end <= start):
+            raise ValueError("record end must follow its effective date")
+
+    def _within_branch(self, iri, root):
+        pending = [iri]
+        seen = set()
+        while pending:
+            current = pending.pop()
+            if current == root:
+                return True
+            if current not in seen:
+                seen.add(current)
+                pending.extend(self.catalog.terms.get(current, {}).get("parents", []))
+        return False
+
+    @staticmethod
+    def _visible(row, view):
+        return (
+            row["engagement"] in view.engagements
+            and row["effective"] <= view.as_of
+            and (row.get("until") is None or view.as_of < row["until"])
+            and row["observed"] <= view.known_by
+            and set(row["evidence"]) <= view.sources
+        )
+
+    def _scope_roles(self, row, view, firm, client):
+        key = (row["engagement"], row["proceeding"], firm, client)
+        links = [link for link in self.representation.get(key, ()) if self._visible(link, view)]
+        if {link["status"] for link in links} != {"affirmed"}:
+            return None
+        source_ids = {evidence for link in links for evidence in link["evidence"]}
+        shared_sources = set(source_ids)
+        for party, role in [(firm, "counsel"), (client, "client")]:
+            result = view.party_role(row["engagement"], party, role)
+            if result["state"] != "known":
+                return None
+            shared_sources.intersection_update(result["evidence"])
+        return sorted(source_ids) if shared_sources else None
+
+    def _legacy_exact_rows(self, iri, view):
+        concepts = set(self.catalog.direct_by_iri.get(iri, ()))
+        if not concepts:
+            return []
+        rows = []
+        for source in self.catalog.crosswalk.data["assignments"]:
+            if source["engagement"] not in view.engagements:
+                continue
+            if source["effective"] > view.as_of or source["observed"] > view.known_by:
+                continue
+            targets = self.catalog.crosswalk.derive(source)["targets"]
+            hits = {target["target"] for target in targets if target["relation"] == "exact"}
+            if concepts & hits:
+                rows.append({
+                    "id": source["id"], "engagement": source["engagement"], "proceeding": None,
+                    "facet": self.catalog.vocabulary.concepts[next(iter(sorted(concepts & hits)))]["facet"],
+                    "revision": source["source_revision"], "evidence": [source["id"]],
+                    "source": "explicit-source-code",
+                })
+        return rows
+
+    def search(self, iri, view, *, firm=None, client=None, proceeding=None):
+        if (firm is None) != (client is None):
+            raise ValueError("provide both the firm and the client")
+        if proceeding is not None and proceeding not in self.proceedings:
+            raise ValueError("unknown proceeding")
+        term = self.catalog.lookup(iri)
+        matches = []
+        pending_review = []
+        rows = self._legacy_exact_rows(iri, view)
+        for row in self.assignments.get(iri, ()):
+            if not self._visible(row, view) or row["access"] != "public-synthetic":
+                continue
+            result = {key: row[key] for key in ("id", "engagement", "proceeding", "facet", "evidence")}
+            if (row["review"] == "accepted" and row["basis"] == "explicit"
+                    and self.reviewed.get(row["id"]) == reviewed_fingerprint(row, self.evidence)):
+                rows.append({**result, "source": "explicit-sali-assignment"})
+            elif row["review"] != "rejected" and (proceeding is None or row["proceeding"] == proceeding):
+                if firm is None or self._scope_roles(row, view, firm, client) is not None:
+                    pending_review.append(row["id"])
+        for row in rows:
+            if proceeding is not None and row["proceeding"] != proceeding:
+                continue
+            if firm:
+                proof = self._scope_roles(row, view, firm, client)
+                if proof is None:
+                    continue
+                row["representation_evidence"] = proof
+            matches.append(row)
+        return {
+            "term": term, "as_of": view.as_of, "known_by": view.known_by,
+            "status": "matched" if matches else ("pending-review" if pending_review else "no-supported-match"),
+            "matches": sorted(matches, key=lambda row: row["id"]),
+            "pending_review": sorted(pending_review),
+        }
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    parser.add_argument("--iri", action="append", help="Official SALI identifier to query. Repeat for separate queries.")
+    parser.add_argument("--firm")
+    parser.add_argument("--client")
+    parser.add_argument("--proceeding")
+    parser.add_argument("--as-of", default="2026-06-20")
+    parser.add_argument("--known-by")
+    parser.add_argument("--profile", choices=("sali", "legacy"), default="sali")
+    args = parser.parse_args()
+    try:
+        if args.profile == "legacy":
+            if any((args.iri, args.firm, args.client, args.proceeding, args.known_by)):
+                raise ValueError("legacy replay accepts only the source file and as-of date")
+            result = run_legacy(args.as_of, args.sali_owl)
+        else:
+            model = SaliDefault(args.sali_owl)
+            view = EngagementView(model.bundle, args.as_of, known_by=args.known_by)
+            ids = args.iri or sorted(set(model.assignments) | set(model.catalog.direct_by_iri))
+            result = {
+                "profile": "sali", "release": model.release,
+                "source_sha256": model.catalog.profile["sha256"],
+                "indexed_labeled_classes": len(model.catalog.terms),
+                "searches": [model.search(iri, view, firm=args.firm, client=args.client,
+                                          proceeding=args.proceeding) for iri in ids],
+            }
+        print(json.dumps(result, indent=2, sort_keys=True))
+    except (OSError, ValueError) as error:
+        parser.exit(1, f"{error}\n")
+
+
+if __name__ == "__main__":
+    main()

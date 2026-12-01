@@ -1,0 +1,12 @@
+{
+  "roundtrips": [
+    "turtle",
+    "json-ld"
+  ],
+  "shacl_clean": true,
+  "orphan_span_rejected": true,
+  "two_anchored_spans": true,
+  "fact_export_without_fabricated_sali_iri": true,
+  "full_source_text_excluded": true,
+  "earlier_snapshot_withheld": true
+}

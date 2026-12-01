@@ -1,0 +1,79 @@
+"""Run the same public-synthetic tasks on the unchanged local search entry point."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "reference"))
+from evidence_search import EvidenceSearch
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    parser.add_argument("--index-overlay", type=Path)
+    parser.add_argument("--output", required=True, type=Path)
+    args = parser.parse_args()
+    sources = [HERE / name for name in ("tasks.json", "tort-health.json", "coverage-employment-other.json")]
+    tasks = read(sources[0])["tasks"]
+    cases = [row for path in sources[1:] for row in read(path)["cases"]]
+    if len({t["id"] for t in tasks}) != len(tasks) or len({t["query"].casefold() for t in tasks}) != len(tasks):
+        raise ValueError("duplicate task identity or text")
+    if len({r["id"] for r in cases}) != len(cases) or len({r["text"] for r in cases}) != len(cases):
+        raise ValueError("duplicate source identity or text")
+    if any(r["access"] != "public-synthetic" for r in cases):
+        raise ValueError("unexpected access classification in synthetic pilot")
+    if args.index_overlay:
+        overlay = read(args.index_overlay)["records"]
+        rows = {r["id"]: r for r in overlay}
+        if len(rows) != len(overlay) or rows.keys() != {r["id"] for r in cases}:
+            raise ValueError("annotation overlay does not correspond exactly to the source records")
+        for case in cases:
+            idx = rows[case["id"]]
+            case.update(tags=idx["tags"], representation=idx["representation"])
+        sources.append(args.index_overlay)
+    engine = EvidenceSearch(args.sali_owl, cases)
+    results = {}
+    for task in tasks:
+        methods = {}
+        phrases, ambiguities = engine.resolve(task["query"])
+        for arm in ("lexical", "sali_only", "sali_with_context"):
+            # Run only the actual query string, never the author's hints or practice label.
+            found = engine.search(task["query"], as_of="2026-12-01", known_by="2026-12-01", mode=arm, limit=5)
+            methods[arm] = {
+                "status": found["status"], "reason": found.get("reason"),
+                "recognized_lexicon_labels": sorted(engine.entries[iri]["label"] for iri in phrases),
+                "ambiguous_lexicon_phrases": ambiguities,
+                "applied_query_iris": found.get("query_iris", []),
+                "applied_source_facts": found.get("requested_facts", []),
+                "hits": [{"id": hit["id"], "rank": rank,
+                          "term_evidence": hit.get("terms", []), "role_evidence": hit.get("representation_evidence", []),
+                          "fact_evidence": hit.get("source_facts", [])} for rank, hit in enumerate(found["matches"], 1)],
+            }
+        results[task["id"]] = methods
+    sources.extend([Path(__file__), ROOT / "reference" / "evidence_search.py",
+                    ROOT / "reference" / "sali-search-lexicon.json", args.sali_owl])
+    receipt = {
+        "schema_version": 1, "snapshot": "2026-12-01", "scope": "local synthetic diagnostic",
+        "method": "Each arm received the identical untouched query. Lexical and sali_only return candidate leads.",
+        "index_variant": args.index_overlay.name if args.index_overlay else "as-authored",
+        "sha256": {p.name: digest(p) for p in sources},
+        "task_count": len(tasks), "record_count": len(cases), "results": results,
+    }
+    args.output.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(tasks)} tasks x {len(cases)} corpus records; {len(tasks) * 3} searches; {args.output}")
+
+
+if __name__ == "__main__":
+    main()

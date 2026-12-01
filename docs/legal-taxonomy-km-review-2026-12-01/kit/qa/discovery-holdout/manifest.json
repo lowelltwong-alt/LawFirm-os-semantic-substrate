@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "case_count": 28,
+  "task_count": 20,
+  "sha256": {
+    "inputs.json": "9e0380a9ebeec53bb04be1e806b12bb5583ea0319b523def18b1eb0e30e598f2",
+    "judgments.json": "f4f81856fe80001d26f6b906fa05509ac2878cd1e0d78dfb96fdda4b9939bdd6"
+  },
+  "limits": "Fictional short summaries; relevance judgments depend only on explicit text and do not imply real legal outcomes. Near misses are material examples, not an exhaustive list. No ranking labels."
+}

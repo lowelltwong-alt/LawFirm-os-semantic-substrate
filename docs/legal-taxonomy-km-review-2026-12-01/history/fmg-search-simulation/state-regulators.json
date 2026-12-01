@@ -1,0 +1,914 @@
+[
+  {
+    "geography": "AL",
+    "insurance_regulator": "Alabama Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, AL entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, AL jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "AK",
+    "insurance_regulator": "Alaska Division of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, AK entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, AK jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "AS",
+    "insurance_regulator": "American Samoa Insurance Commissioner’s Office",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, AS entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, AS jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply.",
+    "environmental_supplement": {
+      "agency": "American Samoa Environmental Protection Agency",
+      "scope": "EPA lists this as the territory's water-quality-standards contact agency; this is not a claim about all environmental programs.",
+      "evidence": {
+        "source": "https://www.epa.gov/wqs-tech/forms/contact-us-standards-water-body-health-regulations-and-resources",
+        "locator": "EPA Territory Water Quality Standards Contact Agencies, American Samoa row."
+      }
+    }
+  },
+  {
+    "geography": "AZ",
+    "insurance_regulator": "Arizona Department of Insurance and Financial Institutions",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, AZ entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, AZ jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "AR",
+    "insurance_regulator": "Arkansas Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, AR entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, AR jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "CA",
+    "insurance_regulator": "California Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, CA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, CA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "CO",
+    "insurance_regulator": "Colorado Department of Regulatory Agencies, Division of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, CO entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, CO jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "CT",
+    "insurance_regulator": "Connecticut Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, CT entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, CT jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "DE",
+    "insurance_regulator": "Delaware Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, DE entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, DE jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "DC",
+    "insurance_regulator": "District of Columbia Department of Insurance, Securities and Banking",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, DC entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, DC jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "FL",
+    "insurance_regulator": "Florida Office of Insurance Regulation",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, FL entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, FL jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "GA",
+    "insurance_regulator": "Georgia Office of Commissioner of Insurance and Safety Fire",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, GA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, GA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "GU",
+    "insurance_regulator": "Guam Department of Revenue and Taxation, Regulatory Division",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, GU entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, GU jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "HI",
+    "insurance_regulator": "Hawaii Insurance Division",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, HI entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, HI jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "ID",
+    "insurance_regulator": "Idaho Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, ID entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, ID jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "IL",
+    "insurance_regulator": "Illinois Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, IL entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, IL jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "IN",
+    "insurance_regulator": "Indiana Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, IN entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, IN jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "IA",
+    "insurance_regulator": "Iowa Insurance Division",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, IA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, IA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "KS",
+    "insurance_regulator": "Kansas Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, KS entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, KS jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "KY",
+    "insurance_regulator": "Kentucky Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, KY entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, KY jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "LA",
+    "insurance_regulator": "Louisiana Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, LA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, LA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "ME",
+    "insurance_regulator": "Maine Bureau of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, ME entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, ME jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MD",
+    "insurance_regulator": "Maryland Insurance Administration",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MD entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MD jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MA",
+    "insurance_regulator": "Massachusetts Division of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MI",
+    "insurance_regulator": "Michigan Department of Insurance and Financial Services",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MI entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MI jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MN",
+    "insurance_regulator": "Minnesota Department of Commerce",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MN entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MN jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MS",
+    "insurance_regulator": "Mississippi Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MS entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MS jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MO",
+    "insurance_regulator": "Missouri Department of Commerce and Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MO entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MO jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MT",
+    "insurance_regulator": "Montana Commissioner of Securities and Insurance, Office of the Montana State Auditor",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MT entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MT jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NE",
+    "insurance_regulator": "Nebraska Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NE entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NE jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NV",
+    "insurance_regulator": "Nevada Division of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NV entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NV jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NH",
+    "insurance_regulator": "New Hampshire Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NH entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NH jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NJ",
+    "insurance_regulator": "New Jersey Department of Banking and Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NJ entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NJ jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NM",
+    "insurance_regulator": "New Mexico Office of Superintendent of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NM entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NM jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NY",
+    "insurance_regulator": "New York State Department of Financial Services",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NY entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NY jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "NC",
+    "insurance_regulator": "North Carolina Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, NC entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, NC jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "ND",
+    "insurance_regulator": "North Dakota Insurance and Securities Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, ND entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, ND jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "MP",
+    "insurance_regulator": "Northern Mariana Islands Office of the Insurance Commissioner",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, MP entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, MP jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "OH",
+    "insurance_regulator": "Ohio Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, OH entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, OH jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "OK",
+    "insurance_regulator": "Oklahoma Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, OK entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, OK jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "OR",
+    "insurance_regulator": "Oregon Division of Financial Regulation",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, OR entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, OR jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "PA",
+    "insurance_regulator": "Pennsylvania Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, PA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, PA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "PR",
+    "insurance_regulator": "Office of the Commissioner of Insurance of Puerto Rico",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, PR entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, PR jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "RI",
+    "insurance_regulator": "Rhode Island Department of Business Regulation, Insurance Division",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, RI entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, RI jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "SC",
+    "insurance_regulator": "South Carolina Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, SC entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, SC jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "SD",
+    "insurance_regulator": "South Dakota Department of Labor and Regulation, Division of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, SD entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, SD jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "TN",
+    "insurance_regulator": "Tennessee Department of Commerce and Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, TN entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, TN jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "TX",
+    "insurance_regulator": "Texas Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, TX entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, TX jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "UT",
+    "insurance_regulator": "Utah Insurance Department",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, UT entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, UT jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "VT",
+    "insurance_regulator": "Vermont Department of Financial Regulation, Insurance Division",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, VT entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, VT jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "VI",
+    "insurance_regulator": "U.S. Virgin Islands Division of Banking, Insurance and Financial Regulation",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, VI entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-public-sector-only",
+    "osha_coverage": "OSHA-approved plan covers state/local government workers only; private-sector workers remain under federal OSHA.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, VI jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply.",
+    "environmental_supplement": {
+      "agency": "Virgin Islands Department of Natural Resources",
+      "scope": "EPA lists this agency for the territory's Water Pollution Control Program; this is not a claim about all environmental programs.",
+      "evidence": {
+        "source": "https://www.epa.gov/wqs-tech/forms/contact-us-standards-water-body-health-regulations-and-resources",
+        "locator": "EPA Territory Water Quality Standards Contact Agencies, U.S. Virgin Islands row."
+      }
+    }
+  },
+  {
+    "geography": "VA",
+    "insurance_regulator": "Virginia State Corporation Commission, Bureau of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, VA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, VA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "WA",
+    "insurance_regulator": "Washington State Office of the Insurance Commissioner",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, WA entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, WA jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "WV",
+    "insurance_regulator": "West Virginia Offices of the Insurance Commissioner",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, WV entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, WV jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "WI",
+    "insurance_regulator": "Wisconsin Office of the Commissioner of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, WI entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "federal-OSHA-no-approved-state-plan",
+    "osha_coverage": "OSHA lists jurisdiction under federal OSHA, not an approved State Plan; page says most private-sector workers are covered and state/local government workers are not.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, WI jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  },
+  {
+    "geography": "WY",
+    "insurance_regulator": "Wyoming Department of Insurance",
+    "insurance_evidence": {
+      "source": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+      "locator": "NAIC Insurance Directory, WY entry, Main office/regulator listing."
+    },
+    "insurance_uncertainty": "NAIC is an association directory, not a primary enactment or guarantee of jurisdictional scope; office naming follows its current directory entry.",
+    "osha_status": "state-plan-private-and-public",
+    "osha_coverage": "OSHA-approved plan covers most private-sector workers and all state/local government workers.",
+    "osha_evidence": {
+      "source": "https://www.osha.gov/stateplans",
+      "locator": "OSHA State Plans page, WY jurisdiction entry and coverage statement."
+    },
+    "osha_uncertainty": "Coverage statement is the OSHA overview; exclusions for particular workers/industries can apply."
+  }
+]

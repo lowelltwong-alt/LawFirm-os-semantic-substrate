@@ -1,0 +1,301 @@
+{
+  "synthetic": true,
+  "scope": "Fictional split ruling and limited appeal; no real case, source, or party included.",
+  "limitations": "Program tests supplied reviewed assertions and exact quotations. It does not extract or independently interpret a real order. Unverified can mean missing facts or evidence for the opposite disposition.",
+  "checks_per_scenario": 13,
+  "counterfactual_change": "Flip only the comparative-fault branch to granted and version the revised synthetic order.",
+  "answers_changed": [
+    "fault-denial",
+    "fault-grant"
+  ],
+  "original": {
+    "liability-grant": {
+      "expected": "verified",
+      "observed": "verified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "original-v1",
+          "quote": "The court granted Alder's motion K7 to establish liability for the vehicle collision.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "establish-liability",
+            "value": "granted"
+          }
+        }
+      ]
+    },
+    "liability-denial": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "original-v1",
+          "quote": "The court granted Alder's motion K7 to establish liability for the vehicle collision.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "establish-liability",
+            "value": "granted"
+          }
+        }
+      ]
+    },
+    "fault-denial": {
+      "expected": "verified",
+      "observed": "verified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "original-v1",
+          "quote": "The court denied Alder's request in motion K7 to strike the comparative-fault defense.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "strike-comparative-fault",
+            "value": "denied"
+          }
+        }
+      ]
+    },
+    "fault-grant": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "original-v1",
+          "quote": "The court denied Alder's request in motion K7 to strike the comparative-fault defense.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "strike-comparative-fault",
+            "value": "denied"
+          }
+        }
+      ]
+    },
+    "appeal-limited-to-fault": {
+      "expected": "verified",
+      "observed": "verified",
+      "evidence": [
+        {
+          "source": "fictional-appeal-notice",
+          "version": "notice-v1",
+          "quote": "Alder's notice S2 identifies comparative fault as the sole issue on appeal.",
+          "assertion": {
+            "type": "document",
+            "subject": "claimant-alder",
+            "resource": "notice-s2",
+            "key": "sole-issue",
+            "value": "comparative-fault"
+          }
+        }
+      ]
+    },
+    "appeal-on-liability": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "trial-grant-attributed-to-appeal": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "notice-attributed-to-trial": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "combined-across-proceedings": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": [
+        {
+          "source": "fictional-appeal-notice",
+          "version": "notice-v1",
+          "quote": "Alder's notice S2 identifies comparative fault as the sole issue on appeal.",
+          "assertion": {
+            "type": "document",
+            "subject": "claimant-alder",
+            "resource": "notice-s2",
+            "key": "sole-issue",
+            "value": "comparative-fault"
+          }
+        }
+      ]
+    },
+    "different-motion": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "global-defense-winner": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "jury-defense-verdict": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "insurer-funded-defense": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    }
+  },
+  "counterfactual": {
+    "liability-grant": {
+      "expected": "verified",
+      "observed": "verified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "counterfactual-v1",
+          "quote": "The court granted Alder's motion K7 to establish liability for the vehicle collision.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "establish-liability",
+            "value": "granted"
+          }
+        }
+      ]
+    },
+    "liability-denial": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "counterfactual-v1",
+          "quote": "The court granted Alder's motion K7 to establish liability for the vehicle collision.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "establish-liability",
+            "value": "granted"
+          }
+        }
+      ]
+    },
+    "fault-denial": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "counterfactual-v1",
+          "quote": "The court granted Alder's request in motion K7 to strike the comparative-fault defense.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "strike-comparative-fault",
+            "value": "granted"
+          }
+        }
+      ]
+    },
+    "fault-grant": {
+      "expected": "verified",
+      "observed": "verified",
+      "evidence": [
+        {
+          "source": "fictional-trial-order",
+          "version": "counterfactual-v1",
+          "quote": "The court granted Alder's request in motion K7 to strike the comparative-fault defense.",
+          "assertion": {
+            "type": "motion_outcome",
+            "subject": "claimant-alder",
+            "resource": "motion-k7",
+            "key": "strike-comparative-fault",
+            "value": "granted"
+          }
+        }
+      ]
+    },
+    "appeal-limited-to-fault": {
+      "expected": "verified",
+      "observed": "verified",
+      "evidence": [
+        {
+          "source": "fictional-appeal-notice",
+          "version": "notice-v1",
+          "quote": "Alder's notice S2 identifies comparative fault as the sole issue on appeal.",
+          "assertion": {
+            "type": "document",
+            "subject": "claimant-alder",
+            "resource": "notice-s2",
+            "key": "sole-issue",
+            "value": "comparative-fault"
+          }
+        }
+      ]
+    },
+    "appeal-on-liability": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "trial-grant-attributed-to-appeal": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "notice-attributed-to-trial": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "combined-across-proceedings": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": [
+        {
+          "source": "fictional-appeal-notice",
+          "version": "notice-v1",
+          "quote": "Alder's notice S2 identifies comparative fault as the sole issue on appeal.",
+          "assertion": {
+            "type": "document",
+            "subject": "claimant-alder",
+            "resource": "notice-s2",
+            "key": "sole-issue",
+            "value": "comparative-fault"
+          }
+        }
+      ]
+    },
+    "different-motion": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "global-defense-winner": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "jury-defense-verdict": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    },
+    "insurer-funded-defense": {
+      "expected": "unverified",
+      "observed": "unverified",
+      "evidence": []
+    }
+  }
+}

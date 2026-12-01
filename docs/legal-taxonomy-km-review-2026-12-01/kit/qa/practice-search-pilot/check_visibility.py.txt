@@ -1,0 +1,50 @@
+"""Exercise the local fixture access and time filters in all search modes."""
+from copy import deepcopy
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+PILOT = Path(__file__).resolve().parent
+ROOT = PILOT.parents[1]
+sys.path.insert(0, str(ROOT / "reference"))
+from evidence_search import EvidenceSearch
+
+
+def main():
+    fixture = ROOT / "reference" / "search-example.json"
+    template = json.loads(fixture.read_text(encoding="utf-8-sig"))["cases"][0]
+    records = []
+    for identity, changes in (
+        ("visible", {"access": "public-synthetic"}),
+        ("restricted", {"access": "restricted"}),
+        ("later-observation", {"observed": "2026-08-01", "access": "public-synthetic"}),
+        ("future-effective", {"effective": "2026-08-01", "access": "public-synthetic"}),
+        ("expired", {"until": "2026-06-10", "access": "public-synthetic"}),
+    ):
+        record = deepcopy(template)
+        record.update(id=identity, **changes)
+        records.append(record)
+    owl = ROOT.parent / "sali-v2.0.0-LMSS.owl"
+    engine = EvidenceSearch(owl, records)
+    results = []
+    for mode in ("lexical", "sali_only", "sali_with_context"):
+        for day, expected in (
+            ("2026-06-08", {"visible", "expired"}),
+            ("2026-06-20", {"visible"}),
+            ("2026-08-01", {"visible", "later-observation", "future-effective"}),
+        ):
+            found = engine.search("deposition transcript", as_of=day, known_by=day, mode=mode)
+            got = [hit["id"] for hit in found["matches"]]
+            results.append(dict(mode=mode, day=day, expected=sorted(expected), actual=got,
+                                passed=len(got) == len(expected) and set(got) == expected))
+    receipt = {"scope": "Explicit public-synthetic/restricted flag and two fixture dates; no live user, tenant ACL or ethical wall exercised.",
+               "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+                          for p in [Path(__file__), fixture, owl, ROOT / "reference" / "evidence_search.py"]},
+               "checks": results}
+    print(json.dumps(receipt, indent=2))
+    return int(not all(row["passed"] for row in results))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

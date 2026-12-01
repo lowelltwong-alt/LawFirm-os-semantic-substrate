@@ -1,0 +1,47 @@
+{
+  "tasks": [
+    {
+      "id": "T01",
+      "usable": ["dev-102"],
+      "near_miss": ["dev-103"],
+      "unknown": ["dev-104"],
+      "rationale": "dev-102 is the requested motion: 'moves for summary judgment' and the employee was on 'an assigned delivery route'. dev-103 is a motion after a crash, but the employee was on 'a personal errand after work' and the employer disputes company activity. dev-104 has a company-vehicle collision but 'whether a summary judgment motion was filed is unknown'; the record itself is a defense note, not the requested motion."
+    },
+    {
+      "id": "T03",
+      "usable": ["dev-105"],
+      "near_miss": ["dev-106"],
+      "unknown": ["dev-107"],
+      "rationale": "dev-105 identifies 'Attorney Mira Vale' and says she 'defended a commercial trucking accident case'. dev-106 identifies a lawyer and a trucking business but representation 'did not involve an accident'. dev-107 describes a defended trucking crash but 'the attorney who handled the case cannot be identified'; it is a lead to the matter, not an answer naming a person."
+    },
+    {
+      "id": "L04",
+      "usable": ["dev-108"],
+      "near_miss": ["dev-109"],
+      "unknown": ["dev-110"],
+      "rationale": "dev-108 is an employer response to an 'EEOC charge alleging race discrimination'. dev-109 is an EEOC response but the allegation is 'based on age'. dev-110 involves a race charge, but 'have not located a response' and do not know whether one was submitted; that uncertainty is not proof no response exists."
+    },
+    {
+      "id": "C04",
+      "usable": ["dev-111"],
+      "near_miss": ["dev-112"],
+      "unknown": ["dev-113"],
+      "rationale": "dev-111 is a 'Reservation of rights letter' that reserves the right to revisit the insurer's 'duty to defend'. dev-112 is a denial and 'does not reserve rights while providing a defense'. dev-113 concerns duty to defend, but 'does not establish whether the insurer issued a reservation of rights letter'."
+    },
+    {
+      "id": "M02",
+      "usable": ["dev-114"],
+      "near_miss": ["dev-115"],
+      "unknown": ["dev-116"],
+      "rationale": "dev-114 identifies 'Attorney Lena Mercer' and her defense of a nursing home after a resident fall. dev-115 identifies a lawyer but the matter is a patient fall 'during a hospital admission', not a nursing-home resident fall. dev-116 says the firm defended a nursing home, but 'attorney staffing the defense is not recorded'; it does not identify who."
+    },
+    {
+      "id": "O04",
+      "usable": ["dev-117"],
+      "near_miss": ["dev-118"],
+      "unknown": ["dev-119"],
+      "rationale": "dev-117 is a 'Research memorandum' about 'Preserving an objection for appeal after the trial court excludes evidence'. dev-118 is an appellate brief challenging evidence the court 'erroneously admitted', not the requested exclusion-preservation memo. dev-119 records excluded evidence but 'does not say whether an objection was preserved' or a preservation memorandum prepared."
+    }
+  ],
+  "limitations": "Independent review used only the stripped six-question, 18-record synthetic input. Usable means the supplied record itself answers the stated query; near miss is materially different, and unknown is a related lead with an unestablished required fact or unnamed person. This does not assert that missing documents or lawyers do not exist, validate legal advice, or assess retrieval rankings. The direct records are synthetic descriptions, not independently authenticated documents. dev-103 does not conclusively establish the employee was outside the scope of employment; it is a near miss because the record describes a personal errand and disputes company activity, rather than establishing that the driver was working for the employer."
+}

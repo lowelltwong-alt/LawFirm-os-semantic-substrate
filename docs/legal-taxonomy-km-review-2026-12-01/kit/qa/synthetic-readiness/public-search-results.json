@@ -1,0 +1,122 @@
+{
+  "kind": "two separate two-document development panels, independently prewritten queries",
+  "scope": "candidate BM25 keyword baseline; a lead does not verify the requested proposition",
+  "source_limit": "A first attempt to retrieve the mixed federal/New York pair by script received HTTP 403. That pair is evaluated on reviewer paraphrases only. The full-text panel uses the previously pinned Texas and New York federal PDFs.",
+  "input_sha256": "6bff918b57094470eb5422a555985af5023f0053b672bb96356929473cf97ed9",
+  "ranker_sha256": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8",
+  "federal_questions_sha256": "ec7e4cac3c1679d8b586ff88125432875a61a903c35fe93e485f481134af6614",
+  "documents": {
+    "liability": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_22-cv-02458/pdf/USCOURTS-txsd-4_22-cv-02458-0.pdf",
+      "media": "application/pdf",
+      "bytes_sha256": "a66c90ee368168ec79961d64b49a8fa51175bab97f11d857a04e0fe4df5feb17",
+      "extracted_text_sha256": "13d3825874727096693cb7446f63023ae0bfd42dd0df9f6a225a3fc5eacb98fa"
+    },
+    "coverage": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-04939/pdf/USCOURTS-nyed-1_24-cv-04939-1.pdf",
+      "media": "application/pdf",
+      "bytes_sha256": "1882628bf9f328ea71c839e3f2156498f74a194df62a02a73f5c64e221f2aa9a",
+      "extracted_text_sha256": "8e89351a35a13f3dcb236df75a68d1eced108a8737fadcc128681d1aa460b500"
+    }
+  },
+  "full_text_federal": [
+    {
+      "id": "fed-01",
+      "query": "Find a retail slip-and-fall case where the store won summary judgment because the shopper could not show the store had notice of the spill.",
+      "expected_usable": [
+        "liability"
+      ],
+      "ranked_ids": [
+        "liability",
+        "coverage"
+      ],
+      "first_is_usable": true,
+      "displayed_with_no_usable_answer": false
+    },
+    {
+      "id": "fed-02",
+      "query": "Find an order ruling that a subcontractor's insurance carrier owed the general contractor a defense and had to reimburse another insurer's defense costs.",
+      "expected_usable": [
+        "coverage"
+      ],
+      "ranked_ids": [
+        "coverage",
+        "liability"
+      ],
+      "first_is_usable": true,
+      "displayed_with_no_usable_answer": false
+    },
+    {
+      "id": "fed-03",
+      "query": "Find a defense jury verdict for the retailer after trial on a shopper's fall at the checkout.",
+      "expected_usable": [],
+      "ranked_ids": [
+        "liability",
+        "coverage"
+      ],
+      "first_is_usable": false,
+      "displayed_with_no_usable_answer": true
+    },
+    {
+      "id": "fed-04",
+      "query": "Find the decision fixing the dollar amount one insurer must reimburse another for defending the contractor against the mall owner's claim.",
+      "expected_usable": [],
+      "ranked_ids": [
+        "coverage",
+        "liability"
+      ],
+      "first_is_usable": false,
+      "displayed_with_no_usable_answer": true
+    }
+  ],
+  "coverage_paraphrases": [
+    {
+      "id": "C1",
+      "query": "Find a carrier's successful request for priority and reimbursement of costs defending a contractor under another insurer's policy.",
+      "expected_usable": [
+        "EDNY-24-4939-55"
+      ],
+      "ranked_ids": [
+        "EDNY-24-4939-55",
+        "NY-2015-05516"
+      ],
+      "first_is_usable": true,
+      "displayed_with_no_usable_answer": false
+    },
+    {
+      "id": "C2",
+      "query": "Find a bond issuer's appellate win over an insured's losses from authorized users submitting fraudulent bills.",
+      "expected_usable": [
+        "NY-2015-05516"
+      ],
+      "ranked_ids": [
+        "NY-2015-05516",
+        "EDNY-24-4939-55"
+      ],
+      "first_is_usable": true,
+      "displayed_with_no_usable_answer": false
+    },
+    {
+      "id": "C3",
+      "query": "Which order determined the dollar amount Scottsdale had to repay for defending Aurora?",
+      "expected_usable": [],
+      "ranked_ids": [
+        "EDNY-24-4939-55",
+        "NY-2015-05516"
+      ],
+      "first_is_usable": false,
+      "displayed_with_no_usable_answer": true
+    },
+    {
+      "id": "C4",
+      "query": "Find a ruling granting an insured coverage under a bond for false claims submitted by authorized users.",
+      "expected_usable": [],
+      "ranked_ids": [
+        "NY-2015-05516",
+        "EDNY-24-4939-55"
+      ],
+      "first_is_usable": false,
+      "displayed_with_no_usable_answer": true
+    }
+  ]
+}

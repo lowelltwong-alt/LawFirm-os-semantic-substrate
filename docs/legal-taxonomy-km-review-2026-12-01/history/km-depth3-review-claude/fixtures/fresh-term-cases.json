@@ -1,0 +1,28 @@
+{
+  "scope": "Fresh synthetic records written by the Claude depth.3 reviewer. Terms are supplied, not model-labelled. 'expected' is the set a KM searcher should get. Records ending -mislabel carry a plausible wrong tag; the correct tag is in the summary note.",
+  "records": [
+    {"id": "r-loader-mislabel", "summary": "A trucking company kept a dock loader after prior assaults on coworkers; the loader assaulted a visiting driver. Correct: issue-negligence only (worker does not drive).", "terms": ["practice-transport", "issue-negligent-retention-supervision"]},
+    {"id": "r-dispatch-broad", "summary": "A carrier's safety staff ignored a driver's hours-of-service violations for months before a crash. Tagged broad only.", "terms": ["practice-transport", "issue-negligence"]},
+    {"id": "e-lessor", "summary": "A tractor lessor leased a unit to a carrier whose assigned driver had no valid commercial license.", "terms": ["practice-transport", "issue-negligent-entrustment"]},
+    {"id": "e-broad", "summary": "A farm owner let an unlicensed teenage worker drive a loaded grain truck on a highway. Tagged broad only.", "terms": ["practice-transport", "issue-negligence"]},
+    {"id": "p-lock-mislabel", "summary": "A motel guest was assaulted after a broken door lock went unrepaired. Correct: issue-premises-security.", "terms": ["practice-premises", "issue-premises-condition"]},
+    {"id": "p-death", "summary": "A delivery worker died after falling through a rotted loading-dock plate.", "terms": ["practice-premises", "issue-premises-condition"]},
+    {"id": "p-broad", "summary": "A shopper tripped on a cracked parking-lot curb and broke a wrist. Tagged broad only.", "terms": ["practice-premises", "issue-negligence"]},
+    {"id": "s-offer-mislabel", "summary": "After a defendant rejected a statutory offer of settlement in a contract case, the plaintiff moved for fees. No insurer. Correct: no failure-to-settle tag.", "terms": ["practice-commercial", "issue-failure-to-settle"]},
+    {"id": "s-excess", "summary": "An excess insurer alleges the primary insurer acted in bad faith by refusing a demand within primary limits.", "terms": ["practice-coverage", "issue-failure-to-settle"]},
+    {"id": "s-negligent", "summary": "An insured alleges the insurer negligently failed to accept a within-limits demand; the complaint never says bad faith. Under the depth.3 exclusion it cannot take the narrow tag.", "terms": ["practice-coverage", "issue-negligence"]},
+    {"id": "b-verify-mislabel", "summary": "A freight broker tendered a load without checking the motor carrier's cargo insurance; the shipper sued the broker. Correct: issue-negligent-carrier-selection.", "terms": ["practice-transport", "issue-insurance-producer-liability"]},
+    {"id": "b-cargo-procure", "summary": "A motor carrier alleges its insurance agent failed to add a newly acquired tractor to its auto policy.", "terms": ["practice-insurance", "issue-insurance-producer-liability"]},
+    {"id": "c-dot-mislabel", "summary": "A motor carrier engages counsel to build a drug-and-alcohol testing compliance program. Not privacy or security work.", "terms": ["practice-transport", "work-compliance-program"]},
+    {"id": "c-policy", "summary": "Counsel revises a clinic's health-privacy security policies and staff training before any incident.", "terms": ["practice-privacy", "work-compliance-program"]}
+  ],
+  "queries": [
+    {"id": "q-ret", "terms": ["practice-transport", "issue-negligent-retention-supervision"], "expected": ["r-dispatch-broad"], "broad_query": ["practice-transport", "issue-negligence"]},
+    {"id": "q-ent", "terms": ["practice-transport", "issue-negligent-entrustment"], "expected": ["e-broad", "e-lessor"], "broad_query": ["practice-transport", "issue-negligence"]},
+    {"id": "q-prem", "terms": ["practice-premises", "issue-premises-condition"], "expected": ["p-broad", "p-death"], "broad_query": ["practice-premises", "issue-negligence"]},
+    {"id": "q-fts", "terms": ["issue-failure-to-settle"], "expected": ["s-excess", "s-negligent"], "broad_query": ["practice-coverage"]},
+    {"id": "q-bad-faith", "terms": ["issue-claims-handling-bad-faith"], "expected": ["s-excess"]},
+    {"id": "q-prod", "terms": ["issue-insurance-producer-liability"], "expected": ["b-cargo-procure"], "broad_query": ["practice-insurance"]},
+    {"id": "q-comp", "terms": ["work-compliance-program"], "expected": ["c-policy"]}
+  ]
+}

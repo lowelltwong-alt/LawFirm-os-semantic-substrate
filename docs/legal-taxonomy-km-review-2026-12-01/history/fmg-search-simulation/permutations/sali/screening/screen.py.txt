@@ -1,0 +1,57 @@
+"""Bounded lexical screening only; no ontology alignment or mapping."""
+import hashlib,json,re,sys,unicodedata
+from collections import Counter,defaultdict
+from pathlib import Path
+P=Path(__file__).resolve().parent; SALI=P.parent; ROOT=P.parents[2]
+sys.path.insert(0,str(SALI));import extract
+INPUT=ROOT/'courts'/'practice-noncourt.json'
+EXPECTED='6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04'
+def norm(s):
+ s=unicodedata.normalize('NFKC',s).casefold().replace('&',' and ')
+ return ' '.join(re.sub(r'[^\w]+',' ',s).split())
+# Explicit, bounded expansions are search terms, not semantic equivalences.
+EXPANSIONS={'NLRB':['National Labor Relations Board'],'EEOC and state/local FEPAs':['U.S. Equal Employment Opportunity Commission'],'SEC':['U.S. Securities and Exchange Commission'],'JAMS':['Judicial Arbitration and Mediation Services (JAMS)']}
+def variants(label):
+ result=[('normalized_label',label)]
+ if label in EXPANSIONS:result.extend(('controlled_expansion',v) for v in EXPANSIONS[label])
+ # These suffix variations explore adjacent naming conventions, not equivalence.
+ if not label.casefold().endswith(' law'): result.append(('controlled_suffix_law',label+' Law'))
+ if not label.casefold().endswith(' practice'):result.append(('controlled_suffix_practice',label+' Practice'))
+ return result
+def composite(label):
+ return bool(re.search(r'\s(?:and|or)\s|/|&|,',label,flags=re.I))
+def load_inputs():
+ d=json.loads(INPUT.read_text(encoding='utf-8')); out=[]
+ for i,g in enumerate(d['groups']):out.append({'id':f'group:{i+1:02}', 'kind':'practice_group','label':g['name']})
+ for f in d['families']:
+  out.append({'id':'family:'+f['id'],'kind':'agency_family','label':f['name'],'composite_lexical_flag':composite(f['name']),'family_scope':'retain family scope; do not replace with any one candidate entity'})
+  for i,v in enumerate(f['documents']):out.append({'id':f"item:{f['id']}:{i+1:02}",'kind':'family_item','family_id':f['id'],'label':v})
+ assert Counter(x['kind'] for x in out)=={'practice_group':49,'agency_family':22,'family_item':53}
+ assert len({x['id'] for x in out})==len(out)
+ return out
+def build(nodes,inputs):
+ idx=defaultdict(list)
+ for iri,n in nodes.items():
+  for label in n['labels']:idx[norm(label)].append((iri,label))
+ def details(iri,label,mode,term):
+  parents=[{'iri':p,'labels':nodes.get(p,{}).get('labels',[])} for p in nodes[iri]['parents']]
+  ancestors=extract.ancestry(nodes,iri)
+  # All reachable topmost named classes are descriptive, asserted-graph context, not inferred semantic categories.
+  roots=[{'iri':p,'labels':nodes[p]['labels']} for p in sorted(ancestors|{iri}) if p in nodes and not nodes[p]['parents']]
+  facet_evidence=[{'iri':p,'labels':nodes[p]['labels']} for p in sorted(ancestors|{iri}) if p in nodes and any(re.search(r'area of law|practice|documents?|claims?|governmental body|agenc|forum|venue|event|proceeding|remed', lab, re.I) for lab in nodes[p]['labels'])]
+  return {'iri':iri,'label':label,'matched_by':mode,'search_term':term,'asserted_parents':parents,'facet_evidence':facet_evidence,'topmost_named_ancestors':roots,'facet_note':'Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.'}
+ records=[]
+ for item in inputs:
+  candidates=[];seen=set()
+  for mode,term in variants(item['label']):
+   for iri,label in sorted(idx.get(norm(term),[])):
+    if iri not in seen:candidates.append(details(iri,label,mode,term));seen.add(iri)
+  exact=sum(c['matched_by']=='normalized_label' for c in candidates)
+  status='no_candidate' if not candidates else 'ambiguous_candidates' if len(candidates)>1 else 'single_candidate_review'
+  records.append({**item,'searched_terms':[{'method':m,'term':t} for m,t in variants(item['label'])],'candidate_count':len(candidates),'normalized_label_candidate_count':exact,'screening_status':status,'mapping_approved':False,'candidates':candidates})
+ return records
+if __name__=='__main__':
+ nodes=extract.load();inputs=load_inputs();records=build(nodes,inputs)
+ summary={k:{'inputs':sum(r['kind']==k for r in records),'with_candidates':sum(r['kind']==k and bool(r['candidates']) for r in records),'no_candidate':sum(r['kind']==k and not r['candidates'] for r in records),'ambiguous':sum(r['kind']==k and len(r['candidates'])>1 for r in records)} for k in ['practice_group','agency_family','family_item']}
+ out={'ontology_sha256':EXPECTED,'input_sha256':hashlib.sha256(INPUT.read_bytes()).hexdigest(),'scope':'Asserted named owl:Class labels and named rdfs:subClassOf edges; bounded exact-normalized terms only. Not a crosswalk.','summary':summary,'all_inputs_unresolved_for_mapping':len(records),'records':records}
+ (P/'results.json').write_text(json.dumps(out,indent=2,ensure_ascii=False,sort_keys=True)+'\n',encoding='utf-8');print(json.dumps(summary,indent=2))

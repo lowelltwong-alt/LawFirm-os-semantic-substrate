@@ -1,0 +1,9 @@
+{
+  "target": "lawfirm-os-semantic-substrate",
+  "scope": "new evidence search translator and source-span graph",
+  "preflight": {
+    "status": "unavailable",
+    "error": "TimeoutExpired",
+    "timeout_seconds": 35
+  }
+}

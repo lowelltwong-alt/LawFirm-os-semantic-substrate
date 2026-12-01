@@ -1,0 +1,10 @@
+{
+  "purpose": "Independently assign legal-search facets from a short synopsis of a public decision. The field names are local test labels. They are not official SALI assignments.",
+  "fields": {
+    "practice": ["tort", "coverage", "employment", "medical-malpractice", "unknown"],
+    "operative_stage": ["pretrial-ruling", "appellate-review", "trial-verdict", "unknown"],
+    "jury_award": ["current-document-enters-or-upholds-jury-award", "current-document-sets-aside-jury-award", "other-disposition", "unknown"],
+    "carrier_retained_defense_counsel": ["explicitly-established", "explicitly-contradicted", "unknown"]
+  },
+  "rules": "Use only the synopsis provided. For practice, code the legal issue the court addressed. For operative_stage, code what this court did: if an appellate court reviews summary judgment or a verdict, use appellate-review. On remand a trial judge deciding pending motions acts before trial. For jury_award, use other-disposition when the synopsis describes the operative decision sufficiently to distinguish it from a jury award. Use unknown when silent or too ambiguous. Record an exact supporting substring and one short rationale for each record. A party's public appearance or payment of fees alone does not establish who retained counsel."
+}

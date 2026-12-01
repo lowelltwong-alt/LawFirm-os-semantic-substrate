@@ -1,0 +1,29 @@
+
+{
+  "predictions_sha256": "ddc661a4db0f364819672fe420aba50ffdb5b58027d36898ee51d491e1e95ba8",
+  "queries": 120,
+  "cases": 90,
+  "mapped_cases": 30,
+  "unresolved_tag_count": 0,
+  "nonempty": {
+    "lexical": 90,
+    "sali_only": 50,
+    "sali_with_context": 60
+  },
+  "query_decisions": {
+    "lexical": {
+      "candidates": 90,
+      "no-supported-match": 30
+    },
+    "sali_only": {
+      "candidates": 50,
+      "no supported SALI phrase or source fact": 50,
+      "no-supported-match": 20
+    },
+    "sali_with_context": {
+      "evidence-backed-fixture-match": 60,
+      "no supported SALI phrase or source fact": 40,
+      "no-supported-match": 20
+    }
+  }
+}

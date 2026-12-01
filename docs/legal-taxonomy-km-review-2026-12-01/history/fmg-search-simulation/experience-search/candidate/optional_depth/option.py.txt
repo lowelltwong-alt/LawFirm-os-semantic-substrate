@@ -1,0 +1,111 @@
+"""Load the optional vocabulary or search explicitly tagged synthetic engagements."""
+import argparse
+from copy import deepcopy
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+from engagement import read_bundle
+from interop import Vocabulary, unique
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE.parent / "practice-vocabulary.json"
+
+
+def compose(base, option, research):
+    if (base["id"], base["version"]) != (option["base_scheme"], option["base_version"]):
+        raise ValueError("option requires the specified base vocabulary")
+    if option["preview_version"] == base["version"]:
+        raise ValueError("option requires a distinct vocabulary revision")
+    result = deepcopy(base)
+    result["version"] = option["preview_version"]
+    for ref, row in research["sources"].items():
+        if ref in result["sources"]:
+            raise ValueError(f"source collision: {ref}")
+        result["sources"][ref] = row["url"]
+    result["concepts"].extend(deepcopy(option["concepts"]))
+    model = Vocabulary(result)
+    option_ids = {term["id"] for term in option["concepts"]}
+    coverage = set()
+    for route in research["section_routes"]:
+        if route["section_source"] not in research["sources"]:
+            raise ValueError("unresolved section source")
+        coverage.update(route["concepts"])
+    if coverage != option_ids:
+        raise ValueError("section routes must account for exactly the proposed terms")
+    return result
+
+
+def load_vocabulary(enabled):
+    base = read_bundle(BASE)
+    if not enabled:
+        return base
+    option = read_bundle(HERE / "terms.json")
+    # Git normalizes line endings on checkouts with core.autocrlf.
+    data = BASE.read_bytes().replace(b"\r\n", b"\n")
+    header = f"blob {len(data)}\0".encode()
+    if hashlib.sha1(header + data).hexdigest() != option["base_vocabulary_git_blob"]:
+        # Some repositories store CRLF in the blob itself.
+        raw = BASE.read_bytes()
+        if hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest() != option["base_vocabulary_git_blob"]:
+            raise ValueError("base vocabulary content differs from the pinned Git blob")
+    return compose(base, option, read_bundle(HERE / "research.json"))
+
+
+def retrieve(model, records, queries):
+    index = {}
+    unmapped = []
+    for key, row in unique(records, "id").items():
+        tags = set()
+        for term in row["terms"]:
+            if term not in model.concepts:
+                unmapped.append({"record": key, "source_term": term})
+                continue
+            if model.concepts[term]["status"] != "active":
+                continue
+            tags.add(term)
+            tags.update(model.ancestors(term))
+        index[key] = tags
+    answers = {}
+    for key, row in unique(queries, "id").items():
+        required = set(row["terms"])
+        if not required:
+            raise ValueError(f"empty query: {key}")
+        for term in required:
+            if term not in model.concepts:
+                raise ValueError(f"unknown query term: {term}")
+        answers[key] = sorted(record for record, tags in index.items() if required <= tags)
+    return answers, unmapped
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--depth", action="store_true", help="enable the proposed deeper vocabulary")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--export", action="store_true", help="emit the selected vocabulary")
+    group.add_argument("--search", type=Path, help="JSON with synthetic records and queries")
+    group.add_argument("--role-search", type=Path, help="JSON with evidenced client and claim queries")
+    args = parser.parse_args()
+    try:
+        data = load_vocabulary(args.depth)
+        model = Vocabulary(data)
+        if args.search is not None:
+            packet = read_bundle(args.search)
+            output, unmapped = retrieve(model, packet["records"], packet["queries"])
+            if unmapped:
+                print(json.dumps({"unmapped_source_terms": unmapped}), file=sys.stderr)
+        elif args.role_search is not None:
+            from .role_search import search
+            output = search(model, read_bundle(args.role_search))
+        elif args.export:
+            output = data
+        else:
+            output = {"scheme": model.id, "version": model.version, "concepts": len(model.concepts)}
+    except (KeyError, OSError, ValueError) as error:
+        parser.exit(1, f"{error}\n")
+    print(json.dumps(output, ensure_ascii=True, indent=2))
+
+
+if __name__ == "__main__":
+    main()

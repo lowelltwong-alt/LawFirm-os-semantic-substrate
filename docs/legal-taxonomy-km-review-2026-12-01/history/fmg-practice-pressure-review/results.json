@@ -1,0 +1,1181 @@
+{
+  "version": "0.1.1+depth.3",
+  "summary": {
+    "terms": {
+      "queries": 15,
+      "exact_answer_sets": 6,
+      "false_inclusions": 11,
+      "missed_relevant_pairs": 3,
+      "relevant_pairs": 17
+    },
+    "text": {
+      "queries": 15,
+      "exact_answer_sets": 9,
+      "false_inclusions": 6,
+      "missed_relevant_pairs": 1,
+      "relevant_pairs": 17
+    },
+    "combined": {
+      "queries": 15,
+      "exact_answer_sets": 11,
+      "false_inclusions": 1,
+      "missed_relevant_pairs": 3,
+      "relevant_pairs": 17
+    },
+    "section_only": {
+      "terms": {
+        "queries": 13,
+        "exact_answer_sets": 5,
+        "false_inclusions": 11,
+        "missed_relevant_pairs": 2,
+        "relevant_pairs": 14
+      },
+      "text": {
+        "queries": 13,
+        "exact_answer_sets": 9,
+        "false_inclusions": 4,
+        "missed_relevant_pairs": 0,
+        "relevant_pairs": 14
+      },
+      "combined": {
+        "queries": 13,
+        "exact_answer_sets": 11,
+        "false_inclusions": 1,
+        "missed_relevant_pairs": 1,
+        "relevant_pairs": 14
+      }
+    },
+    "team_by_mode": {
+      "exact": {
+        "queries": 4,
+        "exact_sets": 4
+      },
+      "proxy": {
+        "queries": 30,
+        "exact_sets": 6
+      },
+      "unavailable": {
+        "queries": 2,
+        "exact_sets": 0
+      }
+    },
+    "query_modes": {
+      "proxy": 13,
+      "unavailable": 1,
+      "exact": 1
+    }
+  },
+  "sections": [
+    {
+      "id": "Q01",
+      "section": "Appellate Advocacy",
+      "question": "Find experience preparing friend-of-the-court briefs in appeals.",
+      "mode": "proxy",
+      "missing": "Amicus role and preparation are unencoded.",
+      "expected": [
+        "R73"
+      ],
+      "terms": {
+        "hits": [
+          "R12",
+          "R38",
+          "R73"
+        ],
+        "included_in_error": [
+          "R12",
+          "R38"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R73"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R73"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q02",
+      "section": "Commercial Litigation/Directors & Officers",
+      "question": "Find commercial disputes handled as proposed class actions.",
+      "mode": "proxy",
+      "missing": "Proposed class posture.",
+      "expected": [
+        "R91"
+      ],
+      "terms": {
+        "hits": [
+          "R34",
+          "R62",
+          "R91"
+        ],
+        "included_in_error": [
+          "R34",
+          "R62"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R91"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R91"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q03",
+      "section": "Construction & Design Law",
+      "question": "Find claims involving alleged errors in an architect’s building design.",
+      "mode": "proxy",
+      "missing": "Designer profession; the issue includes engineering design.",
+      "expected": [
+        "R05"
+      ],
+      "terms": {
+        "hits": [
+          "R05"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "text": {
+        "hits": [
+          "R05"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R05"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q04",
+      "section": "Data Security, Privacy & Technology",
+      "question": "Find counsel-led responses to actual data breaches.",
+      "mode": "proxy",
+      "missing": "These activities cover part of breach response; investigation alone also covers suspected incidents.",
+      "expected": [
+        "R46"
+      ],
+      "terms": {
+        "hits": [],
+        "included_in_error": [],
+        "missed": [
+          "R46"
+        ],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R46"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [],
+        "included_in_error": [],
+        "missed": [
+          "R46"
+        ],
+        "exact_set": false
+      }
+    },
+    {
+      "id": "Q05",
+      "section": "Financial Services & Banking",
+      "question": "Find litigation concerning a bank’s financial services transaction.",
+      "mode": "proxy",
+      "missing": "Banking transaction and contested litigation.",
+      "expected": [
+        "R62"
+      ],
+      "terms": {
+        "hits": [
+          "R34",
+          "R62",
+          "R91"
+        ],
+        "included_in_error": [
+          "R34",
+          "R91"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R09",
+          "R62"
+        ],
+        "included_in_error": [
+          "R09"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "combined": {
+        "hits": [
+          "R62"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q06",
+      "section": "Government Law",
+      "question": "Find representation of public schools in education disputes.",
+      "mode": "proxy",
+      "missing": "Public-school party and education dispute.",
+      "expected": [
+        "R57"
+      ],
+      "terms": {
+        "hits": [
+          "R30",
+          "R57"
+        ],
+        "included_in_error": [
+          "R30"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R57"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R57"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q07",
+      "section": "Healthcare",
+      "question": "Find advice for assisted living facilities about aging services.",
+      "mode": "proxy",
+      "missing": "Assisted living context and advisory engagement.",
+      "expected": [
+        "R84"
+      ],
+      "terms": {
+        "hits": [
+          "R17",
+          "R84"
+        ],
+        "included_in_error": [
+          "R17"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R84"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R84"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q08",
+      "section": "Insurance Coverage & Extra-Contractual Liability",
+      "question": "Find insurer coverage opinions concerning property damage.",
+      "mode": "proxy",
+      "missing": "Represented insurer and delivery of an opinion.",
+      "expected": [
+        "R40",
+        "R81"
+      ],
+      "terms": {
+        "hits": [
+          "R40",
+          "R81"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "text": {
+        "hits": [
+          "R40",
+          "R81",
+          "R96"
+        ],
+        "included_in_error": [
+          "R96"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "combined": {
+        "hits": [
+          "R40",
+          "R81"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q09",
+      "section": "Labor & Employment Law",
+      "question": "Find employer defense of unpaid overtime claims.",
+      "mode": "proxy",
+      "missing": "Overtime subtype and employer-side representation.",
+      "expected": [
+        "R25"
+      ],
+      "terms": {
+        "hits": [
+          "R25"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "text": {
+        "hits": [
+          "R25"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R25"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q10",
+      "section": "Professional Liability/Errors & Omissions",
+      "question": "Find defense of claims about accountants’ professional work.",
+      "mode": "proxy",
+      "missing": "Accountant profession, claim and represented side.",
+      "expected": [
+        "R14"
+      ],
+      "terms": {
+        "hits": [
+          "R05",
+          "R14",
+          "R17",
+          "R79"
+        ],
+        "included_in_error": [
+          "R05",
+          "R17",
+          "R79"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R14"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R14"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q11",
+      "section": "Tort & Catastrophic Liability",
+      "question": "Find product defect claims involving consumer injury.",
+      "mode": "proxy",
+      "missing": "Injury to a consumer and product defect.",
+      "expected": [
+        "R52"
+      ],
+      "terms": {
+        "hits": [
+          "R52"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "text": {
+        "hits": [
+          "R52"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "combined": {
+        "hits": [
+          "R52"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q12",
+      "section": "Trial Advocacy/Trial On-Call",
+      "question": "Find on-call assistance to an existing team during trial.",
+      "mode": "unavailable",
+      "missing": "Consulting alongside trial counsel differs from taking over a trial.",
+      "expected": [
+        "R66"
+      ],
+      "terms": {
+        "hits": [],
+        "included_in_error": [],
+        "missed": [
+          "R66"
+        ],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R38",
+          "R66"
+        ],
+        "included_in_error": [
+          "R38"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "combined": {
+        "hits": [
+          "R38",
+          "R66"
+        ],
+        "included_in_error": [
+          "R38"
+        ],
+        "missed": [],
+        "exact_set": false
+      }
+    },
+    {
+      "id": "Q13",
+      "section": "Government Relations – Freeman Mathis Decisions",
+      "question": "Find work tracking pending public measures for a client.",
+      "mode": "exact",
+      "missing": "",
+      "expected": [
+        "R11"
+      ],
+      "terms": {
+        "hits": [
+          "R11"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "text": {
+        "hits": [
+          "R11",
+          "R94"
+        ],
+        "included_in_error": [
+          "R94"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "combined": {
+        "hits": [
+          "R11"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      }
+    },
+    {
+      "id": "Q14",
+      "section": "Cross-practice",
+      "question": "Find insurer coverage advice under a cyber risk policy after a data breach.",
+      "mode": "proxy",
+      "missing": "Cyber insurance product, represented carrier, breach and advice.",
+      "expected": [
+        "R44"
+      ],
+      "terms": {
+        "hits": [],
+        "included_in_error": [],
+        "missed": [
+          "R44"
+        ],
+        "exact_set": false
+      },
+      "text": {
+        "hits": [
+          "R44",
+          "R81"
+        ],
+        "included_in_error": [
+          "R81"
+        ],
+        "missed": [],
+        "exact_set": false
+      },
+      "combined": {
+        "hits": [],
+        "included_in_error": [],
+        "missed": [
+          "R44"
+        ],
+        "exact_set": false
+      }
+    },
+    {
+      "id": "Q15",
+      "section": "Cross-practice",
+      "question": "Find insurer coverage advice involving damage to insured property.",
+      "mode": "proxy",
+      "missing": "Property policy, represented carrier and coverage advice are partly encoded.",
+      "expected": [
+        "R40",
+        "R81"
+      ],
+      "terms": {
+        "hits": [
+          "R40",
+          "R81"
+        ],
+        "included_in_error": [],
+        "missed": [],
+        "exact_set": true
+      },
+      "text": {
+        "hits": [
+          "R81",
+          "R96"
+        ],
+        "included_in_error": [
+          "R96"
+        ],
+        "missed": [
+          "R40"
+        ],
+        "exact_set": false
+      },
+      "combined": {
+        "hits": [
+          "R81"
+        ],
+        "included_in_error": [],
+        "missed": [
+          "R40"
+        ],
+        "exact_set": false
+      }
+    }
+  ],
+  "teams": [
+    {
+      "team": "Accountants Professional Liability",
+      "question": "Which file concerns an accountant's alleged negligent audit?",
+      "mode": "proxy",
+      "missing": "No accountant-specific professional liability concept.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "ADA & Accessibility",
+      "question": "Which matter concerns an accessibility accommodation dispute?",
+      "mode": "proxy",
+      "missing": "Disability accommodation; employment is too narrow for accessibility in public facilities.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Aging Services & Long-Term Care",
+      "question": "Which claim concerns injury allegedly caused by deficient care at a long-term-care facility?",
+      "mode": "proxy",
+      "missing": "No long-term-care facility or institutional neglect concept.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Architects & Engineers Design Liability",
+      "question": "Which dispute alleges a defect in the design of a building project?",
+      "mode": "proxy",
+      "missing": "Building type versus other built projects.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Aviation",
+      "question": "Which file involves alleged liability arising from an aircraft operation?",
+      "mode": "proxy",
+      "missing": "No aviation-specific liability concept.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Class Action",
+      "question": "Which matter alleges a class-wide wage-and-hour violation?",
+      "mode": "proxy",
+      "missing": "No class-action procedure concept to distinguish aggregation from the underlying claim.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Compliance & Cyber Risk Management",
+      "question": "Which engagement is ongoing privacy and security compliance-program work?",
+      "mode": "proxy",
+      "missing": "The work type is supported. Recurring rather than one-off advice is not recorded.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Cyber Risk Insurance Coverage",
+      "question": "Which file asks whether a cyber policy covers losses from a ransomware incident?",
+      "mode": "proxy",
+      "missing": "Cyber insurance product, specific peril and link to covered loss.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Data Breach & Incident Response",
+      "question": "Which engagement coordinates investigation and notification after a data breach?",
+      "mode": "proxy",
+      "missing": "Specific incident work is supported. A confirmed breach is stronger than a suspected incident.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Data Breach & Privacy",
+      "question": "Which case alleges unlawful disclosure of personal information and seeks relief for the disclosure?",
+      "mode": "proxy",
+      "missing": "No data-breach privacy litigation concept distinct from response work.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "eDiscovery & Records Management",
+      "question": "Which engagement is limited to discovery and records-management support in litigation?",
+      "mode": "unavailable",
+      "missing": "Litigation discovery and electronic records-production work.",
+      "fixture_count": 2,
+      "hits": [],
+      "included_in_error": [],
+      "missed": [
+        "target"
+      ],
+      "exact_set": false
+    },
+    {
+      "team": "Education",
+      "question": "Which civil-rights matter involves a public school and an official raising qualified immunity?",
+      "mode": "proxy",
+      "missing": "Education setting and civil-rights claim.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Employer Restrictive Covenants",
+      "question": "Which dispute concerns enforcement of an employee's post-employment restrictive covenant?",
+      "mode": "proxy",
+      "missing": "Post-employment enforcement proceeding.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Environment",
+      "question": "Which matter concerns alleged liability for environmental contamination or toxic exposure?",
+      "mode": "proxy",
+      "missing": "No environmental liability or toxic-exposure issue concept.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "ERISA & Employee Benefits",
+      "question": "Which dispute concerns administration of an employee benefit plan?",
+      "mode": "proxy",
+      "missing": "No ERISA or employee-benefit-plan administration concept.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Fair Housing",
+      "question": "Which claim alleges unlawful housing discrimination in a rental decision?",
+      "mode": "unavailable",
+      "missing": "No fair-housing or housing-discrimination issue concept; available broad tags do not reliably represent the claim.",
+      "fixture_count": 2,
+      "hits": [],
+      "included_in_error": [],
+      "missed": [
+        "target"
+      ],
+      "exact_set": false
+    },
+    {
+      "team": "Financial Services",
+      "question": "Which matter concerns alleged securities misconduct by a financial-services firm?",
+      "mode": "proxy",
+      "missing": "Alleged securities misconduct, financial-services firm, and arbitrated versus court-filed claims.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Healthcare Management Liability",
+      "question": "Which matter concerns a provider organization's credentialing decision?",
+      "mode": "proxy",
+      "missing": "Link from the provider organization to the particular credentialing decision.",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Homeowners Associations (HOA)",
+      "question": "Which dispute concerns an HOA's contractual or governing-document obligations?",
+      "mode": "proxy",
+      "missing": "No HOA governance or association-liability concept.",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Insurance Premium & Deductible Collection",
+      "question": "Which matter seeks collection of an unpaid insurance premium or deductible?",
+      "mode": "proxy",
+      "missing": "No premium or deductible collection concept distinct from other insurance-contract disputes.",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Intellectual Property",
+      "question": "Which dispute alleges infringement of intellectual-property rights?",
+      "mode": "proxy",
+      "missing": "IP right and infringement; even a commercial-disputes filter misses noncommercial matters.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Lawyers Professional Liability",
+      "question": "Which claim alleges deficient legal services by a lawyer?",
+      "mode": "exact",
+      "missing": "",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Life Sciences",
+      "question": "Which matter concerns a life-sciences company's product-related liability?",
+      "mode": "proxy",
+      "missing": "No life-sciences industry concept or biologic-product subtype.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Mass Tort Litigation",
+      "question": "Which matter involves coordinated claims by many plaintiffs alleging toxic exposure?",
+      "mode": "proxy",
+      "missing": "No mass-tort aggregation or toxic-exposure concept; tags identify only the underlying tort issue.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Media",
+      "question": "Which dispute concerns alleged defamation in a published news story?",
+      "mode": "proxy",
+      "missing": "Defamation, publication and news media.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Medical Malpractice",
+      "question": "Which claim alleges a healthcare professional breached the clinical standard of care?",
+      "mode": "exact",
+      "missing": "",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Products Liability",
+      "question": "Which claim alleges injury from a defect in a consumer product?",
+      "mode": "proxy",
+      "missing": "No distinct product-defect subtype beyond the broad products-liability practice tag.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Property Insurance Coverage",
+      "question": "Which file asks whether a property policy covers business interruption after physical damage?",
+      "mode": "proxy",
+      "missing": "Physical damage trigger and its relationship to the interruption.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Real Estate Professional Liability",
+      "question": "Which claim alleges a real-estate agent negligently failed to disclose a property defect?",
+      "mode": "proxy",
+      "missing": "No real-estate broker or agent professional-liability concept.",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Retail, Hospitality & Beverage",
+      "question": "Which claim alleges a customer was injured by a hazardous condition at a hotel?",
+      "mode": "proxy",
+      "missing": "Hotel setting and customer role.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Sexual Misconduct & Human Trafficking",
+      "question": "Which matter concerns alleged institutional failure to prevent sexual misconduct or trafficking?",
+      "mode": "proxy",
+      "missing": "No sexual-misconduct, trafficking, or institutional-protection issue concept.",
+      "fixture_count": 2,
+      "hits": [
+        "near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    },
+    {
+      "team": "Tech E&O Litigation",
+      "question": "Which dispute alleges a technology vendor's professional service caused client loss?",
+      "mode": "proxy",
+      "missing": "No technology errors-and-omissions or professional-services subtype.",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Transactional Risks / Representations & Warranties",
+      "question": "Which engagement concerns policy coverage for a representation-and-warranty insurance claim after an acquisition?",
+      "mode": "proxy",
+      "missing": "Representations-and-warranties policy, acquisition context, and source of the insured claim.",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Transportation",
+      "question": "Which trucking claim alleges negligent selection of a motor carrier?",
+      "mode": "exact",
+      "missing": "",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Wage & Hour",
+      "question": "Which employment matter alleges unpaid overtime or other wage-and-hour violations?",
+      "mode": "exact",
+      "missing": "",
+      "fixture_count": 2,
+      "hits": [
+        "target"
+      ],
+      "included_in_error": [],
+      "missed": [],
+      "exact_set": true
+    },
+    {
+      "team": "Workplace Health & Safety",
+      "question": "Which matter concerns an employer's workplace-safety compliance obligations?",
+      "mode": "proxy",
+      "missing": "Employer safety program, inspection and applicable regulatory issue.",
+      "fixture_count": 3,
+      "hits": [
+        "closer-near-miss",
+        "target"
+      ],
+      "included_in_error": [
+        "closer-near-miss"
+      ],
+      "missed": [],
+      "exact_set": false
+    }
+  ]
+}

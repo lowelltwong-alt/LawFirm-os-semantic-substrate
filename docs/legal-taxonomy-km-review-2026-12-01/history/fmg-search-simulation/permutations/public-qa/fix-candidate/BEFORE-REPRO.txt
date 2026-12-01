@@ -1,0 +1,4 @@
+Baseline untouched claude-replay source; command mutates only an in-memory public example.
+Exit: 0
+[('actual-broker', ['other-pleading'])]
+expected no match; observed false positive

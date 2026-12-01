@@ -1,0 +1,296 @@
+{
+  "F01-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F02-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F03-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F04-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F05-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F06current-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F06past-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F07-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F08-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F09-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F11-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F12a-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F12b-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F01-attested": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "actual-pleading"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  "F08-attested": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "actual-pleading"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  "F09-attested": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "actual-pleading"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  "F11-attested": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "actual-pleading"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  "contested": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "superseded": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "conflict": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "future-review": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F12b-attested": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "late-confirmation"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  "F06past-later-known": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "actual-pleading"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  "F06past-before-end-known": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  }
+}

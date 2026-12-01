@@ -1,0 +1,435 @@
+{
+  "scope": "Montana through Wyoming alphabetically, 25 states; supplements prior partial index. Field-specific provenance distinguishes current checks from prior research.",
+  "limitations": [
+    "Unresolved is unknown, not absence.",
+    "Current pages support selected examples only; source currency and case-specific jurisdiction require further verification.",
+    "Prior indexed entries have not been independently rechecked in this batch."
+  ],
+  "rows": [
+    {
+      "state": "MT",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Justice, City and Municipal Courts",
+        "source": "https://courts.mt.gov/courts/lcourt/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NE",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://supremecourt.nebraska.gov/courts/court-appeals",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "County and Juvenile Courts",
+        "source": "https://supremecourt.nebraska.gov/courts/district-court",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NV",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://nvcourts.gov/find_a_court/district_courts",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NH",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Circuit Court, District Division",
+        "source": "https://www.courts.nh.gov/our-courts/superior-court",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NJ",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NM",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://nmcourts.gov/about-the-courts/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "Magistrate Courts",
+        "source": "https://coa.nmcourts.gov/about/our-courts/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NY",
+      "intermediate_appellate": {
+        "name": "Supreme Court, Appellate Division; Appellate Term in First and Second Departments",
+        "source": "https://www.nycourts.gov/courts/10th-jd-suffolk/structure-courts",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "NYC Civil and Criminal Courts; District, City, Town and Village Courts",
+        "source": "https://www.nycourts.gov/courts/10th-jd-suffolk/structure-courts",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "NC",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://www.nccourts.gov/help-topics/criminal-law/criminal-cases",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "District Court; magistrates hear specified small-claims matters",
+        "source": "https://www.nccourts.gov/courts/district-court",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "ND",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Municipal Courts; municipal ordinance matters",
+        "source": "https://www.ndcourts.gov/other-courts/municipal-courts",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "OH",
+      "intermediate_appellate": {
+        "name": "Courts of Appeals",
+        "source": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "Municipal and County Courts; Court of Claims is specialized",
+        "source": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "OK",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "OR",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://www.courts.oregon.gov/courts/pages/default.aspx",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "PA",
+      "intermediate_appellate": {
+        "name": "Superior and Commonwealth Courts",
+        "source": "https://www.pacourts.us/courts",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "Magisterial district and municipal courts",
+        "source": "https://www.pacourts.us/courts",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "RI",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "District Court",
+        "source": "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "SC",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Magistrate Courts",
+        "source": "https://www.sccourts.org/courts/trial-courts/magistrate-court/",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "SD",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Magistrate Courts",
+        "source": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "TN",
+      "intermediate_appellate": {
+        "name": "Court of Appeals (civil)",
+        "source": "https://old.tncourts.gov/courts/court-appeals",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "General Sessions Court",
+        "source": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "TX",
+      "intermediate_appellate": {
+        "name": "Courts of Appeals including the Fifteenth Court of Appeals",
+        "source": "https://www.txcourts.gov/about-texas-courts/courts-of-appeals/",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Justice Courts",
+        "source": "https://www.txcourts.gov/media/1459447/court-structure-chart-september-2024.pdf",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "UT",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://www.utcourts.gov/en/self-help/case-categories/appeals.html",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "Justice Courts",
+        "source": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "VT",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "VA",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "General District Courts",
+        "source": "https://www.vacourts.gov/courts/gd/home",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "WA",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://www.courts.wa.gov/self-help/appeals/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "District and Municipal Courts",
+        "source": "https://www.courts.wa.gov/self-help/appeals/",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "WV",
+      "intermediate_appellate": {
+        "name": "Intermediate Court of Appeals",
+        "source": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/about-the-court",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "Magistrate Courts",
+        "source": "https://www.courtswv.gov/info-for/public",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "WI",
+      "intermediate_appellate": {
+        "name": "Court of Appeals",
+        "source": "https://www.wicourts.gov/courts/overview/overview.htm",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "limited_local_special": {
+        "name": "Municipal Courts; ordinance violations",
+        "source": "https://www.wicourts.gov/courts/municipal/function.htm",
+        "status": "source-supported example",
+        "provenance": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    },
+    {
+      "state": "WY",
+      "intermediate_appellate": {
+        "name": null,
+        "source": null,
+        "status": "unresolved; no absence inferred",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "limited_local_special": {
+        "name": "Circuit Courts",
+        "source": "https://www.courts.state.wy.us/about-the-courts/",
+        "status": "source-supported example",
+        "provenance": "prior saved research; not freshly checked in this batch"
+      },
+      "notes": "Selected court-type examples only; do not infer case jurisdiction or a complete roster.",
+      "source_scope": "Existing index retained unless a field is marked newly checked. Examples only; unresolved does not mean absent."
+    }
+  ]
+}

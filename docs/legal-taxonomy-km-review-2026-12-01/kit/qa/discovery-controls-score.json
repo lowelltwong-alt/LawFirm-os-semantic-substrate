@@ -1,0 +1,406 @@
+{
+  "workload": "controls",
+  "method": "Synthetic document-level evaluation. R=usable; H=material near miss; U=unresolved or unjudged. Fresh scores use agreement only. Each control has three reviewed targets. Checking a result shape or returning zero verified claims is not evidence of useful verification.",
+  "hashes": {
+    "control-checker.json": "a1a85fa298522223d40fda507eb1e8641617454cacbb1b7768da0961909a008a",
+    "discovery-controls-predictions.json": "efb4b99e2d04d34fe4b6eb9d1b17cec04618344048091d5b481616f50d6529b1",
+    "evaluate_discovery.py": "a2cc7d5d9170fec2332f65611917d4e2d15444178fba572d36d71bb535c86add"
+  },
+  "by_arm": {
+    "lexical": {
+      "queries": 6,
+      "answerable": 6,
+      "with_usable_top3": 6,
+      "known_usable": 6,
+      "known_usable_top5": 6,
+      "empty_rankings": 0,
+      "empty_on_answerable": 0,
+      "displayed": 30,
+      "displayed_R": 6,
+      "displayed_H": 6,
+      "displayed_L": 6,
+      "displayed_U": 12,
+      "recall_at_5_known": 1.0
+    },
+    "sali_with_context": {
+      "queries": 6,
+      "answerable": 6,
+      "with_usable_top3": 0,
+      "known_usable": 6,
+      "known_usable_top5": 0,
+      "empty_rankings": 6,
+      "empty_on_answerable": 6,
+      "displayed": 0,
+      "recall_at_5_known": 0.0
+    },
+    "discovery": {
+      "queries": 6,
+      "answerable": 6,
+      "with_usable_top3": 6,
+      "known_usable": 6,
+      "known_usable_top5": 6,
+      "empty_rankings": 0,
+      "empty_on_answerable": 0,
+      "displayed": 25,
+      "displayed_R": 6,
+      "displayed_H": 6,
+      "displayed_L": 6,
+      "displayed_U": 7,
+      "recall_at_5_known": 1.0
+    }
+  },
+  "tasks": {
+    "T01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "dev-102",
+            "R"
+          ],
+          [
+            "dev-103",
+            "H"
+          ],
+          [
+            "dev-104",
+            "L"
+          ],
+          [
+            "dev-116",
+            "U"
+          ],
+          [
+            "dev-110",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-102"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "dev-102"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "dev-102",
+            "R"
+          ],
+          [
+            "dev-103",
+            "H"
+          ],
+          [
+            "dev-104",
+            "L"
+          ],
+          [
+            "dev-109",
+            "U"
+          ],
+          [
+            "dev-108",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-102"
+        ]
+      }
+    },
+    "T03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "dev-107",
+            "L"
+          ],
+          [
+            "dev-105",
+            "R"
+          ],
+          [
+            "dev-106",
+            "H"
+          ],
+          [
+            "dev-110",
+            "U"
+          ],
+          [
+            "dev-104",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-105"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "dev-105"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "dev-105",
+            "R"
+          ],
+          [
+            "dev-107",
+            "L"
+          ],
+          [
+            "dev-106",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-105"
+        ]
+      }
+    },
+    "L04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "dev-110",
+            "L"
+          ],
+          [
+            "dev-108",
+            "R"
+          ],
+          [
+            "dev-109",
+            "H"
+          ],
+          [
+            "dev-104",
+            "U"
+          ],
+          [
+            "dev-102",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-108"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "dev-108"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "dev-110",
+            "L"
+          ],
+          [
+            "dev-108",
+            "R"
+          ],
+          [
+            "dev-109",
+            "H"
+          ],
+          [
+            "dev-104",
+            "U"
+          ],
+          [
+            "dev-103",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-108"
+        ]
+      }
+    },
+    "C04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "dev-113",
+            "L"
+          ],
+          [
+            "dev-111",
+            "R"
+          ],
+          [
+            "dev-112",
+            "H"
+          ],
+          [
+            "dev-102",
+            "U"
+          ],
+          [
+            "dev-117",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-111"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "dev-111"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "dev-113",
+            "L"
+          ],
+          [
+            "dev-111",
+            "R"
+          ],
+          [
+            "dev-112",
+            "H"
+          ],
+          [
+            "dev-102",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-111"
+        ]
+      }
+    },
+    "M02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "dev-114",
+            "R"
+          ],
+          [
+            "dev-116",
+            "L"
+          ],
+          [
+            "dev-115",
+            "H"
+          ],
+          [
+            "dev-107",
+            "U"
+          ],
+          [
+            "dev-110",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-114"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "dev-114"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "dev-114",
+            "R"
+          ],
+          [
+            "dev-116",
+            "L"
+          ],
+          [
+            "dev-115",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-114"
+        ]
+      }
+    },
+    "O04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "dev-117",
+            "R"
+          ],
+          [
+            "dev-119",
+            "L"
+          ],
+          [
+            "dev-118",
+            "H"
+          ],
+          [
+            "dev-103",
+            "U"
+          ],
+          [
+            "dev-105",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-117"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "dev-117"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "dev-117",
+            "R"
+          ],
+          [
+            "dev-119",
+            "L"
+          ],
+          [
+            "dev-118",
+            "H"
+          ],
+          [
+            "dev-105",
+            "U"
+          ],
+          [
+            "dev-103",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "dev-117"
+        ]
+      }
+    }
+  }
+}

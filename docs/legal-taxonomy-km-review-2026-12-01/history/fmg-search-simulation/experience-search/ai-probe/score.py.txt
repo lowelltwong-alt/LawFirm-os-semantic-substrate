@@ -1,0 +1,51 @@
+"""Score one frozen model proposal per synthetic record, including its passage citations."""
+import hashlib
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+LOCK = {
+    "inputs.json": "5fb4fcf9ea54ea43720910e357377d60ab17291d810bd304b6e3be25e0e750ac",
+    "expected.json": "0aaeeff50d951b45bb98fdd9fa1cffdc4fbdd819cf158f1010ef72831acba34f",
+}
+
+
+def read(name):
+    return json.loads((HERE / name).read_text(encoding="utf-8-sig"))
+
+
+def main():
+    for name, sha in LOCK.items():
+        assert hashlib.sha256((HERE / name).read_bytes()).hexdigest() == sha
+    cases = {r["id"]:r for r in read("inputs.json")["cases"]}
+    expected, proposed = read("expected.json"), read("proposals.json")
+    assert expected.keys() == proposed.keys() == cases.keys()
+    checks = []
+    for rid, (direction, direction_ids, state, state_ids) in expected.items():
+        row, known = proposed[rid], cases[rid]["passages"].keys()
+        for field, ids_key, target, needed in [
+            ("direction","direction_evidence",direction,direction_ids),
+            ("assignment_state","state_evidence",state,state_ids),
+        ]:
+            cited = set(row[ids_key])
+            checks.append({"id":rid,"field":field,"expected":target,"proposal":row[field],
+                           "label_correct":row[field]==target,"expected_unknown":target=="unknown",
+                           "evidence_ids_valid":cited <= known,
+                           "required_evidence_present":set(needed) <= cited,
+                           "unsupported_assertion":target=="unknown" and row[field]!="unknown"})
+    results = {"source":"Eight synthetic narratives, frozen model-generated expectations; independent model response.",
+               "input_sha256":LOCK, "fields":len(checks),
+               "correct":sum(c["label_correct"] for c in checks),
+               "unknown_targets":sum(c["expected_unknown"] for c in checks),
+               "unsupported_assertions":sum(c["unsupported_assertion"] for c in checks),
+               "all_required_citations_for_supported_targets":
+                   all(c["evidence_ids_valid"] and c["required_evidence_present"]
+                       for c in checks if not c["expected_unknown"]),
+               "limits":"Bounded input and assigned labels. ID checks establish citation existence and required evidence coverage; they do not authenticate the underlying text. An explicit recent continuing assignment was acceptable by fixture convention.",
+               "checks":checks}
+    (HERE/"score.json").write_text(json.dumps(results,indent=2)+"\n",encoding="utf-8")
+    print({k:v for k,v in results.items() if k not in {"input_sha256","checks","limits","source"}})
+
+
+if __name__ == "__main__":
+    main()

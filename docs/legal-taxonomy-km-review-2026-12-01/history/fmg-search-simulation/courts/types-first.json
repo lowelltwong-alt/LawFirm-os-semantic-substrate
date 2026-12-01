@@ -1,0 +1,30 @@
+{
+  "scope": "AL–MO: source-supported examples checked 2026-11-25. Not an exhaustive roster, filing guide, or proof that unlisted types are absent. Divisions are identified as such. CT structure page was blocked; no structural conclusion inferred.",
+  "rows": [
+    {"state":"AL","intermediate":"Court of Civil Appeals","local_or_special":null,"source":"https://judicial.alabama.gov/appellate/civilappeals","status":"intermediate supported; local unresolved"},
+    {"state":"AK","intermediate":"Court of Appeals (criminal and specified matters)","local_or_special":"District Court","source":"https://courts.alaska.gov/main/ctinfo.htm","status":"source-supported"},
+    {"state":"AZ","intermediate":"Court of Appeals","local_or_special":"Justice and Municipal Courts","source":"https://www.azcourts.gov/guidetoazcourts/HowArizonaCourtsareOrganized.aspx","status":"source-supported"},
+    {"state":"AR","intermediate":"Court of Appeals","local_or_special":"State District Courts","source":"https://arcourts.gov/sites/default/files/Arkansas-Court-Structure.pdf","status":"source-supported; chart as of 2025"},
+    {"state":"CA","intermediate":"Courts of Appeal","local_or_special":"Superior Court appellate division","source":"https://selfhelp.courts.ca.gov/appeals/which-court","status":"source-supported division; not separate trial court"},
+    {"state":"CO","intermediate":"Court of Appeals","local_or_special":"County and Water Courts","source":"https://www.courts.state.co.us/Courts/County/Index.cfm?County_ID=20","status":"source-supported"},
+    {"state":"CT","intermediate":null,"local_or_special":null,"source":"https://eservices.jud.ct.gov/login.aspx?ReturnUrl=%2FCourtEventsSearchByJuris.aspx","status":"unresolved; judicial structure page blocked; e-services names courts but does not establish roles"},
+    {"state":"DE","intermediate":"Superior Court hears specified lower-court appeals","local_or_special":"Justice of the Peace Court; Court of Common Pleas; Family Court","source":"https://courts.delaware.gov/overview.aspx","status":"source-supported; appellate function of trial court, not claim of separate intermediate court"},
+    {"state":"FL","intermediate":"District Courts of Appeal","local_or_special":"County Courts","source":"https://www.flcourts.gov/Courts-System/court-structure","status":"source-supported"},
+    {"state":"GA","intermediate":"Court of Appeals","local_or_special":"State, juvenile, probate, magistrate and municipal courts","source":"https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/","status":"source-supported"},
+    {"state":"HI","intermediate":"Intermediate Court of Appeals","local_or_special":"Family and District Courts","source":"https://www.courts.state.hi.us/courts/court_structure","status":"source-supported"},
+    {"state":"ID","intermediate":"Court of Appeals","local_or_special":"Magistrate division of District Courts","source":"https://isc.idaho.gov/about-the-courts","status":"source-supported; magistrate is a division"},
+    {"state":"IL","intermediate":"Appellate Court","local_or_special":null,"source":"https://www.illinoiscourts.gov/courts/appellate-court/","status":"intermediate supported; local unresolved"},
+    {"state":"IN","intermediate":"Court of Appeals","local_or_special":"City and Town Courts","source":"https://www.in.gov/courts/about/","status":"source-supported"},
+    {"state":"IA","intermediate":"Court of Appeals; cases transferred by Supreme Court","local_or_special":null,"source":"https://www.iowacourts.gov/iowa-courts","status":"intermediate supported; local unresolved"},
+    {"state":"KS","intermediate":"Court of Appeals","local_or_special":null,"source":"https://kscourts.gov/About-the-Courts","status":"intermediate supported; local unresolved"},
+    {"state":"KY","intermediate":"Court of Appeals","local_or_special":"District Court; Family Court division of Circuit Court","source":"https://www.kycourts.gov/Courts/Pages/default.aspx/1000","status":"source-supported; Family Court is a division"},
+    {"state":"LA","intermediate":"Courts of Appeal","local_or_special":"City, parish, family or juvenile courts","source":"https://www.lasc.org/community_outreach/documents/Activity_Book.pdf","status":"source-supported examples; document may age"},
+    {"state":"ME","intermediate":"Superior Court hears specified small claims and eviction appeals","local_or_special":"District Court","source":"https://www.courts.maine.gov/help/appeals.html","status":"source-supported specific appellate function; no separate intermediate level inferred"},
+    {"state":"MD","intermediate":"Appellate Court of Maryland","local_or_special":"District Court; Orphans' Court","source":"https://www.mdcourts.gov/courts/about","status":"source-supported"},
+    {"state":"MA","intermediate":"Appeals Court","local_or_special":"Boston Municipal and District Court departments; Housing Court","source":"https://www.mass.gov/info-details/massachusetts-law-about-state-courts","status":"source-supported; departments of Trial Court"},
+    {"state":"MI","intermediate":"Court of Appeals","local_or_special":"District and Probate Courts; Court of Claims","source":"https://www.courts.michigan.gov/courts","status":"source-supported"},
+    {"state":"MN","intermediate":"Court of Appeals","local_or_special":null,"source":"https://mncourts.gov/about-the-courts","status":"intermediate supported; local unresolved"},
+    {"state":"MS","intermediate":"Court of Appeals","local_or_special":"County, Justice and Municipal Courts","source":"https://courts.ms.gov/aboutcourts/aboutthecourts.php","status":"source-supported"},
+    {"state":"MO","intermediate":"Court of Appeals","local_or_special":"Municipal divisions of Circuit Court","source":"https://www.courts.mo.gov/file/13th%20circuit%20Local%20Court%20Rules%20-01-01-09.pdf","status":"specific local circuit example; historical rules require current verification"}
+  ]
+}

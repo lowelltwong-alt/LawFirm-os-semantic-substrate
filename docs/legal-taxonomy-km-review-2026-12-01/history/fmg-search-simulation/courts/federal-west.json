@@ -1,0 +1,98 @@
+[
+  {
+    "input": "Complaint alleges a federal statute violation; the clerk opens a civil action for fact finding and trial.",
+    "context": "Synthetic; Colorado, 2025. Filed in the U.S. District Court, District of Colorado; no prior judgment.",
+    "expected": "Federal district-court original trial proceeding.",
+    "wrong": "Tenth Circuit appeal, because the case raises federal law.",
+    "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts",
+    "rule": "U.S. district courts are federal trial courts; they hear nearly all categories of federal civil and criminal cases within jurisdictional limits."
+  },
+  {
+    "input": "Appellant asks a three-judge panel to set aside a final judgment entered by a U.S. district court.",
+    "context": "Synthetic; Colorado, 2025. The appealed judgment is from the District of Colorado; no new evidence is offered.",
+    "expected": "U.S. Court of Appeals for the Tenth Circuit, appellate review.",
+    "wrong": "A second federal district-court trial.",
+    "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-courts-appeals",
+    "rule": "Courts of appeals review district-court decisions; they do not retry cases or hear new evidence."
+  },
+  {
+    "input": "A debtor's Chapter 11 case is filed and the court will hear a motion concerning the debtor's plan.",
+    "context": "Synthetic; Nevada, 2025. First-instance proceeding in the U.S. Bankruptcy Court for the District of Nevada.",
+    "expected": "Federal bankruptcy court proceeding, a unit of the district court.",
+    "wrong": "A U.S. district-court trial in the ordinary district docket, or a bankruptcy appeal.",
+    "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts",
+    "rule": "Each federal judicial district includes a U.S. bankruptcy court as a unit of the district court."
+  },
+  {
+    "input": "Debtor files a notice of appeal and elects the Ninth Circuit Bankruptcy Appellate Panel to review a bankruptcy court order.",
+    "context": "Synthetic; California, 2025. Appeal is assigned to the Ninth Circuit BAP; no direct-appeal certification is stated.",
+    "expected": "Bankruptcy Appellate Panel appellate proceeding.",
+    "wrong": "Bankruptcy-court trial proceeding or automatic regional circuit-court appeal.",
+    "source": "https://www.bap9.uscourts.gov/appeal-process",
+    "rule": "A BAP appeal is review by three bankruptcy judges of a bankruptcy-court decision."
+  },
+  {
+    "input": "A party appeals a bankruptcy order and elects the U.S. District Court to hear the appeal.",
+    "context": "Synthetic; Utah, 2025. The Notice of Appeal and Statement of Election specifies District Court review under the District of Utah procedure.",
+    "expected": "U.S. District Court for the District of Utah acting as the bankruptcy appellate forum.",
+    "wrong": "Tenth Circuit review as the immediate next court, or BAP review despite the election.",
+    "source": "https://www.utb.uscourts.gov/appeal-information",
+    "rule": "In Utah, bankruptcy appeals generally go to the BAP unless an eligible party elects district-court review; later appeals go to the Tenth Circuit."
+  },
+  {
+    "input": "A contractor seeks monetary relief for the United States' alleged breach of a federal procurement contract.",
+    "context": "Synthetic; nationwide federal matter, 2025. Claim is against the United States under a contract; no district-court filing is specified.",
+    "expected": "Potential U.S. Court of Federal Claims matter; confirm statutory jurisdiction and claim details.",
+    "wrong": "Assume any suit involving the federal government belongs in a U.S. District Court.",
+    "source": "https://www.uscfc.uscourts.gov/node/153",
+    "rule": "The Court of Federal Claims hears primarily money claims against the United States founded on statutes, regulations, or contracts; this does not establish jurisdiction for every government-related dispute."
+  },
+  {
+    "input": "Importer challenges a federal customs classification decision under U.S. customs law.",
+    "context": "Synthetic; nationwide federal civil matter, 2025. The dispute arises from a customs classification; no appeal history stated.",
+    "expected": "Potential U.S. Court of International Trade proceeding; verify the specific statutory route.",
+    "wrong": "Ordinary federal district-court case merely because a federal agency is involved.",
+    "source": "https://www.cit.uscourts.gov/",
+    "rule": "The Court of International Trade has nationwide jurisdiction over civil actions arising out of U.S. customs and international-trade laws."
+  },
+  {
+    "input": "Petition seeks review of a Texas court of appeals' civil judgment; the Texas Supreme Court grants review.",
+    "context": "Synthetic; Texas, 2025. Civil matter; intermediate state appellate judgment under review.",
+    "expected": "Supreme Court of Texas, final state appellate court for civil matters.",
+    "wrong": "Texas Court of Criminal Appeals, because it is a statewide court of last resort.",
+    "source": "https://txcourts.gov/supreme/",
+    "rule": "The Supreme Court of Texas is the court of last resort for civil matters."
+  },
+  {
+    "input": "After a Texas intermediate appellate court affirms a felony conviction, the defendant seeks discretionary review in the Court of Criminal Appeals.",
+    "context": "Synthetic; Texas, 2025. State criminal appeal; no federal habeas proceeding is described.",
+    "expected": "Texas Court of Criminal Appeals, highest Texas court for criminal cases.",
+    "wrong": "Supreme Court of Texas, based only on the word 'Supreme' or 'highest court.'",
+    "source": "https://www.txcourts.gov/cca/",
+    "rule": "The Texas Court of Criminal Appeals is the state's highest court for criminal cases."
+  },
+  {
+    "input": "A party asks the Oklahoma Supreme Court to review a civil judgment from an Oklahoma district court.",
+    "context": "Synthetic; Oklahoma, 2025. Civil state appeal; no criminal charge or federal claim is stated.",
+    "expected": "Oklahoma Supreme Court civil appellate route; do not assume the intermediate court is last resort.",
+    "wrong": "Oklahoma Court of Criminal Appeals, or a federal circuit court because this is an appeal.",
+    "source": "https://oklahoma.gov/top/agency/219.html",
+    "rule": "Oklahoma district-court civil appeals are considered by the Oklahoma Supreme Court; criminal appeals go to the Court of Criminal Appeals."
+  },
+  {
+    "input": "A defendant appeals an Oklahoma criminal conviction from a district court to the Oklahoma Court of Criminal Appeals.",
+    "context": "Synthetic; Oklahoma, 2025. State criminal appeal; no civil claims are included in the excerpt.",
+    "expected": "Oklahoma Court of Criminal Appeals, state court of last resort in criminal matters.",
+    "wrong": "Oklahoma Supreme Court, assuming the state has one undivided highest court for all appeals.",
+    "source": "https://www.okcca.net/",
+    "rule": "The Oklahoma Court of Criminal Appeals is the highest Oklahoma court with appellate jurisdiction in criminal cases."
+  },
+  {
+    "input": "The Supreme Court docket marks a state-versus-state complaint as an original-jurisdiction matter, filed there in the first instance.",
+    "context": "Synthetic; federal, 2025. Two states are named parties; the docket identifies original jurisdiction, not review of a lower-court judgment.",
+    "expected": "U.S. Supreme Court original-jurisdiction proceeding.",
+    "wrong": "Ordinary appellate review, because all Supreme Court matters must arrive from a lower court.",
+    "source": "https://www.supremecourt.gov/about/courtatwork.aspx",
+    "rule": "The Constitution gives the Supreme Court original jurisdiction in cases affecting ambassadors and cases in which a state is a party; its other listed jurisdiction is appellate."
+  }
+]

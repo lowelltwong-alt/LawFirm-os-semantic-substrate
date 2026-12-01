@@ -1,0 +1,130 @@
+[
+  {
+    "state": "AL",
+    "patch": {
+      "wc_body": "Under Ala. Code §25-5-81(a)(1), disputed compensation claims proceed to the circuit court; the judge who would hear the corresponding tort action hears and determines the dispute.",
+      "wc_step": "A party submits the compensation controversy to the circuit court; the judge determines the disputed claim and enters a decision.",
+      "wc_limit": "The statute's circuit-court adjudication is distinct from Workers' Compensation Division administration or ombudsman assistance; the agency does not decide the court claim.",
+      "wc_url": "https://alison.legislature.state.al.us/code-of-alabama?section=25-5-81",
+      "adr_program": "Alabama Appellate Mediation Program",
+      "adr_kind": "mediation",
+      "adr_scope": "Alabama appellate rules make represented civil matters within the jurisdiction of the Supreme Court or Court of Civil Appeals eligible for referral; the program screens cases and handles referred appeals.",
+      "adr_limit": "Eligibility is not proof that a particular appeal was referred or settled. A mediator cannot impose settlement; an agreement may lead to a stipulated disposition, while impasse returns the appeal to the docket. §6-6-20 is titled Mandatory Mediation Prior to Trial, but this entry does not infer that any specific case is subject to an order.",
+      "adr_url": "https://judicial.alabama.gov/docs/mediation/rules.pdf"
+    },
+    "evidence": [
+      {
+        "field": "wc_body/wc_step",
+        "locator": "Ala. Code §25-5-81(a)(1), 'Commencement of action in circuit court' and procedure for disputed compensation claims."
+      },
+      {
+        "field": "adr_scope/adr_limit",
+        "locator": "Alabama Rules of Appellate Mediation, Rule 2(b) (eligible civil matters), Rule 2(c) (screening), Rule 6 (mediator role/no imposed settlement), and disposition-on-settlement/impasse provisions; official PDF."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Ala. Code §6-6-26 search display gives Division 2 title 'Mandatory Mediation Prior to Trial' and identifies §6-6-20. No claim made about case-specific mandatory referral."
+      }
+    ]
+  },
+  {
+    "state": "CT",
+    "patch": {
+      "adr_program": "Ezequiel Santiago Foreclosure Mediation Program (Connecticut statute)",
+      "adr_kind": "court-connected mediation",
+      "adr_scope": "Connecticut General Statutes §§49-31k to 49-31n provide mediation in qualifying foreclosure actions involving defined residential property/owner-occupant mortgagors and religious-organization property; the statutory objective is to seek an agreement to avoid or facilitate foreclosure.",
+      "adr_limit": "This is a foreclosure-specific process with statutory eligibility and period limitations, not general civil mediation. The mediator facilitates parties' effort to agree; referral/participation alone does not vacate the foreclosure claim or itself determine liability or impose settlement.",
+      "adr_url": "https://www.cga.ct.gov/current/pub/chap_846.htm#sec_49-31l"
+    },
+    "evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Conn. Gen. Stat. §49-31k definitions and program objectives; §49-31l notice and procedure; §§49-31m–49-31n program and mediation process."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Conn. Gen. Stat. §49-31k(7) describes objectives as determining whether parties can reach agreement to avoid or facilitate foreclosure; §49-31l–n govern program process. Statute text retrieved from official CT General Assembly Chapter 846 page."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "patch": {
+      "adr_program": "Eleventh Judicial Circuit Court Mediation Program",
+      "adr_kind": "mediation",
+      "adr_scope": "The court's program covers in-house family, dependency and County Court Civil mediation, including landlord-tenant and small-claims matters; Circuit Civil matters may be referred to private mediation.",
+      "adr_limit": "Mediator facilitates; does not decide the case. Any resolution depends on party agreement, and an impasse returns the matter to court. The page separately describes private arbitration as an option in some circuit civil cases; arbitration is not mediation.",
+      "adr_url": "https://www.jud11.flcourts.org/Mediation"
+    },
+    "evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Eleventh Judicial Circuit, Mediation, 'Mediation Services' and categories for Family, Dependency, County Court Civil, Circuit Civil."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Eleventh Judicial Circuit, Mediation, description of mediator's facilitative role and return to court on impasse; separate text distinguishes private arbitration."
+      }
+    ]
+  },
+  {
+    "state": "GA",
+    "patch": {
+      "adr_program": "Fulton County Superior Court ADR Program",
+      "adr_kind": "mediation",
+      "adr_scope": "The Fulton County Superior Court ADR Program provides mediation for Superior and State Court matters, as listed by the Georgia Office of Dispute Resolution.",
+      "adr_limit": "The directory supports the program and listed court types/service, not that every case is referred or settles. Mediation facilitates resolution; it is not an arbitrator's binding award or a court judgment.",
+      "adr_url": "https://godr.org/find-a-program/"
+    },
+    "evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Georgia Office of Dispute Resolution 'Find a Program', entry 'Fulton County ADR Program': court types 'Superior, State'; service 'Mediation'."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Separate official Superior Court of Fulton County ADR page says ADR offers resolution through mediation rather than litigation and describes scheduling; no claim of automatic referral."
+      }
+    ]
+  },
+  {
+    "state": "ID",
+    "patch": {
+      "adr_program": "Idaho Rules of Civil Procedure Rule 37.1, Mediation of Civil Cases",
+      "adr_kind": "mediation",
+      "adr_scope": "Rule 37.1 applies to civil cases in Idaho district courts and permits referral to mediation, including by party motion, at a Rule 16 conference, or by the court when appropriate with notice.",
+      "adr_limit": "Mediation is neutral-assisted, and any agreement rests on the parties' decisions. A referral does not itself resolve the merits; the court retains case-management authority.",
+      "adr_url": "https://isc.idaho.gov/ircp60-new"
+    },
+    "evidence": [
+      {
+        "field": "adr_scope",
+        "locator": "Idaho Supreme Court, Idaho Rules of Civil Procedure Rule 37.1(b)–(e): all civil cases may be referred, referral pathways, mediator selection."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Rule 37.1(a), definition and party decision-making; Rule 37.1(c), court retains authority; official Idaho Supreme Court rule page."
+      }
+    ]
+  },
+  {
+    "state": "KY",
+    "patch": {
+      "adr_program": "Kentucky Rules of Civil Procedure CR 99 Mediation",
+      "adr_kind": "mediation",
+      "adr_scope": "CR 99 applies to mediation ordered by a Kentucky trial court; the court may refer a case or part of a case on its own motion or a party's motion after case-specific consideration.",
+      "adr_limit": "The rule bars blanket referral policies and says the mediator facilitates while decision-making remains with parties. Referral is not a judgment, binding arbitration award, automatic stay, or proof of settlement.",
+      "adr_url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202204.pdf"
+    },
+    "evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Kentucky Supreme Court Order 2022-04, CR 99.01(4), CR 99.02 and CR 99.03, pages 1–2: court-ordered trial mediation, case-specific referral authority and factors."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "CR 99.02 (mediator facilitates; decisions remain with parties), CR 99.03 (no blanket referral), CR 99.04 (no stay unless ordered/agreed), pages 1–2."
+      }
+    ]
+  }
+]

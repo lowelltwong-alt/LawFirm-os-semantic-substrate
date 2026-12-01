@@ -1,0 +1,46 @@
+"""Run six openly authored practice controls, including close and incomplete records."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "reference"))
+from evidence_search import EvidenceSearch
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    args = parser.parse_args()
+    fixture = HERE / "answerability-controls.json"
+    task_path = HERE / "tasks.json"
+    cases = read(fixture)
+    search = EvidenceSearch(args.sali_owl, cases["records"])
+    queries = {t["id"]: t["query"] for t in read(task_path)["tasks"]}
+    outcomes = []
+    for requirement in cases["expectations"]:
+        task = requirement["task"]
+        for arm in ("lexical", "sali_only", "sali_with_context"):
+            found = search.search(queries[task], mode=arm, as_of="2026-12-01", known_by="2026-12-01")
+            ids = [hit["id"] for hit in found["matches"]]
+            def rank(record):
+                return ids.index(record) + 1 if record in ids else None
+            outcomes.append(dict(task=task, query=queries[task], arm=arm, status=found["status"], reason=found.get("reason"),
+                                 ids=ids, positive_rank=rank(requirement["positive"]),
+                                 near_miss_rank=rank(requirement["near_miss"]), unknown_rank=rank(requirement["unknown"])))
+    paths = [Path(__file__), fixture, task_path, args.sali_owl, ROOT / "reference" / "evidence_search.py",
+             ROOT / "reference" / "sali-search-lexicon.json"]
+    print(json.dumps({"scope": "Open development controls; ranks against author targets. Consult the separate blind control check.",
+                      "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},
+                      "results": outcomes}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

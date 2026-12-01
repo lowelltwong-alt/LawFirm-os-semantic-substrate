@@ -1,0 +1,39 @@
+import copy, hashlib, tempfile, unittest
+from pathlib import Path
+import verify_exception_evidence as v
+
+class VerifierTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        self.root=Path(self.tmp.name); self.source=self.root/'source.txt'; self.source.write_bytes(b'original')
+        sha=hashlib.sha256(b'original').hexdigest()
+        self.entry={'id':'LF-EX-001','title':'Example','kind':'test','observed_on':'2026-11-25','question':'Q','observed':'O',
+                    'required':'R','disposition':'D','blast_radius':'B','residual':'L','owner_role':'owner',
+                    'recheck':'again','human_approval':'none','access':'public','replay':'command and result',
+                    'provenance_note':'source scope','artifacts':[{'path':'source.txt','sha256':sha,'bytes':8,'pinpoint':'line 1'}],
+                    'upstream':[{'authority':'Source','url':'https://example.org/record','edition':'v1','pinpoint':'p1',
+                                 'accessed_on':'2026-11-25','retention':'local','raw_sha256':sha,'local_snapshot_path':'source.txt'}]}
+        self.ledger={'entries':[self.entry]}
+    def test_valid_and_render(self):
+        self.assertEqual(v.verify(self.ledger,self.root)['snapshots'],1)
+        text=v.markdown(self.ledger,self.root,self.root/'cards.md')
+        self.assertIn('[Source](https://example.org/record)',text); self.assertIn('[source.txt](source.txt)',text)
+        self.assertIn('<a id="lf-ex-001"></a>',text)
+        self.assertIn('External sources',text)
+        self.assertIn('Local QA',text)
+    def test_empty_register_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'empty exception register'):
+            v.verify({'entries': []}, self.root)
+    def test_changed_snapshot_bytes_rejected(self):
+        # Artifact pin follows modified bytes so the independent upstream hash catches the change.
+        self.source.write_bytes(b'modified'); self.entry['artifacts'][0]['sha256']=hashlib.sha256(b'modified').hexdigest()
+        with self.assertRaisesRegex(ValueError,'snapshot bytes'): v.verify(self.ledger,self.root)
+    def test_missing_locator_rejected(self):
+        self.entry['artifacts'][0]['pinpoint']=' '
+        with self.assertRaisesRegex(ValueError,'locator'): v.verify(self.ledger,self.root)
+    def test_missing_replay_and_provenance_rejected(self):
+        for field in ('replay','provenance_note'):
+            sample=copy.deepcopy(self.ledger); sample['entries'][0][field]=''
+            with self.assertRaisesRegex(ValueError,field): v.verify(sample,self.root)
+
+if __name__=='__main__': unittest.main()

@@ -1,0 +1,134 @@
+import copy
+import unittest
+from engagement import read_bundle
+from interop import Vocabulary
+from .option import HERE, load_vocabulary
+from .role_search import search, verified_search
+
+class ScopedProofTests(unittest.TestCase):
+    def setUp(self):
+        self.packet = read_bundle(HERE / 'role-search.example.json')
+        self.model = Vocabulary(load_vocabulary(True))
+        self.packet['proof_mode'] = 'scoped-v1'
+        common = dict(engagement='actual-broker', proceeding='actual-trial', party='broker',
+                      firm='our-firm', authenticity='verified', status='current', reviewed_on='2026-02-01', reviewer='synthetic-reviewer', effective_from='2026-01-02')
+        self.packet['proof'] = [dict(common, evidence=e, purpose=p, **({'issue': 'issue-negligent-carrier-selection'} if p == 'assertion' else {}))
+                                for e,p in [('actual-letter','representation'),('actual-pleading','assertion'),
+                                            ('actual-letter','client'),('actual-letter','counsel'),('actual-pleading','litigation-role')]]
+
+    def results(self):
+        return search(self.model, self.packet)['our-broker-defense']
+
+    def test_public_example_with_attested_proof(self):
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+
+    def test_explicit_verified_entrypoint_and_legacy_contract(self):
+        result = verified_search(self.model, self.packet)
+        self.assertEqual('scoped-v1', result['proof_mode'])
+        self.assertEqual('human-attested-not-independently-authenticated', result['provenance'])
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in result['results']['our-broker-defense']])
+        for mode in (None, 'scoped-v2', 'legacy'):
+            with self.subTest(mode=mode):
+                packet=copy.deepcopy(self.packet)
+                if mode is None: packet.pop('proof_mode')
+                else: packet['proof_mode']=mode
+                with self.assertRaisesRegex(ValueError, 'requires proof_mode'):
+                    verified_search(self.model, packet)
+        legacy=copy.deepcopy(self.packet); legacy.pop('proof_mode'); legacy.pop('proof')
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in search(self.model,legacy)['our-broker-defense']])
+
+    def test_foreign_pleading_baseline_reproducer(self):
+        self.packet['assertions'][0]['evidence'] = 'other-pleading'
+        self.assertEqual([], self.results())
+
+    def test_other_firm_letter_cannot_support_representation(self):
+        self.packet['representations'][0]['evidence'] = 'other-letter'
+        self.assertEqual([], self.results())
+
+    def test_scope_and_proof_states_fail_closed(self):
+        for field, value in [('engagement','other-firm'),('proceeding','second-trial'),
+                             ('party','carrier'),('firm','outside-firm'),('issue','wrong-issue'),
+                             ('authenticity','unknown'),('authenticity','contested'),
+                             ('status','contested'),('status','superseded'),('reviewed_on','2027-01-01')]:
+            with self.subTest(field=field,value=value):
+                original = copy.deepcopy(self.packet['proof'])
+                self.packet['proof'][1][field] = value
+                self.assertEqual([], self.results())
+                self.packet['proof'] = original
+
+    def test_missing_and_conflicting_attestations_fail_closed(self):
+        self.packet['proof'].pop()
+        self.assertEqual([], self.results())
+        self.setUp()
+        self.packet['proof'].append(dict(self.packet['proof'][1], authenticity='contested'))
+        self.assertEqual([], self.results())
+
+    def test_unverified_end_evidence_cannot_hide_a_conflict(self):
+        row = dict(self.packet['assertions'][0], state='disputed', period={'from':'2026-01-02','until':'2026-02-01'}, end_evidence='actual-pleading')
+        self.packet['assertions'].append(row)
+        # Even an ended dispute needs a separately attested termination source.
+        self.assertEqual([], self.results())
+        self.packet['proof'].append(dict(self.packet['proof'][1], purpose='end-assertion'))
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+
+    def test_missing_proof_mode_payload(self):
+        del self.packet['proof']
+        self.assertEqual([], self.results())
+
+    def test_future_termination_is_not_used_before_its_effective_date(self):
+        self.packet['bundle']['evidence'].append({'id':'future-end','kind':'pleading','date':'2026-02-20','description':'synthetic amendment'})
+        self.packet['assertions'][0]['period']['until'] = '2026-03-01'
+        self.packet['assertions'][0]['end_evidence'] = 'future-end'
+        self.packet['queries'][0].update(as_of='2026-02-01', known_by='2026-02-01')
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+        self.packet['queries'][0].update(as_of='2026-02-28', known_by='2026-02-28')
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+        self.packet['queries'][0].update(as_of='2026-03-01', known_by='2026-02-28')
+        self.assertEqual([], self.results())
+
+    def test_unverified_known_termination_cannot_hide_conflicting_fact(self):
+        self.packet['bundle']['evidence'].append({'id':'amendment','kind':'pleading','date':'2026-02-20','description':'synthetic amendment'})
+        row = dict(self.packet['assertions'][0], state='disputed', period={'from':'2026-01-02','until':'2026-03-01'}, end_evidence='amendment')
+        self.packet['assertions'].append(row)
+        query=self.packet['queries'][0]
+        query.update(as_of='2026-02-01', known_by='2026-02-01')
+        self.assertEqual([], self.results())  # known dispute is still active
+        query.update(as_of='2026-03-01', known_by='2026-02-19')
+        self.assertEqual([], self.results())  # termination unknown; dispute persists
+        query.update(as_of='2026-03-01', known_by='2026-02-20')
+        self.assertEqual([], self.results())  # known end is not yet attested
+        self.packet['proof'].append(dict(self.packet['proof'][1], evidence='amendment', purpose='end-assertion', reviewed_on='2026-02-20'))
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+        self.packet['proof'][-1]['status'] = 'contested'
+        self.assertEqual([], self.results())
+
+    def test_future_dispute_cannot_suppress_as_known_result(self):
+        self.packet['bundle']['evidence'].append({'id':'future-dispute','kind':'pleading','date':'2026-03-01','description':'synthetic later dispute'})
+        self.packet['assertions'].append(dict(self.packet['assertions'][0], evidence='future-dispute', state='disputed', period={'from':'2026-03-01'}))
+        self.packet['queries'][0].update(as_of='2026-02-01', known_by='2026-02-01')
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+
+    def test_future_representation_dispute_and_proof_status_do_not_rewrite_past(self):
+        self.packet['bundle']['evidence'].append({'id':'future-letter','kind':'engagement-letter','date':'2026-05-01','description':'synthetic later dispute'})
+        self.packet['representations'].append(dict(self.packet['representations'][0], evidence='future-letter', state='disputed', period={'from':'2026-05-01'}))
+        self.packet['proof'].append(dict(self.packet['proof'][0], status='contested', reviewed_on='2026-05-01', effective_from='2026-05-01'))
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+        self.packet['queries'][0].update(as_of='2026-05-01', known_by='2026-05-01')
+        self.assertEqual([], self.results())
+
+    def test_future_role_dispute_and_future_authenticity_version(self):
+        self.packet['bundle']['evidence'].append({'id':'future-role','kind':'pleading','date':'2026-05-01','description':'synthetic later role dispute'})
+        role = next(r for r in self.packet['bundle']['roles'] if r['engagement']=='actual-broker' and r['role']=='defendant')
+        self.packet['bundle']['roles'].append(dict(role, evidence='future-role', state='disputed', period={'from':'2026-05-01'}))
+        self.packet['proof'].append(dict(self.packet['proof'][4], authenticity='contested', reviewed_on='2026-05-01', effective_from='2026-01-02'))
+        self.assertEqual(['actual-broker'], [r['engagement'] for r in self.results()])
+        self.packet['queries'][0]['known_by']='2026-05-01'
+        self.assertEqual([], self.results())  # later known retroactive authenticity contest
+
+    def test_no_applicable_historical_proof_abstains(self):
+        self.packet['proof'][1]['effective_from'] = '2026-05-01'
+        self.assertEqual([], self.results())
+        self.packet['proof'][1]['effective_from'] = '2026-01-02'
+        self.packet['proof'][1]['effective_until'] = '2026-04-01'
+        self.assertEqual([], self.results())
+

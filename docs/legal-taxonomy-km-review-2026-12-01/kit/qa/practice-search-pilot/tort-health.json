@@ -1,0 +1,263 @@
+{
+  "cases": [
+    {
+      "id": "th-001",
+      "family": "road",
+      "engagement": "marsh-auto",
+      "proceeding": "Marsh Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Alder Courier. The complaint alleges auto accident negligence after its employee struck a cyclist while driving home; dispatch records and a personal errand create a dispute about whether the trip served the company.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Alder Courier",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Alder Courier"
+        }
+      ]
+    },
+    {
+      "id": "th-002",
+      "family": "road",
+      "engagement": "marsh-auto",
+      "proceeding": "Marsh Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Draft for adjuster: the claimant served a life-care plan for attendant care and future surgery. Our rehabilitation expert disputes the projected hours and the causal link to the collision; no expert conference has occurred.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-003",
+      "family": "road",
+      "engagement": "marsh-coverage",
+      "proceeding": "Marsh Coverage Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Harper Counsel represented Alder Mutual in a separate insurance coverage action arising from the same collision. The pleadings dispute a business-use exclusion; the insurer did not retain us to defend the driver in the injury action.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-004",
+      "family": "road",
+      "engagement": "valley-auto",
+      "proceeding": "Valley Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Brook Service in a suit after an employee collided with another car. Time sheets place the driver off duty and the vehicle was privately owned, but a customer call shortly before the crash remains unexplained.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-005",
+      "family": "road",
+      "engagement": "pine-auto",
+      "proceeding": "Pine Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "North Counsel represented the injured pedestrian against the delivery company and its employee. Plaintiff alleges the driver was returning from a work assignment, although the employer denies control over the route.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-006",
+      "family": "freight",
+      "engagement": "reed-broker",
+      "proceeding": "Reed Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Flint Logistics, a freight broker accused of negligently selecting a motor carrier after a tractor-trailer collision. The carrier qualification file has an insurance certificate and a safety rating, but the timing of Flint\u2019s review is disputed.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-007",
+      "family": "freight",
+      "engagement": "reed-broker",
+      "proceeding": "Reed Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Working note: obtain the broker\u2019s tender, carrier vetting screenshots, and communications before the load was assigned. The carrier\u2019s driver training and hours records may show what happened on the road, but do not themselves establish what the broker knew when selecting the carrier.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-008",
+      "family": "freight",
+      "engagement": "reed-carrier",
+      "proceeding": "Reed Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Barton Counsel represented Riverline Transport and its driver in the same suit. Claimant alleges truck driver negligence; driver logs and maintenance records are incomplete, and the carrier contests the asserted lane change.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-009",
+      "family": "freight",
+      "engagement": "reed-carrier",
+      "proceeding": "Reed Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Preservation letter sent to Riverline asks the fleet manager to suspend routine overwrites and retain engine control module downloads, electronic logging device data, dash-camera footage, and dispatch messages. Confirm device retention periods and document the collection chain; no download has yet been verified.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-010",
+      "family": "freight",
+      "engagement": "reed-cargo",
+      "proceeding": "Reed Cargo Arbitration",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "The cargo owner demands reimbursement for a damaged shipment in a separate arbitration. The record concerns the condition of freight at delivery and does not decide the highway injury claims.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-011",
+      "family": "freight",
+      "engagement": "dove-carrier",
+      "proceeding": "Dove Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Cedar Haul in a collision suit. Its driver admits a sudden stop but disputes distraction; an investigator preserved available camera footage while the telematics vendor reports that earlier location data had already expired.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-012",
+      "family": "property",
+      "engagement": "lantern-fall",
+      "proceeding": "Lantern Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Lantern Market against a slip and fall negligence allegation. A customer says a spill was visible for twenty minutes, while the store\u2019s inspection log records a clean aisle shortly before the fall; the source and duration remain contested.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-013",
+      "family": "property",
+      "engagement": "lantern-fall",
+      "proceeding": "Lantern Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Call note: ask the manager to retain the full surveillance interval before and after the fall, the incident report, and cleaning schedules. A short clip shows the fall but does not establish when the liquid first appeared.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-014",
+      "family": "property",
+      "engagement": "harbor-security",
+      "proceeding": "Harbor Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Harbor Arcade after a visitor was assaulted in the parking lot and alleged negligent security on property. Prior incident reports and light repair requests are being collected to assess notice; the assailant has not been identified.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-015",
+      "family": "property",
+      "engagement": "harbor-security",
+      "proceeding": "Harbor Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Draft discovery response: security footage was overwritten under the ordinary retention cycle before the demand arrived, according to the manager. Counsel is checking the demand date and whether any camera export or third-party copy survives.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-016",
+      "family": "property",
+      "engagement": "orchard-fall",
+      "proceeding": "Orchard Injury Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "The landlord retained North Counsel for a contract dispute with its cleaning contractor after a visitor fell. The visitor has not sued either party, and the allocation clause does not determine who had notice of a wet floor.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-017",
+      "family": "health",
+      "engagement": "elm-diagnosis",
+      "proceeding": "Elm Professional Liability Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented an emergency physician in a medical negligence claim alleging delayed diagnosis of a pulmonary embolism. The physician documented a differential diagnosis, and the parties dispute whether the symptoms warranted imaging at the first visit.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-018",
+      "family": "health",
+      "engagement": "elm-diagnosis",
+      "proceeding": "Elm Professional Liability Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Our causation expert is reviewing whether earlier imaging and treatment would probably have changed the outcome. The expert has not yet offered an opinion, and the treating records suggest competing explanations for deterioration.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-019",
+      "family": "health",
+      "engagement": "birch-treatment",
+      "proceeding": "Birch Professional Liability Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented a hospital in a claim alleging delayed administration of antibiotics after sepsis was recognized. Diagnosis is not disputed in this pleading; the timing of the order, pharmacy delivery, and nursing administration is contested.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-020",
+      "family": "health",
+      "engagement": "willow-resident",
+      "proceeding": "Willow Care Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Atlas Counsel represented Willow Lodge, a long-term care facility, after an unwitnessed resident fall. The care plan called for assisted transfers, but staff accounts differ on whether assistance was requested and the mechanism of the fall is unknown.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-021",
+      "family": "health",
+      "engagement": "willow-resident",
+      "proceeding": "Willow Care Action",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "access": "public-synthetic",
+      "text": "Early assessment: review transfer records, staffing assignments, and prior fall assessments before asking a nursing expert to address the standard of care. A physician must separately assess whether the disputed care caused the fracture; no conclusion is available yet.",
+      "tags": [],
+      "representation": []
+    }
+  ]
+}

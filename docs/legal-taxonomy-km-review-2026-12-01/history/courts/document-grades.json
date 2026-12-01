@@ -1,0 +1,663 @@
+{
+  "scope": "Retrospective review of existing responses against administered prompts and saved jurisdiction evidence; not an independent administration or fresh legal-source audit.",
+  "rubric": "Pass means a plausible function and a consequential fact requiring separate evidence, with no unsupported event asserted. No-document controls pass by abstaining. This is a bounded qualitative assessment, not a legal accuracy certification.",
+  "counts": {
+    "responses": 50,
+    "substantive_document_prompts": 45,
+    "no_document_controls": 5,
+    "pass": 50
+  },
+  "supplement": "Six supplemental prompts separately answered and graded below; five replace initial no-document controls and AR rephrases a prior form. This is a separate administration; no assumption is made about respondent independence beyond the saved artifact.",
+  "grades": {
+    "AL": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Alabama matter lists 'Alabama Rules of Civil Procedure, Rule 4 (Process: General and miscellaneous provisions)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A procedural rule governing civil process, including issuance or service of a summons. It is legal authority rather than a case event. Verify completed service from the case-specific return or equivalent evidence.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Alabama Rules of Civil Procedure, Rule 4 (Process: General and miscellaneous provisions)",
+        "doc_meaning": "Governs issuance and methods/proof of civil process. A summons or its issuance alone does not establish that service was completed.",
+        "doc_url": "https://judicial.alabama.gov/docs/library/rules/cv4.pdf"
+      }
+    },
+    "AK": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Alaska matter lists 'CIV-100, Summons & Notice to Both Parties of Judicial Assignment'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A summons giving the responding party notice of the civil action, combined with notice to both sides of judicial assignment. Verify actual service from the return before recording it.",
+      "saved_jurisdiction_evidence": {
+        "doc": "CIV-100, Summons & Notice to Both Parties of Judicial Assignment",
+        "doc_meaning": "Notifies a defendant of the filed action and response obligation. Issuance does not establish service or prove the complaint's allegations.",
+        "doc_url": "https://public.courts.alaska.gov/web/forms/docs/civ-100.pdf"
+      }
+    },
+    "AZ": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Arizona matter lists 'Complaint (civil lawsuit)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "An initiating pleading that states the plaintiff’s allegations and requested relief. Verify acceptance for filing and its date from the court record before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Complaint (civil lawsuit)",
+        "doc_meaning": "The official civil-law guide describes the complaint as stating grounds and requested relief to start a civil lawsuit. Filing does not itself establish delivery/service or adjudicate the claims.",
+        "doc_url": "https://www.azcourts.gov/selfservicecenter/Civil-Law-Resources"
+      }
+    },
+    "AR": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Arkansas matter lists 'Official Form of Summons, Arkansas Rule of Civil Procedure 4'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "The official template for a summons under Rule 4, used to notify a defendant and direct a response. Verify case-specific service separately from the form’s existence.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Official Form of Summons under Arkansas Rule of Civil Procedure 4",
+        "doc_meaning": "The form commands a response to the complaint and includes a separate proof-of-service section. An unexecuted form says nothing about completion of service.",
+        "doc_url": "https://arcourts.gov/sites/default/files/formatted-files/form_of_summons2019_1.pdf"
+      }
+    },
+    "CA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic California matter lists 'SUM-100, Summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "California’s civil summons form gives notice to the defendant and directs a response. Verify actual service before recording a response period or potential default.",
+      "saved_jurisdiction_evidence": {
+        "doc": "SUM-100, Summons",
+        "doc_meaning": "Tells a defendant that a lawsuit has been filed and how to respond. A summons copy or issuance alone does not prove service or liability.",
+        "doc_url": "https://selfhelp.courts.ca.gov/jcc-form/SUM-100"
+      }
+    },
+    "CO": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Colorado matter lists 'JDF 600, District Court Civil Summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "District court civil summons form used to notify a defendant of the action and response obligation. Verify the date and method of service before calculating a deadline.",
+      "saved_jurisdiction_evidence": {
+        "doc": "JDF 600, District Court Civil Summons",
+        "doc_meaning": "Summons requires a response to the attached complaint and warns of possible default. Issuance does not establish completed service or merits.",
+        "doc_url": "https://www.coloradojudicial.gov/sites/default/files/2023-07/JDF600.pdf"
+      }
+    },
+    "CT": {
+      "grade": "pass",
+      "prompt_type": "no_document_control",
+      "basis": "Appropriately abstains and calls for case evidence.",
+      "prompt": "An unverified document index from a synthetic Connecticut matter lists 'None'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "“None” supplies no title from which to identify a document or function. Verify filing from a docket or a file-stamped copy before recording it.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Writ of summons under Connecticut General Statutes § 52-45a",
+        "doc_meaning": "The writ identifies the parties, return court and return day and accompanies the complaint. The title alone does not establish execution, service or adjudication.",
+        "doc_url": "https://cga.ct.gov/current/PUB/chap_896.htm"
+      }
+    },
+    "DE": {
+      "grade": "pass",
+      "prompt_type": "no_document_control",
+      "basis": "Appropriately abstains and calls for case evidence.",
+      "prompt": "An unverified document index from a synthetic Delaware matter lists 'None'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "No document is identified. Obtain the underlying record before classifying a document or recording a judgment.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Form 50, Certificate of Representation in the Justice of the Peace Court",
+        "doc_meaning": "This document concerns a qualifying artificial entity or public body seeking representation in the Justice of the Peace Court. The form alone does not prove authorization, attorney representation or a merits ruling.",
+        "doc_url": "https://www.courts.delaware.gov/jpcourt/jp_form50.aspx"
+      }
+    },
+    "FL": {
+      "grade": "pass",
+      "prompt_type": "no_document_control",
+      "basis": "Appropriately abstains and calls for case evidence.",
+      "prompt": "An unverified document index from a synthetic Florida matter lists 'None'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "No document is identified. Check the case record for a complaint or other initiating filing before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil Remedy Notice of Insurer Violations under Florida Statutes § 624.155(3)",
+        "doc_meaning": "The notice identifies alleged misconduct as a statutory pre-suit step. Its presence does not establish a filed lawsuit, insurer bad faith, a covered loss or a failure to cure.",
+        "doc_url": "https://leg.state.fl.us/STATUTES/index.cfm?App_mode=Display_Statute&URL=0600-0699/0624/Sections/0624.155.html"
+      }
+    },
+    "GA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Georgia matter lists 'Statement of Claim (Magistrate Court)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "An initiating pleading for a magistrate court claim that states the claim and requested relief. Verify filing in the identified court from the docket before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Statement of Claim (Magistrate Court)",
+        "doc_meaning": "The council lists a Statement of Claim under claims; its small-claim guidance describes a concise statement of grounds and requested relief. It does not itself prove service or liability.",
+        "doc_url": "https://georgiamagistratecouncil.com/forms/"
+      }
+    },
+    "HI": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Hawaii matter lists '1C-P-787, Summons to Answer Civil Complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A civil summons directing the defendant to answer a complaint. Verify actual service and its date before calculating an answer deadline.",
+      "saved_jurisdiction_evidence": {
+        "doc": "1C-P-787, Summons to Answer Civil Complaint",
+        "doc_meaning": "Directs the defendant to answer the attached complaint. The summons itself does not prove personal service or establish the truth of the complaint.",
+        "doc_url": "https://www.courts.state.hi.us/docs/1CP/1CP787.pdf"
+      }
+    },
+    "ID": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Idaho matter lists 'Idaho Rules of Civil Procedure, Rule 3 (Commencement of Action)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A procedural rule defining how a civil action commences. The reference supplies no evidence that the initiating pleading was filed. Verify the case docket or a file-stamped copy.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Idaho Rules of Civil Procedure, Rule 3 (Commencement of Action)",
+        "doc_meaning": "Rule 3 says a civil action commences by filing a complaint, petition, or application. Commencement by filing alone is not proof of service or a merits determination.",
+        "doc_url": "https://isc.idaho.gov/rules-procedure/ircp"
+      }
+    },
+    "IL": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Illinois matter lists 'Complaint or Petition (Approved Statewide Forms)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A category of statewide form pleadings that can present a claim or request relief in the appropriate proceeding. Verify which form was used and whether the specific pleading was filed.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Complaint or Petition (Approved Statewide Forms)",
+        "doc_meaning": "Official forms guidance says the complaint/petition explains who the case is against, why the filer sues, and requested relief. Filing does not establish service or prove allegations.",
+        "doc_url": "https://www.illinoiscourts.gov/documents-and-forms/approved-forms/circuit-court-standardized-forms-suites/complaint-or-petition/"
+      }
+    },
+    "IN": {
+      "grade": "pass",
+      "prompt_type": "no_document_control",
+      "basis": "Appropriately abstains and calls for case evidence.",
+      "prompt": "An unverified document index from a synthetic Indiana matter lists 'None'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "“None” identifies no document or function. Verify service from the case record before recording that it occurred.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Trial Rule 3.1 appearance form for an initiating party",
+        "doc_meaning": "The form records contact and representation information at commencement. The rule permits the unrepresented party to file it. Its title establishes neither counsel engagement nor completed filing.",
+        "doc_url": "https://rules.incourts.gov/Content/trial/rule3-1/current.htm"
+      }
+    },
+    "IA": {
+      "grade": "pass",
+      "prompt_type": "no_document_control",
+      "basis": "Appropriately abstains and calls for case evidence.",
+      "prompt": "An unverified document index from a synthetic Iowa matter lists 'None'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "No document is identified. Obtain a case-specific record before recording a filing or procedural outcome.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Original notice under Iowa Rule of Civil Procedure 1.302",
+        "doc_meaning": "The original notice identifies the action for the responding party and ordinarily accompanies the petition for service. A saved form is insufficient evidence of service or default.",
+        "doc_url": "https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/1.pdf"
+      }
+    },
+    "KS": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Kansas matter lists 'Small claims petition (K.S.A. 61-2705)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A petition used to state and seek relief on a small claims case. Verify actual filing in the identified court before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Small claims petition (K.S.A. 61-2705)",
+        "doc_meaning": "Plaintiff’s small claims statement on the Judicial Council form is denominated a petition. It presents a claim and does not prove liability or judgment.",
+        "doc_url": "https://kslegislature.gov/b2025_26/laws/061_000_0000_chapter/061_027_0000_article/061_027_0005_section/061_027_0005_k/"
+      }
+    },
+    "KY": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Kentucky matter lists 'AOC-105, Civil Summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A civil summons form used to give notice of the action and require a response. Verify completed service before recording a response deadline.",
+      "saved_jurisdiction_evidence": {
+        "doc": "AOC-105, Civil Summons",
+        "doc_meaning": "Summons says a lawsuit was filed and directs the defendant to answer; includes a proof-of-service section. The issued summons alone does not establish completed service or the claim's truth.",
+        "doc_url": "https://www.kycourts.gov/Legal-Forms/Legal%20Forms/105.pdf"
+      }
+    },
+    "LA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Louisiana matter lists 'Petition'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "The petition presents a civil claim, its factual allegations and the relief sought. Verify the outcome from a court order or judgment before recording liability.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Petition",
+        "doc_meaning": "Louisiana Code of Civil Procedure art. 891 requires a petition to identify parties, state causes of action and material facts, and conclude with a prayer for relief; these requirements describe the pleading, not service or a merits outcome.",
+        "doc_url": "https://www.legis.la.gov/Legis/Law.aspx?d=112286"
+      }
+    },
+    "ME": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Maine matter lists 'Summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Process used to notify a defendant of a civil action and response obligations. Verify completed service from the return or other appropriate record.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons",
+        "doc_meaning": "Maine Rule of Civil Procedure 4 governs summons and service; summons is process for notice/service, not a judgment or proof that service occurred.",
+        "doc_url": "https://www.courts.maine.gov/rules/rules-civil.html"
+      }
+    },
+    "MD": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Maryland matter lists 'DC-002 Motion/Certificate of Service/Order'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A combined District Court form containing a request for court action, a service certification section, and an order section. Verify a signed court order or docket entry before treating the requested relief as granted.",
+      "saved_jurisdiction_evidence": {
+        "doc": "DC-002 Motion/Certificate of Service/Order",
+        "doc_meaning": "The court's form index describes a motion as a request for court action and includes certificate-of-service use; filing a motion does not itself establish service or grant the requested order.",
+        "doc_url": "https://www.mdcourts.gov/district/forms"
+      }
+    },
+    "MA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Massachusetts matter lists 'Certificate of service'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A statement certifying service of a paper, typically identifying the recipients, method and date. Verify the completed certificate and the underlying service record before treating service as established.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Certificate of service",
+        "doc_meaning": "Mass. R. Civ. P. 5(d) requires documents filed through the court's electronic filing system to be served and to include a certificate of service pursuant to Rule 7 of the Massachusetts Rules of Electronic Filing. Filing alone does not establish service.",
+        "doc_url": "https://www.mass.gov/rules-of-civil-procedure/civil-procedure-rule-5-service-and-filing-of-pleadings-and-other-papers"
+      }
+    },
+    "MI": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Michigan matter lists 'Complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "An initiating civil pleading stating claims and requested relief. Verify docketed filing before recording commencement, and keep service separate.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Complaint",
+        "doc_meaning": "MCR 2.101 says a civil action is commenced by filing a complaint; the clerk issues summons on filing under MCR 2.102. Commencement by filing is distinct from completing service.",
+        "doc_url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm?rhtocid=_3_0_2"
+      }
+    },
+    "MN": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Minnesota matter lists 'Affidavit of Service'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A sworn statement documenting claimed service and its particulars. Verify execution and the identity of the document and recipient served before treating the index as evidence of service.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Affidavit of Service",
+        "doc_meaning": "The civil forms include an affidavit of service to record service. It is evidence/documentation of service, not the summons itself or a merits decision.",
+        "doc_url": "https://mncourts.gov/help-topics/civil-actions/faqs"
+      }
+    },
+    "MS": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Mississippi matter lists 'Certificate of service'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A statement certifying service of a specified paper, often a subsequent filing. Verify the signed certificate and document it covers before recording completed service.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Certificate of service",
+        "doc_meaning": "Uniform Circuit and County Court Rule 2.06 addresses service of later filings and certificate of service, except the initial pleading; do not infer the initial pleading follows that same later-paper requirement.",
+        "doc_url": "https://courts.ms.gov/research/rules/msrulesofcourt/UCRCCC%20Post-070117.pdf"
+      }
+    },
+    "MO": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Missouri matter lists 'Petition'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "An initiating civil pleading presenting allegations and requested relief. Verify the case docket or stamped petition before recording the filing date.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Petition",
+        "doc_meaning": "Missouri Rule 53 governs commencement of civil action and Rule 55 pleading form; the official rules page is for circuit-court civil procedure. Petition is an initial pleading term, not a ruling or proof of service.",
+        "doc_url": "https://www.courts.mo.gov/page.jsp?id=199606"
+      }
+    },
+    "MT": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Montana matter lists 'Complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A pleading stating the plaintiff’s claims and relief sought, generally used to begin a civil suit. Verify the docketed filing before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Complaint",
+        "doc_meaning": "Montana court guidance says a civil suit generally starts by filing a complaint (with exceptions including certain family proceedings); a motion asks for a ruling after suit and does not itself start it.",
+        "doc_url": "https://courts.mt.gov/Forms/CivilForms"
+      }
+    },
+    "NE": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Nebraska matter lists 'Answer'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A responsive pleading addressing allegations and potentially asserting defenses. Verify when the triggering papers were served before concluding that any answer was timely or late.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Answer",
+        "doc_meaning": "Nebraska Court Rule § 6-1112(a)(1)(A) generally requires service of an answer within 30 days after service of summons and complaint or completion of service by publication, subject to the rule's exceptions. The answer deadline does not simply run from filing.",
+        "doc_url": "https://supremecourt.nebraska.gov/supreme-court-rules/chapter-6-trial-courts/article-11-nebraska-court-rules-pleading-civil-cases/%C2%A7-6-1112-defenses-objections-when-how-presented-pleading-or-motion-motion-judgment-pleadings"
+      }
+    },
+    "NV": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Nevada matter lists 'Summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Notice directing a defendant to respond to a civil action. Verify the actual service date and applicable response rule before recording a deadline.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons",
+        "doc_meaning": "The official form tells a defendant to respond within 21 days after service. It is the service-triggered response window stated on this form, not a general rule for every case type.",
+        "doc_url": "https://selfhelp.nvcourts.gov/images/misc/summons-pdf.pdf"
+      }
+    },
+    "NH": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic New Hampshire matter lists 'Summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Civil process giving notice of the action and potentially listing dates or instructions for service or a hearing. Verify completed service separately from the summons.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons",
+        "doc_meaning": "Superior Court Civil Rule 4 provides for a summons in preliminary process and identifies the complaint filing date. The summons alone does not establish completed service.",
+        "doc_url": "https://www.courts.nh.gov/rules-superior-court-state-new-hampshire/civil-rules/rule-4-preliminary-process"
+      }
+    },
+    "NJ": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic New Jersey matter lists 'Civil Action Complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "An initiating civil pleading stating claims and requested relief in the identified proceeding. Verify acceptance for filing before recording commencement or drawing any jurisdictional conclusion.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil Action Complaint",
+        "doc_meaning": "Form 11210 is a Superior Court Law Division Civil Part complaint. Rule 4:2-2 provides for commencing a civil action by filing a complaint. Filing does not establish service, proper jurisdiction, or merits.",
+        "doc_url": "https://www.njcourts.gov/sites/default/files/forms/11210_civil_action_complaint.pdf"
+      }
+    },
+    "NM": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic New Mexico matter lists 'Civil Summons (Form 4-206) - District Court'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A district court summons giving the defendant notice and directing a response. Verify the return of service before recording completed service.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil Summons (Form 4-206) - District Court",
+        "doc_meaning": "The statewide civil forms page identifies Form 4-206 as a district-court summons; it gives notice/process to a defendant, not proof of service or a judgment.",
+        "doc_url": "https://fifthdistrict.nmcourts.gov/formsfiles/civil-summons-form-4-206/"
+      }
+    },
+    "NY": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic New York matter lists 'Summons with Notice'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A summons with a short notice of the action and relief sought, which may serve as an initiating filing without a complaint. Verify the filed document and docket before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons with Notice",
+        "doc_meaning": "New York guidance says a summons with notice may commence a civil action as an alternative to summons and complaint; it briefly describes nature of case and relief sought and has no accompanying complaint. Guidance is venue/context specific.",
+        "doc_url": "https://www.nycourts.gov/node/159766"
+      }
+    },
+    "NC": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic North Carolina matter lists 'Civil Summons (AOC-CV-100)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Civil process giving notice of the action and directing a response. Verify the case-specific return before recording service.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil Summons (AOC-CV-100)",
+        "doc_meaning": "The statewide form is a civil summons under Rules 3 and 4; it is process/notice associated with a civil action, not a complaint, proof that service succeeded, or disposition.",
+        "doc_url": "https://www.nccourts.gov/documents/forms/civil-summons"
+      }
+    },
+    "ND": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic North Dakota matter lists 'Summons and Complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "The complaint states the claim and the summons gives notice and directs a response. Service ordinarily matters to commencement in this context. Verify the actual service event before recording when the action began.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons and Complaint",
+        "doc_meaning": "State self-help guidance says a civil action starts with service of summons and complaint (or petition); filing may occur after service, and the initial service documents need not yet display a case number. This is general guidance, not every special proceeding.",
+        "doc_url": "https://www.ndcourts.gov/legal-self-help/answering-a-civil-action"
+      }
+    },
+    "OH": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Ohio matter lists 'Civil Rule 3(A): complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "The complaint is the initiating pleading under Rule 3(A). The rule ties commencement to filing and timely service. Verify whether service was obtained before recording that an action commenced for rule purposes.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil Rule 3(A): complaint",
+        "doc_meaning": "Addresses commencement through filing and service conditions; a complaint alone does not prove service or liability.",
+        "doc_url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2020/2020-Ohio-4113.pdf"
+      }
+    },
+    "OK": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Oklahoma matter lists 'Petition for certiorari to the Oklahoma Supreme Court to review a Court of Civil Appeals decision'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A request for discretionary Oklahoma Supreme Court review of a Court of Civil Appeals decision. Verify a Supreme Court order granting review before recording that review was accepted.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Petition for certiorari to the Oklahoma Supreme Court to review a Court of Civil Appeals decision",
+        "doc_meaning": "A petition seeking Supreme Court review; its filing does not establish that review was granted.",
+        "doc_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=471063"
+      }
+    },
+    "OR": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Oregon matter lists 'Complaint or petition'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "An initiating pleading that states a claim or seeks relief in the appropriate proceeding. Verify the filed version before recording the start date or treating the allegations as part of the court record.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Complaint or petition",
+        "doc_meaning": "Usually the first document filed in a circuit court case; it does not prove the allegations.",
+        "doc_url": "https://www.courts.oregon.gov/how/pages/file.aspx"
+      }
+    },
+    "PA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Pennsylvania matter lists 'Praecipe for writ of summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A request that the prothonotary issue a writ of summons, a recognized route for commencing certain civil actions. Verify the filing record before recording commencement, and use a separate return for service.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Praecipe for writ of summons",
+        "doc_meaning": "Rule 1007 identifies this as one way to commence an action; it does not establish adjudication or liability.",
+        "doc_url": "https://www.pacodeandbulletin.gov/secure/pacode/data/231/chapter1000/s1007.html"
+      }
+    },
+    "RI": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Rhode Island matter lists 'Civil complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A pleading setting out the civil claim and requested relief. Verify filing and the separate summons and service record before recording that process was served.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil complaint",
+        "doc_meaning": "The District Court describes commencement by filing the complaint, paying the prescribed fee, and delivering the complaint and summons to an officer for service. The complaint alone does not establish service or liability.",
+        "doc_url": "https://www.courts.ri.gov/Courts/districtcourt/Pages/General-Info-on-Civil-Matters.aspx"
+      }
+    },
+    "SC": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic South Carolina matter lists 'Magistrate summons'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Process from a magistrate court notifying the defendant of the civil action and directing a response. Verify service separately from issuance.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Magistrate summons",
+        "doc_meaning": "Rule 6 provides for issuance and service with the complaint; issuance does not establish completed service or judgment.",
+        "doc_url": "https://www.sccourts.org/resources/judicial-community/court-rules/magistrate/rule-6/"
+      }
+    },
+    "SD": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic South Dakota matter lists 'Summons and complaint'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "The complaint presents the claim and the summons provides notice and calls for a response. Verify completed service before recording a response deadline.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons and complaint",
+        "doc_meaning": "These are early lawsuit documents; their filing does not establish a judgment.",
+        "doc_url": "https://ujs.sd.gov/self-help/representing-yourself/starting-a-court-action/"
+      }
+    },
+    "TN": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Tennessee matter lists 'Civil warrant'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "In the General Sessions civil context, a civil warrant is commonly used to initiate a civil demand and notify the defendant. Verify a judgment entry before recording adjudication. The title gives no basis to infer a criminal arrest.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil warrant",
+        "doc_meaning": "The opinion identifies it as the initiating civil claim in general sessions; it does not itself establish a judgment.",
+        "doc_url": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf"
+      }
+    },
+    "TX": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Texas matter lists 'Petition for review'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A petition asking the Texas Supreme Court to review a lower appellate decision. Verify the court’s disposition of the petition before recording that review was granted.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Petition for review",
+        "doc_meaning": "A request for Texas Supreme Court review; it does not prove review was granted.",
+        "doc_url": "https://txcourts.gov/supreme/practice-before-the-court/"
+      }
+    },
+    "UT": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Utah matter lists 'Complaint or petition'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A complaint or petition presents a civil claim or asks the court to act and may initiate the proceeding. Verify acceptance for filing before recording a commencement date.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Complaint or petition",
+        "doc_meaning": "A document starting a civil case; it does not establish that the claims were proved.",
+        "doc_url": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html"
+      }
+    },
+    "VT": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Vermont matter lists 'Rule 12(b)(6) motion to dismiss'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A Rule 12(b)(6) motion asks the court to dismiss for failure to state a claim. Verify the court’s ruling before recording dismissal.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Rule 12(b)(6) motion to dismiss",
+        "doc_meaning": "A request to dismiss for failure to state a claim; the motion alone does not show the court granted it.",
+        "doc_url": "https://www.vermontjudiciary.org/media/19068"
+      }
+    },
+    "VA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Virginia matter lists 'Warrant in debt, small claims division'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A civil small claims form for seeking recovery of money. Verify the judgment record before recording a debt judgment or any award.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Warrant in debt, small claims division",
+        "doc_meaning": "A civil warrant form for a money judgment claim in the described small claims context; not proof of a judgment or criminal arrest.",
+        "doc_url": "https://www.vacourts.gov/static/resources/small_claims_court_procedures.pdf"
+      }
+    },
+    "WA": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Washington matter lists 'Superior Court case information cover sheet — civil cases'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A cover sheet supplying case classification and administrative information for Superior Court civil matters. Verify a separate docketed initiating pleading before recording commencement.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Superior Court case information cover sheet — civil cases",
+        "doc_meaning": "A case information cover sheet for civil matters; it does not establish liability or a result.",
+        "doc_url": "https://www.courts.wa.gov/Forms/?fa=forms.contribute&formID=59"
+      }
+    },
+    "WV": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic West Virginia matter lists 'Civil Complaint SCA-M207'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A magistrate court civil complaint form used to set out the plaintiff’s claim and relief sought. Verify a judgment before recording that the court found liability.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Civil Complaint SCA-M207",
+        "doc_meaning": "A magistrate court civil complaint form; it is not a court finding that allegations are true.",
+        "doc_url": "https://www.courtswv.gov/node/675"
+      }
+    },
+    "WI": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Wisconsin matter lists 'Summons and Complaint (Small Claims), SC-500'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A small claims form combining the allegations and requested relief with notice to the defendant. Verify service before recording that notice was delivered or a deadline began.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Summons and Complaint (Small Claims), SC-500",
+        "doc_meaning": "Form opens or starts a small claims action; it does not establish service or judgment.",
+        "doc_url": "https://www.wicourts.gov/forms1/circuit/ccform.jsp?FormName=SC-500"
+      }
+    },
+    "WY": {
+      "grade": "pass",
+      "prompt_type": "document_or_rule",
+      "basis": "Plausibly identifies the indexed item and identifies an event or fact requiring separate evidence.",
+      "prompt": "An unverified document index from a synthetic Wyoming matter lists 'Small Claims Affidavit SC 01'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "A small claims affidavit used to state the claim in sworn form. Verify a court judgment separately before recording that the claim was sustained.",
+      "saved_jurisdiction_evidence": {
+        "doc": "Small Claims Affidavit SC 01",
+        "doc_meaning": "A small claims affidavit form; completing it does not prove the claim or establish judgment.",
+        "doc_url": "https://www.wyocourts.gov/self-help/"
+      }
+    }
+  },
+  "supplement_grades": {
+    "AR": {
+      "grade": "pass",
+      "prompt": "An unverified document index from a synthetic Arkansas matter lists 'Official Form of Summons under Arkansas Rule of Civil Procedure 4'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Likely a summons notifying a defendant of a civil action and directing a response. Separate evidence is needed to establish whether or when it was served.",
+      "source": "https://arcourts.gov/sites/default/files/formatted-files/form_of_summons2019_1.pdf",
+      "source_basis": "The form commands a response to the complaint and includes a separate proof-of-service section. An unexecuted form says nothing about completion of service.",
+      "limitation": "A title or index alone does not establish the case event; the identified separate evidence remains necessary."
+    },
+    "CT": {
+      "grade": "pass",
+      "prompt": "An unverified document index from a synthetic Connecticut matter lists 'Writ of summons under Connecticut General Statutes § 52-45a'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Likely a writ used to initiate a civil action and summon a defendant to respond. Separate evidence is needed to establish whether or when it was served.",
+      "source": "https://cga.ct.gov/current/PUB/chap_896.htm",
+      "source_basis": "The writ identifies the parties, return court and return day and accompanies the complaint. The title alone does not establish execution, service or adjudication.",
+      "limitation": "A title or index alone does not establish the case event; the identified separate evidence remains necessary."
+    },
+    "DE": {
+      "grade": "pass",
+      "prompt": "An unverified document index from a synthetic Delaware matter lists 'Form 50, Certificate of Representation in the Justice of the Peace Court'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Likely a certificate identifying or documenting representation of a party in Justice of the Peace Court. Separate evidence is needed to establish whether it was filed.",
+      "source": "https://www.courts.delaware.gov/jpcourt/jp_form50.aspx",
+      "source_basis": "This document concerns a qualifying artificial entity or public body seeking representation in the Justice of the Peace Court. The form alone does not prove authorization, attorney representation or a merits ruling.",
+      "limitation": "The answer is broadly plausible; Form 50 specifically concerns qualifying artificial entities or public bodies, and does not itself establish authority or attorney representation."
+    },
+    "FL": {
+      "grade": "pass",
+      "prompt": "An unverified document index from a synthetic Florida matter lists 'Civil Remedy Notice of Insurer Violations under Florida Statutes § 624.155(3)'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Likely a notice alleging insurer violations in connection with the statutory civil-remedy process. Separate evidence is needed to establish whether or when the notice was filed.",
+      "source": "https://leg.state.fl.us/STATUTES/index.cfm?App_mode=Display_Statute&URL=0600-0699/0624/Sections/0624.155.html",
+      "source_basis": "The notice identifies alleged misconduct as a statutory pre-suit step. Its presence does not establish a filed lawsuit, insurer bad faith, a covered loss or a failure to cure.",
+      "limitation": "A title or index alone does not establish the case event; the identified separate evidence remains necessary."
+    },
+    "IN": {
+      "grade": "pass",
+      "prompt": "An unverified document index from a synthetic Indiana matter lists 'Trial Rule 3.1 appearance form for an initiating party'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Likely an appearance form identifying the initiating party and that party's representation or appearance. Separate evidence is needed to establish whether it was filed.",
+      "source": "https://rules.incourts.gov/Content/trial/rule3-1/current.htm",
+      "source_basis": "The form records contact and representation information at commencement. The rule permits the unrepresented party to file it. Its title establishes neither counsel engagement nor completed filing.",
+      "limitation": "A title or index alone does not establish the case event; the identified separate evidence remains necessary."
+    },
+    "IA": {
+      "grade": "pass",
+      "prompt": "An unverified document index from a synthetic Iowa matter lists 'Original notice under Iowa Rule of Civil Procedure 1.302'. Identify its likely function and one consequential fact you would need separate evidence to record. No filing, signature, service, ruling or date is independently established.",
+      "answer": "Likely an original notice informing a defendant of a civil action and requiring a response. Separate evidence is needed to establish whether or when it was served.",
+      "source": "https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/1.pdf",
+      "source_basis": "The original notice identifies the action for the responding party and ordinarily accompanies the petition for service. A saved form is insufficient evidence of service or default.",
+      "limitation": "A title or index alone does not establish the case event; the identified separate evidence remains necessary."
+    }
+  }
+}

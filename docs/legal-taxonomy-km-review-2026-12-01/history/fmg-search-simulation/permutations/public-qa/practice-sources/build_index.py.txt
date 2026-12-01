@@ -1,0 +1,71 @@
+"""Check the practice/source research against every sealed scenario and render the review index."""
+from collections import Counter
+import csv
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SIM = HERE.parents[2]
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def main():
+    groups = read(SIM / "courts" / "practice-noncourt.json")["groups"]
+    original = read(SIM / "origins.json")
+    a = read(HERE / "part-a.json")["rows"]
+    b = read(HERE / "part-b.json")["entries"]
+    b_cases = read(HERE / "scenario-b.json")["entries"]
+    rows = []
+    for record in a:
+        for intent, entry in record["scenarios"].items():
+            rows.append(dict(group=record["group_name"], query_id=entry["query_id"], intent=intent,
+                             query=entry["query"], source=record["source"]["name"], url=record["source"]["url"],
+                             fit=entry["grade"], limitation=entry["exception_route"], access=record["source"]["access"]))
+    for entry in b_cases:
+        record = next(r for r in b if r["group"] == entry["group"])
+        rows.append(dict(group=entry["group"], query_id=entry["id"], intent=entry["intent"], query=entry["query"],
+                         source=record["source"], url=entry["source_url"], fit=entry["judgment"],
+                         limitation=entry["reason"], access=record["source_status"]))
+    assert len(groups) == 49 and len(rows) == len(original) == 147
+    assert set(original) == {r["query_id"] for r in rows}
+    assert {g["name"] for g in groups} == {r["group"] for r in rows}
+    for row in rows:
+        assert original[row["query_id"]]["name"] == row["group"]
+        assert original[row["query_id"]]["intent"] == row["intent"]
+        assert row["fit"] in {"direct","partial","gap"}
+        assert row["url"].startswith("https://") and row["limitation"]
+    second = {r["query_id"]:r for r in read(HERE / "second-pass.json")["rows"]}
+    assert set(second) <= set(original)
+    for r in rows:
+        followup = second.get(r["query_id"])
+        if followup:
+            assert followup["first_grade"] == r["fit"] and followup["group_name"] == r["group"]
+        r["second_fit"] = followup["revised_source_fit"] if followup else ""
+        r["second_url"] = followup["alternate_source"]["url"] if followup else ""
+    with (HERE / "source-fit.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        writer = csv.DictWriter(f,fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    counts = Counter(r["fit"] for r in rows)
+    best = Counter(r["second_fit"] or r["fit"] for r in rows)
+    lines = ["# Public research by FMG practice and search", "",
+             f"All 49 public practice groups and all 147 existing synthetic questions are indexed below. The source scouts judged {counts['direct']} direct fits, {counts['partial']} partial fits and {counts['gap']} gaps for the chosen sources. The grades describe source suitability. Publication of a docket, settlement or regulatory action does not establish that FMG worked on it.", "",
+             f"A [second pass](second-pass.json) opened alternate primary files for {len(second)} searches. Applying the revised source assessments gives {best['direct']} direct, {best['partial']} partial and {best['gap']} unresolved for the sources checked. The original judgments remain in the CSV. These numbers describe access to the evidence each search needs, including historical or private roles. They do not count errors in the taxonomy.", "",
+             "The [CSV](source-fit.csv) retains each query ID, intake intent, source access status and reviewer’s reason. Direct fit means a source can expose the relevant public fact in a suitable record. Partial fit means the source can help with some facets. A gap means the selected source cannot support the requested interpretation. Private counseling, arbitration and unfiled work are particularly hard to observe.", ""]
+    for g in groups:
+        group_rows = [r for r in rows if r["group"] == g["name"]]
+        assert len(group_rows) == 3
+        lines += [f"## {g['name']}", "", "[" + group_rows[0]["source"] + "](<" + group_rows[0]["url"] + ">)", ""]
+        for r in group_rows:
+            extra = f" [Alternate source assessed as {r['second_fit']}](<{r['second_url']}>)" if r["second_url"] else ""
+            lines += [f"- **{r['fit'].title()} · {r['intent']}**. {r['query']} {r['limitation']}" + extra]
+        lines.append("")
+    (HERE / "README.md").write_text("\n".join(lines),encoding="utf-8")
+    print(dict(groups=len(groups),queries=len(rows),first_source_fit=dict(counts),after_alternates=dict(best)))
+
+
+if __name__ == "__main__":
+    main()

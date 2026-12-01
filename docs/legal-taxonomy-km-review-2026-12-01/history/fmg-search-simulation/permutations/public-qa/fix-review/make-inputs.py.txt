@@ -1,0 +1,20 @@
+import json, copy
+from pathlib import Path
+orig=Path('taxonomy-depth-3-preview/examples/slices/04-legal-taxonomy-reference/optional_depth/role-search.example.json')
+p=Path('fmg-search-simulation/permutations/public-qa/fix-review'); raw=json.loads(orig.read_text(encoding='utf-8-sig'))
+def base():
+ x=copy.deepcopy(raw);x['queries']=[x['queries'][0]];return x
+def save(i,x): (p/(i+'.json')).write_text(json.dumps(x,indent=2)+'\n',encoding='utf-8')
+def ev(x,id):return next(r for r in x['bundle']['evidence'] if r['id']==id)
+x=base();ev(x,'actual-letter')['description']='Signed engagement identifies our-firm defending broker in actual-broker and actual-trial.';ev(x,'actual-pleading')['description']='Opposing counsel filed complaint in actual-trial expressly alleging negligent freight carrier selection against broker.';save('F01',x)
+x=base();x['queries'][0]['proceeding']='co-client-trial'; save('F02',x)
+x=base();x['queries'][0]['proceeding']='payer-trial';save('F03',x)
+x=base();x['queries'][0]['proceeding']='shared-trial';save('F04',x)
+x=base();x['representations'].append({**x['representations'][0],'state':'disputed'});save('F05',x)
+x=base();x['queries'][0]['proceeding']='other-firm-trial';save('F07',x)
+x=base();ev(x,'actual-pleading')['description']='Opposing counsel for claimant filed a complaint expressly alleging negligent freight carrier selection against broker in actual-trial.';save('F08',x)
+x=base();ev(x,'actual-pleading')['description']='Published judicial opinion explains general negligent selection law and never names broker, actual-broker, actual-trial or any party-specific allegation.';save('F09',x)
+x=base();ev(x,'actual-pleading')['description']='Complaint in actual-trial alleges negligent selection against carrier only. Broker is named solely as payer; no such allegation is asserted against broker.';save('F11',x)
+x=base();ev(x,'late-confirmation')['description']='On May 1, complaint identifies actual-trial and expressly alleges negligent freight carrier selection against broker.';x['assertions'][0]['evidence']='late-confirmation';x['queries'][0]['known_by']='2026-04-01';save('F12a',x);x['queries'][0]['known_by']='2026-05-01';save('F12b',x)
+print('created',len(list(p.glob('F*.json'))),'inputs')
+

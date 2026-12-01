@@ -1,0 +1,2072 @@
+{
+  "as_of": "2026-11-30",
+  "source": {
+    "url": "https://www.fmglaw.com/service-areas/",
+    "retrieved_at": "2026-11-30",
+    "note": "Directory labels and 49 linked pages verified on 2026-11-30. Focus Areas is a published navigation list, not proof every listed topic is substantive scope of the page. Historical cross-links date to 2026-10-20 and are unverified currently. Empty focus lists mean unknown or transcription pending, not absent. Collection references are candidates of limited scope, not proof of complete case coverage."
+  },
+  "entries": [
+    {
+      "id": "section-appellate-advocacy",
+      "kind": "section",
+      "label": "Appellate Advocacy",
+      "url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Amicus Curiae Briefs",
+          "source_url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Appellate Briefing",
+          "source_url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Embedded Trial Counsel & Motions Practice",
+          "source_url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Oral Argument",
+          "source_url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Supreme Court of the United States Practice",
+          "source_url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "section-banking-financial-services",
+      "kind": "section",
+      "label": "Banking & Financial Services",
+      "url": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Financial Services",
+          "source_url": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.sec.gov/litigation/apdocuments",
+          "label": "SEC administrative proceeding documents",
+          "scope": "Principal pleadings, orders and decisions in open and closed SEC proceedings; not exhaustive.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "section-commercial-litigation-directors-officers",
+      "kind": "section",
+      "label": "Commercial Litigation / Directors & Officers",
+      "url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Class Action",
+          "source_url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Intellectual Property",
+          "source_url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "Delaware Courts Opinions and Orders",
+          "url": "https://courts.delaware.gov/OPINIONS/",
+          "scope": "Selected Delaware judicial opinions, including Court of Chancery",
+          "limitations": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-a.json; selected source fit assessed partial or direct, not full practice coverage"
+        }
+      ]
+    },
+    {
+      "id": "section-construction-design",
+      "kind": "section",
+      "label": "Construction & Design",
+      "url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Architects & Engineers Design Liability",
+          "source_url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.asbca.mil/Decisions/2026/",
+          "label": "Armed Services Board of Contract Appeals decisions (2026)",
+          "scope": "Published 2026 post-award contract appeal decisions include construction contractors.",
+          "limitations": "Limited to the Board’s federal contract jurisdiction; this is not a collection of private construction or design liability cases. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "section-data-security-privacy-technology",
+      "kind": "section",
+      "label": "Data Security, Privacy & Technology",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "FTC Cases and Proceedings",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+          "scope": "FTC federal and administrative enforcement proceedings include privacy; not all private litigation.",
+          "limitations": "Agency-specific collection; it does not establish FMG representation, private advice or insurance relationships.",
+          "source_observed_at": "2026-11-30",
+          "rights_status": "unknown; review terms and individual record rights before reuse"
+        }
+      ]
+    },
+    {
+      "id": "section-government",
+      "kind": "section",
+      "label": "Government",
+      "url": "https://www.fmglaw.com/practices/government-law/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Education",
+          "source_url": "https://www.fmglaw.com/practices/government-law/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "Department of Education OCR reading room",
+          "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/office-civil-rights-ocr-reading-room",
+          "scope": "Education civil-rights pending investigations and searchable resolution agreements",
+          "limitations": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-a.json; selected source fit assessed partial or direct, not full practice coverage"
+        }
+      ]
+    },
+    {
+      "id": "section-government-relations-freeman-mathis-decisions",
+      "kind": "section",
+      "label": "Government Relations – Freeman Mathis Decisions",
+      "url": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; no Focus Areas heading found; substantive focus list unknown; no_Focus_Areas_heading; page_body_describes_Government_Strategies_and_Economic_Development_and_Local_Government_Services_2026-11-30; public_collection_gap_2026-11-30: no sufficiently targeted public collection verified; private advisory and cross-jurisdiction matters are not comprehensively captured.",
+      "focus_areas": [],
+      "cross_links": []
+    },
+    {
+      "id": "section-healthcare",
+      "kind": "section",
+      "label": "Healthcare",
+      "url": "https://www.fmglaw.com/practices/healthcare/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Aging Services & Long-Term Care",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Life Sciences",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Medical Malpractice",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.hhs.gov/about/agencies/dab/decisions/index.html",
+          "label": "HHS Departmental Appeals Board decisions",
+          "scope": "Board and administrative law judge decisions include CMS actions and nursing facility appeals; selected Medicare Appeals Council decisions are also available.",
+          "limitations": "HHS administrative jurisdiction only; not a comprehensive malpractice or private litigation collection. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "section-insurance-coverage-extra-contractual-liability",
+      "kind": "section",
+      "label": "Insurance Coverage & Extra-Contractual Liability",
+      "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope; public_collection_gap_2026-11-30: no sufficiently targeted public collection verified; private advisory and cross-jurisdiction matters are not comprehensively captured.",
+      "focus_areas": [
+        {
+          "label": "Insurance Premium & Deductible Collection",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Property Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transactional Risks / Representations & Warranties",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+          "locator": "Focus Areas heading"
+        }
+      ]
+    },
+    {
+      "id": "section-labor-employment",
+      "kind": "section",
+      "label": "Labor & Employment",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.eeoc.gov/federal-sector/appellate-decisions",
+          "label": "EEOC federal-sector appellate decisions",
+          "scope": "Federal employee discrimination appeals since July 2000; some decisions unavailable; no private-sector equivalent.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "section-on-call-trial-advocacy",
+      "kind": "section",
+      "label": "On-Call / Trial Advocacy",
+      "url": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "On-Call Trial Services",
+          "source_url": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "section-professional-liability-e-o",
+      "kind": "section",
+      "label": "Professional Liability / E&O",
+      "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope",
+      "focus_areas": [
+        {
+          "label": "Accountants Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Homeowners Associations (HOA)",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Lawyers Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Real Estate Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "PCAOB enforcement actions",
+          "url": "https://pcaobus.org/oversight/enforcement/enforcement-actions",
+          "scope": "Published settled and adjudicated accounting/audit disciplinary orders; publication and stay rules apply",
+          "limitations": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-a.json; selected source fit assessed partial or direct, not full practice coverage"
+        }
+      ]
+    },
+    {
+      "id": "section-tort-catastrophic-liability",
+      "kind": "section",
+      "label": "Tort & Catastrophic Liability",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+      "evidence_status": "directory_and_linked_page_verified_2026-11-30; focus_area_labels_currently_verified; sidebars_are_navigation_not_asserted_substantive_scope; public_collection_gap_2026-11-30: no sufficiently targeted public collection verified; private advisory and cross-jurisdiction matters are not comprehensively captured.",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+          "locator": "Focus Areas heading"
+        }
+      ]
+    },
+    {
+      "id": "team-accountants-professional-liability",
+      "kind": "team",
+      "label": "Accountants Professional Liability",
+      "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Accountants Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Homeowners Associations (HOA)",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Lawyers Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Real Estate Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "PCAOB enforcement actions",
+          "url": "https://pcaobus.org/oversight/enforcement/enforcement-actions",
+          "scope": "Published settled and adjudicated accounting/audit disciplinary orders; publication and stay rules apply",
+          "limitations": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-a.json; selected source fit assessed partial or direct, not full practice coverage"
+        }
+      ]
+    },
+    {
+      "id": "team-ada-accessibility",
+      "kind": "team",
+      "label": "ADA & Accessibility",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.eeoc.gov/federal-sector/appellate-decisions",
+          "label": "EEOC federal-sector appellate decisions",
+          "scope": "Federal employee discrimination appeals since July 2000; some decisions unavailable; no private-sector equivalent.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-aging-services-long-term-care",
+      "kind": "team",
+      "label": "Aging Services & Long-Term Care",
+      "url": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aging Services & Long-Term Care",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Life Sciences",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Medical Malpractice",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.hhs.gov/about/agencies/dab/decisions/index.html",
+          "label": "HHS Departmental Appeals Board decisions",
+          "scope": "Board and administrative law judge decisions include CMS actions and nursing facility appeals; selected Medicare Appeals Council decisions are also available.",
+          "limitations": "HHS administrative jurisdiction only; not a comprehensive malpractice or private litigation collection. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-architects-engineers-design-liability",
+      "kind": "team",
+      "label": "Architects & Engineers Design Liability",
+      "url": "https://www.fmglaw.com/practices/construction-and-design-law/architects-engineers-design-liability-2/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Architects & Engineers Design Liability",
+          "source_url": "https://www.fmglaw.com/practices/construction-and-design-law/architects-engineers-design-liability-2/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.bpelsg.ca.gov/consumers/acc_disc_list.shtml",
+          "label": "California engineering disciplinary decisions",
+          "scope": "Selected final decisions under the board disclosure policy since 2006.",
+          "limitations": "California professional discipline, not civil design liability; accusations are not findings. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "limited-scope collection"
+        }
+      ]
+    },
+    {
+      "id": "team-aviation",
+      "kind": "team",
+      "label": "Aviation",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://data.ntsb.gov/Docket/Forms/searchdocket",
+          "label": "NTSB accident docket search",
+          "scope": "Factual investigation reports and evidence for accidents across transportation modes; not a judicial opinions collection.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-class-action",
+      "kind": "team",
+      "label": "Class Action",
+      "url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/class-action/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Class Action",
+          "source_url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/class-action/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Intellectual Property",
+          "source_url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/class-action/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        },
+        {
+          "label": "Delaware Courts Opinions and Orders",
+          "url": "https://courts.delaware.gov/OPINIONS/",
+          "scope": "Selected Delaware judicial opinions, including Court of Chancery",
+          "limitations": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-a.json; selected source fit assessed partial or direct, not full practice coverage"
+        }
+      ]
+    },
+    {
+      "id": "team-compliance-cyber-risk-management",
+      "kind": "team",
+      "label": "Compliance & Cyber Risk Management",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/privacy-security-enforcement",
+          "label": "FTC privacy and security enforcement cases",
+          "scope": "FTC privacy and security enforcement case listings include alleged data-security failures and settlements.",
+          "limitations": "FTC enforcement only; neither comprehensive compliance advice nor private disputes. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-cyber-risk-insurance-coverage",
+      "kind": "team",
+      "label": "Cyber Risk Insurance Coverage",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2015/2015_05516.htm",
+          "label": "Universal American v National Union",
+          "scope": "Single 2015 New York opinion concerning a computer systems fraud rider and unauthorized access.",
+          "limitations": "Fidelity bond rider dispute, not a broad cyber insurance dataset. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "single official example; collection gap remains"
+        }
+      ]
+    },
+    {
+      "id": "team-data-breach-incident-response",
+      "kind": "team",
+      "label": "Data Breach & Incident Response",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report_hip.jsf",
+          "label": "HHS OCR breach portal",
+          "scope": "Reported breaches of unsecured protected health information affecting 500 or more individuals; current investigation view covers reports within the last 24 months.",
+          "limitations": "Reported incidents are not findings of liability; excludes smaller breaches and breaches outside the covered health context. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-data-breach-privacy",
+      "kind": "team",
+      "label": "Data Breach & Privacy",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "FTC Cases and Proceedings",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+          "scope": "FTC federal and administrative enforcement proceedings include privacy; not all private litigation.",
+          "limitations": "Agency-specific collection; it does not establish FMG representation, private advice or insurance relationships.",
+          "source_observed_at": "2026-11-30",
+          "rights_status": "unknown; review terms and individual record rights before reuse"
+        }
+      ]
+    },
+    {
+      "id": "team-ediscovery-records-management",
+      "kind": "team",
+      "label": "eDiscovery & Records Management",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2012/2012_00658.htm",
+          "label": "Voom v EchoStar",
+          "scope": "Single 2012 New York appellate opinion on electronic preservation and spoliation.",
+          "limitations": "One historical opinion; later developments and jurisdiction must be verified. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "single official example; collection gap remains"
+        }
+      ]
+    },
+    {
+      "id": "team-education",
+      "kind": "team",
+      "label": "Education",
+      "url": "https://www.fmglaw.com/practices/government-law/education-3/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Education",
+          "source_url": "https://www.fmglaw.com/practices/government-law/education-3/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "Department of Education OCR reading room",
+          "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/office-civil-rights-ocr-reading-room",
+          "scope": "Education civil-rights pending investigations and searchable resolution agreements",
+          "limitations": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-a.json; selected source fit assessed partial or direct, not full practice coverage"
+        },
+        {
+          "label": "Department of Education OHA Judges Decisions Database",
+          "url": "https://www.ed.gov/laws-and-policy/hearings-and-appeals/oha-judges-decisions-database",
+          "scope": "Searchable decisions of Department of Education Office of Hearings and Appeals judges; not a comprehensive private or state school litigation collection.",
+          "limitations": "Agency-specific collection; it does not establish FMG representation, private advice or insurance relationships.",
+          "source_observed_at": "2026-11-30",
+          "rights_status": "unknown; review terms and individual record rights before reuse"
+        }
+      ]
+    },
+    {
+      "id": "team-employer-restrictive-covenants",
+      "kind": "team",
+      "label": "Employer Restrictive Covenants",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "FTC cases and proceedings",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+          "scope": "enforcement order involving restrictive covenant",
+          "limitations": "agency enforcement is not an individual private contract or proof of counsel; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-environment",
+      "kind": "team",
+      "label": "Environment",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "EPA Environmental Appeals Board dockets and decisions",
+          "url": "https://www.epa.gov/environmental-appeals-board/eab-dockets-decisions",
+          "scope": "EPA administrative appeal dockets, orders and decisions; not all dockets published electronically.",
+          "limitations": "Agency-specific collection; it does not establish FMG representation, private advice or insurance relationships.",
+          "source_observed_at": "2026-11-30",
+          "rights_status": "unknown; review terms and individual record rights before reuse"
+        }
+      ]
+    },
+    {
+      "id": "team-erisa-employee-benefits",
+      "kind": "team",
+      "label": "ERISA & Employee Benefits",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "DOL Form 5500 datasets",
+          "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets",
+          "scope": "plan annual filing by plan year",
+          "limitations": "plan filing does not disclose an individual benefit appeal; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-fair-housing",
+      "kind": "team",
+      "label": "Fair Housing",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.justice.gov/crt/housing-and-civil-enforcement-cases",
+          "label": "DOJ Housing and Civil Enforcement cases",
+          "scope": "DOJ selected case descriptions and documents include Fair Housing Act complaints and settlements.",
+          "limitations": "Federal enforcement and related matters only; includes other civil enforcement topics and does not cover all private fair housing disputes. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-financial-services",
+      "kind": "team",
+      "label": "Financial Services",
+      "url": "https://www.fmglaw.com/practices/financial-services-and-banking/financial-services/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Financial Services",
+          "source_url": "https://www.fmglaw.com/practices/financial-services-and-banking/financial-services/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.sec.gov/litigation/apdocuments",
+          "label": "SEC administrative proceeding documents",
+          "scope": "Principal pleadings, orders and decisions in open and closed SEC proceedings; not exhaustive.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-healthcare-management-liability",
+      "kind": "team",
+      "label": "Healthcare Management Liability",
+      "url": "https://www.fmglaw.com/practices/healthcare-management-liability/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; no Focus Areas heading found; substantive focus list unknown; no_Focus_Areas_heading; page_body_describes_healthcare_organization_defense_for_D_and_O_E_and_O_employment_practices_fiduciary_and_cyber_liability_coverage_claims_2026-11-30; public_collection_gap_2026-11-30: no sufficiently targeted public collection verified; private advisory and cross-jurisdiction matters are not comprehensively captured.",
+      "focus_areas": [],
+      "cross_links": [
+        {
+          "label": "Healthcare Management Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/professional-liability/healthcare-management-liability/",
+          "target_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/professional-liability/healthcare-management-liability/",
+          "observation_date": "2026-10-20",
+          "status": "historical_link_observation_not_currently_verified_as_focus"
+        }
+      ]
+    },
+    {
+      "id": "team-homeowners-associations-hoa",
+      "kind": "team",
+      "label": "Homeowners Associations (HOA)",
+      "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only; public_collection_gap_2026-11-30: no sufficiently targeted public collection verified; private advisory and cross-jurisdiction matters are not comprehensively captured.",
+      "focus_areas": [
+        {
+          "label": "Accountants Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Homeowners Associations (HOA)",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Lawyers Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Real Estate Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+          "locator": "Focus Areas heading"
+        }
+      ]
+    },
+    {
+      "id": "team-insurance-premium-deductible-collection",
+      "kind": "team",
+      "label": "Insurance Premium & Deductible Collection",
+      "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Insurance Premium & Deductible Collection",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Property Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transactional Risks / Representations & Warranties",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.insurance.ca.gov/0250-insurers/0500-legal-info/0600-decision-ruling/0100-precedential/upload/Adv-Fuel-Filtra-Syst-2.pdf",
+          "label": "California premium appeal decision",
+          "scope": "Single California workers compensation policy appeal discussing premium calculation and audit.",
+          "limitations": "Administrative premium dispute, not a collection action or evidence of deductible recovery. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "single official example; collection gap remains"
+        }
+      ]
+    },
+    {
+      "id": "team-intellectual-property",
+      "kind": "team",
+      "label": "Intellectual Property",
+      "url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/intellectual-property-2/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Class Action",
+          "source_url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/intellectual-property-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Intellectual Property",
+          "source_url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/intellectual-property-2/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "USPTO PTAB decisions",
+          "url": "https://www.uspto.gov/patents/ptab/decisions",
+          "scope": "patent trial decision",
+          "limitations": "public final decisions only; private license or confidential arbitration absent; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        },
+        {
+          "label": "USPTO Trademark Trial and Appeal Board Reading Room",
+          "url": "https://ttab-reading-room.uspto.gov/efoia/",
+          "scope": "Searchable TTAB trademark decisions from October 1996; some recent decisions may be missing. Search displayed a data retrieval error during observation.",
+          "limitations": "Agency-specific collection; it does not establish FMG representation, private advice or insurance relationships.",
+          "source_observed_at": "2026-11-30",
+          "rights_status": "unknown; review terms and individual record rights before reuse"
+        }
+      ]
+    },
+    {
+      "id": "team-lawyers-professional-liability",
+      "kind": "team",
+      "label": "Lawyers Professional Liability",
+      "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Accountants Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Homeowners Associations (HOA)",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Lawyers Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Real Estate Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "Florida OIR PLCR search",
+          "url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+          "scope": "lawyers professional liability closed claims",
+          "limitations": "no universal bar grievance or retained counsel inference; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-life-sciences",
+      "kind": "team",
+      "label": "Life Sciences",
+      "url": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aging Services & Long-Term Care",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Life Sciences",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Medical Malpractice",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-references/inspection-citation",
+          "label": "FDA inspection citation dataset",
+          "scope": "FDA inspection citations include finalized inspections of clinical investigators, institutional review boards and facilities handling FDA-regulated products.",
+          "limitations": "Not all inspections or citations are included; observations are not necessarily final determinations and this is not a litigation docket. Does not establish FMG representation, client engagement, or private advice.",
+          "rights_status": "unknown; verify source terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-mass-tort-litigation",
+      "kind": "team",
+      "label": "Mass Tort Litigation",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-media",
+      "kind": "team",
+      "label": "Media",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/court-of-appeals-court-opinions/case/22-1940",
+          "label": "Malin v Lee Enterprises",
+          "scope": "Single 2024 Iowa appellate opinion on defamation claims against media defendants.",
+          "limitations": "One decision; later history must be checked. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "single official example; collection gap remains"
+        }
+      ]
+    },
+    {
+      "id": "team-medical-malpractice",
+      "kind": "team",
+      "label": "Medical Malpractice",
+      "url": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aging Services & Long-Term Care",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Life Sciences",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Medical Malpractice",
+          "source_url": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        },
+        {
+          "label": "Florida OIR professional liability claims",
+          "url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+          "scope": "medical professional closed claim",
+          "limitations": "reporting thresholds and missing fields restrict completeness; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-products-liability",
+      "kind": "team",
+      "label": "Products Liability",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-property-insurance-coverage",
+      "kind": "team",
+      "label": "Property Insurance Coverage",
+      "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Insurance Premium & Deductible Collection",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Property Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transactional Risks / Representations & Warranties",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "Florida OIR property closed-claim data call form",
+          "url": "https://www.floir.com/docs-sf/default-source/rule-hearings-workshops/copy-of-2022-florida-property-claims-litigation-data-call-reporting-form-2-9-2022-final.pdf?sfvrsn=79ec05b8_2",
+          "scope": "residential property closed-claim field structure",
+          "limitations": "2022 reporting template public; underlying records and rights not verified; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-real-estate-professional-liability",
+      "kind": "team",
+      "label": "Real Estate Professional Liability",
+      "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Accountants Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Homeowners Associations (HOA)",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Lawyers Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Real Estate Professional Liability",
+          "source_url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.nj.gov/dobi/division_rec/recdiscp.htm",
+          "label": "New Jersey real estate disciplinary actions",
+          "scope": "Enforcement summaries and non-confidential final orders since July 2014.",
+          "limitations": "New Jersey licensing discipline only, not civil professional liability judgments. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "limited-scope collection"
+        }
+      ]
+    },
+    {
+      "id": "team-retail-hospitality-beverage",
+      "kind": "team",
+      "label": "Retail, Hospitality & Beverage",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "DOL WHD compliance action data",
+          "url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+          "scope": "concluded wage investigation",
+          "limitations": "absence of a WHD action does not establish no incident or no private litigation; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-sexual-misconduct-human-trafficking",
+      "kind": "team",
+      "label": "Sexual Misconduct & Human Trafficking",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/details/USCOURTS-cand-4_25-cv-00698",
+          "label": "P.S. v Landowners of Oakland Airport Hotel",
+          "scope": "Single federal civil case record categorized under 18 U.S.C. 1595 involving hotel defendants.",
+          "limitations": "Single case record; allegations are not findings. Does not establish FMG representation, engagement or private advice.",
+          "rights_status": "unknown; verify applicable terms and individual record rights before reuse",
+          "source_observed_at": "2026-11-30",
+          "evidence_basis": "single official example; collection gap remains"
+        }
+      ]
+    },
+    {
+      "id": "team-tech-e-o-litigation",
+      "kind": "team",
+      "label": "Tech E&O Litigation",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Compliance & Cyber Risk Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Cyber Risk Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Incident Response",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Data Breach & Privacy",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "eDiscovery & Records Management",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Tech E&O Litigation",
+          "source_url": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "FTC public enforcement cases",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+          "scope": "public technology or privacy enforcement",
+          "limitations": "private E&O claims and confidential technology contracts not covered; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-transactional-risks-representations-warranties",
+      "kind": "team",
+      "label": "Transactional Risks / Representations & Warranties",
+      "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only; public_collection_gap_2026-11-30: no sufficiently targeted public collection verified; private advisory and cross-jurisdiction matters are not comprehensively captured.",
+      "focus_areas": [
+        {
+          "label": "Insurance Premium & Deductible Collection",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Property Insurance Coverage",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transactional Risks / Representations & Warranties",
+          "source_url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+          "locator": "Focus Areas heading"
+        }
+      ]
+    },
+    {
+      "id": "team-transportation",
+      "kind": "team",
+      "label": "Transportation",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "Aviation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Environment",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Mass Tort Litigation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Media",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Products Liability",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Retail, Hospitality & Beverage",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Sexual Misconduct & Human Trafficking",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Transportation",
+          "source_url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "url": "https://www.govinfo.gov/app/collection/USCOURTS/",
+          "label": "United States Courts Opinions",
+          "scope": "Selected U.S. appellate, district, bankruptcy and other national court opinions; coverage varies by court and time, and does not cover all state cases.",
+          "relevance": "Potential federal decisions for this topic; no topic-specific completeness established.",
+          "rights_status": "unknown; verify rights and applicable terms before reuse",
+          "source_observed_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "team-wage-hour",
+      "kind": "team",
+      "label": "Wage & Hour",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "DOL WHD concluded compliance action data",
+          "url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+          "scope": "back wage finding",
+          "limitations": "concluded actions only; back wages do not identify defense engagement; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        }
+      ]
+    },
+    {
+      "id": "team-workplace-health-safety",
+      "kind": "team",
+      "label": "Workplace Health & Safety",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+      "evidence_status": "directory_and_page_verified_2026-11-30; published_focus_sidebar_transcribed; navigation_only",
+      "focus_areas": [
+        {
+          "label": "ADA & Accessibility",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employer Restrictive Covenants",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Employment Practices Liability Insurance (EPLI)",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "ERISA & Employee Benefits",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Fair Housing",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Wage & Hour",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        },
+        {
+          "label": "Workplace Health & Safety",
+          "source_url": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+          "locator": "Focus Areas heading"
+        }
+      ],
+      "public_evidence": [
+        {
+          "label": "OSHA establishment inspection search",
+          "url": "https://www.osha.gov/ords/imis/establishment.html",
+          "scope": "inspection and citation",
+          "limitations": "open data can change and must be checked with case file and state plan; Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.",
+          "source_observed_at": "2026-11-25",
+          "rights_status": "unknown; review terms and record rights before reuse",
+          "evidence_basis": "prior public-qa practice-sources/part-b.json; source fit scoped to public records"
+        },
+        {
+          "label": "OSHRC Decision Search",
+          "url": "https://www.oshrc.gov/decision-search/",
+          "scope": "Final Commission decisions and unreviewed ALJ decisions that became final orders since 1993; some settlement/default orders omitted.",
+          "limitations": "Agency-specific collection; it does not establish FMG representation, private advice or insurance relationships.",
+          "source_observed_at": "2026-11-30",
+          "rights_status": "unknown; review terms and individual record rights before reuse"
+        }
+      ]
+    }
+  ]
+}

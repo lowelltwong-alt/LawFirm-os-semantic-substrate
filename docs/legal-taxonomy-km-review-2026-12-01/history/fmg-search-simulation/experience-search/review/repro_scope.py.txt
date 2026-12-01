@@ -1,0 +1,18 @@
+import copy,json,pathlib,sys
+base=pathlib.Path(__file__).resolve().parents[1]/'candidate';sys.path.insert(0,str(base))
+from optional_depth.experience_search import experience_search
+from optional_depth.option import load_vocabulary
+from interop import Vocabulary
+p=json.loads((base/'optional_depth/role-search.example.json').read_text(encoding='utf8'));p['proof_mode']='scoped-v1';p['bundle']['parties'].append({'id':'claimant','kind':'person'})
+common={'engagement':'actual-broker','proceeding':'actual-trial','party':'broker','firm':'our-firm','authenticity':'verified','status':'current','reviewed_on':'2026-01-10','reviewer':'r','effective_from':'2026-01-10'}
+p['proof']=[dict(common,evidence='actual-letter',purpose=x) for x in ['representation','client','counsel']]
+c={'claim_id':'c','engagement':'actual-broker','proceeding':'actual-trial','claimant':'claimant','respondent':'broker','firm':'our-firm','issue':'issue-negligent-carrier-selection','claim_kind':'original','state':'affirmed','period':{'from':'2026-01-10'},'evidence':'actual-pleading'}
+pr={k:c[k] for k in ('claim_id','engagement','proceeding','claimant','respondent','firm','issue','claim_kind','evidence')};pr.update(purpose='claim',direction='defended',authenticity='verified',status='current',reviewed_on='2026-01-10',reviewer='r',effective_from='2026-01-10')
+q={'id':'q','firm':'our-firm','client_subtype':'freight-broker','issue':c['issue'],'from':'2026-02-01','until':'2026-02-02','known_by':'2026-02-01','direction':'defended'}
+d={'packet':p,'claims':[c],'claim_proof':[pr],'experience_queries':[q]};model=Vocabulary(load_vocabulary(True))
+for label,mut in [('baseline',None),('wrong-claim-kind','counterclaim')]:
+ x=copy.deepcopy(d)
+ if mut: x['claim_proof'][0]['claim_kind']=mut
+ try: print(label,json.dumps(experience_search(model,x)['results']))
+ except Exception as e: print(label,type(e).__name__,str(e))
+

@@ -1,0 +1,2646 @@
+{
+  "AL": {
+    "state": "AL",
+    "apex": "Supreme Court of Alabama",
+    "apex_url": "https://judicial.alabama.gov/Appellate/SupremeCourt",
+    "trial": "Circuit Court",
+    "trial_url": "https://autauga.alacourt.gov/circuit-court/",
+    "local_note": "Circuit courts are general-jurisdiction trial courts; Autauga’s official court page also describes civil jurisdiction.",
+    "doc": "Alabama Rules of Civil Procedure, Rule 4 (Process: General and miscellaneous provisions)",
+    "doc_url": "https://judicial.alabama.gov/docs/library/rules/cv4.pdf",
+    "doc_meaning": "Governs issuance and methods/proof of civil process. A summons or its issuance alone does not establish that service was completed.",
+    "wc_body": "Under Ala. Code §25-5-81(a)(1), disputed compensation claims proceed to the circuit court; the judge who would hear the corresponding tort action hears and determines the dispute.",
+    "wc_step": "A party submits the compensation controversy to the circuit court; the judge determines the disputed claim and enters a decision.",
+    "wc_limit": "The statute's circuit-court adjudication is distinct from Workers' Compensation Division administration or ombudsman assistance; the agency does not decide the court claim.",
+    "wc_url": "https://alison.legislature.state.al.us/code-of-alabama?section=25-5-81",
+    "adr_program": "Alabama Appellate Mediation Program",
+    "adr_kind": "mediation",
+    "adr_scope": "Alabama appellate rules make represented civil matters within the jurisdiction of the Supreme Court or Court of Civil Appeals eligible for referral; the program screens cases and handles referred appeals.",
+    "adr_limit": "Eligibility is not proof that a particular appeal was referred or settled. A mediator cannot impose settlement; an agreement may lead to a stipulated disposition, while impasse returns the appeal to the docket. §6-6-20 is titled Mandatory Mediation Prior to Trial, but this entry does not infer that any specific case is subject to an order.",
+    "adr_url": "https://judicial.alabama.gov/docs/mediation/rules.pdf",
+    "court_review": {
+      "apex": "corrected",
+      "trial": "corrected",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "Original homepage only links court; Supreme Court About, highest state court.",
+      "trial": "Autauga Circuit Court Jurisdiction explicitly calls circuit courts general-jurisdiction trial courts.",
+      "doc": "Civil Rule 4(a)(1) issuance and Rule 4(i) service/proof; issuance alone is not service."
+    },
+    "wc_adr_review": {
+      "state": "AL",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Ala. Code Â§25-5-81(a)(1) routes disputed compensation claims to circuit court. This differs from the administrative Ombudsman mediation.",
+        "adr": "Rules of Appellate Mediation Rules 2 and 6 confirm civil screening and neutral facilitation. The 1993 trial report is historical only."
+      },
+      "patch": {
+        "wc_body": "Under Ala. Code §25-5-81(a)(1), disputed compensation claims proceed to the circuit court; the judge who would hear the corresponding tort action hears and determines the dispute.",
+        "wc_step": "A party submits the compensation controversy to the circuit court; the judge determines the disputed claim and enters a decision.",
+        "wc_limit": "The statute's circuit-court adjudication is distinct from Workers' Compensation Division administration or ombudsman assistance; the agency does not decide the court claim.",
+        "wc_url": "https://alison.legislature.state.al.us/code-of-alabama?section=25-5-81",
+        "adr_program": "Alabama Appellate Mediation Program",
+        "adr_kind": "mediation",
+        "adr_scope": "Alabama appellate rules make represented civil matters within the jurisdiction of the Supreme Court or Court of Civil Appeals eligible for referral; the program screens cases and handles referred appeals.",
+        "adr_limit": "Eligibility is not proof that a particular appeal was referred or settled. A mediator cannot impose settlement; an agreement may lead to a stipulated disposition, while impasse returns the appeal to the docket. §6-6-20 is titled Mandatory Mediation Prior to Trial, but this entry does not infer that any specific case is subject to an order.",
+        "adr_url": "https://judicial.alabama.gov/docs/mediation/rules.pdf"
+      }
+    },
+    "recovery_evidence": [
+      {
+        "field": "wc_body/wc_step",
+        "locator": "Ala. Code §25-5-81(a)(1), 'Commencement of action in circuit court' and procedure for disputed compensation claims."
+      },
+      {
+        "field": "adr_scope/adr_limit",
+        "locator": "Alabama Rules of Appellate Mediation, Rule 2(b) (eligible civil matters), Rule 2(c) (screening), Rule 6 (mediator role/no imposed settlement), and disposition-on-settlement/impasse provisions; official PDF."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Ala. Code §6-6-26 search display gives Division 2 title 'Mandatory Mediation Prior to Trial' and identifies §6-6-20. No claim made about case-specific mandatory referral."
+      }
+    ],
+    "geography": "Alabama",
+    "physical_fmg_office_in_directory": false
+  },
+  "AK": {
+    "state": "AK",
+    "apex": "Alaska Supreme Court",
+    "apex_url": "https://www.courts.alaska.gov/shc/appeals/faq.htm",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.alaska.gov/main/ctinfo.htm",
+    "local_note": "Official court-system page identifies the Supreme Court as highest and Superior/District Courts as trial courts; Superior Court is general jurisdiction and District Court is limited jurisdiction.",
+    "doc": "CIV-100, Summons & Notice to Both Parties of Judicial Assignment",
+    "doc_url": "https://public.courts.alaska.gov/web/forms/docs/civ-100.pdf",
+    "doc_meaning": "Notifies a defendant of the filed action and response obligation. Issuance does not establish service or prove the complaint's allegations.",
+    "wc_body": "Alaska Workers’ Compensation Board decides unresolved claims through a panel of two Board members and a designated-chair Hearing Officer; Workers’ Compensation Officers conduct prehearings and discovery rulings.",
+    "wc_step": "Form 6106 Claim for Benefits begins a written claim; Form 6107 Affidavit of Readiness requests a Board hearing after the claim/petition.",
+    "wc_limit": "Filing requests adjudication but is not a hearing decision; the agency’s mediation is voluntary and cannot itself impose settlement.",
+    "wc_url": "https://labor.alaska.gov/wc/adjudications.htm",
+    "adr_program": "Anchorage District Court Small Claims Volunteer Mediation Program",
+    "adr_kind": "mediation",
+    "adr_scope": "Anchorage District Court Materials lists a volunteer mediation program specifically for small claims.",
+    "adr_limit": "Anchorage District Court/small claims only; mediation seeks agreement and does not issue an award or judgment.",
+    "adr_url": "https://courts.alaska.gov/trialcourts/ancdist.htm",
+    "wc_forms_url": "https://labor.alaska.gov/wc/documents/WC_and_You_032425.pdf",
+    "court_review": {
+      "apex": "corrected",
+      "trial": "verified",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "Original ctinfo page returned 502; official appellate FAQ states Supreme Court highest and hears civil appeals.",
+      "trial": "Official court-system search excerpt, Superior Court Jurisdiction: general-jurisdiction trial court; direct open returned 502.",
+      "doc": "CIV-100 p.1, To Defendant: answer to attached complaint and default warning."
+    },
+    "wc_adr_review": {
+      "state": "AK",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Labor Board Adjudications and Workers' Compensation and You identify hearing structure and ARH Form 07-6107 after a claim; scheduling supplies no entitlement.",
+        "adr": "Official Anchorage District Court Materials at bare host lists Small Claims Volunteer Mediation Program, local scope."
+      },
+      "patch": {
+        "adr_url": "https://courts.alaska.gov/trialcourts/ancdist.htm",
+        "wc_forms_url": "https://labor.alaska.gov/wc/documents/WC_and_You_032425.pdf"
+      }
+    },
+    "geography": "Alaska",
+    "physical_fmg_office_in_directory": false
+  },
+  "AZ": {
+    "state": "AZ",
+    "apex": "Arizona Supreme Court",
+    "apex_url": "https://www.azcourts.gov/GuidetoAZCourts/TodaysCourtSystemHasThreeLevels",
+    "trial": "Superior Court",
+    "trial_url": "https://www.azcourts.gov/GuidetoAZCourts/TodaysCourtSystemHasThreeLevels",
+    "local_note": "Judicial Branch chart includes Justice and Municipal Courts; its three-level guide describes Superior Court as general-jurisdiction trial court and Justice/Municipal as limited jurisdiction.",
+    "doc": "Complaint (civil lawsuit)",
+    "doc_url": "https://www.azcourts.gov/selfservicecenter/Civil-Law-Resources",
+    "doc_meaning": "The official civil-law guide describes the complaint as stating grounds and requested relief to start a civil lawsuit. Filing does not itself establish delivery/service or adjudicate the claims.",
+    "wc_body": "Industrial Commission of Arizona ALJs decide disputed workers’ compensation cases after a request for hearing; agency Claims Division processes the request and sends it to the ALJ Division.",
+    "wc_step": "Request for Hearing initiates adjudication; the ALJ hears evidence and issues a written decision.",
+    "wc_limit": "A hearing request or settlement mediation is not a final decision; the ALJ decision is subject to administrative review.",
+    "wc_url": "https://www.azica.gov/alj-frequently-asked-questions-english",
+    "adr_program": "Maricopa County Justice Courts civil mediation sessions",
+    "adr_kind": "mediation",
+    "adr_scope": "Arizona Judicial Branch virtual-hearing page lists mediations among civil matters heard virtually in Maricopa County Justice Courts.",
+    "adr_limit": "Evidence confirms civil mediations occur in that local court context, but the page does not detail eligibility or binding effect; mediator does not equal judge’s judgment.",
+    "adr_url": "https://www.azcourts.gov/selfservicecenter/Self-Service-Center/Virtual-Hearings",
+    "court_review": {
+      "apex": "corrected",
+      "trial": "verified",
+      "doc": "corrected"
+    },
+    "court_evidence": {
+      "apex": "Original apex URL returned 403; official three-level guide identifies Supreme Court atop the state system.",
+      "trial": "Three-level guide identifies Superior Court at trial level; official legal references page describes its civil work.",
+      "doc": "Original civil guide URL is stale; official Self-Service Civil Law Resources, Steps to Bring a Civil Lawsuit, step 1."
+    },
+    "wc_adr_review": {
+      "state": "AZ",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Indexed ICA ALJ FAQ identifies Claims Division forwarding hearing requests to ALJs and written determination; direct endpoint 403.",
+        "adr": "AZ Courts virtual-hearing instructions list Maricopa justice court civil mediations. Local procedures and eligibility are separate."
+      }
+    },
+    "geography": "Arizona",
+    "physical_fmg_office_in_directory": true
+  },
+  "AR": {
+    "state": "AR",
+    "apex": "Arkansas Supreme Court",
+    "apex_url": "https://arcourts.gov/courts/supreme-court",
+    "trial": "Circuit Courts",
+    "trial_url": "https://arcourts.gov/courts/circuit-courts",
+    "local_note": "Circuit Courts are general-jurisdiction trial courts with civil, criminal, probate, domestic-relations, and juvenile divisions; official court structure also lists district courts.",
+    "doc": "Official Form of Summons under Arkansas Rule of Civil Procedure 4",
+    "doc_url": "https://arcourts.gov/sites/default/files/formatted-files/form_of_summons2019_1.pdf",
+    "doc_meaning": "The form commands a response to the complaint and includes a separate proof-of-service section. An unexecuted form says nothing about completion of service.",
+    "wc_body": "The Arkansas Workers' Compensation Commission adjudicates claims through ALJs and provides Full Commission review of ALJ decisions.",
+    "wc_step": "A formal hearing produces an ALJ opinion/order; Commission review is a separate appeal step.",
+    "wc_limit": "Mediation conference is informal, confidential, and nonbinding; it does not establish a benefit award absent agreement/order.",
+    "wc_url": "https://labor.arkansas.gov/workers-comp/awcc-about-us/basic-facts/",
+    "adr_program": "Circuit-court mediation under Ark. Code Ann. §16-7-202",
+    "adr_kind": "mediation",
+    "adr_scope": "Arkansas Judiciary states circuit and appellate court judges have discretionary authority to refer civil, probate, domestic-relations, or juvenile cases to mediation.",
+    "adr_limit": "Referral does not compel settlement; mediation does not decide the case absent a separately entered order or agreement.",
+    "adr_url": "https://arcourts.gov/sites/default/files/Mediation_Statute.pdf",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "sourced replacement example"
+    },
+    "court_evidence": {
+      "apex": "Supreme Court page: Amendment 80 statewide appellate jurisdiction and superintending control over all courts.",
+      "trial": "Circuit Courts page paragraph 2: general-jurisdiction trial courts and five subject divisions.",
+      "doc": "Official revised 2019 form, pages 1–3, viewed November 25, 2026."
+    },
+    "wc_adr_review": {
+      "state": "AR",
+      "wc_status": "partial",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Arkansas AWCC official About Us establishes ALJ hearings and Full Commission appellate review. The cited rule endpoint did not furnish the stated 'affirm, modify, reverse' language or the mediation scope in this pass.",
+        "adr": "Arkansas Courts official Â§16-7-202 PDF expressly authorizes discretionary referral across listed case types; participation does not settle."
+      },
+      "patch": {
+        "wc_url": "https://labor.arkansas.gov/workers-comp/awcc-about-us/basic-facts/",
+        "wc_body": "The Arkansas Workers' Compensation Commission adjudicates claims through ALJs and provides Full Commission review of ALJ decisions.",
+        "adr_url": "https://arcourts.gov/sites/default/files/Mediation_Statute.pdf"
+      }
+    },
+    "geography": "Arkansas",
+    "physical_fmg_office_in_directory": false
+  },
+  "CA": {
+    "state": "CA",
+    "apex": "California Supreme Court",
+    "apex_url": "https://supreme.courts.ca.gov/about-court/court-and-judicial-branch/california-courts-overview",
+    "trial": "Superior Courts",
+    "trial_url": "https://supreme.courts.ca.gov/about-court/court-and-judicial-branch/california-courts-overview",
+    "local_note": "Statewide overview calls the Supreme Court highest and identifies 58 county Superior Courts as trial courts.",
+    "doc": "SUM-100, Summons",
+    "doc_url": "https://selfhelp.courts.ca.gov/jcc-form/SUM-100",
+    "doc_meaning": "Tells a defendant that a lawsuit has been filed and how to respond. A summons copy or issuance alone does not prove service or liability.",
+    "wc_body": "Workers’ Compensation Appeals Board adjudicates cases through workers’ compensation judges; the Board ordinarily reviews a judge’s final decision on reconsideration.",
+    "wc_step": "Mandatory Settlement Conference addresses issues, stipulations and trial preparation; a judge may approve settlement or proceed toward adjudication.",
+    "wc_limit": "A conference alone is not an award or proof of service; a compromise/release or award requires approval/order.",
+    "wc_url": "https://www.dir.ca.gov/t8/10759.html",
+    "adr_program": "Los Angeles Superior Court civil mediation resources",
+    "adr_kind": "mediation / ADR",
+    "adr_scope": "Los Angeles Superior Court Civil Division provides civil mediation resources; confirm program eligibility with the court.",
+    "adr_limit": "No statewide assumption about eligibility; mediation facilitates party settlement and does not itself decide the dispute.",
+    "adr_url": "https://www.lacourt.org/division/civil/ci0109.aspx",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "corrected"
+    },
+    "court_evidence": {
+      "apex": "Original overview yielded 403 on direct open; official indexed excerpt explicitly says highest Supreme Court and 58 county trial courts.",
+      "trial": "Same official indexed overview specifies 58 Superior trial courts, one per county.",
+      "doc": "Original PDF returned 403; official self-help SUM-100 page explains notice and response consequence."
+    },
+    "wc_adr_review": {
+      "state": "CA",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "8 CCR Â§10759(a)â€“(c) distinguishes mandatory settlement conference, settlement authority and cases proceeding to hearing. Reconsideration is separate.",
+        "adr": "Official Los Angeles Superior Court Civil Division mediation materials corroborate named local program; statewide directory direct endpoint blocked."
+      },
+      "patch": {
+        "adr_program": "Los Angeles Superior Court civil mediation resources",
+        "adr_scope": "Los Angeles Superior Court Civil Division provides civil mediation resources; confirm program eligibility with the court.",
+        "adr_url": "https://www.lacourt.org/division/civil/ci0109.aspx"
+      }
+    },
+    "geography": "California",
+    "physical_fmg_office_in_directory": true
+  },
+  "CO": {
+    "state": "CO",
+    "apex": "Colorado Supreme Court",
+    "apex_url": "https://www.coloradojudicial.gov/supreme-court",
+    "trial": "District Court",
+    "trial_url": "https://www.coloradojudicial.gov/e-filing",
+    "local_note": "Official trial-courts directory identifies district and county courts; District Court is the general civil trial forum, with county courts also handling limited civil matters.",
+    "doc": "JDF 600, District Court Civil Summons",
+    "doc_url": "https://www.coloradojudicial.gov/sites/default/files/2023-07/JDF600.pdf",
+    "doc_meaning": "Summons requires a response to the attached complaint and warns of possible default. Issuance does not establish completed service or merits.",
+    "wc_body": "Colorado Office of Administrative Courts ALJs adjudicate contested workers’ compensation claims; prehearing ALJs can issue binding procedural orders as Director’s orders.",
+    "wc_step": "Formal hearing leads to an ALJ written order allowing or denying a claim; prehearing conference orders concern the issues addressed there.",
+    "wc_limit": "Voluntary settlement conference is not fact-finding; only a written approved settlement or ALJ order resolves issues.",
+    "wc_url": "https://cdle.nxt-dev.colorado.gov/dwc/attorneys/prehearings-and-settlements",
+    "adr_program": "Colorado Office of Dispute Resolution, First Judicial District roster",
+    "adr_kind": "mediation",
+    "adr_scope": "Judicial Branch lists district-specific ODR neutrals for the 1st Judicial District (Gilpin and Jefferson Counties); court may refer matters to ODR neutrals.",
+    "adr_limit": "Roster listing does not show a case-specific referral. Mediation seeks agreement; it does not itself issue a ruling.",
+    "adr_url": "https://www.coloradojudicial.gov/find-odr-mediator",
+    "court_review": {
+      "apex": "verified",
+      "trial": "corrected",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "Supreme Court page, The Supreme Court Jurisdiction section, identifies highest state court.",
+      "trial": "Original county directory identifies locations, not general jurisdiction; official e-filing page explicitly lists district general-jurisdiction civil cases.",
+      "doc": "JDF 600 p.1: attached complaint, response and default warning; issued form does not prove service."
+    },
+    "wc_adr_review": {
+      "state": "CO",
+      "wc_status": "partial",
+      "adr_status": "partial",
+      "evidence": {
+        "wc": "Cited prehearings URL is a development host that returned 502. OAC state adjudication and prehearing procedural authority warrant a primary production URL.",
+        "adr": "Official ODR roster lists district mediators; roster does not establish universal voluntariness because court referral is distinct from agreeing to settle."
+      },
+      "patch": {
+        "adr_limit": "Roster listing does not show a case-specific referral. Mediation seeks agreement; it does not itself issue a ruling."
+      }
+    },
+    "geography": "Colorado",
+    "physical_fmg_office_in_directory": true
+  },
+  "CT": {
+    "state": "CT",
+    "apex": "Connecticut Supreme Court",
+    "apex_url": "https://portal.ct.gov/governor/news/press-releases/2024/08-2024/governor-lamont-nominates-the-honorable-raheem-mullins-as-chief-justice",
+    "trial": "Superior Court",
+    "trial_url": "https://prdext2.cga.ct.gov/2025/pub/chap_882.htm",
+    "local_note": "Section 51-164s makes Superior Court the sole court of original jurisdiction except matters assigned by statute to probate courts.",
+    "doc": "Writ of summons under Connecticut General Statutes § 52-45a",
+    "doc_url": "https://cga.ct.gov/current/PUB/chap_896.htm",
+    "doc_meaning": "The writ identifies the parties, return court and return day and accompanies the complaint. The title alone does not establish execution, service or adjudication.",
+    "wc_body": "Connecticut Workers’ Compensation Commission ALJs conduct formal hearings and issue Findings and Awards or Findings and Dismissals; Compensation Review Board hears administrative appeals.",
+    "wc_step": "A WC-77 Application for Hearing requests a hearing; a formal-hearing written decision resolves contested issues subject to review.",
+    "wc_limit": "An informal recommendation is binding only if both parties agree; filing a request or notice of contest is not a decision.",
+    "wc_url": "https://portal.ct.gov/wcc/knowledge-base/articles/hearings-and-appeals/workers-comp-hearings-process",
+    "adr_program": "Ezequiel Santiago Foreclosure Mediation Program (Connecticut statute)",
+    "adr_kind": "court-connected mediation",
+    "adr_scope": "Connecticut General Statutes §§49-31k to 49-31n provide mediation in qualifying foreclosure actions involving defined residential property/owner-occupant mortgagors and religious-organization property; the statutory objective is to seek an agreement to avoid or facilitate foreclosure.",
+    "adr_limit": "This is a foreclosure-specific process with statutory eligibility and period limitations, not general civil mediation. The mediator facilitates parties' effort to agree; referral/participation alone does not vacate the foreclosure claim or itself determine liability or impose settlement.",
+    "adr_url": "https://cga.ct.gov/Current/pub/chap_846.htm#sec_49-31l",
+    "court_review": {
+      "apex": "corrected",
+      "trial": "corrected",
+      "doc": "sourced replacement example"
+    },
+    "court_evidence": {
+      "apex": "Original field missing; 2026 official Connecticut state register identifies Supreme Court; governor’s 2024 official announcement identifies it as state highest court.",
+      "trial": "Connecticut General Statutes 51-164s identifies Superior Court as sole original jurisdiction court except probate statutory matters.",
+      "doc": "Official Chapter 896, § 52-45a, indexed statute. No form revision or deadline calculated."
+    },
+    "wc_adr_review": {
+      "state": "CT",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "CT WCC Workers Comp Hearings Process guide distinguishes informal and formal hearings; listed WC-77 and CRB appellate track are separate from merits.",
+        "adr": "Official current CGA Chapter 846 Â§Â§49-31k through 49-31n expressly describe the named foreclosure program, categories, and statutory period ending for new coverage after June 30, 2029."
+      },
+      "patch": {
+        "adr_program": "Ezequiel Santiago Foreclosure Mediation Program (Connecticut statute)",
+        "adr_kind": "court-connected mediation",
+        "adr_scope": "Connecticut General Statutes §§49-31k to 49-31n provide mediation in qualifying foreclosure actions involving defined residential property/owner-occupant mortgagors and religious-organization property; the statutory objective is to seek an agreement to avoid or facilitate foreclosure.",
+        "adr_limit": "This is a foreclosure-specific process with statutory eligibility and period limitations, not general civil mediation. The mediator facilitates parties' effort to agree; referral/participation alone does not vacate the foreclosure claim or itself determine liability or impose settlement.",
+        "adr_url": "https://cga.ct.gov/Current/pub/chap_846.htm#sec_49-31l"
+      }
+    },
+    "recovery_evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Conn. Gen. Stat. §49-31k definitions and program objectives; §49-31l notice and procedure; §§49-31m–49-31n program and mediation process."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Conn. Gen. Stat. §49-31k(7) describes objectives as determining whether parties can reach agreement to avoid or facilitate foreclosure; §49-31l–n govern program process. Statute text retrieved from official CT General Assembly Chapter 846 page."
+      }
+    ],
+    "geography": "Connecticut",
+    "physical_fmg_office_in_directory": true
+  },
+  "DE": {
+    "state": "DE",
+    "apex": "Supreme Court",
+    "apex_url": "https://courts.delaware.gov/overview.aspx",
+    "trial": "Superior Court",
+    "trial_url": "https://courts.delaware.gov/overview.aspx",
+    "local_note": "Official overview identifies Supreme Court as apex, Superior Court as general-jurisdiction trial court, and Justice of the Peace Court as entry-level with limited civil jurisdiction.",
+    "doc": "Form 50, Certificate of Representation in the Justice of the Peace Court",
+    "doc_url": "https://www.courts.delaware.gov/jpcourt/jp_form50.aspx",
+    "doc_meaning": "This document concerns a qualifying artificial entity or public body seeking representation in the Justice of the Peace Court. The form alone does not prove authorization, attorney representation or a merits ruling.",
+    "wc_body": "Delaware Industrial Accident Board hears benefit disputes; with party consent, a hearing officer may conduct evidentiary hearings and issue a decision with the Board’s authority.",
+    "wc_step": "Hearing decision states findings of fact and conclusions of law; either party may request nonbinding mediation under §2348A.",
+    "wc_limit": "Mediation is nonbinding unless signed settlement is reached (subject to statutory review); the Board’s written decision is adjudication, distinct from settlement.",
+    "wc_url": "https://delcode.delaware.gov/title19/c023/sc03/index.html",
+    "adr_program": "Delaware Superior Court Civil Rule 16.1 ADR / arbitration",
+    "adr_kind": "nonbinding arbitration (court-connected)",
+    "adr_scope": "Superior Court’s official ADR page describes Civil Rule 16.1 mandatory nonbinding arbitration process in civil cases within the rule’s scope.",
+    "adr_limit": "Arbitration process is not a judge-entered judgment; the page describes nonbinding arbitration and associated court procedure.",
+    "adr_url": "https://courts.delaware.gov/superior/adr/",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "sourced replacement example"
+    },
+    "court_evidence": {
+      "apex": "Judiciary overview, pyramid and Supreme Court sections: apex and appellate court.",
+      "trial": "Judiciary overview, Superior Court paragraph: general jurisdiction and original civil jurisdiction except equity.",
+      "doc": "Official Form 50 instructions and application procedure."
+    },
+    "wc_adr_review": {
+      "state": "DE",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "19 Del. C. Â§Â§2345 and 2348A distinguish consent hearing officers, findings/conclusions, and nonbinding mediation/settlement approval.",
+        "adr": "Superior Court ADR page expressly identifies Civil Rule 16.1 mandatory nonbinding arbitration within its scope."
+      }
+    },
+    "geography": "Delaware",
+    "physical_fmg_office_in_directory": true
+  },
+  "FL": {
+    "state": "FL",
+    "apex": "Supreme Court of Florida",
+    "apex_url": "https://www.flcourts.gov/florida-courts",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.flcourts.gov/florida-courts",
+    "local_note": "Official structure page identifies the Supreme Court as highest; Circuit Courts are general-jurisdiction trial courts and County Courts are limited-jurisdiction trial courts.",
+    "doc": "Civil Remedy Notice of Insurer Violations under Florida Statutes § 624.155(3)",
+    "doc_url": "https://leg.state.fl.us/STATUTES/index.cfm?App_mode=Display_Statute&URL=0600-0699/0624/Sections/0624.155.html",
+    "doc_meaning": "The notice identifies alleged misconduct as a statutory pre-suit step. Its presence does not establish a filed lawsuit, insurer bad faith, a covered loss or a failure to cure.",
+    "wc_body": "Florida Judges of Compensation Claims conduct proceedings under Chapter 440 in the Office of Judges of Compensation Claims.",
+    "wc_step": "Judge of Compensation Claims hears the disputed claim and issues an order/decision; appellate review is separate.",
+    "wc_limit": "An employer/insurer denial or filed petition is not an adjudicated award; mediation can end without agreement.",
+    "wc_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499%2F0440%2FSections%2F0440.45.html",
+    "adr_program": "Eleventh Judicial Circuit Court Mediation Program",
+    "adr_kind": "mediation",
+    "adr_scope": "The court's program covers in-house family, dependency and County Court Civil mediation, including landlord-tenant and small-claims matters; Circuit Civil matters may be referred to private mediation.",
+    "adr_limit": "Mediator facilitates; does not decide the case. Any resolution depends on party agreement, and an impasse returns the matter to court. The page separately describes private arbitration as an option in some circuit civil cases; arbitration is not mediation.",
+    "adr_url": "https://www.jud11.flcourts.org/Mediation",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "sourced replacement example"
+    },
+    "court_evidence": {
+      "apex": "Original structure URL direct open returned 403; indexed official Court Structure text explicitly calls Supreme Court highest.",
+      "trial": "Official Court Structure indexed text and Trial Courts - Circuit page identify circuit general-jurisdiction trial courts.",
+      "doc": "Online Sunshine § 624.155(3)(a)–(c), displayed statutory text. No deadlines calculated."
+    },
+    "wc_adr_review": {
+      "state": "FL",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Fla. Stat. Â§Â§440.25 and 440.45 distinguish petition, hearing before JCC, written decision, and Office of Judges of Compensation Claims.",
+        "adr": "Official Eleventh Judicial Circuit Mediation/Arbitration Division lists county civil, family, dependency and circuit civil mediation distinctions."
+      },
+      "patch": {
+        "adr_program": "Eleventh Judicial Circuit Court Mediation Program",
+        "adr_kind": "mediation",
+        "adr_scope": "The court's program covers in-house family, dependency and County Court Civil mediation, including landlord-tenant and small-claims matters; Circuit Civil matters may be referred to private mediation.",
+        "adr_limit": "Mediator facilitates; does not decide the case. Any resolution depends on party agreement, and an impasse returns the matter to court. The page separately describes private arbitration as an option in some circuit civil cases; arbitration is not mediation.",
+        "adr_url": "https://www.jud11.flcourts.org/Mediation"
+      }
+    },
+    "recovery_evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Eleventh Judicial Circuit, Mediation, 'Mediation Services' and categories for Family, Dependency, County Court Civil, Circuit Civil."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Eleventh Judicial Circuit, Mediation, description of mediator's facilitative role and return to court on impasse; separate text distinguishes private arbitration."
+      }
+    ],
+    "geography": "Florida",
+    "physical_fmg_office_in_directory": true
+  },
+  "GA": {
+    "state": "GA",
+    "apex": "Supreme Court of Georgia",
+    "apex_url": "https://georgiacourts.gov/georgia-supreme-court/",
+    "trial": "Superior Courts",
+    "trial_url": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+    "local_note": "Judicial Branch identifies Superior Court among trial-level classes; other current classes named include State, Juvenile, Probate, Magistrate, and Municipal Courts.",
+    "doc": "Statement of Claim (Magistrate Court)",
+    "doc_url": "https://georgiamagistratecouncil.com/forms/",
+    "doc_meaning": "The council lists a Statement of Claim under claims; its small-claim guidance describes a concise statement of grounds and requested relief. It does not itself prove service or liability.",
+    "wc_body": "Georgia State Board of Workers’ Compensation ALJs and Board adjudicate claims; its ADR Unit screens hearing requests for Board orders or mediation without a hearing.",
+    "wc_step": "Hearing request seeks adjudication; a settlement mediation requires both employee and employer/insurer consent and filed WC-100.",
+    "wc_limit": "Voluntary mediation seeks settlement and is not an ALJ award; Board Rule 100 can screen cases for mediation or order resolution.",
+    "wc_url": "https://sbwc.georgia.gov/divisions-offices/alternative-dispute-resolution",
+    "adr_program": "Fulton County Superior Court ADR Program",
+    "adr_kind": "mediation",
+    "adr_scope": "The Fulton County Superior Court ADR Program provides mediation for Superior and State Court matters, as listed by the Georgia Office of Dispute Resolution.",
+    "adr_limit": "The directory supports the program and listed court types/service, not that every case is referred or settles. Mediation facilitates resolution; it is not an arbitrator's binding award or a court judgment.",
+    "adr_url": "https://godr.org/find-a-program/",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "corrected"
+    },
+    "court_evidence": {
+      "apex": "Official Georgia courts navigation page, Courts of Review, calls Supreme Court state highest court.",
+      "trial": "Official Navigating the Courts: superior broad civil and criminal trial jurisdiction.",
+      "doc": "Council of Magistrate Judges forms page, CLAIMS, lists Statement of Claim; forms usage guidance explains brief statement of grounds and relief."
+    },
+    "wc_adr_review": {
+      "state": "GA",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "SBWC ADR Division describes screening and WC-100 mutually consensual settlement mediation; it is an agency process distinct from ALJ adjudication.",
+        "adr": "Georgia Office of Dispute Resolution Fulton County ADR directory entry lists Superior and State Court mediation."
+      },
+      "patch": {
+        "adr_program": "Fulton County Superior Court ADR Program",
+        "adr_kind": "mediation",
+        "adr_scope": "The Fulton County Superior Court ADR Program provides mediation for Superior and State Court matters, as listed by the Georgia Office of Dispute Resolution.",
+        "adr_limit": "The directory supports the program and listed court types/service, not that every case is referred or settles. Mediation facilitates resolution; it is not an arbitrator's binding award or a court judgment.",
+        "adr_url": "https://godr.org/find-a-program/"
+      }
+    },
+    "recovery_evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Georgia Office of Dispute Resolution 'Find a Program', entry 'Fulton County ADR Program': court types 'Superior, State'; service 'Mediation'."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Separate official Superior Court of Fulton County ADR page says ADR offers resolution through mediation rather than litigation and describes scheduling; no claim of automatic referral."
+      }
+    ],
+    "geography": "Georgia",
+    "physical_fmg_office_in_directory": true
+  },
+  "HI": {
+    "state": "HI",
+    "apex": "Hawaiʻi Supreme Court",
+    "apex_url": "https://www.courts.state.hi.us/general_information/overview",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.courts.state.hi.us/general_information/overview",
+    "local_note": "Judiciary structure page lists Supreme, Circuit, Family, and District Courts; Circuit Courts exercise general jurisdiction, with district courts limited jurisdiction.",
+    "doc": "1C-P-787, Summons to Answer Civil Complaint",
+    "doc_url": "https://www.courts.state.hi.us/docs/1CP/1CP787.pdf",
+    "doc_meaning": "Directs the defendant to answer the attached complaint. The summons itself does not prove personal service or establish the truth of the complaint.",
+    "wc_body": "Hawaii DCD hearings officers decide contested benefits; an appeal proceeds to the Labor and Industrial Relations Appeals Board.",
+    "wc_step": "WC-77 Application for Hearing requests adjudication; hearing officer decision may be appealed by notice of appeal.",
+    "wc_limit": "The application is not a benefit award; a mediation agreement is party-generated and distinct from an administrative decision.",
+    "wc_url": "https://labor.hawaii.gov/dcd/frequently-asked-questions/",
+    "adr_program": "Hawaii Appellate Mediation Program",
+    "adr_kind": "mediation",
+    "adr_scope": "Judiciary program for appeals in civil cases; most civil cases on appeal are eligible, subject to program criteria.",
+    "adr_limit": "Mediator helps parties reach agreement; no binding decision by neutral. Settlement requires agreement and further court disposition as applicable.",
+    "adr_url": "https://www.courts.state.hi.us/services/alternative_dispute/appellate_mediation",
+    "court_review": {
+      "apex": "corrected",
+      "trial": "corrected",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "Original structure page lists appellate courts but does not say highest; official judiciary overview explicitly says Supreme Court highest.",
+      "trial": "Original structure page lists trial courts but does not state general jurisdiction; official overview expressly describes circuit civil and criminal general jurisdiction.",
+      "doc": "1C-P-787 PDF pp.1 To Defendant: answer to complaint and default warning."
+    },
+    "wc_adr_review": {
+      "state": "HI",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "DCD FAQ's hearing and appeal questions identify WC-77, hearing officer decision, and appeal to Labor and Industrial Relations Appeals Board.",
+        "adr": "Judiciary Appellate Mediation Program states most civil appeals eligible, with mandatory notice for selected cases. Selection differs from settlement."
+      }
+    },
+    "geography": "Hawaii",
+    "physical_fmg_office_in_directory": false
+  },
+  "ID": {
+    "state": "ID",
+    "apex": "Idaho Supreme Court",
+    "apex_url": "https://isc.idaho.gov/about-the-courts",
+    "trial": "District Courts and magistrate divisions",
+    "trial_url": "https://isc.idaho.gov/about-the-courts",
+    "local_note": "Official overview identifies the Supreme Court as highest and district courts/magistrate divisions as the trial level.",
+    "doc": "Idaho Rules of Civil Procedure, Rule 3 (Commencement of Action)",
+    "doc_url": "https://isc.idaho.gov/rules-procedure/ircp",
+    "doc_meaning": "Rule 3 says a civil action commences by filing a complaint, petition, or application. Commencement by filing alone is not proof of service or a merits determination.",
+    "wc_body": "Idaho Industrial Commission hears contested benefit claims through judicial referees or Commissioners and issues written orders with findings and conclusions.",
+    "wc_step": "IC 72-706 Complaint initiates the formal process; Request for Calendaring requests a hearing date.",
+    "wc_limit": "Complaint is a claim filing, not proof of entitlement; Commission mediation is voluntary and agreement-controlled.",
+    "wc_url": "https://iic.idaho.gov/faqs/",
+    "adr_program": "Idaho Rules of Civil Procedure Rule 37.1, Mediation of Civil Cases",
+    "adr_kind": "mediation",
+    "adr_scope": "Rule 37.1 applies to civil cases in Idaho district courts and permits referral to mediation, including by party motion, at a Rule 16 conference, or by the court when appropriate with notice.",
+    "adr_limit": "Mediation is neutral-assisted, and any agreement rests on the parties' decisions. A referral does not itself resolve the merits; the court retains case-management authority.",
+    "adr_url": "https://isc.idaho.gov/ircp60-new",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "About the Courts, Idaho Supreme Court section: highest court.",
+      "trial": "About the Courts, Trial Courts: district and magistrate division relationship.",
+      "doc": "IRCP Rule 3(b), Filing of Action, identifies commencement by filing; service is separate."
+    },
+    "wc_adr_review": {
+      "state": "ID",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Industrial Commission FAQ cites Â§72-706 Complaint for denied claim and Request for Calendaring. Factfinding/decision are separate from filing.",
+        "adr": "Official Idaho Rules of Civil Procedure Rule 37.1(a)â€“(e) explicitly defines civil mediation and referral, and preserves party decision-making."
+      },
+      "patch": {
+        "adr_program": "Idaho Rules of Civil Procedure Rule 37.1, Mediation of Civil Cases",
+        "adr_kind": "mediation",
+        "adr_scope": "Rule 37.1 applies to civil cases in Idaho district courts and permits referral to mediation, including by party motion, at a Rule 16 conference, or by the court when appropriate with notice.",
+        "adr_limit": "Mediation is neutral-assisted, and any agreement rests on the parties' decisions. A referral does not itself resolve the merits; the court retains case-management authority.",
+        "adr_url": "https://isc.idaho.gov/ircp60-new"
+      }
+    },
+    "recovery_evidence": [
+      {
+        "field": "adr_scope",
+        "locator": "Idaho Supreme Court, Idaho Rules of Civil Procedure Rule 37.1(b)–(e): all civil cases may be referred, referral pathways, mediator selection."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "Rule 37.1(a), definition and party decision-making; Rule 37.1(c), court retains authority; official Idaho Supreme Court rule page."
+      }
+    ],
+    "geography": "Idaho",
+    "physical_fmg_office_in_directory": false
+  },
+  "IL": {
+    "state": "IL",
+    "apex": "Supreme Court of Illinois",
+    "apex_url": "https://www.illinoiscourts.gov/courts/supreme-court/",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.17thcircuit.illinoiscourts.gov/public-info/self-representation/how-the-court-works",
+    "local_note": "Illinois Courts identifies the Supreme Court as highest; Circuit Courts exercise original jurisdiction and are the trial courts.",
+    "doc": "Complaint or Petition (Approved Statewide Forms)",
+    "doc_url": "https://www.illinoiscourts.gov/documents-and-forms/approved-forms/circuit-court-standardized-forms-suites/complaint-or-petition/",
+    "doc_meaning": "Official forms guidance says the complaint/petition explains who the case is against, why the filer sues, and requested relief. Filing does not establish service or prove allegations.",
+    "wc_body": "Illinois Workers’ Compensation Commission arbitrators hear contested claims; the Commission reviews arbitration decisions, and judicial review follows statutory process.",
+    "wc_step": "Application for Adjustment of Claim initiates adjudication; an arbitrator’s award is reviewed by the Commission on petition.",
+    "wc_limit": "An arbitration award is an agency decision, not itself a circuit-court judgment; a Commission final decision may be reduced to judgment through statutory court procedure.",
+    "wc_url": "https://www.ilga.gov/documents/legislation/ilcs/documents/082003050K19.htm",
+    "adr_program": "Illinois Supreme Court Rule 99 mediation programs",
+    "adr_kind": "mediation",
+    "adr_scope": "Supreme Court Rule 99 recognizes circuit-level mediation programs; local implementation and covered case types depend on each circuit’s program/rules.",
+    "adr_limit": "Rule 99 listing does not establish a particular case referral or agreement; a mediator facilitates and does not decide.",
+    "adr_url": "https://www.illinoiscourts.gov/rules-law/supreme-court-rules/directory/",
+    "court_review": {
+      "apex": "verified",
+      "trial": "corrected",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "Original page timed out on direct open; official indexed excerpt explicitly states Supreme Court highest.",
+      "trial": "Original source timed out; 17th Judicial Circuit official How the Court Works identifies circuit courts as Illinois trial courts.",
+      "doc": "Approved Complaint or Petition page: explains defendant, why suit is filed, and desired relief."
+    },
+    "wc_adr_review": {
+      "state": "IL",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Official 820 ILCS 305/19 identifies arbitrator hearing, Commission review and judicial enforcement/review, replacing secondary citation.",
+        "adr": "Official Illinois Supreme Court rule directory identifies Rule 99 mediation programs and circuit rules."
+      },
+      "patch": {
+        "wc_url": "https://www.ilga.gov/documents/legislation/ilcs/documents/082003050K19.htm"
+      }
+    },
+    "geography": "Illinois",
+    "physical_fmg_office_in_directory": true
+  },
+  "IN": {
+    "state": "IN",
+    "apex": "Indiana Supreme Court",
+    "apex_url": "https://www.in.gov/courts/supreme/about",
+    "trial": "Circuit, Superior, and local city/town courts",
+    "trial_url": "https://www.in.gov/courts/about/",
+    "local_note": "Judiciary says trial courts include circuit, superior, and local city/town courts; Supreme Court page identifies its highest appellate role.",
+    "doc": "Trial Rule 3.1 appearance form for an initiating party",
+    "doc_url": "https://rules.incourts.gov/Content/trial/rule3-1/current.htm",
+    "doc_meaning": "The form records contact and representation information at commencement. The rule permits the unrepresented party to file it. Its title establishes neither counsel engagement nor completed filing.",
+    "wc_body": "Indiana Workers’ Compensation Board Single Hearing Member determines unresolved issues after a formal Application for Adjustment of Claim; Full Board reviews awards.",
+    "wc_step": "SF 29109 Application for Adjustment of Claim opens formal hearing process; Single Hearing Member hears evidence and serves an award.",
+    "wc_limit": "Informal dispute assistance is not the formal award; further appeal/review is distinct from the initial hearing.",
+    "wc_url": "https://secure.in.gov/wcb/disputed-claims/",
+    "adr_program": "Steuben County civil plenary/tort mediation under local court rule",
+    "adr_kind": "mediation",
+    "adr_scope": "Official Indiana court-hosted Steuben County local rule refers all civil plenary and civil tort cases to mediation unless waived by the Court.",
+    "adr_limit": "Referral/mediation is not a judgment; case returns to court if unresolved.",
+    "adr_url": "https://www.in.gov/courts/files/steuben-local-rules.pdf",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "sourced replacement example"
+    },
+    "court_evidence": {
+      "apex": "Supreme Court About page, paragraph beginning at line 47: highest appellate court.",
+      "trial": "Judicial Branch About page lines 40-41 identifies trial court types and notes county variation.",
+      "doc": "Indiana Rules of Trial Procedure Rule 3.1(A), effective January 1, 2025."
+    },
+    "wc_adr_review": {
+      "state": "IN",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Indiana WCB Disputed Claims guide identifies SF 29109, Single Hearing Member award, and Full Board review.",
+        "adr": "Steuben local rules p. 8, Mediation, explicitly sends civil plenary and civil tort cases unless waived."
+      }
+    },
+    "geography": "Indiana",
+    "physical_fmg_office_in_directory": true
+  },
+  "IA": {
+    "state": "IA",
+    "apex": "Iowa Supreme Court",
+    "apex_url": "https://www.iowacourts.gov/iowa-courts/supreme-court",
+    "trial": "Iowa District Court",
+    "trial_url": "https://www.iowacourts.gov/iowa-courts/district-court",
+    "local_note": "Official court pages state cases begin in District Court, the trial court of general jurisdiction, and appeals proceed to the appellate courts.",
+    "doc": "Original notice under Iowa Rule of Civil Procedure 1.302",
+    "doc_url": "https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/1.pdf",
+    "doc_meaning": "The original notice identifies the action for the responding party and ordinarily accompanies the petition for service. A saved form is insufficient evidence of service or default.",
+    "wc_body": "Iowa deputy workers’ compensation commissioners preside over contested hearings; the Workers’ Compensation Commissioner decides appeals of deputy arbitration decisions.",
+    "wc_step": "Deputy’s arbitration hearing decision resolves the claim at initial agency adjudication; a notice of appeal invokes commissioner review.",
+    "wc_limit": "The hearing schedule is not a case-specific notice/order; an arbitration decision is agency adjudication, not district-court judgment.",
+    "wc_url": "https://dial.iowa.gov/hearings/workers-comp/hearings",
+    "adr_program": "Iowa District 5 Family Law Mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "Judicial District 5 provides family-law mediation materials and mediator-roster information for listed District 5 counties.",
+    "adr_limit": "Scope is family-law only; mediation can narrow/resolve issues by agreement but is not a judge’s ruling.",
+    "adr_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/family-law-mediation",
+    "court_review": {
+      "apex": "corrected",
+      "trial": "verified",
+      "doc": "sourced replacement example"
+    },
+    "court_evidence": {
+      "apex": "Original general overview navigation does not directly state apex; official Supreme Court page calls it court of last resort.",
+      "trial": "District Court official page identifies general-jurisdiction trial court.",
+      "doc": "Legislature-hosted court rules, chapter 1, rule 1.302(1)–(3), July 2023 compilation. Subsequent local rules require separate review."
+    },
+    "wc_adr_review": {
+      "state": "IA",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Iowa DIAL Workers' Compensation Hearings identifies deputy commissioners and the published agency appeal route.",
+        "adr": "Iowa Judicial District 5 page Family Law Mediation lists resources and roster for district; no judicial disposition inferred."
+      }
+    },
+    "geography": "Iowa",
+    "physical_fmg_office_in_directory": false
+  },
+  "KS": {
+    "state": "KS",
+    "apex": "Kansas Supreme Court",
+    "apex_url": "https://kscourts.gov/About-the-Courts/Supreme-Court",
+    "trial": "District Courts",
+    "trial_url": "https://www.kslegislature.gov/b2025_26/laws/020_000_0000_chapter/020_003_0000_article/020_003_0001_section/020_003_0001_k/",
+    "local_note": "Each county has a district court with general original jurisdiction subject to statutory exceptions.",
+    "doc": "Small claims petition (K.S.A. 61-2705)",
+    "doc_url": "https://kslegislature.gov/b2025_26/laws/061_000_0000_chapter/061_027_0000_article/061_027_0005_section/061_027_0005_k/",
+    "doc_meaning": "Plaintiff’s small claims statement on the Judicial Council form is denominated a petition. It presents a claim and does not prove liability or judgment.",
+    "wc_body": "Kansas Division of Workers Compensation ALJs hear disputed claims; Workers Compensation Appeals Board reviews ALJ orders.",
+    "wc_step": "Application for Preliminary Hearing or other K-WC application requests agency process; a petition for review invokes Appeals Board review.",
+    "wc_limit": "Voluntary mediation agreement has force of an agreed order/award only after ALJ approval; no agreement means no merits decision.",
+    "wc_url": "https://www.dol.ks.gov/workers-compensation/mediation-and-judicial-services",
+    "adr_program": "Kansas 11th Judicial District local mediation rule",
+    "adr_kind": "mediation",
+    "adr_scope": "Local rules require mediation for contested child-custody, residency, or parenting-time issues unless waived by the presiding judge.",
+    "adr_limit": "Family-law issue scope only; mediation does not itself decide custody or create judgment absent court order/agreement.",
+    "adr_url": "https://kscourts.gov/KSCourts/media/11_JD/11JDLocalRules.pdf",
+    "wc_review_url": "https://www.dol.ks.gov/workers-compensation/mediation-and-judicial-services/appeals-board-decisions",
+    "court_review": {
+      "apex": "verified",
+      "trial": "corrected",
+      "doc": "corrected"
+    },
+    "court_evidence": {
+      "apex": "Original apex page returned 403 direct; official indexed page explicitly states Supreme Court highest.",
+      "trial": "2026 Kansas Statutes section 20-301 expressly establishes district courts with general original civil and criminal jurisdiction unless otherwise provided.",
+      "doc": "2026 Kansas Statutes 61-2705: small claims plaintiff statement on Judicial Council form denominated petition; it is a claim, not judgment."
+    },
+    "wc_adr_review": {
+      "state": "KS",
+      "wc_status": "supported",
+      "adr_status": "partial",
+      "evidence": {
+        "wc": "Indexed KDOL Judicial Services and Mediation plus Appeals Board Decisions establish ALJ dispute process and review. Direct primary endpoint blocked.",
+        "adr": "Cited 11th Judicial District local-rules PDF returned 403 and the specific custody mandate/waiver was not independently recovered; retain as provisional."
+      },
+      "patch": {
+        "wc_review_url": "https://www.dol.ks.gov/workers-compensation/mediation-and-judicial-services/appeals-board-decisions"
+      }
+    },
+    "geography": "Kansas",
+    "physical_fmg_office_in_directory": false
+  },
+  "KY": {
+    "state": "KY",
+    "apex": "Supreme Court of Kentucky",
+    "apex_url": "https://www.kycourts.gov/Courts/Pages/default.aspx",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx",
+    "local_note": "Official Court of Justice overview calls Supreme Court court of last resort and Circuit Court general jurisdiction; District Court is limited and Family Court a Circuit Court division.",
+    "doc": "AOC-105, Civil Summons",
+    "doc_url": "https://www.kycourts.gov/Legal-Forms/Legal%20Forms/105.pdf",
+    "doc_meaning": "Summons says a lawsuit was filed and directs the defendant to answer; includes a proof-of-service section. The issued summons alone does not establish completed service or the claim's truth.",
+    "wc_body": "Kentucky Workers’ Compensation Administrative Law Judges conduct hearings and render final decisions, orders, or awards; ALJs also review settlements for approval.",
+    "wc_step": "A hearing produces an ALJ decision/order/award; separate agency review or appeal may follow.",
+    "wc_limit": "An ALJ-coordinated mediation is not the merits decision; settlement agreement has effect only after ALJ approval.",
+    "wc_url": "https://elc.ky.gov/Workers-Compensation/Pages/Administrative-Law-Judges.aspx",
+    "adr_program": "Kentucky Rules of Civil Procedure CR 99 Mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "CR 99 applies to mediation ordered by a Kentucky trial court; the court may refer a case or part of a case on its own motion or a party's motion after case-specific consideration.",
+    "adr_limit": "The rule bars blanket referral policies and says the mediator facilitates while decision-making remains with parties. Referral is not a judgment, binding arbitration award, automatic stay, or proof of settlement.",
+    "adr_url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202204.pdf",
+    "court_review": {
+      "apex": "verified",
+      "trial": "verified",
+      "doc": "verified"
+    },
+    "court_evidence": {
+      "apex": "Official About the Courts appellate section identifies Supreme Court court of last resort.",
+      "trial": "Circuit Court page, Circuit Court section: general jurisdiction subject to statutory exceptions.",
+      "doc": "AOC-105 PDF p.1: lawsuit notice, answer instruction, and separate return of service."
+    },
+    "wc_adr_review": {
+      "state": "KY",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Kentucky DWC ALJ statutory function and agency page support adjudicative hearings and settlement approval as separate processes.",
+        "adr": "KY S.Ct. Order 2022-04, CR 99.01â€“.04 supports case-specific trial court referral, no blanket referral, and facilitation with party control."
+      },
+      "patch": {
+        "adr_program": "Kentucky Rules of Civil Procedure CR 99 Mediation",
+        "adr_kind": "mediation",
+        "adr_scope": "CR 99 applies to mediation ordered by a Kentucky trial court; the court may refer a case or part of a case on its own motion or a party's motion after case-specific consideration.",
+        "adr_limit": "The rule bars blanket referral policies and says the mediator facilitates while decision-making remains with parties. Referral is not a judgment, binding arbitration award, automatic stay, or proof of settlement.",
+        "adr_url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202204.pdf"
+      }
+    },
+    "recovery_evidence": [
+      {
+        "field": "adr_program/adr_scope",
+        "locator": "Kentucky Supreme Court Order 2022-04, CR 99.01(4), CR 99.02 and CR 99.03, pages 1–2: court-ordered trial mediation, case-specific referral authority and factors."
+      },
+      {
+        "field": "adr_limit",
+        "locator": "CR 99.02 (mediator facilitates; decisions remain with parties), CR 99.03 (no blanket referral), CR 99.04 (no stay unless ordered/agreed), pages 1–2."
+      }
+    ],
+    "geography": "Kentucky",
+    "physical_fmg_office_in_directory": true
+  },
+  "LA": {
+    "state": "LA",
+    "apex": "Louisiana Supreme Court",
+    "apex_url": "https://www.louisiana.gov/government/judicial-branch/",
+    "trial": "District Courts",
+    "trial_url": "https://www.louisiana.gov/government/judicial-branch/",
+    "local_note": "The state identifies 43 district courts and separate family/juvenile courts; jurisdiction and local rules vary by court.",
+    "doc": "Petition",
+    "doc_url": "https://www.legis.la.gov/Legis/Law.aspx?d=112286",
+    "doc_meaning": "Louisiana Code of Civil Procedure art. 891 requires a petition to identify parties, state causes of action and material facts, and conclude with a prayer for relief; these requirements describe the pleading, not service or a merits outcome.",
+    "wc_body": "Louisiana Office of Workers’ Compensation Administration (OWCA) has original jurisdiction; Workers’ Compensation Judges adjudicate disputed claims.",
+    "wc_step": "Unresolved benefit dispute: file Form LW-WC-1008 with an OWCA district office; employer/payor may also file. A judge conducts hearing/trial; OWCA guidance describes mediation before/alongside disputed claim process.",
+    "wc_limit": "R.S. 23:1310.3(E) assigns the workers’ compensation judge original jurisdiction over listed claims, subject to the statutory exceptions. Inspect the pleaded issue.",
+    "wc_url": "https://www.laworks.net/faqs/faq_workcomp_claimantsdisputedclaims.asp",
+    "adr_program": "Louisiana District Court Rules 11.0–11.1 mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "District court civil case referral on a party motion under La. R.S. 9:4103(A); Rule 11.1 requires certification that opposing counsel was contacted and does not object.",
+    "adr_limit": "A referral seeks agreement and does not establish settlement or judgment.",
+    "adr_url": "https://www.lasc.org/rules/dist.ct/finalrules.pdf",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Louisiana.gov Judicial Branch expressly names Louisiana Supreme Court highest.",
+      "trial": "Same official overview lists 43 District Courts and separately lists family or juvenile courts. Constitution art. V addresses allocation of jurisdiction.",
+      "doc": "Legislature, CCP art. 891(A): names and domiciles, causes and material facts, and prayer for relief. A pleading does not establish service or judgment."
+    },
+    "wc_adr_review": {
+      "state": "LA",
+      "statuses": {
+        "wc": "partial",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://www.laworks.net/faqs/faq_workcomp_claimantsdisputedclaims.asp",
+        "https://www.lasc.org/rules/dist.ct/finalrules.pdf"
+      ],
+      "limitations": {
+        "wc": "OWCA FAQ: denied benefits and Form 1008; judge jurisdiction needs separate authority.",
+        "adr": "District court Rules 11.0–11.1 and comment, PDF p.52; source says 11.1, not 9.0."
+      },
+      "replacements": {
+        "adr_program": "Louisiana District Court Rules 11.0–11.1 mediation",
+        "adr_scope": "District court civil case referral on a party motion under La. R.S. 9:4103(A); Rule 11.1 requires certification that opposing counsel was contacted and does not object.",
+        "adr_limit": "A referral seeks agreement and does not establish settlement or judgment."
+      }
+    },
+    "geography": "Louisiana",
+    "physical_fmg_office_in_directory": false,
+    "wc_rule_url": "https://www.legis.la.gov/legis/LawPrint.aspx?d=83494"
+  },
+  "ME": {
+    "state": "ME",
+    "apex": "Supreme Judicial Court",
+    "apex_url": "https://www.courts.maine.gov/courts/sjc/",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.maine.gov/courts/superior/index.html",
+    "local_note": "Superior Court is the general-jurisdiction trial court and Maine's jury-trial court; District Court also hears civil matters but is nonjury.",
+    "doc": "Summons",
+    "doc_url": "https://www.courts.maine.gov/rules/rules-civil.html",
+    "doc_meaning": "Maine Rule of Civil Procedure 4 governs summons and service; summons is process for notice/service, not a judgment or proof that service occurred.",
+    "wc_body": "Maine Workers’ Compensation Board Administrative Law Judges decide contested claims after formal hearing.",
+    "wc_step": "File petition; parties complete discovery and Joint Scheduling Memorandum, present witnesses/evidence, then position papers; ALJ issues written decision.",
+    "wc_limit": "Board mediators are neutrals and do not decide; unresolved issues proceed to formal hearing. This is a statutory administrative system.",
+    "wc_url": "https://www.maine.gov/wcb/Departments/crs/formal.html",
+    "adr_program": "Maine Judicial Branch Court ADR/CADRES",
+    "adr_kind": "mediation; nonbinding arbitration; early neutral evaluation",
+    "adr_scope": "ADR is available/required for specified family, small-claims, eviction, foreclosure, land-use and civil matters; arbitration/ENE only Superior Court civil matters.",
+    "adr_limit": "Case-type and venue eligibility vary; mediator facilitates but does not impose settlement.",
+    "adr_url": "https://www.courts.maine.gov/programs/adr/index.html",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Maine Judicial Branch SJC overview names the highest court and court of last resort.",
+      "trial": "Superior Court overview confirms trial court of general jurisdiction and sole jury-trial level. District Court civil work is nonjury.",
+      "doc": "Maine Rules of Civil Procedure, Chapter II, Rule 4 Process governs summons and service; issuance differs from proof of service and judgment."
+    },
+    "wc_adr_review": {
+      "state": "ME",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.maine.gov/wcb/Departments/crs/formal.html",
+        "https://www.courts.maine.gov/programs/adr/index.html"
+      ],
+      "limitations": {
+        "wc": "Official WCB Formal Hearings indexed text: petition, Joint Scheduling Memorandum, evidence and ALJ final decision; direct page returned 403.",
+        "adr": "Maine judiciary CADRES page: Superior Court civil arbitration/ENE and varied case mediation."
+      },
+      "replacements": {}
+    },
+    "geography": "Maine",
+    "physical_fmg_office_in_directory": false
+  },
+  "MD": {
+    "state": "MD",
+    "apex": "Supreme Court of Maryland",
+    "apex_url": "https://www.mdcourts.gov/scm",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.mdcourts.gov/courts/about",
+    "local_note": "Maryland has two trial levels: circuit courts generally handle major civil cases and jury trials; District Court has limited civil jurisdiction and no jury trials.",
+    "doc": "DC-002 Motion/Certificate of Service/Order",
+    "doc_url": "https://www.mdcourts.gov/district/forms",
+    "doc_meaning": "The court's form index describes a motion as a request for court action and includes certificate-of-service use; filing a motion does not itself establish service or grant the requested order.",
+    "wc_body": "Maryland Workers’ Compensation Commission decides contested workers’ compensation claims; Commission Commissioner conducts hearing.",
+    "wc_step": "After claim filing, employer/insurer may object; contested claim goes to a hearing before a Commissioner. Commission decides based on law and facts; appeal lies to Circuit Court.",
+    "wc_limit": "Insurer/employer may object and pay benefits but does not adjudicate; Commission is an administrative tribunal, not ordinary civil court.",
+    "wc_url": "https://newweb.wcc.state.md.us/employees.html",
+    "adr_program": "Maryland Circuit Court Civil Mediation Program",
+    "adr_kind": "mediation",
+    "adr_scope": "Many circuit courts refer civil non-domestic cases; program operation varies by circuit court and case management plan.",
+    "adr_limit": "Referral and availability are court-specific; mediator does not decide, and a failed mediation returns the case to litigation.",
+    "adr_url": "https://www.mdcourts.gov/courts/circuitcourtcivilmediationprograms",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Supreme Court of Maryland overview expressly names highest state court.",
+      "trial": "About Maryland Courts identifies Circuit Court and District Court as trial levels, major civil matters and juries in Circuit Court, and no District Court jury trials.",
+      "doc": "District Court forms index DC-002 describes requesting an order. The combined form contains separate service certification and order functions; the request alone proves neither service nor grant."
+    },
+    "wc_adr_review": {
+      "state": "MD",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://newweb.wcc.state.md.us/employees.html",
+        "https://www.mdcourts.gov/courts/circuitcourtcivilmediationprograms"
+      ],
+      "limitations": {
+        "wc": "Commission employees page: contested claims hearing before commissioner and circuit appeal.",
+        "adr": "Maryland Judiciary Circuit Court Civil Mediation Program: Titles 9 and 17; local programs vary."
+      },
+      "replacements": {}
+    },
+    "geography": "Maryland",
+    "physical_fmg_office_in_directory": false
+  },
+  "MA": {
+    "state": "MA",
+    "apex": "Supreme Judicial Court",
+    "apex_url": "https://www.mass.gov/info-details/about-the-supreme-judicial-court",
+    "trial": "Superior Court",
+    "trial_url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-amount-in-controversy-requirement-under-gl-c-218-ss-19-and-gl-c-212-ss-3",
+    "local_note": "The Superior Court is a Trial Court department. Apply the operative jurisdiction and procedural requirements to the specific claim.",
+    "doc": "Certificate of service",
+    "doc_url": "https://www.mass.gov/rules-of-civil-procedure/civil-procedure-rule-5-service-and-filing-of-pleadings-and-other-papers",
+    "doc_meaning": "Mass. R. Civ. P. 5(d) requires documents filed through the court's electronic filing system to be served and to include a certificate of service pursuant to Rule 7 of the Massachusetts Rules of Electronic Filing. Filing alone does not establish service.",
+    "wc_body": "Department of Industrial Accidents (DIA) administrative judges decide disputed claims; Reviewing Board hears administrative appeals.",
+    "wc_step": "DIA conciliation first; unresolved matter goes to AJ conference (temporary order); appeal leads to de novo evidentiary hearing, then Reviewing Board review.",
+    "wc_limit": "Conciliator’s role is voluntary resolution, not adjudication; administrative judge’s conference order is temporary and distinct from final hearing decision.",
+    "wc_url": "https://www.mass.gov/info-details/division-of-dispute-resolution",
+    "adr_program": "Trial Court court-connected ADR programs",
+    "adr_kind": "mediation and other ADR",
+    "adr_scope": "Approved programs across seven trial-court departments; e.g. court-connected mediation, case types and fees differ by department/program.",
+    "adr_limit": "Program approval does not mean every case is eligible; mediator facilitates settlement, not a court judgment.",
+    "adr_url": "https://www.mass.gov/info-details/alternative-dispute-resolution-adr-services-in-the-trial-court",
+    "court_review": {
+      "apex": "supported",
+      "trial": "incorrect",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "Official About the Supreme Judicial Court identifies highest appellate court.",
+      "trial": "Official SJC procedural-amount order supersedes $25,000 with $50,000 effective January 1, 2020 for civil money-damages classification. Equitable relief is a separate category; Superior Court remains a Trial Court department.",
+      "doc": "Rule 5(d) explicitly requires a certificate pursuant to Mass. Rules of Electronic Filing Rule 7 for electronically filed documents. The general claim lacks this scope and the identity of Rule 7."
+    },
+    "wc_adr_review": {
+      "state": "MA",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.mass.gov/info-details/division-of-dispute-resolution",
+        "https://www.mass.gov/info-details/alternative-dispute-resolution-adr-services-in-the-trial-court"
+      ],
+      "limitations": {
+        "wc": "DIA Division of Dispute Resolution indexed official text: conciliation, conference and judge hearing; direct page returned 403.",
+        "adr": "Trial Court ADR official indexed text: SJC Rule 1:18 and approved programs across departments; direct open 403."
+      },
+      "replacements": {}
+    },
+    "geography": "Massachusetts",
+    "physical_fmg_office_in_directory": true
+  },
+  "MI": {
+    "state": "MI",
+    "apex": "Michigan Supreme Court",
+    "apex_url": "https://www.michigan.gov/som/government/branches-of-government/judicial-branch",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.courts.michigan.gov/courts",
+    "local_note": "The statewide court roster distinguishes circuit, district, and probate trial courts; circuit courts are the general-jurisdiction trial level. Local court rules may vary.",
+    "doc": "Complaint",
+    "doc_url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm?rhtocid=_3_0_2",
+    "doc_meaning": "MCR 2.101 says a civil action is commenced by filing a complaint; the clerk issues summons on filing under MCR 2.102. Commencement by filing is distinct from completing service.",
+    "wc_body": "Workers’ Disability Compensation Agency processes disputes; a Workers’ Compensation Magistrate hears cases set for hearing.",
+    "wc_step": "A party files Application for Mediation or Hearing; agency serves parties and schedules pretrial before magistrate, sometimes first assigning mediation; unresolved mediation proceeds to hearing.",
+    "wc_limit": "Insurer decision is not the contested-case adjudication; small-claims division may apply to claims under statutory threshold and is distinct from magistrate hearing.",
+    "wc_url": "https://www.michigan.gov/leo/bureaus-agencies/wdca/frequently-asked-questions/employees/disputed-cases",
+    "adr_program": "Michigan court civil mediation under MCR 2.411 / court rosters",
+    "adr_kind": "mediation",
+    "adr_scope": "Court-rostered general civil mediators/training are administered through State Court Administrative Office; case referral is governed by applicable court rule/court.",
+    "adr_limit": "Roster approval is not a promise of referral or settlement; mediator does not decide merits.",
+    "adr_url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "State Judicial Branch organization places Michigan Supreme Court above intermediate and trial courts.",
+      "trial": "Michigan Judicial Institute Civil Proceedings Benchbook, Circuit Court Subject-Matter Jurisdiction and MCL 600.605 support broad circuit jurisdiction; courts roster distinguishes trial types.",
+      "doc": "Michigan Court Rules 2.101(B) and 2.102(A) specify commencement by complaint filing and issuance of summons; this does not establish completed service."
+    },
+    "wc_adr_review": {
+      "state": "MI",
+      "statuses": {
+        "wc": "verified",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://www.michigan.gov/leo/bureaus-agencies/wdca/frequently-asked-questions/employees/disputed-cases",
+        "https://www.courts.michigan.gov/administration/offices/office-of-dispute-resolution/mediator/",
+        "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm"
+      ],
+      "limitations": {
+        "wc": "Michigan disputed cases FAQ: WC-104A/104C application, pretrial with magistrate, possible mediation.",
+        "adr": "Original mediator page returned no readable content; Rule 2.411 is official Michigan court rule."
+      },
+      "replacements": {
+        "adr_url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm"
+      }
+    },
+    "geography": "Michigan",
+    "physical_fmg_office_in_directory": false
+  },
+  "MN": {
+    "state": "MN",
+    "apex": "Minnesota Supreme Court",
+    "apex_url": "https://mncourts.gov/supremecourt",
+    "trial": "District Courts",
+    "trial_url": "https://mncourts.gov/about-the-courts/fast-facts",
+    "local_note": "Minnesota district courts are the trial courts, organized into judicial districts and county locations; local administration can vary.",
+    "doc": "Affidavit of Service",
+    "doc_url": "https://mncourts.gov/help-topics/civil-actions/faqs",
+    "doc_meaning": "The civil forms include an affidavit of service to record service. It is evidence/documentation of service, not the summons itself or a merits decision.",
+    "wc_body": "Minnesota Court of Administrative Hearings workers’ compensation judges decide litigated claims; Workers’ Compensation Court of Appeals reviews decisions.",
+    "wc_step": "Claim Petition begins formal litigation; answer, discovery and possible conference/mediation precede pretrial and formal hearing before compensation judge.",
+    "wc_limit": "DLI and insurer administer/assist but hearing judge decides contested merits; parties may settle, which is not a judge’s award absent required approval.",
+    "wc_url": "https://www.dli.mn.gov/business/workers-compensation/faqs-litigation-process",
+    "adr_program": "Minnesota Court of Administrative Hearings workers’ compensation mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "Parties can request a CAH workers’ compensation judge mediator via eFiling; mediation available for WC disputes and maintained separately from dispute case file.",
+    "adr_limit": "Mediation is separate from adjudication; agreement is voluntary. It does not itself issue a compensation award.",
+    "adr_url": "https://mn.gov/cah/lawyers-and-litigants/workers-compensation/mediation/",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Minnesota Supreme Court overview identifies court of last resort.",
+      "trial": "Judicial Branch Fast Facts identifies District Courts as trial level and its statewide district/county organization.",
+      "doc": "Civil Actions FAQ calls the affidavit proof of service and distinguishes it from the summons and complaint and from any merits adjudication."
+    },
+    "wc_adr_review": {
+      "state": "MN",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.dli.mn.gov/business/workers-compensation/faqs-litigation-process",
+        "https://mn.gov/cah/lawyers-and-litigants/workers-compensation/mediation/"
+      ],
+      "limitations": {
+        "wc": "DLI litigation FAQ: claim petition, optional stages, assignment to compensation judge, hearing if unresolved.",
+        "adr": "CAH Workers’ Compensation Mediation: request form, judge mediator and separate mediation file. It is an administrative compensation tribunal, not an ordinary civil trial court."
+      },
+      "replacements": {}
+    },
+    "geography": "Minnesota",
+    "physical_fmg_office_in_directory": false
+  },
+  "MS": {
+    "state": "MS",
+    "apex": "Mississippi Supreme Court",
+    "apex_url": "https://www.ms.gov/agencies/mississippi-supreme-court",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.firstcircuitcourt.ms.gov/about-circuit-courts",
+    "local_note": "Circuit Courts hear civil lawsuits and felonies and review specified lower-court matters; county and circuit court responsibilities differ.",
+    "doc": "Certificate of service",
+    "doc_url": "https://courts.ms.gov/research/rules/msrulesofcourt/UCRCCC%20Post-070117.pdf",
+    "doc_meaning": "Uniform Circuit and County Court Rule 2.06 addresses service of later filings and certificate of service, except the initial pleading; do not infer the initial pleading follows that same later-paper requirement.",
+    "wc_body": "Mississippi Workers’ Compensation Commission and appointed Administrative Judges adjudicate contested claims; AJ initial decision is reviewable by full Commission.",
+    "wc_step": "A claimant may file Petition to Controvert Form B-5; a contested hearing is held before a Commission administrative judge.",
+    "wc_limit": "The cited Commission guide is dated 2016; confirm current procedure and review rights against current rules.",
+    "wc_url": "https://mwcc.ms.gov/pdf/MSAdjusterGuidebook.pdf",
+    "adr_program": "Mississippi Court-Annexed Mediation Rules for Civil Litigation",
+    "adr_kind": "mediation",
+    "adr_scope": "Court-annexed mediation is authorized in Chancery, Circuit and County courts for civil litigation under Supreme Court rules.",
+    "adr_limit": "Referral is discretionary under the rules; mediation seeks agreement and does not adjudicate merits.",
+    "adr_url": "https://courts.ms.gov/research/rules/msrulesofcourt/court_annexed_mediation.pdf",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Original court site blocked; Mississippi official government agency profile identifies the court of last resort.",
+      "trial": "Official Mississippi First Circuit About Circuit Courts describes civil, felony, and specified appellate work; original statewide trial page blocked.",
+      "doc": "Official Uniform Circuit and County Court Rules PDF Rule 2.06 covers service of copies and certification for papers after original pleading."
+    },
+    "wc_adr_review": {
+      "state": "MS",
+      "statuses": {
+        "wc": "verified",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://mwcc.ms.gov/pdf/MWCCGeneralandProceduralRules4.pdf",
+        "https://mwcc.ms.gov/pdf/MSAdjusterGuidebook.pdf",
+        "https://courts.ms.gov/research/rules/msrulesofcourt/court_annexed_mediation.pdf"
+      ],
+      "limitations": {
+        "wc": "Official MWCC 2016 claims guide explains Petition to Controvert B-5 and trial before commission administrative judge; later general rules indexed.",
+        "adr": "Official Mississippi Supreme Court court-annexed mediation rules, introduction and sections II–III, cover circuit, chancery and county civil referrals."
+      },
+      "replacements": {
+        "wc_url": "https://mwcc.ms.gov/pdf/MSAdjusterGuidebook.pdf",
+        "wc_step": "A claimant may file Petition to Controvert Form B-5; a contested hearing is held before a Commission administrative judge.",
+        "wc_limit": "The cited Commission guide is dated 2016; confirm current procedure and review rights against current rules.",
+        "adr_url": "https://courts.ms.gov/research/rules/msrulesofcourt/court_annexed_mediation.pdf",
+        "adr_limit": "Referral is discretionary under the rules; mediation seeks agreement and does not adjudicate merits."
+      }
+    },
+    "geography": "Mississippi",
+    "physical_fmg_office_in_directory": false
+  },
+  "MO": {
+    "state": "MO",
+    "apex": "Supreme Court of Missouri",
+    "apex_url": "https://www.courts.mo.gov/page.jsp?id=103114",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.courts.mo.gov/page.jsp?id=103114",
+    "local_note": "Missouri has three court levels; cases begin in circuit courts, whose divisions include associate circuit, civil, family, juvenile, probate, and municipal matters.",
+    "doc": "Petition",
+    "doc_url": "https://www.courts.mo.gov/page.jsp?id=199606",
+    "doc_meaning": "Missouri Rule 53 governs commencement of civil action and Rule 55 pleading form; the official rules page is for circuit-court civil procedure. Petition is an initial pleading term, not a ruling or proof of service.",
+    "wc_body": "Missouri Division of Workers’ Compensation Administrative Law Judges conduct contested-case hearings; Labor and Industrial Relations Commission reviews awards.",
+    "wc_step": "Claim for Compensation is required before evidentiary hearing; party requests hardship or final hearing; ALJ may hold conference, hears evidence and issues award; appeal to Commission.",
+    "wc_limit": "Division mediation is voluntary and generally pre-formal-claim; after Claim for Compensation starts contested case, ALJ adjudicates.",
+    "wc_url": "https://labor.mo.gov/dwc/units/docketing-adjudication",
+    "adr_program": "Eleventh Circuit family-law mediation, Local Rules 68.15–68.17",
+    "adr_kind": "mediation",
+    "adr_scope": "Eleventh Circuit family-law matters, especially contested custody or visitation, subject to waiver for good cause.",
+    "adr_limit": "The rule is not a general statewide civil mediation program; the mediator facilitates party agreement.",
+    "adr_url": "https://www.courts.mo.gov/hosted/circuit11/Documents/LOCAL_COURT_RULES.pdf",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Missouri Courts About the Courts identifies Missouri Supreme Court highest.",
+      "trial": "Same page explains three levels and names circuit trial subdivisions.",
+      "doc": "Missouri Rules governing Circuit Court civil procedure lists Rule 53 for commencement and Rule 55 for pleadings, including petition form. The petition is an initiating pleading rather than proof of service or adjudication."
+    },
+    "wc_adr_review": {
+      "state": "MO",
+      "statuses": {
+        "wc": "verified",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://labor.mo.gov/dwc/units/docketing-adjudication",
+        "https://www.courts.mo.gov/hosted/circuit11/Documents/LOCAL_COURT_RULES.pdf"
+      ],
+      "limitations": {
+        "wc": "Division docketing/adjudication page: request for hearing, claim and ALJ hearing/award.",
+        "adr": "11th Circuit Local Rule 68.15–68.17, PDF pp.89–91, is family-law and custody/visitation specific."
+      },
+      "replacements": {
+        "adr_program": "Eleventh Circuit family-law mediation, Local Rules 68.15–68.17",
+        "adr_scope": "Eleventh Circuit family-law matters, especially contested custody or visitation, subject to waiver for good cause.",
+        "adr_limit": "The rule is not a general statewide civil mediation program; the mediator facilitates party agreement."
+      }
+    },
+    "geography": "Missouri",
+    "physical_fmg_office_in_directory": true
+  },
+  "MT": {
+    "state": "MT",
+    "apex": "Montana Supreme Court",
+    "apex_url": "https://courts.mt.gov/Forms/CivilForms",
+    "trial": "District Courts",
+    "trial_url": "https://courts.mt.gov/Forms/CivilForms",
+    "local_note": "Montana District Courts exercise general jurisdiction across 22 judicial districts. Use the underlying record to identify the district and county.",
+    "doc": "Complaint",
+    "doc_url": "https://courts.mt.gov/Forms/CivilForms",
+    "doc_meaning": "Montana court guidance says a civil suit generally starts by filing a complaint (with exceptions including certain family proceedings); a motion asks for a ruling after suit and does not itself start it.",
+    "wc_body": "Montana Workers’ Compensation Court (WCC) has original jurisdiction over most disputes under Workers’ Compensation Act and Occupational Disease Act.",
+    "wc_step": "After required dispute-resolution steps, file a petition with WCC; statewide judge conducts conferences/trial and issues decisions.",
+    "wc_limit": "For specified regulatory matters DLI has original jurisdiction and WCC performs judicial review; do not generalize WCC jurisdiction to every compensation-related matter.",
+    "wc_url": "https://courts.mt.gov/external/rules/wcc_rules.pdf",
+    "adr_program": "Montana Workers’ Compensation Court settlement conference/mediation",
+    "adr_kind": "mediation/settlement conference",
+    "adr_scope": "Workers’ Compensation Court may order a settlement conference or mediation in a pending court case.",
+    "adr_limit": "Court discretion and the rule govern selection; do not infer automatic agreement, location or staffing.",
+    "adr_url": "https://courts.mt.gov/external/rules/wcc_rules.pdf",
+    "court_review": {
+      "apex": "supported",
+      "trial": "partial",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Montana Judicial Branch Civil Forms overview names Montana Supreme Court the highest court after original endpoint timed out.",
+      "trial": "Official Civil Forms says there are 22 judicial districts with general jurisdiction. Its sentence describes several counties per district, but actual county count varies; original directory was unavailable.",
+      "doc": "Civil Forms overview distinguishes a generally initiating complaint, family-type exceptions, and motions seeking action after initiation."
+    },
+    "wc_adr_review": {
+      "state": "MT",
+      "statuses": {
+        "wc": "corrected",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://courts.mt.gov/courts/workers-comp/page",
+        "https://courts.mt.gov/external/rules/wcc_rules.pdf"
+      ],
+      "limitations": {
+        "wc": "Original page failed direct retrieval; court rules 24.5.101 describe jurisdiction and administrative review exceptions.",
+        "adr": "WCC Rule 24.5.334 authorizes court-ordered settlement conference or mediation in pending WCC cases; six-city/staff-only specifics not established."
+      },
+      "replacements": {
+        "wc_url": "https://courts.mt.gov/external/rules/wcc_rules.pdf",
+        "adr_url": "https://courts.mt.gov/external/rules/wcc_rules.pdf",
+        "adr_scope": "Workers’ Compensation Court may order a settlement conference or mediation in a pending court case.",
+        "adr_limit": "Court discretion and the rule govern selection; do not infer automatic agreement, location or staffing."
+      }
+    },
+    "geography": "Montana",
+    "physical_fmg_office_in_directory": false
+  },
+  "NE": {
+    "state": "NE",
+    "apex": "Nebraska Supreme Court",
+    "apex_url": "https://supremecourt.nebraska.gov/courts/supreme-court",
+    "trial": "District Courts",
+    "trial_url": "https://supremecourt.nebraska.gov/courts/district-court",
+    "local_note": "District Courts are general-jurisdiction trial courts and also hear appeals from county and juvenile courts.",
+    "doc": "Answer",
+    "doc_url": "https://supremecourt.nebraska.gov/supreme-court-rules/chapter-6-trial-courts/article-11-nebraska-court-rules-pleading-civil-cases/%C2%A7-6-1112-defenses-objections-when-how-presented-pleading-or-motion-motion-judgment-pleadings",
+    "doc_meaning": "Nebraska Court Rule § 6-1112(a)(1)(A) generally requires service of an answer within 30 days after service of summons and complaint or completion of service by publication, subject to the rule's exceptions. The answer deadline does not simply run from filing.",
+    "wc_body": "Nebraska Workers’ Compensation Court, a separate statewide court, adjudicates covered injury claims.",
+    "wc_step": "File petition/claim in Workers’ Compensation Court; judge manages discovery and contested hearing and enters order/award.",
+    "wc_limit": "This specialized court differs from ordinary district court; insurer’s acceptance/denial is an initial claim decision, not final judicial adjudication.",
+    "wc_url": "https://www.newcc.gov/home/judges-of-the-court",
+    "adr_program": "Workers’ Compensation Court Rule 48 Informal Dispute Resolution",
+    "adr_kind": "informal dispute resolution",
+    "adr_scope": "A party may request it, the court may refer a qualifying unrepresented docket, or a judge may refer parties.",
+    "adr_limit": "Court staff attempt informal resolution; the rule does not require both parties to agree before every referral or characterize all IDR as mediation.",
+    "adr_url": "https://www.newcc.gov/resources/court-forms-and-publications/rules-of-procedure/rule-48",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "Nebraska Judicial Branch official court overview material identifies Supreme Court as court of last resort.",
+      "trial": "District Court overview gives general trial jurisdiction and expressly mentions county and juvenile appeals.",
+      "doc": "§ 6-1112(a)(1)(A) says serve an answer within 30 days after service of summons and complaint or completion of service by publication. Include publication explicitly."
+    },
+    "wc_adr_review": {
+      "state": "NE",
+      "statuses": {
+        "wc": "corrected",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://www.newcc.gov/resources/court-forms-and-publications/rules-of-procedure",
+        "https://www.newcc.gov/resources/court-forms-and-publications/rules-of-procedure/rule-48",
+        "https://www.newcc.gov/home/judges-of-the-court"
+      ],
+      "limitations": {
+        "wc": "Original rules index alone does not prove adjudicator; court judges page says judges resolve workplace injury disputes.",
+        "adr": "Rule 48 allows party request, court referral in specified unrepresented case, or judge referral; court staff attempt informal resolution, not necessarily bilateral voluntary mediation."
+      },
+      "replacements": {
+        "wc_url": "https://www.newcc.gov/home/judges-of-the-court",
+        "adr_program": "Workers’ Compensation Court Rule 48 Informal Dispute Resolution",
+        "adr_kind": "informal dispute resolution",
+        "adr_scope": "A party may request it, the court may refer a qualifying unrepresented docket, or a judge may refer parties.",
+        "adr_limit": "Court staff attempt informal resolution; the rule does not require both parties to agree before every referral or characterize all IDR as mediation."
+      }
+    },
+    "geography": "Nebraska",
+    "physical_fmg_office_in_directory": false
+  },
+  "NV": {
+    "state": "NV",
+    "apex": "Nevada Supreme Court",
+    "apex_url": "https://nvcourts.gov/supreme/court_information/overview_of_the_supreme_court_and_court_of_appeals",
+    "trial": "District Courts",
+    "trial_url": "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary",
+    "local_note": "Nevada also has an intermediate Court of Appeals; the Supreme Court may assign a portion of appeals to it. District Courts exercise general jurisdiction.",
+    "doc": "Summons",
+    "doc_url": "https://selfhelp.nvcourts.gov/images/misc/summons-pdf.pdf",
+    "doc_meaning": "The official form tells a defendant to respond within 21 days after service. It is the service-triggered response window stated on this form, not a general rule for every case type.",
+    "wc_body": "Nevada Department of Administration Hearings Division Hearing Officers hear initial appeals of insurer final determinations in contested claims; Appeals Officers review Hearing Officer decisions.",
+    "wc_step": "Appeal insurer determination to Hearing Officer; officer reviews evidence/positions and can affirm, reverse, or remand; further administrative appeal to Appeals Officer.",
+    "wc_limit": "This is administrative review, not district-court first instance. A later court appeal follows statutory process; insurers’ determinations are not adjudications.",
+    "wc_url": "https://www.hearings.nv.gov/hearings/authority/",
+    "adr_program": "Nevada Supreme Court Settlement Program",
+    "adr_kind": "appellate mediation",
+    "adr_scope": "Generally civil appeals referred/accepted under NRAP 16; unrepresented-party cases and termination-of-parental-rights appeals excluded from ordinary scope.",
+    "adr_limit": "Settlement judge does not decide appeal; if no settlement, appeal proceeds and briefing schedule resumes.",
+    "adr_url": "https://nvcourts.gov/settlement_program/overview",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Overview of Supreme Court and Court of Appeals names Nevada Supreme Court highest and describes case assignment.",
+      "trial": "Nevada Judicial Branch About the Nevada Judiciary identifies District Courts as general-jurisdiction trial courts.",
+      "doc": "Summons PDF pp. 1–2 expressly specifies the 21-day response period after service in that form; no universal deadline inferred."
+    },
+    "wc_adr_review": {
+      "state": "NV",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.hearings.nv.gov/hearings/authority/",
+        "https://nvcourts.gov/settlement_program/overview"
+      ],
+      "limitations": {
+        "wc": "Hearings Division Authority page: hearing officer first level for insurer final determinations; appeals officers review hearing-officer decisions.",
+        "adr": "Nevada Supreme Court Settlement Program overview: represented civil appeals generally eligible with stated exceptions; mediator does not decide."
+      },
+      "replacements": {}
+    },
+    "geography": "Nevada",
+    "physical_fmg_office_in_directory": true
+  },
+  "NH": {
+    "state": "NH",
+    "apex": "New Hampshire Supreme Court",
+    "apex_url": "https://gc.nh.gov/rsa/html/li/490/490-mrg.htm",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.nh.gov/our-courts/superior-court",
+    "local_note": "Superior Court is the statewide general-jurisdiction court and conducts jury trials; Circuit Court District Division handles other civil matters including specified money-damages claims.",
+    "doc": "Summons",
+    "doc_url": "https://www.courts.nh.gov/rules-superior-court-state-new-hampshire/civil-rules/rule-4-preliminary-process",
+    "doc_meaning": "Superior Court Civil Rule 4 provides for a summons in preliminary process and identifies the complaint filing date. The summons alone does not establish completed service.",
+    "wc_body": "New Hampshire Department of Labor Commissioner or authorized hearing representative conducts contested-claim hearings; Compensation Appeals Board reviews decisions.",
+    "wc_step": "Party petitions commissioner in writing stating dispute; commissioner schedules hearing, issues decision; appeal to Compensation Appeals Board, then Supreme Court.",
+    "wc_limit": "The insurer/self-insurer handles payment/denial, while commissioner/hearing officer adjudicates; CAB is administrative appellate body, not trial court.",
+    "wc_url": "https://gc.nh.gov/rsa/html/XXIII/281-A/281-A-43.htm",
+    "adr_program": "New Hampshire Circuit Court District Division civil-writ mediation program",
+    "adr_kind": "voluntary mediation",
+    "adr_scope": "Civil-writ mediation in District Division; statutory rule states participation is not mandated and keeps reports/proceedings from later deciding officers absent party consent.",
+    "adr_limit": "This is a scoped civil-writ option, not a blanket civil-case program; mediator does not issue decision.",
+    "adr_url": "https://www.courts.nh.gov/rules-circuit-court-state-new-hampshire-district-division/civil-rules-exceptions-noted-below-26",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "Official judiciary court history and Legislature RSA ch. 490 substantiate appellate supervisory authority; direct court endpoint blocked.",
+      "trial": "Official judiciary Superior Court page indexed as statewide general jurisdiction and jury trials; District Division remains a distinct trial level.",
+      "doc": "Indexed official Rule 4 supports complaint filing date and summons for service, but direct 403 prevented full current-text confirmation of deadline and hearing wording."
+    },
+    "wc_adr_review": {
+      "state": "NH",
+      "statuses": {
+        "wc": "verified",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://gc.nh.gov/rsa/html/XXIII/281-A/281-A-43.htm",
+        "https://gc.nh.gov/rsa/html/LI/490-E/490-E-mrg.htm",
+        "https://www.courts.nh.gov/rules-circuit-court-state-new-hampshire-district-division/civil-rules-exceptions-noted-below-26"
+      ],
+      "limitations": {
+        "wc": "RSA 281-A:43(I): written petition for hearing, commissioner or authorized representative hears and decides.",
+        "adr": "Original RSA 490-E establishes ADR office, not specific civil-writ conditions; District Division Rule 3.28 directly governs program."
+      },
+      "replacements": {
+        "adr_url": "https://www.courts.nh.gov/rules-circuit-court-state-new-hampshire-district-division/civil-rules-exceptions-noted-below-26"
+      }
+    },
+    "geography": "New Hampshire",
+    "physical_fmg_office_in_directory": false
+  },
+  "NJ": {
+    "state": "NJ",
+    "apex": "Supreme Court of New Jersey",
+    "apex_url": "https://www.njleg.state.nj.us/constitution",
+    "trial": "Superior Court — Law Division and Chancery Division (trial divisions)",
+    "trial_url": "https://www.njleg.state.nj.us/constitution",
+    "local_note": "The Superior Court has Law and Chancery trial divisions and an Appellate Division. The Civil Part sits in the Law Division. Confirm venue and division from the record.",
+    "doc": "Civil Action Complaint",
+    "doc_url": "https://www.njcourts.gov/sites/default/files/forms/11210_civil_action_complaint.pdf",
+    "doc_meaning": "Form 11210 is a Superior Court Law Division Civil Part complaint. Rule 4:2-2 provides for commencing a civil action by filing a complaint. Filing does not establish service, proper jurisdiction, or merits.",
+    "doc_rule_url": "https://www.njcourts.gov/system/files/court-opinions/2023/a_46_21.pdf",
+    "wc_body": "New Jersey Division of Workers’ Compensation Judges of Compensation adjudicate formal disputed petitions.",
+    "wc_step": "Worker files formal Claim Petition or informal hearing application; formal claim proceeds through pretrial and, if unresolved, testimony/trial and judge decision; appeal to Superior Court Appellate Division.",
+    "wc_limit": "Informal hearing judge suggestions are nonbinding and do not stop limitations period; carrier adjusts/defends but judge rules on formal dispute.",
+    "wc_url": "https://www.nj.gov/labor/workerscompensation/get-support/navigating-disputes/index.shtml",
+    "adr_program": "New Jersey Superior Court Civil Mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "Eligible civil matters may be referred by judges, court staff or parties; judge signs referral order.",
+    "adr_limit": "Referral is not settlement; mediator facilitates party agreement.",
+    "adr_url": "https://www.njcourts.gov/faq/how-does-a-case-get-mediation",
+    "court_review": {
+      "apex": "supported",
+      "trial": "partial",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "NJ Legislature Constitution art. VI §§ I, II and V names Supreme Court and establishes appeals to it from Appellate Division among others. Direct court page blocked.",
+      "trial": "Constitution art. VI § III separates Law, Chancery and Appellate divisions. Law Division Civil Part is officially documented. Superior Court as a whole has appellate functions, so trial identification should be division-specific.",
+      "doc": "Indexed official Form 11210 shows the Law Division Civil Part complaint caption. W.S. v. Hildreth, NJ Supreme Court A-46-21, separately confirms Rule 4:2-2 commencement on filing and illustrates that service is distinct. Direct PDF fetch was blocked, indexed official text supplied contents."
+    },
+    "wc_adr_review": {
+      "state": "NJ",
+      "statuses": {
+        "wc": "verified",
+        "adr": "corrected"
+      },
+      "sources": [
+        "https://www.nj.gov/labor/workerscompensation/get-support/navigating-disputes/index.shtml",
+        "https://www.njcourts.gov/courts/civil/mediation",
+        "https://www.njcourts.gov/faq/how-does-a-case-get-mediation"
+      ],
+      "limitations": {
+        "wc": "NJ Labor Navigating Disputes: formal petition or informal hearing; informal suggestions nonbinding and no limitations tolling.",
+        "adr": "Official Civil Mediation page indexed and judiciary referral FAQ support civil mediation; original page does not establish arbitration scope."
+      },
+      "replacements": {
+        "adr_program": "New Jersey Superior Court Civil Mediation",
+        "adr_kind": "mediation",
+        "adr_scope": "Eligible civil matters may be referred by judges, court staff or parties; judge signs referral order.",
+        "adr_limit": "Referral is not settlement; mediator facilitates party agreement.",
+        "adr_url": "https://www.njcourts.gov/faq/how-does-a-case-get-mediation"
+      }
+    },
+    "geography": "New Jersey",
+    "physical_fmg_office_in_directory": true
+  },
+  "NM": {
+    "state": "NM",
+    "apex": "New Mexico Supreme Court",
+    "apex_url": "https://firstdistrict.nmcourts.gov/",
+    "trial": "District Courts",
+    "trial_url": "https://firstdistrict.nmcourts.gov/",
+    "local_note": "District courts are general-jurisdiction trial courts; civil appeals commonly proceed first to the Court of Appeals, so an appeal reference alone does not identify Supreme Court review.",
+    "doc": "Civil Summons (Form 4-206) - District Court",
+    "doc_url": "https://fifthdistrict.nmcourts.gov/formsfiles/civil-summons-form-4-206/",
+    "doc_meaning": "The statewide civil forms page identifies Form 4-206 as a district-court summons; it gives notice/process to a defendant, not proof of service or a judgment.",
+    "wc_body": "New Mexico Workers’ Compensation Administration (WCA) adjudication judges decide formal disputes; Mediation Bureau handles required pre-adjudication mediation.",
+    "wc_step": "A WCA complaint proceeds through mediation; a timely rejected recommended resolution is void and the matter is assigned to a workers’ compensation judge.",
+    "wc_limit": "A recommendation may become binding through acceptance or failure to reject; it is distinct from a judge’s adjudication.",
+    "wc_url": "https://www.workerscomp.nm.gov/bureaus/mediation/",
+    "adr_program": "New Mexico Magistrate Court Mediation Program",
+    "adr_kind": "court-referred mediation",
+    "adr_scope": "Statewide civil and limited landlord-tenant disputes filed in Magistrate Courts; court may order attendance.",
+    "adr_limit": "Mediator does not decide; agreement is voluntary, and unresolved matters return to judge. Not a general District Court program.",
+    "adr_url": "https://adr.nmcourts.gov/services-programs/magistrate-court-mediation/",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "First Judicial District overview's Supreme Court section names it the court of last resort.",
+      "trial": "First Judicial District court-system overview separates general-jurisdiction district trial courts, intermediate Court of Appeals and Supreme Court review. Civil appeal does not by itself identify the apex.",
+      "doc": "Fifth Judicial District page specifically identifies Civil Summons Form 4-206; it provides initial notice rather than proof of service or adjudication."
+    },
+    "wc_adr_review": {
+      "state": "NM",
+      "statuses": {
+        "wc": "corrected",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.workerscomp.nm.gov/bureaus/adjudication/",
+        "https://adr.nmcourts.gov/services-programs/magistrate-court-mediation/",
+        "https://www.workerscomp.nm.gov/wp-content/uploads/2025/04/Stipulated_Recommended_Resolution.pdf",
+        "https://www.workerscomp.nm.gov/bureaus/mediation/"
+      ],
+      "limitations": {
+        "wc": "WCA Adjudication Bureau and Mediation Bureau explain judges and recommended resolutions; official form also identifies failure to reject as binding, so both-side express acceptance is too narrow.",
+        "adr": "Judiciary Magistrate Court Mediation FAQ: statewide general civil and limited deposit/damage landlord-tenant referrals; court can require attendance, agreement voluntary."
+      },
+      "replacements": {
+        "wc_step": "A WCA complaint proceeds through mediation; a timely rejected recommended resolution is void and the matter is assigned to a workers’ compensation judge.",
+        "wc_limit": "A recommendation may become binding through acceptance or failure to reject; it is distinct from a judge’s adjudication.",
+        "wc_url": "https://www.workerscomp.nm.gov/bureaus/mediation/"
+      }
+    },
+    "geography": "New Mexico",
+    "physical_fmg_office_in_directory": true
+  },
+  "NY": {
+    "state": "NY",
+    "apex": "New York Court of Appeals",
+    "apex_url": "https://www.nycourts.gov/appellate-courts",
+    "trial": "Supreme Court (statewide trial court)",
+    "trial_url": "https://www.nycourts.gov/courts/8th-judicial-district/court-structure",
+    "local_note": "Despite its name, Supreme Court is a trial court; county/local courts have different jurisdiction. Court of Appeals is the apex and most cases reach it after intermediate review and leave requirements.",
+    "doc": "Summons with Notice",
+    "doc_url": "https://www.nycourts.gov/node/159766",
+    "doc_meaning": "New York guidance says a summons with notice may commence a civil action as an alternative to summons and complaint; it briefly describes nature of case and relief sought and has no accompanying complaint. Guidance is venue/context specific.",
+    "wc_body": "New York Workers’ Compensation Board Workers’ Compensation Law Judges decide contested benefit claims; Board panels/full Board review administratively.",
+    "wc_step": "Board staff/conciliators try simpler resolution; complex unresolved dispute proceeds to WCLJ hearing; Board panel and full Board review may follow.",
+    "wc_limit": "Board is administrative tribunal; insurer’s controversion triggers adjudicative process but carrier is not the decision maker.",
+    "wc_url": "https://www.wcb.ny.gov/content/main/hearings.jsp",
+    "adr_program": "New York Unified Court System Court ADR programs",
+    "adr_kind": "mediation and other ADR",
+    "adr_scope": "Court may refer appropriate filed matters to court ADR; local/statewide programs, case types and rosters vary by venue.",
+    "adr_limit": "ADR referral does not equal settlement; mediator is neutral and parties make their own decisions.",
+    "adr_url": "https://www.nycourts.gov/alternative-dispute-resolution/court-adr-programs",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Unified Court System Appellate Courts identifies Court of Appeals as highest; intermediate and permission-to-appeal path applies in most situations.",
+      "trial": "Eighth Judicial District Court Structure distinguishes Supreme Court trial jurisdiction from other local courts.",
+      "doc": "Official court guidance explicitly says a summons with notice may commence an action as alternative to summons and complaint and includes brief case nature and relief; it does not establish venue or service."
+    },
+    "wc_adr_review": {
+      "state": "NY",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.wcb.ny.gov/content/main/hearings.jsp",
+        "https://www.nycourts.gov/alternative-dispute-resolution/court-adr-programs"
+      ],
+      "limitations": {
+        "wc": "WCB Hearings, Agreements & Appeals: examiners/conciliators try resolution; WCLJ hears evidence and decides.",
+        "adr": "Unified Court System court ADR page lists court-connected local programs; referral is not a settlement."
+      },
+      "replacements": {}
+    },
+    "geography": "New York",
+    "physical_fmg_office_in_directory": true
+  },
+  "NC": {
+    "state": "NC",
+    "apex": "North Carolina Supreme Court",
+    "apex_url": "https://www.nccourts.gov/courts/supreme-court",
+    "trial": "Superior Courts",
+    "trial_url": "https://www.nccourts.gov/courts/superior-court",
+    "local_note": "Superior Court is a trial-level court; District Court and small-claims magistrate matters are distinct. Superior Court's civil docket includes cases above the stated monetary threshold and specified categories.",
+    "doc": "Civil Summons (AOC-CV-100)",
+    "doc_url": "https://www.nccourts.gov/documents/forms/civil-summons",
+    "doc_meaning": "The statewide form is a civil summons under Rules 3 and 4; it is process/notice associated with a civil action, not a complaint, proof that service succeeded, or disposition.",
+    "doc_rule_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_1A.html",
+    "wc_body": "North Carolina Industrial Commission Deputy Commissioners conduct evidentiary hearings and adjudicate contested claims; Full Commission reviews appeals.",
+    "wc_step": "Denied claim claimant requests hearing by Form 33; Deputy Commissioner hears contested case and issues decision; administrative review may be requested.",
+    "wc_limit": "Form 19 employer report is not an employee claim; Form 33 hearing request is distinct. Insurance carrier is not the adjudicator.",
+    "wc_url": "https://www.ic.nc.gov/workers-compensation-claims/injured-workers",
+    "adr_program": "North Carolina Mediated Settlement Conference Program",
+    "adr_kind": "mediation",
+    "adr_scope": "Court-supervised mediated settlement conferences for eligible civil cases, under applicable program/rules; NCIC is a distinct administrative agency.",
+    "adr_limit": "Conference is settlement effort, not a merits judgment; participation/eligibility is governed by applicable case rules.",
+    "adr_url": "https://www.nccourts.gov/programs/mediated-settlement-conference-program",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Judicial Branch Supreme Court page names highest court and last word on state law.",
+      "trial": "Judicial Branch Superior Court page Civil section describes above-threshold cases; Small Claims guidance separates District Court and magistrate paths.",
+      "doc": "AOC-CV-100 official forms entry plus N.C.G.S. 1A-1 Rules 3 and 4 distinguish commencement and service of process; the summons is neither pleading, service proof, nor disposition."
+    },
+    "wc_adr_review": {
+      "state": "NC",
+      "statuses": {
+        "wc": "verified",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.ic.nc.gov/workers-compensation-claims/injured-workers",
+        "https://www.nccourts.gov/programs/mediated-settlement-conference-program"
+      ],
+      "limitations": {
+        "wc": "Industrial Commission Injured Workers FAQ: Form 33 requests deputy commissioner hearing after denial.",
+        "adr": "Judicial Branch Mediated Settlement Conference Program: court supervised settlement process for eligible civil cases."
+      },
+      "replacements": {}
+    },
+    "geography": "North Carolina",
+    "physical_fmg_office_in_directory": false
+  },
+  "ND": {
+    "state": "ND",
+    "apex": "North Dakota Supreme Court",
+    "apex_url": "https://www.ndcourts.gov/about-us",
+    "trial": "District Courts",
+    "trial_url": "https://www.ndcourts.gov/about-us",
+    "local_note": "The state identifies District Court as its sole general-jurisdiction trial court; Supreme Court is appellate. A district-court reference is not necessarily a trial if the court is reviewing a lower-court matter.",
+    "doc": "Summons and Complaint",
+    "doc_url": "https://www.ndcourts.gov/legal-self-help/answering-a-civil-action",
+    "doc_meaning": "State self-help guidance says a civil action starts with service of summons and complaint (or petition); filing may occur after service, and the initial service documents need not yet display a case number. This is general guidance, not every special proceeding.",
+    "wc_body": "Workforce Safety & Insurance administers claims; Office of Administrative Hearings ALJs conduct WSI hearings when designated.",
+    "wc_step": null,
+    "wc_limit": "Unverified: the cited OAH page does not establish the individual appeal sequence or who issues a final order in every WSI case.",
+    "wc_url": "https://www.oah.nd.gov/meet-your-alj",
+    "adr_program": "North Dakota Rule 8.8 Civil ADR",
+    "adr_kind": "mediation, nonbinding arbitration, neutral evaluation and advisory processes",
+    "adr_scope": "Civil parties must discuss ADR; a neutral may be designated when parties agree on a process but cannot agree on a neutral.",
+    "adr_limit": "Rule distinguishes mediation/nonbinding arbitration from binding arbitration and judicial settlement conference; ADR communications generally confidential; mediation does not produce judgment absent later court action.",
+    "adr_url": "https://www.ndcourts.gov/legal-resources/rules/ndrct/8-8",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Court System About Us calls Supreme Court the state's highest court and describes appellate jurisdiction.",
+      "trial": "Same source describes District Court as sole general-jurisdiction trial level; district courts can also review matters in a distinct appellate capacity.",
+      "doc": "Answering a District Court Civil Action, Why Isn’t the Case Number on the Summons and Complaint, expressly describes commencement by service and filing/case-number assignment afterward; summary is context-limited."
+    },
+    "wc_adr_review": {
+      "state": "ND",
+      "statuses": {
+        "wc": "partial",
+        "adr": "verified"
+      },
+      "sources": [
+        "https://www.oah.nd.gov/meet-your-alj",
+        "https://www.ndcourts.gov/legal-resources/rules/ndrct/8-8",
+        "https://www.oah.nd.gov/requesting-administrative-law-judge"
+      ],
+      "limitations": {
+        "wc": "OAH ALJ page establishes OAH conducts WSI hearings, but it does not establish every claimant appeal step, WSI insurer characterization or final-decision authority.",
+        "adr": "Court Rule 8.8(a)–(b): all civil parties discuss ADR; neutral designated only if parties agree to ADR but cannot agree on neutral."
+      },
+      "replacements": {
+        "wc_body": "Workforce Safety & Insurance administers claims; Office of Administrative Hearings ALJs conduct WSI hearings when designated.",
+        "wc_step": null,
+        "wc_limit": "Unverified: the cited OAH page does not establish the individual appeal sequence or who issues a final order in every WSI case.",
+        "adr_scope": "Civil parties must discuss ADR; a neutral may be designated when parties agree on a process but cannot agree on a neutral."
+      }
+    },
+    "geography": "North Dakota",
+    "physical_fmg_office_in_directory": false
+  },
+  "OH": {
+    "state": "OH",
+    "apex_url": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+    "trial": "Court of Claims",
+    "trial_url": "https://ohiocourtofclaims.gov/claims-vs-the-state/case-timelines/",
+    "local_note": "Specialized court hears civil actions against Ohio and its agencies.",
+    "doc": "Civil Rule 3(A): complaint",
+    "doc_url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2020/2020-Ohio-4113.pdf",
+    "doc_meaning": "Addresses commencement through filing and service conditions; a complaint alone does not prove service or liability.",
+    "apex": "Ohio Supreme Court",
+    "wc_body": "Industrial Commission hearing officers",
+    "wc_step": "Appeal a BWC decision through ICON.",
+    "wc_limit": "Hearings are for disputed claims; filing an appeal does not decide it.",
+    "wc_url": "https://www.ic.ohio.gov/help-center/appeals-help.html",
+    "adr_program": "Settlement Week",
+    "adr_kind": "mediation",
+    "adr_scope": "Court-selected pending civil or domestic cases in participating Ohio courts.",
+    "adr_limit": "A selected mediation is not a settlement.",
+    "adr_url": "https://www.supremecourt.ohio.gov/courts/services-to-courts/dispute-resolution/settlement-week/",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Judicial System Structure, Supreme Court of Ohio section: state court of last resort.",
+      "trial": "Judicial System Structure, Court of Claims; court's Claims vs. the State confirms civil claims against Ohio and state agencies within its jurisdiction.",
+      "doc": "Moore v. Mt. Carmel Health Sys., 2020-Ohio-4113, applies Civ.R. 3(A) filing plus timely service; a complaint is neither proof of service nor liability."
+    },
+    "wc_adr_review": {
+      "state": "OH",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Industrial Commission Appeals Help distinguishes dispute hearings and ICON appeal; appeal initiation confers no award.",
+        "adr": "Supreme Court Settlement Week describes selected pending civil/domestic cases and assigned mediators; selection does not prove resolution."
+      }
+    },
+    "geography": "Ohio",
+    "physical_fmg_office_in_directory": true
+  },
+  "OK": {
+    "state": "OK",
+    "apex_url": "https://www.oksenate.gov/education/senate-artwork/court-criminal-appeals",
+    "trial": "District Court",
+    "trial_url": "https://efile.oscn.net/docs/eFiling%20User%20Guide%20-%20Filer%20Interface.pdf",
+    "local_note": "District courts accept civil case filings; county must be established separately.",
+    "doc": "Petition for certiorari to the Oklahoma Supreme Court to review a Court of Civil Appeals decision",
+    "doc_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=471063",
+    "doc_meaning": "A petition seeking Supreme Court review; its filing does not establish that review was granted.",
+    "apex": "Oklahoma Supreme Court (civil apex)",
+    "wc_body": "Oklahoma Workers' Compensation Commission (current administrative claims); Court of Existing Claims (legacy)",
+    "wc_step": "For WCC claims, CC-Form 3 is the employee claim notice and CC-Form 9 is a request for hearing. The legacy Court of Existing Claims uses its separate Form 9 trial request.",
+    "wc_limit": "WCC route covers the on/after February 1, 2014 injury-date cohort; verify legacy jurisdiction and the relevant claim date. Filing a claim or hearing request does not establish entitlement.",
+    "wc_url": "https://www.wcc.ok.gov/forms",
+    "adr_program": "Early Settlement Mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "Oklahoma Administrative Office of Courts program includes civil and small claims.",
+    "adr_limit": "Participation or referral does not itself resolve the dispute.",
+    "adr_url": "https://adrs.oscn.net/ufaq/what-is-early-settlement/",
+    "wc_date_url": "https://www.wcc.ok.gov/legal/open-records-request",
+    "wc_legacy_url": "https://cec.ok.gov/employees_faq.htm",
+    "court_review": {
+      "apex": "partial",
+      "trial": "supported",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "Justice biography confirms the name but not civil apex or separate criminal court. Oklahoma's judicial structure gives the Court of Criminal Appeals final criminal jurisdiction.",
+      "trial": "OSCN eFiling User Guide, initiating a case, pp. 18–19: District Court and location must be chosen; its civil filing workflow does not establish county venue.",
+      "doc": "Clerk fee table names the filing; OSCN Supreme Court Rule 1.178(b)–(c) confirms that the Supreme Court reviews the Court of Civil Appeals decision and grant is separate. The clerk label is directional shorthand."
+    },
+    "wc_adr_review": {
+      "state": "OK",
+      "wc_status": "partial",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Legacy Employee FAQ is pre-Feb. 1, 2014. Current WCC Claims Files page dates WCC cases on/after Feb. 1, 2014; forms lists CC-Form 3 as claim and CC-Form 9 as Request for Hearing.",
+        "adr": "OSCN Early Settlement FAQ identifies AOC mediation, including small claims; participation does not show disposition."
+      },
+      "patch": {
+        "wc_body": "Oklahoma Workers' Compensation Commission (current administrative claims); Court of Existing Claims (legacy)",
+        "wc_step": "For WCC claims, CC-Form 3 is the employee claim notice and CC-Form 9 is a request for hearing. The legacy Court of Existing Claims uses its separate Form 9 trial request.",
+        "wc_limit": "WCC route covers the on/after February 1, 2014 injury-date cohort; verify legacy jurisdiction and the relevant claim date. Filing a claim or hearing request does not establish entitlement.",
+        "wc_url": "https://www.wcc.ok.gov/forms",
+        "wc_date_url": "https://www.wcc.ok.gov/legal/open-records-request",
+        "wc_legacy_url": "https://cec.ok.gov/employees_faq.htm"
+      }
+    },
+    "geography": "Oklahoma",
+    "physical_fmg_office_in_directory": false
+  },
+  "OR": {
+    "state": "OR",
+    "apex_url": "https://www.courts.oregon.gov/about/Documents/StateCourtsOverview.pdf",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.courts.oregon.gov/about/Documents/StateCourtsOverview.pdf",
+    "local_note": "Circuit courts are trial courts handling civil and criminal matters, with tax cases excepted.",
+    "doc": "Complaint or petition",
+    "doc_url": "https://www.courts.oregon.gov/how/pages/file.aspx",
+    "doc_meaning": "Usually the first document filed in a circuit court case; it does not prove the allegations.",
+    "apex": "Oregon Supreme Court",
+    "wc_body": "Workers’ Compensation Board Hearings Division",
+    "wc_step": "Request a hearing following a disputed denial or agency decision.",
+    "wc_limit": "A request does not prove entitlement; appeal rights depend on the notice.",
+    "wc_url": "https://www.oregon.gov/wcb/hearings/pages/default.aspx",
+    "adr_program": "Circuit Court Mandatory Arbitration",
+    "adr_kind": "arbitration",
+    "adr_scope": "Eligible circuit court civil cases under the state program.",
+    "adr_limit": "Small claims lawsuits are excluded; arbitration does not itself establish a final unappealable outcome.",
+    "adr_url": "https://www.courts.oregon.gov/programs/adr/pages/arbitration.aspx",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Oregon State Courts Overview p. 1 identifies Supreme Court as highest.",
+      "trial": "Same overview p. 1 identifies circuit courts as state trial courts for civil and criminal cases, tax matters excepted.",
+      "doc": "OJD File a Case, How to File a Case: first circuit filing usually called a complaint or petition; filing supplies no finding on the allegations."
+    },
+    "wc_adr_review": {
+      "state": "OR",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Oregon WCB Hearings has Request a hearing for contested WC matters; denial/notice determines route.",
+        "adr": "OJD Arbitration states mandatory referral for qualifying civil cases and small claims exclusion; trial-de-novo review is distinct from award."
+      }
+    },
+    "geography": "Oregon",
+    "physical_fmg_office_in_directory": false
+  },
+  "PA": {
+    "state": "PA",
+    "apex_url": "https://www.pacourts.us/courts",
+    "trial": "Court of Common Pleas",
+    "trial_url": "https://www.pacourts.us/courts/courts-of-common-pleas/",
+    "local_note": "Common Pleas courts are trial courts in judicial districts largely following county lines.",
+    "doc": "Praecipe for writ of summons",
+    "doc_url": "https://www.pacodeandbulletin.gov/secure/pacode/data/231/chapter1000/s1007.html",
+    "doc_meaning": "Rule 1007 identifies this as one way to commence an action; it does not establish adjudication or liability.",
+    "apex": "Pennsylvania Supreme Court",
+    "wc_body": "Office of Adjudication workers’ compensation judges",
+    "wc_step": "File a petition; a judge is assigned to hear and decide disputed issues.",
+    "wc_limit": "The employer or insurer makes initial claim decisions; a petition does not prove entitlement.",
+    "wc_url": "https://www.pa.gov/agencies/dli/resources/forms-and-documents/workers--compensation-forms/libc-100-wc---the-injured-worker-pamphlet",
+    "adr_program": "Common Pleas compulsory arbitration",
+    "adr_kind": "arbitration",
+    "adr_scope": "Cases submitted under a judicial district local rule pursuant to Rule 1301.",
+    "adr_limit": "Availability and case scope depend on the local rule; an award is not automatically the last word.",
+    "adr_url": "https://www.pacodeandbulletin.gov/secure/pacode/data/231/chapter1300/231_1300.pdf",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "UJS Learn links Courts; Courts overview identifies Supreme Court as the highest arbiter.",
+      "trial": "UJS Courts of Common Pleas and Judicial Districts: trial courts in judicial districts, with multi-county exceptions visible in the county–district table.",
+      "doc": "Published 231 Pa. Code Rule 1007(1) directly names a praecipe for writ of summons as a commencement option. The cited attachment discusses related amendments and is weaker than the operative rule."
+    },
+    "wc_adr_review": {
+      "state": "PA",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "PA DLI LIBC-100 says employer decides initially and denied claim can lead to claim petition for hearing before WC judge.",
+        "adr": "231 Pa. Code Rules 1301 and 1308 identify referral under local rule and appeal from award."
+      }
+    },
+    "geography": "Pennsylvania",
+    "physical_fmg_office_in_directory": true
+  },
+  "RI": {
+    "state": "RI",
+    "apex_url": "https://www.courts.ri.gov/Courts/SupremeCourt/Pages/default.aspx",
+    "trial": "District Court",
+    "trial_url": "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx",
+    "local_note": "District Court hears both civil and criminal matters.",
+    "doc": "Civil complaint",
+    "doc_url": "https://www.courts.ri.gov/Courts/districtcourt/Pages/General-Info-on-Civil-Matters.aspx",
+    "doc_meaning": "The District Court describes commencement by filing the complaint, paying the prescribed fee, and delivering the complaint and summons to an officer for service. The complaint alone does not establish service or liability.",
+    "apex": "Rhode Island Supreme Court",
+    "wc_body": "Workers’ Compensation Court",
+    "wc_step": "A petition is followed by a pretrial notice for hearing.",
+    "wc_limit": "Pretrial notice does not establish a judgment.",
+    "wc_url": "https://www.courts.ri.gov/Courts/workerscompensationcourt/Pages/FAQs.aspx",
+    "adr_program": "Superior Court Annexed Arbitration",
+    "adr_kind": "arbitration",
+    "adr_scope": "Certain certified less-complex civil cases in Superior Court.",
+    "adr_limit": "Certification to arbitration does not establish the resulting award.",
+    "adr_url": "https://www.courts.ri.gov/Courts/superiorcourt/Pages/Court-Annexed-Arbitration.aspx",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "Rhode Island Judiciary Supreme Court overview identifies it as state court of last resort.",
+      "trial": "District Court welcome identifies both civil and criminal matters; the row does not presume particular subject-matter jurisdiction.",
+      "doc": "General Information on Civil Matters, Filing a Complaint, specifies filing the complaint, paying fee, and delivering complaint and summons for service. The row omits those additional steps."
+    },
+    "wc_adr_review": {
+      "state": "RI",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Workers Compensation Court FAQ says petition filing is followed by pretrial notice.",
+        "adr": "Superior Court Court-Annexed Arbitration identifies certified less-complex civil matters and separately describes hearing and award."
+      }
+    },
+    "geography": "Rhode Island",
+    "physical_fmg_office_in_directory": true
+  },
+  "SC": {
+    "state": "SC",
+    "apex_url": "https://www.sccourts.org/courts/supreme-court/",
+    "trial": "Magistrate Court",
+    "trial_url": "https://www.sccourts.org/courts/trial-courts/magistrate-court/",
+    "local_note": "Magistrates have limited civil jurisdiction.",
+    "doc": "Magistrate summons",
+    "doc_url": "https://www.sccourts.org/resources/judicial-community/court-rules/magistrate/rule-6/",
+    "doc_meaning": "Rule 6 provides for issuance and service with the complaint; issuance does not establish completed service or judgment.",
+    "apex": "South Carolina Supreme Court",
+    "wc_body": "Workers’ Compensation Commission",
+    "wc_step": "Form 50 can request a hearing.",
+    "wc_limit": "The form also has a no-hearing version; filing is not an award.",
+    "wc_url": "https://www.wcc.sc.gov/forms",
+    "adr_program": "Court ADR Rule 3",
+    "adr_kind": "mediation",
+    "adr_scope": "Circuit civil cases and contested family matters, subject to enumerated exemptions.",
+    "adr_limit": "Certain cases are exempt and parties may agree to specified alternatives; mediation does not guarantee settlement.",
+    "adr_url": "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-3/",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Supreme Court page, Jurisdiction, identifies the state's highest court.",
+      "trial": "Magistrate Court page describes limited civil jurisdiction and identifies examples and statutory boundaries.",
+      "doc": "Rules of Magistrates Court Rule 6(a), (d) and (k): issuance and service are separate steps; summons and complaint are served together and issuance supplies no judgment."
+    },
+    "wc_adr_review": {
+      "state": "SC",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "WCC forms table distinguishes Form 50 hearing and no-hearing variants.",
+        "adr": "Court ADR Rule 3(a)–(c) covers circuit civil, specified notice-of-intent and contested domestic cases, with party alternatives and exemptions."
+      }
+    },
+    "geography": "South Carolina",
+    "physical_fmg_office_in_directory": false
+  },
+  "SD": {
+    "state": "SD",
+    "apex_url": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+    "trial": "Magistrate Court",
+    "trial_url": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+    "local_note": "Magistrate courts assist circuit courts and hear minor civil and small claims matters.",
+    "doc": "Summons and complaint",
+    "doc_url": "https://ujs.sd.gov/self-help/representing-yourself/starting-a-court-action/",
+    "doc_meaning": "These are early lawsuit documents; their filing does not establish a judgment.",
+    "apex": "South Dakota Supreme Court",
+    "wc_body": "Department of Labor and Regulation",
+    "wc_step": "Petition for Hearing requests a compensation hearing and award.",
+    "wc_limit": "The petition is a request; it is not a decision.",
+    "wc_url": "https://dlr.sd.gov/workers_compensation/forms/petition_hearing.pdf",
+    "adr_program": "Court-ordered mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "South Dakota courts may order participation in appropriate civil disputes.",
+    "adr_limit": "In some cases mediation is voluntary; participation does not guarantee agreement.",
+    "adr_url": "https://ujs.sd.gov/self-help/civil-law-help/mediation/",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "UJS Court Structure, Supreme Court section: highest state court.",
+      "trial": "UJS Court Structure, Magistrate Courts section: assists circuit courts and hears minor civil and small claims matters.",
+      "doc": "UJS Starting a Court Action, civil steps: file summons and complaint, then demonstrate proper service. Default judgment is a separate possible outcome."
+    },
+    "wc_adr_review": {
+      "state": "SD",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "DLR Petition for Hearing seeks an order awarding benefits; no award arises from the request.",
+        "adr": "South Dakota UJS Mediation self-help distinguishes voluntary resolution from court-ordered participation."
+      }
+    },
+    "geography": "South Dakota",
+    "physical_fmg_office_in_directory": false
+  },
+  "TN": {
+    "state": "TN",
+    "apex_url": "https://old.tncourts.gov/courts/supreme-court",
+    "trial": "General Sessions Court",
+    "trial_url": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+    "local_note": "An official opinion identifies a civil warrant initiated in general sessions court.",
+    "doc": "Civil warrant",
+    "doc_url": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+    "doc_meaning": "The opinion identifies it as the initiating civil claim in general sessions; it does not itself establish a judgment.",
+    "apex": "Tennessee Supreme Court",
+    "wc_body": "Court of Workers’ Compensation Claims",
+    "wc_step": "Petition for Benefit Determination starts the dispute process; a hearing request is available.",
+    "wc_limit": "The administrative court adjudicates disputed claims for injuries on or after July 1, 2014.",
+    "wc_url": "https://www.tn.gov/content/tn/workforce/injuries-at-work/bureau-services/bureau-services/court-of-wc-claims.html",
+    "adr_program": "Supreme Court Rule 31",
+    "adr_kind": "mediation",
+    "adr_scope": "Eligible civil actions may be referred by a court.",
+    "adr_limit": "A court may order participation; the mediator does not impose settlement.",
+    "adr_url": "https://old.tncourts.gov/courts/supreme-court/rules/supreme-court-rules/rule-31-alternative-dispute-resolution-mediation",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Tennessee Administrative Office of the Courts, Supreme Court overview: court of last resort for civil and criminal cases.",
+      "trial": "Cantrell v. Tolley, Tennessee Court of Appeals, describes the civil warrant filed in General Sessions and the ensuing appeal; this is an example, not a universal jurisdiction statement.",
+      "doc": "Cantrell v. Tolley distinguishes an initiating civil warrant from the later General Sessions judgment and subsequent appeal."
+    },
+    "wc_adr_review": {
+      "state": "TN",
+      "wc_status": "supported",
+      "adr_status": "partial",
+      "evidence": {
+        "wc": "Bureau Court of WC Claims overview and forms identify judges, post-July 1 2014 regime and petition/hearing forms.",
+        "adr": "Tennessee AOC Rule 31 is the state court mediation authority; original direct fetch timed out. Avoid stating that referral itself proves settlement."
+      },
+      "patch": {
+        "adr_url": "https://old.tncourts.gov/courts/supreme-court/rules/supreme-court-rules/rule-31-alternative-dispute-resolution-mediation"
+      }
+    },
+    "geography": "Tennessee",
+    "physical_fmg_office_in_directory": true
+  },
+  "TX": {
+    "state": "TX",
+    "apex_url": "https://www.txcourts.gov/media/1460294/judicial-system-pamphlet-2025.pdf",
+    "trial": "Justice Court",
+    "trial_url": "https://www.txcourts.gov/media/1459447/court-structure-chart-september-2024.pdf",
+    "local_note": "Justice courts have limited jurisdiction; actual scope depends on law and case facts.",
+    "doc": "Petition for review",
+    "doc_url": "https://txcourts.gov/supreme/practice-before-the-court/",
+    "doc_meaning": "A request for Texas Supreme Court review; it does not prove review was granted.",
+    "apex": "Supreme Court of Texas (civil and juvenile apex)",
+    "wc_body": "Division of Workers’ Compensation hearing officer",
+    "wc_step": "Request a benefit review conference using DWC Form 045; unresolved issues may proceed to contested hearing.",
+    "wc_limit": "The conference is informal and not itself an adjudicated award; exceptions to procedural sequence may apply.",
+    "wc_url": "https://www.tdi.texas.gov/wc/idr/brc.html",
+    "adr_program": "Justice court ADR Rule 503.5",
+    "adr_kind": "mediation",
+    "adr_scope": "Justice court cases may be referred to ADR under the rule.",
+    "adr_limit": "A justice-court ADR referral does not establish settlement. Consult the operative rule and any separately applicable eviction procedures.",
+    "adr_url": "https://www.txcourts.gov/rules-forms/rules-standards",
+    "court_review": {
+      "apex": "partial",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "2025 Judicial System pamphlet p. 9 assigns final civil and juvenile appellate jurisdiction to the Supreme Court; Court of Criminal Appeals is the criminal apex.",
+      "trial": "September 2024 Court Structure Chart, Justice Courts panel, specifies limited civil and criminal matters.",
+      "doc": "Supreme Court Self-Help, Filing a Petition for Review, provides request templates. Supreme Court Practice Before the Court distinguishes filing from the Court deciding whether to grant review."
+    },
+    "wc_adr_review": {
+      "state": "TX",
+      "wc_status": "supported",
+      "adr_status": "partial",
+      "evidence": {
+        "wc": "TDI About benefit review conferences expressly identifies DWC Form-045, informal review and possible contested case hearing.",
+        "adr": "Official Texas Rules & Standards lists Rules of Civil Procedure; original PDF fetch timed out and the anti-delay qualifier was not independently verified from the official source in this pass."
+      },
+      "patch": {
+        "wc_url": "https://www.tdi.texas.gov/wc/idr/brc.html",
+        "adr_url": "https://www.txcourts.gov/rules-forms/rules-standards",
+        "adr_limit": "A justice-court ADR referral does not establish settlement. Consult the operative rule and any separately applicable eviction procedures."
+      }
+    },
+    "geography": "Texas",
+    "physical_fmg_office_in_directory": true
+  },
+  "UT": {
+    "state": "UT",
+    "apex_url": "https://www.utcourts.gov/en/courts/court-types/appellate-courts/sup/overview.html",
+    "trial": "Justice Court",
+    "trial_url": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+    "local_note": "Justice court handles small claims with a stated Cache County exception.",
+    "doc": "Complaint or petition",
+    "doc_url": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+    "doc_meaning": "A document starting a civil case; it does not establish that the claims were proved.",
+    "apex": "Utah Supreme Court",
+    "wc_body": "Labor Commission Adjudication Division",
+    "wc_step": "Application for Hearing may challenge a workers’ compensation claim denial.",
+    "wc_limit": "The application is not an award; the insurer’s initial denial is distinct from adjudication.",
+    "wc_url": "https://laborcommission.utah.gov/divisions/adjudication/",
+    "adr_program": "Court-annexed civil ADR",
+    "adr_kind": "mediation or arbitration",
+    "adr_scope": "Utah court civil actions under the court-annexed program.",
+    "adr_limit": "Parties report the outcome; undertaking ADR does not itself establish settlement.",
+    "adr_url": "https://www.utcourts.gov/en/about/miscellaneous/mediation/civil.html",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "An Overview of the Utah Supreme Court calls it the court of last resort.",
+      "trial": "Utah Courts Filing, Where to File, specifies justice court for small claims with a Cache County exception. Venue remains a separate issue.",
+      "doc": "Same Where to File section calls a complaint or petition an initial filing and separately addresses jurisdiction and venue. Starting a case supplies no merits finding."
+    },
+    "wc_adr_review": {
+      "state": "UT",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Adjudication Division Applications for Hearing Workers' Compensation Claim Denial expressly links claim denial to hearing application.",
+        "adr": "Utah Civil Actions ADR describes mediation and nonbinding arbitration under Rule 102 and separate reporting of disposition."
+      }
+    },
+    "geography": "Utah",
+    "physical_fmg_office_in_directory": false
+  },
+  "VT": {
+    "state": "VT",
+    "apex_url": "https://www.vermontjudiciary.org/supreme-court",
+    "trial": "Superior Court Civil Division",
+    "trial_url": "https://www.vermontjudiciary.org/civil",
+    "local_note": "A civil division of the Vermont Superior Court; identify the unit from the underlying record.",
+    "doc": "Rule 12(b)(6) motion to dismiss",
+    "doc_url": "https://www.vermontjudiciary.org/media/19068",
+    "doc_meaning": "A request to dismiss for failure to state a claim; the motion alone does not show the court granted it.",
+    "apex": "Vermont Supreme Court",
+    "wc_body": "Department of Labor administrative law judges",
+    "wc_step": "Apply for a formal hearing on a disputed claim issue.",
+    "wc_limit": "Specialists handle pre-dispute and disputed issues; an application is not a formal decision.",
+    "wc_url": "https://labor.vermont.gov/sites/labor/files/documents/WC/WCRules1-27ADOPTED-CLEANTEXT_Effective1July2026.pdf",
+    "adr_program": "Civil Division mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "Most Vermont civil cases, subject to court waiver.",
+    "adr_limit": "Attempting mediation does not require agreement; an unresolved case may go to court.",
+    "adr_url": "https://www.vtcourts.gov/civil/civil-mediation",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Vermont Supreme Court page describes the Superior Court as under the Supreme Court; court structure identifies the state's apex.",
+      "trial": "Cited civil-division opinion identifies a specific Superior Court unit. Civil Division page confirms trial-level civil matters and links the county units.",
+      "doc": "Cited Superior Court civil decision p. 3 discusses a Rule 12(b)(6) motion and the failure-to-state-a-claim standard. The motion is a request, distinct from the ruling."
+    },
+    "wc_adr_review": {
+      "state": "VT",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "VDOL official Workers' Compensation Rules effective July 1 2026 provide formal hearing procedure. Original contact link blocked in direct fetch.",
+        "adr": "Vermont Judiciary Civil Mediation describes most civil cases and waiver, with settlement voluntary."
+      },
+      "patch": {
+        "wc_url": "https://labor.vermont.gov/sites/labor/files/documents/WC/WCRules1-27ADOPTED-CLEANTEXT_Effective1July2026.pdf",
+        "adr_url": "https://www.vtcourts.gov/civil/civil-mediation"
+      }
+    },
+    "geography": "Vermont",
+    "physical_fmg_office_in_directory": false
+  },
+  "VA": {
+    "state": "VA",
+    "apex_url": "https://inopencourt.vacourts.gov/the_judicial_system_supremecourt",
+    "trial": "General District Court",
+    "trial_url": "https://www.vacourts.gov/courts/gd/home",
+    "local_note": "General district courts hear specified civil disputes and sit in each city and county.",
+    "doc": "Warrant in debt, small claims division",
+    "doc_url": "https://www.vacourts.gov/static/resources/small_claims_court_procedures.pdf",
+    "doc_meaning": "A civil warrant form for a money judgment claim in the described small claims context; not proof of a judgment or criminal arrest.",
+    "apex": "Virginia Supreme Court",
+    "wc_body": "Workers’ Compensation Commission deputy commissioner",
+    "wc_step": "Claim Form may request a hearing and identify benefits sought.",
+    "wc_limit": "Employer First Report of Injury is not the worker’s claim; the hearing request is not an award.",
+    "wc_url": "https://workcomp.virginia.gov/sites/default/files/documents/Claims-and-Hearings-Flow-Chart.pdf",
+    "adr_program": "Court-referred mediation orientation",
+    "adr_kind": "mediation",
+    "adr_scope": "Appropriate Virginia civil matters referred by a judge.",
+    "adr_limit": "Orientation can be declined; subsequent mediation is voluntary.",
+    "adr_url": "https://www.vacourts.gov/courtadmin/aoc/djs/programs/drs/mediation/faq",
+    "adr_statute_url": "https://law.lis.virginia.gov/vacode/title8.01/chapter20.2/section8.01-576.5/",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "In Open Court, Supreme Court of Virginia identifies the Commonwealth's highest court.",
+      "trial": "General District Court, Court Information, confirms a court in each city and county and lists specified civil jurisdiction.",
+      "doc": "Small Claims Court Procedures p. 1, Filing Suit, identifies DC-402 Warrant in Debt for a money claim in the small claims division; the form initiates a claim and is neither an arrest warrant nor a judgment."
+    },
+    "wc_adr_review": {
+      "state": "VA",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Commission Claims and Hearings chart distinguishes worker claim/benefits and hearing request from employer report and later notice/award.",
+        "adr": "Virginia courts FAQ and Va. Code §8.01-576.5 describe court referral to orientation, opt-out and voluntary ADR afterward."
+      },
+      "patch": {
+        "adr_statute_url": "https://law.lis.virginia.gov/vacode/title8.01/chapter20.2/section8.01-576.5/"
+      }
+    },
+    "geography": "Virginia",
+    "physical_fmg_office_in_directory": false
+  },
+  "WA": {
+    "state": "WA",
+    "apex_url": "https://www.courts.wa.gov/appellate_trial_courts/supremecourt/",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.wa.gov/newsinfo/resources/index.cfm?altMenu=Citi&fa=newsinfo_jury.display&fileID=superior&folderID=jury_guide",
+    "local_note": "Superior court is a state trial court of general jurisdiction.",
+    "doc": "Superior Court case information cover sheet — civil cases",
+    "doc_url": "https://www.courts.wa.gov/Forms/?fa=forms.contribute&formID=59",
+    "doc_meaning": "A case information cover sheet for civil matters; it does not establish liability or a result.",
+    "apex": "Washington Supreme Court",
+    "wc_body": "Board of Industrial Insurance Appeals",
+    "wc_step": "Appeal an L&I decision to the independent board.",
+    "wc_limit": "An order granting appeal means only the board will hear it, not that a party won.",
+    "wc_url": "https://biia.wa.gov/AppealSteps.html",
+    "adr_program": "Superior Court Civil Arbitration Rules",
+    "adr_kind": "arbitration",
+    "adr_scope": "Eligible superior court civil actions under state and local rules.",
+    "adr_limit": "Do not treat every civil case as arbitrable or confuse it with private arbitration.",
+    "adr_url": "https://www.courts.wa.gov/court_rules/?fa=court_rules.list&group=sup&set=SCCAR",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "partial"
+    },
+    "court_evidence": {
+      "apex": "Washington Supreme Court welcome names the state's highest court.",
+      "trial": "Washington Courts Superior Courts jury guide identifies superior courts as general-jurisdiction trial courts.",
+      "doc": "Official forms index lists separate civil case information cover sheets for Superior Court and Courts of Limited Jurisdiction, and flags King County's local form. The label alone does not distinguish the forum; either cover sheet supplies no adjudication."
+    },
+    "wc_adr_review": {
+      "state": "WA",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Official BIIA Steps of the Appeal Process explains granting an appeal for hearing; merits still open. Alternate canonical host retrieved by index.",
+        "adr": "SCCAR Rules 1.2 and 2.1 identify applicable matters and transfer to court arbitration."
+      },
+      "patch": {
+        "wc_url": "https://biia.wa.gov/AppealSteps.html"
+      }
+    },
+    "geography": "Washington",
+    "physical_fmg_office_in_directory": true
+  },
+  "WV": {
+    "state": "WV",
+    "apex_url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/about-the-court",
+    "trial": "Magistrate Court",
+    "trial_url": "https://www.courtswv.gov/info-for/public",
+    "local_note": "Magistrate courts have limited jurisdiction and hear specified civil cases.",
+    "doc": "Civil Complaint SCA-M207",
+    "doc_url": "https://www.courtswv.gov/node/675",
+    "doc_meaning": "A magistrate court civil complaint form; it is not a court finding that allegations are true.",
+    "apex": "Supreme Court of Appeals of West Virginia",
+    "wc_body": "Workers’ Compensation Board of Review",
+    "wc_step": "Object to an applicable claim administrator decision.",
+    "wc_limit": "The board adjudicates the objection; an insurer or self-insured employer makes the underlying decision.",
+    "wc_url": "https://code.wvlegislature.gov/23-5-1a/",
+    "adr_program": "Trial Court Rule 25",
+    "adr_kind": "mediation",
+    "adr_scope": "Cases selected by a West Virginia court under Rule 25.",
+    "adr_limit": "The mediator cannot render judgment; referral may be objected to and does not remove the case from the docket.",
+    "adr_url": "https://www.courtswv.gov/legal-community/court-rules/wv-trial-court-rules-contents",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "About the Court explicitly calls the Supreme Court of Appeals the state's highest court.",
+      "trial": "Judiciary Information for the Public, Magistrate Courts, describes limited jurisdiction including specified civil cases.",
+      "doc": "Judiciary SCA-M207 catalog entry and PDF identify a magistrate civil complaint presenting a litigant's allegations, not a finding."
+    },
+    "wc_adr_review": {
+      "state": "WV",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "Official W. Va. Code §23-5-1a specifies objection to Board of Review; §§23-5-8a/8b describe board process.",
+        "adr": "WV Trial Court Rule 25 mediation subsections cover court referral and its limits, including objection and no adjudicative authority."
+      },
+      "patch": {
+        "wc_url": "https://code.wvlegislature.gov/23-5-1a/"
+      }
+    },
+    "geography": "West Virginia",
+    "physical_fmg_office_in_directory": false
+  },
+  "WI": {
+    "state": "WI",
+    "apex_url": "https://www.wicourts.gov/courts/supreme/index.htm",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.wicourts.gov/courts/circuit/",
+    "local_note": "Circuit courts handle trial-level matters; consult the case to identify the county.",
+    "doc": "Summons and Complaint (Small Claims), SC-500",
+    "doc_url": "https://www.wicourts.gov/forms1/circuit/ccform.jsp?FormName=SC-500",
+    "doc_meaning": "Form opens or starts a small claims action; it does not establish service or judgment.",
+    "apex": "Wisconsin Supreme Court",
+    "wc_body": "Worker’s Compensation Division administrative law judge",
+    "wc_step": "Application for a formal hearing may be filed for a disputed claim.",
+    "wc_limit": "The ALJ decides after evidence; application alone is not a decision.",
+    "wc_url": "https://www.dwd.wisconsin.gov/wc/workers/",
+    "adr_program": "Circuit court family mediation",
+    "adr_kind": "mediation",
+    "adr_scope": "Family litigation where a judge or court commissioner orders mediation or parties request it.",
+    "adr_limit": "The court may order it in some cases; mediation does not guarantee agreement.",
+    "adr_url": "https://www.wicourts.gov/services/public/selfhelp/selfrep/incourt.htm",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Wisconsin Court System Supreme Court identifies the state's highest court.",
+      "trial": "Wisconsin Court System Circuit Courts page identifies state trial courts and county circuit organization; county needs identification from case records.",
+      "doc": "SC-500 form description states it starts a small claims action; the summons and complaint alone do not establish service or judgment."
+    },
+    "wc_adr_review": {
+      "state": "WI",
+      "wc_status": "supported",
+      "adr_status": "supported",
+      "evidence": {
+        "wc": "DWD Injured Worker Files Application for a Hearing and Hearings are Scheduled sections state formal application and ALJ assignment.",
+        "adr": "Wisconsin Courts Family Court self-help describes mediation on court order or party request; referral is distinct from agreement."
+      }
+    },
+    "geography": "Wisconsin",
+    "physical_fmg_office_in_directory": false
+  },
+  "WY": {
+    "state": "WY",
+    "apex_url": "https://www.wyocourts.gov/about-the-courts/",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.wyocourts.gov/about-the-courts/",
+    "local_note": "Circuit courts hear limited civil and small claims matters.",
+    "doc": "Small Claims Affidavit SC 01",
+    "doc_url": "https://www.wyocourts.gov/self-help/",
+    "doc_meaning": "A small claims affidavit form; completing it does not prove the claim or establish judgment.",
+    "apex": "Wyoming Supreme Court",
+    "wc_body": "Wyoming Workers’ Safety and Compensation Division; OAH hearing examiner or Medical Commission hearing panel as allocated by statute",
+    "wc_step": "An eligible party disputes a final Division determination by filing a written hearing request with the Division under W.S. §27-14-601(k); the Division refers medically contested cases to a Medical Commission hearing panel under §27-14-616(b)(iv).",
+    "wc_limit": "OAH and medical panels have different assignments, and the applicable route depends on the disputed issue and statutory procedure. A request does not establish entitlement.",
+    "wc_url": "https://wyoleg.gov/statutes/compress/title27.pdf",
+    "adr_program": "Wyoming state-court nonbinding ADR under W.R.C.P. 40(b)",
+    "adr_kind": "settlement conference or mediation",
+    "adr_scope": "In state civil cases governed by W.R.C.P. 40(b), the court may assign a case and shall assign it when a party requests assignment for nonbinding ADR. Parties may agree on a neutral, or the court appoints one as the rule provides.",
+    "adr_limit": "Assignment and participation do not establish settlement. Federal D. Wyo. Local Civil Rule 16.3 is separate.",
+    "adr_url": "https://www.wyocourts.gov/app/uploads/2025/01/WY-Rules-of-Civ.-Procedure-Eff.-9-21-26.pdf?v=1786719300",
+    "wc_oah_url": "https://oah.wyo.gov/",
+    "adr_federal_url": "https://www.wyd.uscourts.gov/alternative-dispute-resolution",
+    "court_review": {
+      "apex": "supported",
+      "trial": "supported",
+      "doc": "supported"
+    },
+    "court_evidence": {
+      "apex": "Wyoming Judicial Branch About the Courts identifies the Supreme Court of Wyoming as highest and final on state law.",
+      "trial": "Same About the Courts section distinguishes limited circuit civil and small claims jurisdiction from district courts' general jurisdiction.",
+      "doc": "Judicial Branch Self-Help, Small Claims forms, lists SC 01 affidavit separately from SC 02 summons and SC 03 return of service. An affidavit supplies a claim statement rather than a judgment."
+    },
+    "wc_adr_review": {
+      "state": "WY",
+      "wc_status": "partial",
+      "adr_status": "partial",
+      "evidence": {
+        "wc": "Official Wyoming Legislature Title 27 §§27-14-601(k), -602(a)–(b), -616(b)(iv), (e) identifies Division written hearing request, OAH hearing examiners, and medical-panel referral for medically contested cases.",
+        "adr": "Wyoming Judicial Branch current Wyoming Rules of Civil Procedure Rule 40(b)(1)–(2), PDF pp.119–120, provides state civil nonbinding ADR and settlement conferences or mediation. Federal D. Wyo. Local Civil Rule 16.3 is a different authority."
+      },
+      "patch": {
+        "wc_body": "Wyoming Workers’ Safety and Compensation Division; OAH hearing examiner or Medical Commission hearing panel as allocated by statute",
+        "wc_step": "An eligible party disputes a final Division determination by filing a written hearing request with the Division under W.S. §27-14-601(k); the Division refers medically contested cases to a Medical Commission hearing panel under §27-14-616(b)(iv).",
+        "wc_limit": "OAH and medical panels have different assignments, and the applicable route depends on the disputed issue and statutory procedure. A request does not establish entitlement.",
+        "wc_url": "https://wyoleg.gov/statutes/compress/title27.pdf",
+        "wc_oah_url": "https://oah.wyo.gov/",
+        "adr_program": "Wyoming state-court nonbinding ADR under W.R.C.P. 40(b)",
+        "adr_kind": "settlement conference or mediation",
+        "adr_scope": "In state civil cases governed by W.R.C.P. 40(b), the court may assign a case and shall assign it when a party requests assignment for nonbinding ADR. Parties may agree on a neutral, or the court appoints one as the rule provides.",
+        "adr_limit": "Assignment and participation do not establish settlement. Federal D. Wyo. Local Civil Rule 16.3 is separate.",
+        "adr_url": "https://www.wyocourts.gov/app/uploads/2025/01/WY-Rules-of-Civ.-Procedure-Eff.-9-21-26.pdf?v=1786719300",
+        "adr_federal_url": "https://www.wyd.uscourts.gov/alternative-dispute-resolution"
+      }
+    },
+    "geography": "Wyoming",
+    "physical_fmg_office_in_directory": false
+  },
+  "AS": {
+    "state": "AS",
+    "system": "American Samoa local judiciary",
+    "apex": "High Court, Appellate Division",
+    "trial": "High Court trial divisions; District Court; village courts",
+    "local_note": "Local District Court is not a U.S. federal district court. Federal appellate routing is not asserted.",
+    "doc": "Trial Court Rules of Civil Procedure",
+    "doc_meaning": "Rules published by official licensing bar; court-operated government publication and currency not independently verified.",
+    "doc_url": "https://asbar.org/court-rule/rules-of-civil-procedure/",
+    "apex_url": "https://www.justice.gov/jmd/ls/state/american-samoa",
+    "trial_url": "https://guides.loc.gov/american-samoa-local-history-genealogy/courthouse-records",
+    "wc_body": "Office of the Workmen's Compensation Commission",
+    "wc_step": "Historical High Court decision describes commissioner hearing on application and judicial review under A.S.C.A. 32.0636 and 32.0652; confirm current enactment before treating as current procedure.",
+    "wc_url": "https://www.americansamoa.gov/generalmemorandums",
+    "adr_program": "Office of Samoan Affairs traditional dispute resolution for communal land and matai title controversies",
+    "adr_scope": "Court-authored historical decision identifies a land-and-title-specific statutory pre-court process, not general civil mediation; current text not independently established.",
+    "adr_url": "https://asbar.org/case-law/heirs-of-hunkin-v-galeai/",
+    "other_agency_or_forum": null,
+    "source": [
+      "https://www.gao.gov/assets/ogc-98-5.pdf"
+    ],
+    "supplement": [
+      {
+        "state": "AS",
+        "field": "wc_body",
+        "value": "Office of the Workmen's Compensation Commission",
+        "scope": "American Samoa territorial agency; office existence, not full current claims process.",
+        "source": "https://www.americansamoa.gov/generalmemorandums",
+        "pinpoint": "General Memorandum 047-26, March 19, 2026, delegation of authority; Memorandum 143-25, appointment of commission."
+      },
+      {
+        "state": "AS",
+        "field": "wc_step",
+        "value": "Historical High Court decision describes commissioner hearing on application and judicial review under A.S.C.A. 32.0636 and 32.0652; confirm current enactment before treating as current procedure.",
+        "scope": "American Samoa compensation only. A court-authored decision is reproduced by the American Samoa Bar Association, which identifies itself as the official licensing bar; this is not a current government code compilation.",
+        "source": "https://asbar.org/case-law/commr-of-the-american-samoa-govt-workmens-comp-commn-harris-v-d33/",
+        "pinpoint": "High Court, Trial Division, CA No. 5-93, September 20, 1993; compare https://asbar.org/code-annotated/32-0636-hearing-claim-notice-investigation-time-limits/ and https://asbar.org/workers-compensation/."
+      },
+      {
+        "state": "AS",
+        "field": "doc",
+        "value": "Trial Court Rules of Civil Procedure",
+        "scope": "Rules published by official licensing bar; court-operated government publication and currency not independently verified.",
+        "source": "https://asbar.org/court-rule/rules-of-civil-procedure/",
+        "pinpoint": "Trial Court Rules, Rules of Civil Procedure; Rule 1 scope and title; association identifies its official role at https://asbar.org/court-rules/."
+      },
+      {
+        "state": "AS",
+        "field": "adr_program",
+        "value": "Office of Samoan Affairs traditional dispute resolution for communal land and matai title controversies",
+        "scope": "Court-authored historical decision identifies a land-and-title-specific statutory pre-court process, not general civil mediation; current text not independently established.",
+        "source": "https://asbar.org/case-law/heirs-of-hunkin-v-galeai/",
+        "pinpoint": "High Court Land and Titles Division, LT No. 12-03, May 6, 2004, discussing A.S.C.A. 43.0302; court decision reproduced by official licensing bar."
+      }
+    ],
+    "geography": "American Samoa",
+    "physical_fmg_office_in_directory": false
+  },
+  "GU": {
+    "state": "GU",
+    "system": "Judiciary of Guam",
+    "apex": "Supreme Court of Guam",
+    "trial": "Superior Court of Guam",
+    "local_note": "Local courts distinct from federal District Court of Guam; federal appeals are not inferred from local court identity.",
+    "doc": "Judiciary of Guam Electronic Filing Rules",
+    "doc_meaning": "Electronic filing rules govern eligible court case types.",
+    "doc_url": "https://justiceweb.guamcourts.org/",
+    "apex_url": "https://justiceweb.guamcourts.org/",
+    "trial_url": "https://justiceweb.guamcourts.org/",
+    "wc_body": "Guam Workers’ Compensation Commission",
+    "wc_step": "Employee claim form GWC-203 and injury notice are identified by the commission.",
+    "wc_url": "https://dol.guam.gov/safety-and-health/wcc/",
+    "adr_program": "Guam court-referred mediation, 7 GCA section 43B601",
+    "adr_scope": "Local Superior Court actions; civil, probate, and domestic matters within the statutory terms, with separate custody provisions. The text authorizes rules and stipulation; do not infer a present mandatory program or universal coverage.",
+    "adr_url": "https://col.guamcourts.gov/sites/default/files/7gc043B.pdf",
+    "other_agency_or_forum": "District Court of Guam (federal, separate)",
+    "source": [
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts"
+    ],
+    "supplement": [
+      {
+        "state": "GU",
+        "field": "adr_program",
+        "value": "Guam court-referred mediation, 7 GCA section 43B601",
+        "scope": "Local Superior Court actions; civil, probate, and domestic matters within the statutory terms, with separate custody provisions. The text authorizes rules and stipulation; do not infer a present mandatory program or universal coverage.",
+        "source": "https://col.guamcourts.gov/sites/default/files/7gc043B.pdf",
+        "pinpoint": "Chapter 43B, section 43B601(a)-(b), page 1; source note cites Promulgation Order 06-005-01 establishing an interim civil mediation pilot."
+      },
+      {
+        "state": "GU",
+        "field": "other_federal_adr",
+        "value": "District Court of Guam Civil Local Rule 16-2 Alternative Dispute Resolution",
+        "scope": "Federal District Court only; separate from local Guam courts. Linked historical rules show July 22, 2019 effective date; current status not independently verified.",
+        "source": "https://www.gud.uscourts.gov/sites/gud/files/civil_rules_effective_20190722_0.pdf",
+        "pinpoint": "CVLR 1 scope and CVLR 16-2."
+      }
+    ],
+    "other_federal_adr": "District Court of Guam Civil Local Rule 16-2 Alternative Dispute Resolution",
+    "geography": "Guam",
+    "physical_fmg_office_in_directory": false
+  },
+  "MP": {
+    "state": "MP",
+    "system": "Commonwealth of the Northern Mariana Islands judiciary",
+    "apex": "Supreme Court of the Commonwealth of the Northern Mariana Islands",
+    "trial": "CNMI Superior Court",
+    "local_note": "Local Superior Court distinct from federal District Court for the Northern Mariana Islands; no local appellate path inferred without further verification.",
+    "doc": "Commonwealth Rules of Civil Procedure, Rule 1",
+    "doc_meaning": "Rules govern civil suits in CNMI Superior Court subject to stated exceptions.",
+    "doc_url": "https://cnmilaw.org/pdf/courtrules/R05.pdf",
+    "apex_url": "https://guides.loc.gov/law-us-northern-mariana-islands/judicial",
+    "trial_url": "https://cnmilaw.org/pdf/courtrules/R05.pdf",
+    "wc_body": "CNMI Workers’ Compensation Commission",
+    "wc_step": "Employee claim for compensation WCC-204 may be filed with administrator after a denial.",
+    "wc_url": "https://www.commerce.gov.mp/sites/default/files/employees-benefits.pdf",
+    "adr_program": "CNMI Judiciary Family Court Division Alternative Dispute Resolution (Mediation) Program",
+    "adr_scope": "Local family-court service; no claim of universal civil mediation or broader coverage.",
+    "adr_url": "https://www.nmijudiciary.gov/family-court-division",
+    "other_agency_or_forum": "District Court for the Northern Mariana Islands (federal, separate)",
+    "source": [
+      "https://commerce.gov.mp/divisions/workers-compensation-commission",
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts"
+    ],
+    "supplement": [
+      {
+        "state": "MP",
+        "field": "apex",
+        "value": "Supreme Court of the Commonwealth of the Northern Mariana Islands",
+        "scope": "Local apex court; not the federal District Court for the Northern Mariana Islands.",
+        "source": "https://guides.loc.gov/law-us-northern-mariana-islands/judicial",
+        "pinpoint": "Library of Congress judicial guide identifies local Supreme Court as highest and Superior Court as trial court; judiciary explains appeal record at https://www.nmijudiciary.gov/superior-court and its Supreme Court opinion at https://cnmilaw.org/pdf/supreme/2025-MP-02.pdf demonstrates an appeal from Superior Court."
+      },
+      {
+        "state": "MP",
+        "field": "adr_program",
+        "value": "CNMI Judiciary Family Court Division Alternative Dispute Resolution (Mediation) Program",
+        "scope": "Local family-court service; no claim of universal civil mediation or broader coverage.",
+        "source": "https://www.nmijudiciary.gov/family-court-division",
+        "pinpoint": "Family Court Division services list explicitly names Alternative Dispute Resolution (Mediation) Program."
+      }
+    ],
+    "geography": "Northern Mariana Islands",
+    "physical_fmg_office_in_directory": false
+  },
+  "PR": {
+    "state": "PR",
+    "system": "Poder Judicial de Puerto Rico",
+    "apex": "Tribunal Supremo de Puerto Rico",
+    "trial": "Tribunal de Primera Instancia",
+    "local_note": "Tribunal de Apelaciones is a separate local appellate tribunal; federal district court is distinct.",
+    "doc": "Regla 36 de Procedimiento Civil",
+    "doc_meaning": "Rule addresses summary judgment, as discussed in an official court decision.",
+    "doc_url": "https://tribunalelectronico.ramajudicial.pr/sumac/PdfPreview.aspx?param=0I6yLRF0idgq1TV8Cb1pEg%3D%3D",
+    "apex_url": "https://www.pr.gov/gobierno-2/gobierno",
+    "trial_url": "https://www.pr.gov/gobierno-2/gobierno",
+    "wc_body": "Corporación del Fondo del Seguro del Estado; Comisión Industrial",
+    "wc_step": "Comisión Industrial de Puerto Rico is a separate administrative appellate body that reviews decisions of the Corporación del Fondo del Seguro del Estado and may confirm, modify, or reverse them.",
+    "wc_url": "https://www.dol.gov/agencies/owcp/wc",
+    "adr_program": "Centros de Mediación de Conflictos",
+    "adr_scope": "Judiciary mediation services, including workplace harassment as described by the court.",
+    "adr_url": "https://ramajudicial.pr/index.php/iniciativas-y-proyectos/centros-de-mediacion-de-conflictos/",
+    "other_agency_or_forum": "Tribunal de Apelaciones; U.S. District Court for the District of Puerto Rico",
+    "source": [
+      "https://www.trabajo.pr.gov/docs/Boletines/Guias_Legislacion_Laboral.pdf",
+      "https://www.pr.gov/gobierno-2/gobierno"
+    ],
+    "supplement": [
+      {
+        "state": "PR",
+        "field": "wc_step",
+        "value": "Comisión Industrial de Puerto Rico is a separate administrative appellate body that reviews decisions of the Corporación del Fondo del Seguro del Estado and may confirm, modify, or reverse them.",
+        "scope": "Agency identifies the relationship and appeals; no generalization to every labor matter.",
+        "source": "https://www.cipr.pr.gov/sobre-nosotros",
+        "pinpoint": "Sobre Nosotros; Act 45 of 1935; see historical official text section 11 at https://presupuestosanteriores.pr.gov/af2001/BASLEGAL/070/070.htm."
+      }
+    ],
+    "geography": "Puerto Rico",
+    "physical_fmg_office_in_directory": false
+  },
+  "VI": {
+    "state": "VI",
+    "system": "Judiciary of the U.S. Virgin Islands",
+    "apex": "Supreme Court of the Virgin Islands",
+    "trial": "Superior Court of the Virgin Islands",
+    "local_note": "Local courts are separate from the federal District Court of the Virgin Islands.",
+    "doc": "Virgin Islands Rules of Civil Procedure Rule 90, Civil Mediation",
+    "doc_meaning": "The Judiciary's compiled civil rules label Rule 40 reserved and Rule 90 civil mediation. A separate court webpage retains older Rule 40 language; its historical provenance and current force were not independently established.",
+    "doc_url": "https://www.vicourts.org/common/pages/DisplayFile.aspx?itemId=15453824",
+    "apex_url": "https://www.vicourts.org/forms",
+    "trial_url": "https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs",
+    "wc_body": "Virgin Islands Department of Labor Workers’ Compensation Administration",
+    "wc_step": "Administration identifies injury reporting and an employee claim for compensation.",
+    "wc_url": "https://www.vidol.gov/injured-on-the-job-2/",
+    "adr_program": "Superior Court civil mediation",
+    "adr_scope": "Civil cases may be referred or parties may stipulate; stated exclusions apply.",
+    "adr_url": "https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs",
+    "other_agency_or_forum": "District Court of the Virgin Islands (federal, separate)",
+    "source": [
+      "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts"
+    ],
+    "supplement": [
+      {
+        "state": "VI",
+        "field": "doc",
+        "value": "Virgin Islands Rules of Civil Procedure Rule 90, Civil Mediation",
+        "scope": "The Judiciary's compiled civil rules label Rule 40 reserved and Rule 90 civil mediation. A separate court webpage retains older Rule 40 language; its historical provenance and current force were not independently established.",
+        "source": "https://www.vicourts.org/common/pages/DisplayFile.aspx?itemId=15453824",
+        "pinpoint": "Rule 40 reserved; Rule 90 and reporter's note. The Superior Court FAQ separately cites Rule 90: https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs."
+      }
+    ],
+    "geography": "U.S. Virgin Islands",
+    "physical_fmg_office_in_directory": false
+  },
+  "DC": {
+    "state": "DC",
+    "system": "District of Columbia local courts",
+    "apex": "District of Columbia Court of Appeals",
+    "trial": "Superior Court of the District of Columbia",
+    "local_note": "Local Court of Appeals is distinct from the federal D.C. Circuit; local Superior Court differs from U.S. District Court.",
+    "doc": "Superior Court civil forms",
+    "doc_meaning": "Official civil resources identify forms for starting or responding to civil cases.",
+    "doc_url": "https://www.dccourts.gov/superior-court/superior-court-divisions/civil-division/additional-civil-resources",
+    "apex_url": "https://oca.dc.gov/page/dc-government-organization",
+    "trial_url": "https://oca.dc.gov/page/dc-government-organization",
+    "wc_body": "Department of Employment Services, Office of Workers’ Compensation and Administrative Hearings Division",
+    "wc_step": "Formal hearing before AHD ALJ; Compensation Review Board review and D.C. Court of Appeals review are described by DOES.",
+    "wc_url": "https://does.dc.gov/page/administrative-hearings-division_5",
+    "adr_program": "Multi-Door Dispute Resolution Division",
+    "adr_scope": "Superior Court mediation; separate appellate mediation program also exists.",
+    "adr_url": "https://www.dccourts.gov/superior-court/superior-court-divisions/multi-door-dispute-resolution-division",
+    "other_agency_or_forum": "Compensation Review Board; U.S. District Court for the District of Columbia",
+    "source": [
+      "https://does.dc.gov/page/workers-compensation-legal-process-general-information",
+      "https://www.dccourts.gov/court-of-appeals/court-of-appeals-resources/appellate-mediation"
+    ],
+    "geography": "District of Columbia",
+    "physical_fmg_office_in_directory": false
+  }
+}

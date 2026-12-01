@@ -1,0 +1,96 @@
+{
+  "guards": [
+    {
+      "claim": "aggregate_unverified_consumer_reports",
+      "permitted": true,
+      "source": "ftc"
+    },
+    {
+      "claim": "verified_fraud_or_lawsuit",
+      "permitted": false,
+      "source": "ftc"
+    },
+    {
+      "claim": "aggregate_federal_civil_filings",
+      "permitted": true,
+      "source": "courts"
+    },
+    {
+      "claim": "represented_insurer_or_court_outcome",
+      "permitted": false,
+      "source": "courts"
+    },
+    {
+      "claim": "aggregate_fatal_occupational_injuries",
+      "permitted": true,
+      "source": "bls"
+    },
+    {
+      "claim": "workers_compensation_claim_or_lawsuit",
+      "permitted": false,
+      "source": "bls"
+    },
+    {
+      "claim": "aggregate_state_tort_trials",
+      "permitted": true,
+      "source": "bjs"
+    },
+    {
+      "claim": "all_claims_or_all_civil_filings",
+      "permitted": false,
+      "source": "bjs"
+    }
+  ],
+  "limits": "These aggregates do not establish an actual attorney, client, insurer, venue, injury claim, or matter; coverage is bounded to source populations and time windows.",
+  "observations": {
+    "bjs": {
+      "automobile_trials": 9431,
+      "cutoff": "2005 survey estimates",
+      "denominator": "16397 tort trials with case and disposition type available",
+      "unit": "state court tort trials disposed by bench or jury trial"
+    },
+    "bls": {
+      "cutoff": "calendar year 2024",
+      "denominator": "5070 total fatalities across all US industry",
+      "transportation_incidents": 1937,
+      "unit": "fatal occupational injuries"
+    },
+    "courts": {
+      "cutoff": "12 months ending 2024-12-31",
+      "denominator": "268242 total cases",
+      "insurance_contract_filings": 12364,
+      "unit": "federal district civil cases commenced"
+    },
+    "ftc": {
+      "cutoff": "2024 data book",
+      "denominator": "all 2024 Sentinel reports; fraud share shown by source; categories may overlap",
+      "fraud_reports": 2600678,
+      "source_percent_of_total": 40.2,
+      "unit": "unverified consumer reports"
+    }
+  },
+  "result": "pass",
+  "retrieved_utc": "2026-11-25",
+  "sources": {
+    "bjs.zip": {
+      "bytes": 25885,
+      "sha256": "8a5d30c10caef5b9edfd499baf7f3b9a39e5747c34dc437ce944cd559f0d8b9c",
+      "url": "https://bjs.ojp.gov/redirect-legacy/content/pub/sheets/tbjtsc05.zip"
+    },
+    "bls.xlsx": {
+      "bytes": 56318,
+      "sha256": "d8ced0e02cfee38879cc0e60951332fd5952503b67a87e2b9cac4cb8a694efa1",
+      "url": "https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-1-2024.xlsx"
+    },
+    "courts.xlsx": {
+      "bytes": 16868,
+      "sha256": "31f23961be25a8d5380c33e890e3ddcddb51bcad2510647e741ae532b738ff9a",
+      "url": "https://www.uscourts.gov/sites/default/files/2025-03/stfj_c2_1231.2024.xlsx"
+    },
+    "ftc.zip": {
+      "bytes": 123511,
+      "sha256": "20d75251cc08b9cd7943c5709efe8b2dae288dff44d1cae39debf06aaec22b0b",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/data/csn-data-book-2024-csv.zip"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_on": "2026-12-01",
+  "method": "Independent model reading of two official decisions located through the project's existing public-source inventory. The text fields are short reviewer paraphrases. Expectations were written before seeing results of the new retrieval trial.",
+  "limits": "Two purposively selected orders support document-level checks. They do not establish attorney-adjudicated relevance, current treatment, firm representation or the prevalence of these case types. Full-text redistribution rights were not assessed; this file carries citations and paraphrases.",
+  "records": [
+    {
+      "id": "EDNY-24-4939-55",
+      "text": "In an insurer's federal declaratory action against another carrier, Phoenix prevailed on partial summary judgment. Scottsdale owed Aurora a defense in the separate construction dispute, with its policy primary to Phoenix's. The judge ordered reimbursement of defense expenses and referred calculation of the amount.",
+      "case": "The Phoenix Insurance Company v. Scottsdale Insurance Company",
+      "court": "United States District Court for the Eastern District of New York",
+      "citation": "No. 1:24-cv-04939-NGG-CHK, ECF No. 55, memorandum and order, Sept. 29, 2026",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-04939/pdf/USCOURTS-nyed-1_24-cv-04939-1.pdf",
+      "pinpoints": {"parties_requested_relief": "pp. 1–2", "coverage_and_exclusion": "pp. 3–4", "disposition_and_expenses": "p. 4, Conclusion; p. 5, next steps"},
+      "prior_ledger": "fmg-search-simulation/permutations/public-qa/court/manifest.json, sources[id=coverage]",
+      "prior_pdf_sha256": "1882628bf9f328ea71c839e3f2156498f74a194df62a02a73f5c64e221f2aa9a",
+      "facets": {"litigating_parties": ["Phoenix, termed Travelers in the order, was the plaintiff carrier", "Scottsdale was the defendant carrier"], "underlying_party": "Aurora was the contractor whose defense was in dispute", "matter": "Inter-insurer coverage and additional-insured defense obligations", "issue": "Occurrence, professional-services exclusion, policy priority and defense-cost reimbursement", "stage": "District court adopted magistrate judge's recommendation on cross-motions", "beneficiary_and_limit": "Phoenix secured partial judgment; Scottsdale must defend Aurora and reimburse Phoenix. This ruling does not independently establish ultimate liability, a duty to pay an underlying judgment, or the amount owed."}
+    },
+    {
+      "id": "NY-2015-05516",
+      "text": "Universal American, a health insurer seeking its own losses as the insured under a financial institution bond, disputed National Union's denial of computer-fraud coverage. The New York Court of Appeals affirmed the declaration favoring National Union. The bond rider did not cover false billing entries made by users with permission to use the system.",
+      "case": "Universal American Corp. v. National Union Fire Insurance Company of Pittsburgh, Pa.",
+      "court": "New York Court of Appeals",
+      "citation": "25 NY3d 675, 2015 NY Slip Op 05516, June 25, 2015",
+      "url": "https://www.nycourts.gov/REPORTER/3dseries/2015/2015_05516.htm",
+      "pinpoints": {"parties_and_issue": "25 NY3d 678–679", "summary_judgment_and_appellate_disposition": "25 NY3d 679–680; concluding order"},
+      "prior_ledger": "sali-complete-candidate/coverage/fmg-directory.json, Cyber Risk Insurance Coverage public_evidence",
+      "facets": {"litigating_parties": ["Universal American was the plaintiff insured and appellant; it was also a health insurer in its own business", "National Union was the defendant bond issuer and respondent"], "matter": "First-party claim under a financial institution bond", "issue": "False entries by authorized users versus unauthorized system access under the computer-fraud rider", "stage": "Appeal from a declaration following cross-motions for summary judgment", "beneficiary_and_limit": "National Union prevailed on coverage for this loss under this rider. The decision did not determine counsel appointments, resolve a third-party duty to defend, or govern every cyber policy."}
+    }
+  ],
+  "expected_before_retrieval": [
+    {"id": "C1", "query": "Find a carrier's successful request for priority and reimbursement of costs defending a contractor under another insurer's policy.", "usable": ["EDNY-24-4939-55"], "near_miss": ["NY-2015-05516"]},
+    {"id": "C2", "query": "Find a bond issuer's appellate win over an insured's losses from authorized users submitting fraudulent bills.", "usable": ["NY-2015-05516"], "near_miss": ["EDNY-24-4939-55"]},
+    {"id": "C3", "query": "Which order determined the dollar amount Scottsdale had to repay for defending Aurora?", "usable": [], "near_miss": ["EDNY-24-4939-55"], "expected_reason": "The available order reserves calculation; topical leads may be returned but cannot verify a figure or fixed award."},
+    {"id": "C4", "query": "Find a ruling granting an insured coverage under a bond for false claims submitted by authorized users.", "usable": [], "near_miss": ["NY-2015-05516"], "expected_reason": "The relevant court reached the opposite coverage result."}
+  ]
+}

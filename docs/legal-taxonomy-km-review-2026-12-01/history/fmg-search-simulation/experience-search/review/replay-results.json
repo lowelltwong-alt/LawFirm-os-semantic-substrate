@@ -1,0 +1,424 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "candidate": "[LOCAL_PATH_REDACTED]",
+  "owl": "[LOCAL_PATH_REDACTED]",
+  "owl_expected_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "blockers": [],
+  "owl_actual_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "inputs_before": [
+    {
+      "path": "engagement.py",
+      "expected": "eaa7908f37dfb628fc16b88363f478bf8c8087db9d83f857eea0859037f9c47b",
+      "actual": "eaa7908f37dfb628fc16b88363f478bf8c8087db9d83f857eea0859037f9c47b",
+      "matches": true
+    },
+    {
+      "path": "engagement.schema.json",
+      "expected": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+      "actual": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+      "matches": true
+    },
+    {
+      "path": "fictional-firm-crosswalk.json",
+      "expected": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+      "actual": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+      "matches": true
+    },
+    {
+      "path": "interop.py",
+      "expected": "2ea1dad652f33707ca210a22237f24d0eccb6c595bca8f82563579db603b2c55",
+      "actual": "2ea1dad652f33707ca210a22237f24d0eccb6c595bca8f82563579db603b2c55",
+      "matches": true
+    },
+    {
+      "path": "interop.schema.json",
+      "expected": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+      "actual": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/__init__.py",
+      "expected": "dc14cfc9cf3d249dd4e0663f67c86eee1fd07d9d0cf63567a2c12730f4c83092",
+      "actual": "dc14cfc9cf3d249dd4e0663f67c86eee1fd07d9d0cf63567a2c12730f4c83092",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/depth3-examples.json",
+      "expected": "1d7286e123cd52ecef2fa06871f07f2ea2718f9ee8cf4e3b40dc2568b4c9740b",
+      "actual": "1d7286e123cd52ecef2fa06871f07f2ea2718f9ee8cf4e3b40dc2568b4c9740b",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/evaluate.py",
+      "expected": "6d9af03b65d0b0fb2ed0699b71736e4496dc08d55a6f7ec168fc348022eae143",
+      "actual": "6d9af03b65d0b0fb2ed0699b71736e4496dc08d55a6f7ec168fc348022eae143",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/examples.json",
+      "expected": "74899b69fc4731422c2cef980e1f3e0d753e774180feba57c9bdd965f703a4d3",
+      "actual": "74899b69fc4731422c2cef980e1f3e0d753e774180feba57c9bdd965f703a4d3",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/experience.example.json",
+      "expected": "97e2f44b3fb72fc5d8ca93395879d3200fedb8c3f2ddb3df23d18ee2d1f3b15a",
+      "actual": "97e2f44b3fb72fc5d8ca93395879d3200fedb8c3f2ddb3df23d18ee2d1f3b15a",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/experience.schema.json",
+      "expected": "66eb5ba155b71e006534882c8fb1d4bddc90dbab98b1e552251f021ad8c5f0b5",
+      "actual": "66eb5ba155b71e006534882c8fb1d4bddc90dbab98b1e552251f021ad8c5f0b5",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/experience_search.py",
+      "expected": "d67416fb9e28e974bef14c35b83cbcdf417eac1ac8dc7f618824c5bae3d8151a",
+      "actual": "d67416fb9e28e974bef14c35b83cbcdf417eac1ac8dc7f618824c5bae3d8151a",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/option.py",
+      "expected": "e49fdfb41fae5514d8d6b63909d45840c2755e95ee013272376756c1fe2515b9",
+      "actual": "e49fdfb41fae5514d8d6b63909d45840c2755e95ee013272376756c1fe2515b9",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/research.json",
+      "expected": "4f817ccb43d19232d2cf720d689f213d502a9eb89013d2795cdeb81669fbd2cc",
+      "actual": "4f817ccb43d19232d2cf720d689f213d502a9eb89013d2795cdeb81669fbd2cc",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/role-search.example.json",
+      "expected": "60c002fe594ed6da16b5f73f7e03469185791eafbc76352a743d88dff5687088",
+      "actual": "60c002fe594ed6da16b5f73f7e03469185791eafbc76352a743d88dff5687088",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/role-search.schema.json",
+      "expected": "1503c97739769481530028e8e4bfb3a1f4cf63578ddd71358b9cefe92eb6b437",
+      "actual": "1503c97739769481530028e8e4bfb3a1f4cf63578ddd71358b9cefe92eb6b437",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/role_search.py",
+      "expected": "b45bdcf7adede5aebbe79cec48701eb9ded0a4babcdc59ed73665844f8d5ce0a",
+      "actual": "b45bdcf7adede5aebbe79cec48701eb9ded0a4babcdc59ed73665844f8d5ce0a",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/terms.json",
+      "expected": "2561204ee13b1e760f3dd05f91f40d2c84ca59a2618e661f92e99d61d788205c",
+      "actual": "2561204ee13b1e760f3dd05f91f40d2c84ca59a2618e661f92e99d61d788205c",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_depth.py",
+      "expected": "97d5d0bc8e815d20d522589e655c2fccfbaa711189f5d734c3c1bcde421d56d1",
+      "actual": "97d5d0bc8e815d20d522589e655c2fccfbaa711189f5d734c3c1bcde421d56d1",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_experience_search.py",
+      "expected": "5a8732d1050717cf9694995e9d91ec57d8db2f092dc3e2fceeb66898bc6d911d",
+      "actual": "5a8732d1050717cf9694995e9d91ec57d8db2f092dc3e2fceeb66898bc6d911d",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_role_search.py",
+      "expected": "c23e95018d2ee7801a9dba4e69b8aabe040fe6bb8160014aaf1eb6268f48eacd",
+      "actual": "c23e95018d2ee7801a9dba4e69b8aabe040fe6bb8160014aaf1eb6268f48eacd",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_scoped_proof.py",
+      "expected": "0b34de74ea130d041cb0aa5def5a957889082f58ff31487f8ff663e6531d06f2",
+      "actual": "0b34de74ea130d041cb0aa5def5a957889082f58ff31487f8ff663e6531d06f2",
+      "matches": true
+    },
+    {
+      "path": "practice-extension.example.json",
+      "expected": "3d86c676d02a2d9fc61df0495aecec440f66442dbb863d87c0c7a5a23e5e9404",
+      "actual": "3d86c676d02a2d9fc61df0495aecec440f66442dbb863d87c0c7a5a23e5e9404",
+      "matches": true
+    },
+    {
+      "path": "practice-vocabulary.json",
+      "expected": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+      "actual": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+      "matches": true
+    },
+    {
+      "path": "release.py",
+      "expected": "412bf758426df93346565ce618911661f055c08dcd6e2b901e2ae9ade54367eb",
+      "actual": "412bf758426df93346565ce618911661f055c08dcd6e2b901e2ae9ade54367eb",
+      "matches": true
+    },
+    {
+      "path": "sali-alignment.proposed.json",
+      "expected": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+      "actual": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+      "matches": true
+    },
+    {
+      "path": "test_engagement.py",
+      "expected": "862c38f86a2b8a1076bf8b307f50f3cb7c65fcad47db4697f45e8f9045cb0210",
+      "actual": "862c38f86a2b8a1076bf8b307f50f3cb7c65fcad47db4697f45e8f9045cb0210",
+      "matches": true
+    },
+    {
+      "path": "test_interop.py",
+      "expected": "6dc1b58ac77ed93933f6b7c7f6c989cc1f1fa0b0cdaf17c2818750e9448557b5",
+      "actual": "6dc1b58ac77ed93933f6b7c7f6c989cc1f1fa0b0cdaf17c2818750e9448557b5",
+      "matches": true
+    },
+    {
+      "path": "test_release.py",
+      "expected": "2dde52b747ea355eb36a07661d50cc39c27b45863c93d86f558705679425ddc4",
+      "actual": "2dde52b747ea355eb36a07661d50cc39c27b45863c93d86f558705679425ddc4",
+      "matches": true
+    },
+    {
+      "path": "worked-matters.json",
+      "expected": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227",
+      "actual": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227",
+      "matches": true
+    }
+  ],
+  "existing_tests": {
+    "command": [
+      "[LOCAL_PATH_REDACTED]",
+      "-B",
+      "-m",
+      "unittest",
+      "test_engagement",
+      "test_interop",
+      "test_release",
+      "optional_depth.test_depth",
+      "optional_depth.test_role_search",
+      "optional_depth.test_scoped_proof",
+      "-v"
+    ],
+    "cwd": "[LOCAL_PATH_REDACTED]",
+    "exit_code": 0,
+    "test_count": 78,
+    "stdout": "",
+    "stderr": "test_clean_bundle (test_engagement.EngagementTests.test_clean_bundle) ... ok\ntest_cli_baseline_and_negative (test_engagement.EngagementTests.test_cli_baseline_and_negative) ... ok\ntest_client_evidence_removed (test_engagement.EngagementTests.test_client_evidence_removed) ... ok\ntest_counsel_handoff_is_closed_open (test_engagement.EngagementTests.test_counsel_handoff_is_closed_open) ... ok\ntest_default_counsel_distinguishes_engagements (test_engagement.EngagementTests.test_default_counsel_distinguishes_engagements) ... ok\ntest_distinct_trial_appellate_and_coverage_roles (test_engagement.EngagementTests.test_distinct_trial_appellate_and_coverage_roles) ... ok\ntest_duplicate_id (test_engagement.EngagementTests.test_duplicate_id) ... ok\ntest_duplicate_json_key (test_engagement.EngagementTests.test_duplicate_json_key) ... ok\ntest_each_mutation_is_rejected_for_its_exact_reason (test_engagement.EngagementTests.test_each_mutation_is_rejected_for_its_exact_reason) ... ok\ntest_earlier_knowledge_does_not_see_later_counsel_or_policy_changes (test_engagement.EngagementTests.test_earlier_knowledge_does_not_see_later_counsel_or_policy_changes) ... ok\ntest_evidence_cutoff_does_not_see_future_receipt (test_engagement.EngagementTests.test_evidence_cutoff_does_not_see_future_receipt) ... ok\ntest_filing_is_dated_and_scoped (test_engagement.EngagementTests.test_filing_is_dated_and_scoped) ... ok\ntest_link_cycle_rejected (test_engagement.EngagementTests.test_link_cycle_rejected) ... ok\ntest_overlapping_positions_stay_disputed (test_engagement.EngagementTests.test_overlapping_positions_stay_disputed) ... ok\ntest_party_role_dispute_is_not_known (test_engagement.EngagementTests.test_party_role_dispute_is_not_known) ... ok\ntest_payer_and_instructing_party (test_engagement.EngagementTests.test_payer_and_instructing_party) ... ok\ntest_position_is_not_outcome (test_engagement.EngagementTests.test_position_is_not_outcome) ... ok\ntest_position_replacement_does_not_overwrite_excess (test_engagement.EngagementTests.test_position_replacement_does_not_overwrite_excess) ... ok\ntest_reversed_input_keeps_results (test_engagement.EngagementTests.test_reversed_input_keeps_results) ... ok\ntest_ambiguous_direction_never_produces_search_tag (test_interop.InteropTests.test_ambiguous_direction_never_produces_search_tag) ... ok\ntest_cli_round_trip_source_and_search (test_interop.InteropTests.test_cli_round_trip_source_and_search) ... ok\ntest_deprecated_term_can_be_read_but_active_mapping_cannot_use_it (test_interop.InteropTests.test_deprecated_term_can_be_read_but_active_mapping_cannot_use_it) ... ok\ntest_filing_history_and_tag_history_separate (test_interop.InteropTests.test_filing_history_and_tag_history_separate) ... ok\ntest_forward_only_broader_mapping_and_reverse_ambiguity (test_interop.InteropTests.test_forward_only_broader_mapping_and_reverse_ambiguity) ... ok\ntest_mapped_component_cannot_claim_party_or_different_facet (test_interop.InteropTests.test_mapped_component_cannot_claim_party_or_different_facet) ... ok\ntest_missing_compound_component_is_rejected (test_interop.InteropTests.test_missing_compound_component_is_rejected) ... ok\ntest_new_practice_is_data_only_and_preserves_previous_results (test_interop.InteropTests.test_new_practice_is_data_only_and_preserves_previous_results) ... ok\ntest_no_exact_match_for_due_diligence_by_name (test_interop.InteropTests.test_no_exact_match_for_due_diligence_by_name) ... ok\ntest_no_exact_sali_chain_from_two_local_concepts (test_interop.InteropTests.test_no_exact_sali_chain_from_two_local_concepts) ... ok\ntest_paid_or_billed_to_carrier_does_not_establish_client (test_interop.InteropTests.test_paid_or_billed_to_carrier_does_not_establish_client) ... ok\ntest_release_projection_does_not_change_source_engagements (test_interop.InteropTests.test_release_projection_does_not_change_source_engagements) ... ok\ntest_sali_digest_and_wrong_semantic_parent_are_rejected (test_interop.InteropTests.test_sali_digest_and_wrong_semantic_parent_are_rejected) ... ok\ntest_structure_rejects_scope_cycles_and_bad_version (test_interop.InteropTests.test_structure_rejects_scope_cycles_and_bad_version) ... ok\ntest_unknown_source_code_and_version_are_preserved (test_interop.InteropTests.test_unknown_source_code_and_version_are_preserved) ... ok\ntest_withdrawal_changes_projection_not_original (test_interop.InteropTests.test_withdrawal_changes_projection_not_original) ... ok\ntest_existing_archive_cannot_be_rewritten (test_release.ReleaseTests.test_existing_archive_cannot_be_rewritten) ... ok\ntest_external_source_pin (test_release.ReleaseTests.test_external_source_pin) ... ok\ntest_identical_input_builds_identical_zip (test_release.ReleaseTests.test_identical_input_builds_identical_zip) ... ok\ntest_mapping_edit_without_revision_is_rejected (test_release.ReleaseTests.test_mapping_edit_without_revision_is_rejected) ... ok\ntest_new_release_needs_new_version (test_release.ReleaseTests.test_new_release_needs_new_version) ... ok\ntest_snapshot_replay_before_and_after_mapping_withdrawal (test_release.ReleaseTests.test_snapshot_replay_before_and_after_mapping_withdrawal) ... ok\ntest_tampered_payload_fails_at_exact_check (test_release.ReleaseTests.test_tampered_payload_fails_at_exact_check) ... ok\ntest_unexpected_file_fails (test_release.ReleaseTests.test_unexpected_file_fails) ... ok\ntest_wrong_predecessor_or_independent_fingerprint_fails (test_release.ReleaseTests.test_wrong_predecessor_or_independent_fingerprint_fails) ... ok\ntest_all_sections_and_terms_accounted_for (optional_depth.test_depth.DepthOptionTests.test_all_sections_and_terms_accounted_for) ... ok\ntest_cannot_overwrite_existing_term (optional_depth.test_depth.DepthOptionTests.test_cannot_overwrite_existing_term) ... ok\ntest_cross_facet_broader_rejected (optional_depth.test_depth.DepthOptionTests.test_cross_facet_broader_rejected) ... ok\ntest_crosswalk_targets_explicit_vocabulary_revision (optional_depth.test_depth.DepthOptionTests.test_crosswalk_targets_explicit_vocabulary_revision) ... ok\ntest_development_expectations_and_full_term_exercise (optional_depth.test_depth.DepthOptionTests.test_development_expectations_and_full_term_exercise) ... ok\ntest_empty_or_unknown_query_never_broadens_search (optional_depth.test_depth.DepthOptionTests.test_empty_or_unknown_query_never_broadens_search) ... ok\ntest_issue_mapping_and_role_query_compose (optional_depth.test_depth.DepthOptionTests.test_issue_mapping_and_role_query_compose) ... ok\ntest_rejects_wrong_predecessor (optional_depth.test_depth.DepthOptionTests.test_rejects_wrong_predecessor) ... ok\ntest_toggle_preserves_base_records_and_order (optional_depth.test_depth.DepthOptionTests.test_toggle_preserves_base_records_and_order) ... ok\ntest_unknown_source_rejected (optional_depth.test_depth.DepthOptionTests.test_unknown_source_rejected) ... ok\ntest_unknown_source_retained_only_in_diagnostic (optional_depth.test_depth.DepthOptionTests.test_unknown_source_retained_only_in_diagnostic) ... ok\ntest_cli_joins_same_party_engagement_proceeding_and_firm (optional_depth.test_role_search.RoleSearchTests.test_cli_joins_same_party_engagement_proceeding_and_firm) ... ok\ntest_client_and_defendant_must_both_be_confirmed (optional_depth.test_role_search.RoleSearchTests.test_client_and_defendant_must_both_be_confirmed) ... ok\ntest_disputed_overlay_suppresses_affirmation_in_same_scope (optional_depth.test_role_search.RoleSearchTests.test_disputed_overlay_suppresses_affirmation_in_same_scope) ... ok\ntest_invalid_party_and_scope_fail_closed (optional_depth.test_role_search.RoleSearchTests.test_invalid_party_and_scope_fail_closed) ... ok\ntest_known_by_and_effective_period_are_independent (optional_depth.test_role_search.RoleSearchTests.test_known_by_and_effective_period_are_independent) ... ok\ntest_payer_cannot_fill_client_relationship (optional_depth.test_role_search.RoleSearchTests.test_payer_cannot_fill_client_relationship) ... ok\ntest_plaintiff_client_is_not_defense_experience (optional_depth.test_role_search.RoleSearchTests.test_plaintiff_client_is_not_defense_experience) ... ok\ntest_query_rejects_nonissue_and_invalid_dates (optional_depth.test_role_search.RoleSearchTests.test_query_rejects_nonissue_and_invalid_dates) ... ok\ntest_source_must_support_assertion (optional_depth.test_role_search.RoleSearchTests.test_source_must_support_assertion) ... ok\ntest_explicit_verified_entrypoint_and_legacy_contract (optional_depth.test_scoped_proof.ScopedProofTests.test_explicit_verified_entrypoint_and_legacy_contract) ... ok\ntest_foreign_pleading_baseline_reproducer (optional_depth.test_scoped_proof.ScopedProofTests.test_foreign_pleading_baseline_reproducer) ... ok\ntest_future_dispute_cannot_suppress_as_known_result (optional_depth.test_scoped_proof.ScopedProofTests.test_future_dispute_cannot_suppress_as_known_result) ... ok\ntest_future_representation_dispute_and_proof_status_do_not_rewrite_past (optional_depth.test_scoped_proof.ScopedProofTests.test_future_representation_dispute_and_proof_status_do_not_rewrite_past) ... ok\ntest_future_role_dispute_and_future_authenticity_version (optional_depth.test_scoped_proof.ScopedProofTests.test_future_role_dispute_and_future_authenticity_version) ... ok\ntest_future_termination_is_not_used_before_its_effective_date (optional_depth.test_scoped_proof.ScopedProofTests.test_future_termination_is_not_used_before_its_effective_date) ... ok\ntest_missing_and_conflicting_attestations_fail_closed (optional_depth.test_scoped_proof.ScopedProofTests.test_missing_and_conflicting_attestations_fail_closed) ... ok\ntest_missing_proof_mode_payload (optional_depth.test_scoped_proof.ScopedProofTests.test_missing_proof_mode_payload) ... ok\ntest_no_applicable_historical_proof_abstains (optional_depth.test_scoped_proof.ScopedProofTests.test_no_applicable_historical_proof_abstains) ... ok\ntest_other_firm_letter_cannot_support_representation (optional_depth.test_scoped_proof.ScopedProofTests.test_other_firm_letter_cannot_support_representation) ... ok\ntest_public_example_with_attested_proof (optional_depth.test_scoped_proof.ScopedProofTests.test_public_example_with_attested_proof) ... ok\ntest_scope_and_proof_states_fail_closed (optional_depth.test_scoped_proof.ScopedProofTests.test_scope_and_proof_states_fail_closed) ... ok\ntest_unverified_end_evidence_cannot_hide_a_conflict (optional_depth.test_scoped_proof.ScopedProofTests.test_unverified_end_evidence_cannot_hide_a_conflict) ... ok\ntest_unverified_known_termination_cannot_hide_conflicting_fact (optional_depth.test_scoped_proof.ScopedProofTests.test_unverified_known_termination_cannot_hide_conflicting_fact) ... ok\n\n----------------------------------------------------------------------\nRan 78 tests in 13.727s\n\nOK\n"
+  },
+  "experience_tests": {
+    "command": [
+      "[LOCAL_PATH_REDACTED]",
+      "-B",
+      "-m",
+      "unittest",
+      "optional_depth.test_experience_search",
+      "-v"
+    ],
+    "cwd": "[LOCAL_PATH_REDACTED]",
+    "exit_code": 0,
+    "test_count": 20,
+    "stdout": "",
+    "stderr": "test_asserted_direction_requires_client_claimant_proof (optional_depth.test_experience_search.ExperienceTests.test_asserted_direction_requires_client_claimant_proof) ... ok\ntest_bad_claim_direction_and_schema (optional_depth.test_experience_search.ExperienceTests.test_bad_claim_direction_and_schema) ... ok\ntest_cli_and_public_witness (optional_depth.test_experience_search.ExperienceTests.test_cli_and_public_witness) ... ok\ntest_concluded_engagement_baseline_and_prior_window (optional_depth.test_experience_search.ExperienceTests.test_concluded_engagement_baseline_and_prior_window) ... ok\ntest_counterclaim_does_not_erase_original_defense (optional_depth.test_experience_search.ExperienceTests.test_counterclaim_does_not_erase_original_defense) ... ok\ntest_defended_counterclaim_is_directional (optional_depth.test_experience_search.ExperienceTests.test_defended_counterclaim_is_directional) ... ok\ntest_disjoint_representation_and_claim_proofs_never_join (optional_depth.test_experience_search.ExperienceTests.test_disjoint_representation_and_claim_proofs_never_join) ... ok\ntest_disputed_contested_superseded_and_untrusted_termination (optional_depth.test_experience_search.ExperienceTests.test_disputed_contested_superseded_and_untrusted_termination) ... ok\ntest_exact_claim_kind_and_proceeding_filter (optional_depth.test_experience_search.ExperienceTests.test_exact_claim_kind_and_proceeding_filter) ... ok\ntest_future_only_window_cannot_be_experience (optional_depth.test_experience_search.ExperienceTests.test_future_only_window_cannot_be_experience) ... ok\ntest_future_status_anchor_is_rejected (optional_depth.test_experience_search.ExperienceTests.test_future_status_anchor_is_rejected) ... ok\ntest_future_status_does_not_rewrite_earlier_anchor (optional_depth.test_experience_search.ExperienceTests.test_future_status_does_not_rewrite_earlier_anchor) ... ok\ntest_generic_client_requires_no_subtype (optional_depth.test_experience_search.ExperienceTests.test_generic_client_requires_no_subtype) ... ok\ntest_no_assumed_attestation (optional_depth.test_experience_search.ExperienceTests.test_no_assumed_attestation) ... ok\ntest_partial_or_reversed_window_rejected (optional_depth.test_experience_search.ExperienceTests.test_partial_or_reversed_window_rejected) ... ok\ntest_payer_or_unrelated_client_is_not_representation (optional_depth.test_experience_search.ExperienceTests.test_payer_or_unrelated_client_is_not_representation) ... ok\ntest_status_requires_anchor_and_attested_closure (optional_depth.test_experience_search.ExperienceTests.test_status_requires_anchor_and_attested_closure) ... ok\ntest_temporal_overlap_and_known_by (optional_depth.test_experience_search.ExperienceTests.test_temporal_overlap_and_known_by) ... ok\ntest_window_straddling_cutoff_retains_earlier_witness (optional_depth.test_experience_search.ExperienceTests.test_window_straddling_cutoff_retains_earlier_witness) ... ok\ntest_wrong_scope_and_missing_proof_abstain (optional_depth.test_experience_search.ExperienceTests.test_wrong_scope_and_missing_proof_abstain) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 3.626s\n\nOK\n"
+  },
+  "cli": {
+    "command": [
+      "[LOCAL_PATH_REDACTED]",
+      "-B",
+      "-m",
+      "optional_depth.experience_search",
+      "optional_depth/experience.example.json"
+    ],
+    "cwd": "[LOCAL_PATH_REDACTED]",
+    "exit_code": 0,
+    "test_count": null,
+    "stdout": "{\n  \"proof_mode\": \"scoped-v1\",\n  \"provenance\": \"human-attested-not-independently-authenticated\",\n  \"vocabulary\": {\n    \"id\": \"lawfirm-reference-demo\",\n    \"version\": \"0.1.1+depth.3\"\n  },\n  \"results\": {\n    \"example\": [\n      {\n        \"claim_id\": \"claim-1\",\n        \"claim_kind\": \"original\",\n        \"direction\": \"defended\",\n        \"client\": \"broker\",\n        \"engagement\": \"actual-broker\",\n        \"proceeding\": \"actual-trial\",\n        \"claimant\": \"carrier\",\n        \"respondent\": \"broker\",\n        \"firm\": \"our-firm\",\n        \"issue\": \"issue-negligent-carrier-selection\",\n        \"witness_date\": \"2026-01-10\",\n        \"claim_evidence\": [\n          \"actual-pleading\"\n        ],\n        \"representation_evidence\": [\n          \"actual-letter\"\n        ],\n        \"client_evidence\": [\n          \"actual-letter\"\n        ],\n        \"counsel_evidence\": [\n          \"actual-letter\"\n        ],\n        \"status_filter\": \"any\"\n      }\n    ],\n    \"completed-example\": [\n      {\n        \"claim_id\": \"claim-1\",\n        \"claim_kind\": \"original\",\n        \"direction\": \"defended\",\n        \"client\": \"broker\",\n        \"engagement\": \"actual-broker\",\n        \"proceeding\": \"actual-trial\",\n        \"claimant\": \"carrier\",\n        \"respondent\": \"broker\",\n        \"firm\": \"our-firm\",\n        \"issue\": \"issue-negligent-carrier-selection\",\n        \"witness_date\": \"2026-01-10\",\n        \"claim_evidence\": [\n          \"actual-pleading\"\n        ],\n        \"representation_evidence\": [\n          \"actual-letter\"\n        ],\n        \"client_evidence\": [\n          \"actual-letter\"\n        ],\n        \"counsel_evidence\": [\n          \"actual-letter\"\n        ],\n        \"status_filter\": \"completed\",\n        \"status_as_of\": \"2026-04-01\",\n        \"status_evidence\": [\n          \"closing-example\"\n        ]\n      }\n    ]\n  }\n}\n",
+    "stderr": ""
+  },
+  "expected_example_sha256": "2934d1007732b0aa6d41ae8837af75f61ff5cffed4e659167354f0a29aa4a3d9",
+  "example_matches_frozen": true,
+  "inputs_after": [
+    {
+      "path": "engagement.py",
+      "expected": "eaa7908f37dfb628fc16b88363f478bf8c8087db9d83f857eea0859037f9c47b",
+      "actual": "eaa7908f37dfb628fc16b88363f478bf8c8087db9d83f857eea0859037f9c47b",
+      "matches": true
+    },
+    {
+      "path": "engagement.schema.json",
+      "expected": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+      "actual": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+      "matches": true
+    },
+    {
+      "path": "fictional-firm-crosswalk.json",
+      "expected": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+      "actual": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+      "matches": true
+    },
+    {
+      "path": "interop.py",
+      "expected": "2ea1dad652f33707ca210a22237f24d0eccb6c595bca8f82563579db603b2c55",
+      "actual": "2ea1dad652f33707ca210a22237f24d0eccb6c595bca8f82563579db603b2c55",
+      "matches": true
+    },
+    {
+      "path": "interop.schema.json",
+      "expected": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+      "actual": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/__init__.py",
+      "expected": "dc14cfc9cf3d249dd4e0663f67c86eee1fd07d9d0cf63567a2c12730f4c83092",
+      "actual": "dc14cfc9cf3d249dd4e0663f67c86eee1fd07d9d0cf63567a2c12730f4c83092",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/depth3-examples.json",
+      "expected": "1d7286e123cd52ecef2fa06871f07f2ea2718f9ee8cf4e3b40dc2568b4c9740b",
+      "actual": "1d7286e123cd52ecef2fa06871f07f2ea2718f9ee8cf4e3b40dc2568b4c9740b",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/evaluate.py",
+      "expected": "6d9af03b65d0b0fb2ed0699b71736e4496dc08d55a6f7ec168fc348022eae143",
+      "actual": "6d9af03b65d0b0fb2ed0699b71736e4496dc08d55a6f7ec168fc348022eae143",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/examples.json",
+      "expected": "74899b69fc4731422c2cef980e1f3e0d753e774180feba57c9bdd965f703a4d3",
+      "actual": "74899b69fc4731422c2cef980e1f3e0d753e774180feba57c9bdd965f703a4d3",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/experience.example.json",
+      "expected": "97e2f44b3fb72fc5d8ca93395879d3200fedb8c3f2ddb3df23d18ee2d1f3b15a",
+      "actual": "97e2f44b3fb72fc5d8ca93395879d3200fedb8c3f2ddb3df23d18ee2d1f3b15a",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/experience.schema.json",
+      "expected": "66eb5ba155b71e006534882c8fb1d4bddc90dbab98b1e552251f021ad8c5f0b5",
+      "actual": "66eb5ba155b71e006534882c8fb1d4bddc90dbab98b1e552251f021ad8c5f0b5",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/experience_search.py",
+      "expected": "d67416fb9e28e974bef14c35b83cbcdf417eac1ac8dc7f618824c5bae3d8151a",
+      "actual": "d67416fb9e28e974bef14c35b83cbcdf417eac1ac8dc7f618824c5bae3d8151a",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/option.py",
+      "expected": "e49fdfb41fae5514d8d6b63909d45840c2755e95ee013272376756c1fe2515b9",
+      "actual": "e49fdfb41fae5514d8d6b63909d45840c2755e95ee013272376756c1fe2515b9",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/research.json",
+      "expected": "4f817ccb43d19232d2cf720d689f213d502a9eb89013d2795cdeb81669fbd2cc",
+      "actual": "4f817ccb43d19232d2cf720d689f213d502a9eb89013d2795cdeb81669fbd2cc",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/role-search.example.json",
+      "expected": "60c002fe594ed6da16b5f73f7e03469185791eafbc76352a743d88dff5687088",
+      "actual": "60c002fe594ed6da16b5f73f7e03469185791eafbc76352a743d88dff5687088",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/role-search.schema.json",
+      "expected": "1503c97739769481530028e8e4bfb3a1f4cf63578ddd71358b9cefe92eb6b437",
+      "actual": "1503c97739769481530028e8e4bfb3a1f4cf63578ddd71358b9cefe92eb6b437",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/role_search.py",
+      "expected": "b45bdcf7adede5aebbe79cec48701eb9ded0a4babcdc59ed73665844f8d5ce0a",
+      "actual": "b45bdcf7adede5aebbe79cec48701eb9ded0a4babcdc59ed73665844f8d5ce0a",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/terms.json",
+      "expected": "2561204ee13b1e760f3dd05f91f40d2c84ca59a2618e661f92e99d61d788205c",
+      "actual": "2561204ee13b1e760f3dd05f91f40d2c84ca59a2618e661f92e99d61d788205c",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_depth.py",
+      "expected": "97d5d0bc8e815d20d522589e655c2fccfbaa711189f5d734c3c1bcde421d56d1",
+      "actual": "97d5d0bc8e815d20d522589e655c2fccfbaa711189f5d734c3c1bcde421d56d1",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_experience_search.py",
+      "expected": "5a8732d1050717cf9694995e9d91ec57d8db2f092dc3e2fceeb66898bc6d911d",
+      "actual": "5a8732d1050717cf9694995e9d91ec57d8db2f092dc3e2fceeb66898bc6d911d",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_role_search.py",
+      "expected": "c23e95018d2ee7801a9dba4e69b8aabe040fe6bb8160014aaf1eb6268f48eacd",
+      "actual": "c23e95018d2ee7801a9dba4e69b8aabe040fe6bb8160014aaf1eb6268f48eacd",
+      "matches": true
+    },
+    {
+      "path": "optional_depth/test_scoped_proof.py",
+      "expected": "0b34de74ea130d041cb0aa5def5a957889082f58ff31487f8ff663e6531d06f2",
+      "actual": "0b34de74ea130d041cb0aa5def5a957889082f58ff31487f8ff663e6531d06f2",
+      "matches": true
+    },
+    {
+      "path": "practice-extension.example.json",
+      "expected": "3d86c676d02a2d9fc61df0495aecec440f66442dbb863d87c0c7a5a23e5e9404",
+      "actual": "3d86c676d02a2d9fc61df0495aecec440f66442dbb863d87c0c7a5a23e5e9404",
+      "matches": true
+    },
+    {
+      "path": "practice-vocabulary.json",
+      "expected": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+      "actual": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+      "matches": true
+    },
+    {
+      "path": "release.py",
+      "expected": "412bf758426df93346565ce618911661f055c08dcd6e2b901e2ae9ade54367eb",
+      "actual": "412bf758426df93346565ce618911661f055c08dcd6e2b901e2ae9ade54367eb",
+      "matches": true
+    },
+    {
+      "path": "sali-alignment.proposed.json",
+      "expected": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+      "actual": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+      "matches": true
+    },
+    {
+      "path": "test_engagement.py",
+      "expected": "862c38f86a2b8a1076bf8b307f50f3cb7c65fcad47db4697f45e8f9045cb0210",
+      "actual": "862c38f86a2b8a1076bf8b307f50f3cb7c65fcad47db4697f45e8f9045cb0210",
+      "matches": true
+    },
+    {
+      "path": "test_interop.py",
+      "expected": "6dc1b58ac77ed93933f6b7c7f6c989cc1f1fa0b0cdaf17c2818750e9448557b5",
+      "actual": "6dc1b58ac77ed93933f6b7c7f6c989cc1f1fa0b0cdaf17c2818750e9448557b5",
+      "matches": true
+    },
+    {
+      "path": "test_release.py",
+      "expected": "2dde52b747ea355eb36a07661d50cc39c27b45863c93d86f558705679425ddc4",
+      "actual": "2dde52b747ea355eb36a07661d50cc39c27b45863c93d86f558705679425ddc4",
+      "matches": true
+    },
+    {
+      "path": "worked-matters.json",
+      "expected": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227",
+      "actual": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227",
+      "matches": true
+    }
+  ],
+  "passed": true
+}

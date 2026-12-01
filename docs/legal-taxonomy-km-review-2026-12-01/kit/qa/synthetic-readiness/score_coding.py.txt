@@ -1,0 +1,68 @@
+"""Compare independent passage coding; retain disagreements and distinguish silence controls."""
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PUBLIC = HERE / "inputs" / "challenge.json"
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def indexed(rows):
+    result = {row["id"]: row for row in rows}
+    if len(rows) != len(result):
+        raise ValueError("duplicate ID")
+    return result
+
+
+def score(inputs, readers, fields, expected):
+    cases = indexed(read(inputs)["records"])
+    panels = [indexed(read(p)) for p in readers]
+    if any(panel.keys() != cases.keys() for panel in panels):
+        raise ValueError("reader case set mismatch")
+    agreements, disagreements, unknowns, missed_key = Counter(), [], Counter(), []
+    for identity, case in cases.items():
+        votes = []
+        for path, panel in zip(readers, panels):
+            row = panel[identity]
+            if not row["quote"] or row["quote"] not in case["passage"] or not row["note"].strip():
+                raise ValueError(f"invalid evidence for {identity}")
+            if row["fields"].keys() != fields.keys():
+                raise ValueError("missing or extra fields")
+            for field, value in row["fields"].items():
+                if value not in fields[field]:
+                    raise ValueError("invalid grade")
+                if expected and value != expected[identity][field]:
+                    missed_key.append([identity, field, path.name, value, expected[identity][field]])
+            votes.append(row["fields"])
+        for field in fields:
+            a, b = (v[field] for v in votes)
+            if a == b:
+                agreements[field] += 1
+                unknowns[field] += a == "unknown"
+            else:
+                disagreements.append([identity, field, a, b])
+    return {"records": len(cases), "field_decisions": len(cases)*len(fields), "agreed": sum(agreements.values()),
+            "agreed_by_field": agreements, "agreed_unknown_by_field": unknowns,
+            "disagreements": disagreements, "key_mismatches": missed_key if expected else None}
+
+
+if __name__ == "__main__":
+    guide = HERE / "coding-guide.json"
+    fields = read(guide)["fields"]
+    public_readers = [HERE / f"reader-{k}.json" for k in ("a","b")]
+    contrasts = HERE / "coding-contrast.json"
+    key = HERE / "coding-contrast-key.json"
+    contrast_readers = [HERE / f"reader-{k}-contrast.json" for k in ("a","b")]
+    result = {"public_paraphrases": score(PUBLIC, public_readers, fields, None),
+              "synthetic_contrasts": score(contrasts, contrast_readers,
+                   {f: fields[f] for f in read(contrasts)["fields_to_code"]}, read(key)["expected"]),
+              "limit": "Agreement on selected short passages measures reader consistency. Two model readers can agree on an omission. The contrast key was written by a model; it is not attorney adjudication.",
+              "sha256": {p.name: sha256(p.read_bytes()).hexdigest() for p in
+                         [PUBLIC, guide, *public_readers, contrasts, key, *contrast_readers]}}
+    (HERE / "coding-results.json").write_text(json.dumps(result, indent=2)+"\n", encoding="utf-8")
+    print(result["public_paraphrases"], result["synthetic_contrasts"])

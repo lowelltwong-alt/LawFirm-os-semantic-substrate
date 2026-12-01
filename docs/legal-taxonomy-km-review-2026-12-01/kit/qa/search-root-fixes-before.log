@@ -1,0 +1,95 @@
+test_depo_transcript_shorthand_does_not_match_event (test_evidence_search.EvidenceSearchTests.test_depo_transcript_shorthand_does_not_match_event) ... 
+  test_depo_transcript_shorthand_does_not_match_event (test_evidence_search.EvidenceSearchTests.test_depo_transcript_shorthand_does_not_match_event) (question='Find a depo transcript') ... FAIL
+  test_depo_transcript_shorthand_does_not_match_event (test_evidence_search.EvidenceSearchTests.test_depo_transcript_shorthand_does_not_match_event) (question='Show depo transcripts') ... FAIL
+test_explicit_filters_are_enforced_in_all_modes (test_evidence_search.EvidenceSearchTests.test_explicit_filters_are_enforced_in_all_modes) ... 
+  test_explicit_filters_are_enforced_in_all_modes (test_evidence_search.EvidenceSearchTests.test_explicit_filters_are_enforced_in_all_modes) (mode='lexical') ... FAIL
+  test_explicit_filters_are_enforced_in_all_modes (test_evidence_search.EvidenceSearchTests.test_explicit_filters_are_enforced_in_all_modes) (mode='sali_only') ... FAIL
+test_conflicting_text_and_explicit_representation_are_rejected (test_evidence_search.EvidenceSearchTests.test_conflicting_text_and_explicit_representation_are_rejected) ... 
+  test_conflicting_text_and_explicit_representation_are_rejected (test_evidence_search.EvidenceSearchTests.test_conflicting_text_and_explicit_representation_are_rejected) (question='deposition transcript where Other Counsel represented Other Client') ... FAIL
+  test_conflicting_text_and_explicit_representation_are_rejected (test_evidence_search.EvidenceSearchTests.test_conflicting_text_and_explicit_representation_are_rejected) (question='deposition transcript where Unknown Counsel represented Unknown Client') ... FAIL
+
+======================================================================
+FAIL: test_depo_transcript_shorthand_does_not_match_event (test_evidence_search.EvidenceSearchTests.test_depo_transcript_shorthand_does_not_match_event) (question='Find a depo transcript')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<review-workspace>\sali-complete-candidate\reference\test_evidence_search.py", line 53, in test_depo_transcript_shorthand_does_not_match_event
+    self.assertEqual([TRANSCRIPT], result["query_iris"])
+AssertionError: Lists differ: ['http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB'
+
+- ['http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB']
++ []
+
+======================================================================
+FAIL: test_depo_transcript_shorthand_does_not_match_event (test_evidence_search.EvidenceSearchTests.test_depo_transcript_shorthand_does_not_match_event) (question='Show depo transcripts')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<review-workspace>\sali-complete-candidate\reference\test_evidence_search.py", line 53, in test_depo_transcript_shorthand_does_not_match_event
+    self.assertEqual([TRANSCRIPT], result["query_iris"])
+AssertionError: Lists differ: ['http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB'
+
+- ['http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB']
++ []
+
+======================================================================
+FAIL: test_explicit_filters_are_enforced_in_all_modes (test_evidence_search.EvidenceSearchTests.test_explicit_filters_are_enforced_in_all_modes) (mode='lexical')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<review-workspace>\sali-complete-candidate\reference\test_evidence_search.py", line 62, in test_explicit_filters_are_enforced_in_all_modes
+    self.assertEqual(["test-transcript"], [row["id"] for row in result["matches"]])
+AssertionError: Lists differ: ['test-transcript'] != ['test-transcript', 'test-event']
+
+Second list contains 1 additional elements.
+First extra element 1:
+'test-event'
+
+- ['test-transcript']
++ ['test-transcript', 'test-event']
+
+======================================================================
+FAIL: test_explicit_filters_are_enforced_in_all_modes (test_evidence_search.EvidenceSearchTests.test_explicit_filters_are_enforced_in_all_modes) (mode='sali_only')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<review-workspace>\sali-complete-candidate\reference\test_evidence_search.py", line 64, in test_explicit_filters_are_enforced_in_all_modes
+    self.assertEqual([], self.search("deposition", mode=mode, **wrong)["matches"])
+AssertionError: Lists differ: [] != [{'id': 'test-event', 'engagement': 'shore[545 chars] []}]
+
+Second list contains 1 additional elements.
+First extra element 0:
+{'id': 'test-event', 'engagement': 'shore-hotel', 'proceeding': 'Coverage Trial', 'observed': '2026-06-05', 'effective': '2026-06-01', 'terms': [{'iri': 'http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8', 'facet': 'work-event', 'evidence': [{'source_id': 'test-event', 'source_sha256': '7a425bff185d5163b6adeaaca322847c0544803ef52ca51a1b8eb1296db4cce3', 'start': 0, 'end': 10, 'quote_sha256': '2bd3048b869b90236c01ab53dc3c92eb6b94b4207a634ca06ed60135697640da', 'span_id': 'f9d9ea28b606b75d715bda3c5dae858d61d8a0c8131ce0dbbc480964978c8a76'}]}], 'source_facts': [], 'representation_evidence': []}
+
+Diff is 803 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_conflicting_text_and_explicit_representation_are_rejected (test_evidence_search.EvidenceSearchTests.test_conflicting_text_and_explicit_representation_are_rejected) (question='deposition transcript where Other Counsel represented Other Client')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<review-workspace>\sali-complete-candidate\reference\test_evidence_search.py", line 79, in test_conflicting_text_and_explicit_representation_are_rejected
+    self.assertEqual("unavailable", outcome["status"])
+AssertionError: 'unavailable' != 'evidence-backed-fixture-match'
+- unavailable
++ evidence-backed-fixture-match
+
+
+======================================================================
+FAIL: test_conflicting_text_and_explicit_representation_are_rejected (test_evidence_search.EvidenceSearchTests.test_conflicting_text_and_explicit_representation_are_rejected) (question='deposition transcript where Unknown Counsel represented Unknown Client')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<review-workspace>\sali-complete-candidate\reference\test_evidence_search.py", line 79, in test_conflicting_text_and_explicit_representation_are_rejected
+    self.assertEqual("unavailable", outcome["status"])
+AssertionError: 'unavailable' != 'evidence-backed-fixture-match'
+- unavailable
++ evidence-backed-fixture-match
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.170s
+
+FAILED (failures=6)

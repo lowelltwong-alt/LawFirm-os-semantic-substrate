@@ -1,0 +1,723 @@
+[
+  {
+    "group": 28,
+    "source": "https://www.fmglaw.com/practices/appellate-advocacy/",
+    "basis": "The saved page describes appellate litigation after trial-court wins or losses and links appellate briefing, oral argument, amicus work, and Supreme Court practice.",
+    "questions": [
+      "Find appeals where counsel is challenging dismissal of a plaintiff's complaint.",
+      "Which matters involve merits-stage amicus briefing before the U.S. Supreme Court after a circuit split?",
+      "Find an appellate engagement where our client defended at trial but is now the appellant."
+    ],
+    "matters": [
+      "A software vendor appeals dismissal of its contract complaint; appellate counsel is preparing briefs on the trial court's interpretation of the license.",
+      "A trade association seeks merits-stage leave to file an amicus brief before the U.S. Supreme Court after conflicting circuit rulings on a federal issue.",
+      "The manufacturer was a defendant at trial, lost a product-liability claim, and now appeals the adverse judgment after preserving an evidentiary objection.",
+      "A homeowner appeals a judgment for the contractor after a jury found the contractor's work defective."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The source identifies appellate relief, Supreme Court work, briefing, argument, and amicus practice; the underlying trial result changes which side appeals."
+  },
+  {
+    "group": 30,
+    "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+    "basis": "The directory identifies a commercial litigation and directors-and-officers practice section; saved excerpts discuss commercial disputes and D&O exposure.",
+    "questions": [
+      "Find a shareholder suit alleging directors breached fiduciary duties in approving a merger.",
+      "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+      "Find a dispute where a D&O insurer's coverage position is being litigated, rather than the directors' underlying liability."
+    ],
+    "matters": [
+      "Shareholders sue a fictional board alleging directors breached fiduciary duties by approving a merger at an unfair price.",
+      "A buyer alleges a portfolio company manipulated earn-out calculations after acquisition by shifting revenue into a later accounting period under the purchase agreement.",
+      "A D&O carrier seeks a declaration that its policy excludes defense costs in a pending shareholder suit.",
+      "A startup alleges its former distributor misused confidential pricing information while soliciting the startup's customers."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The directory groups commercial litigation with D&O; earn-out accounting and fiduciary claims make operative transaction and board facts matter."
+  },
+  {
+    "group": 32,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+    "basis": "The saved section describes strategic, business-focused counsel on digital-age legal developments and links privacy, cyber, and technology specialties.",
+    "questions": [
+      "Find an incident-response engagement coordinating forensic investigation and customer notices after unauthorized access.",
+      "Which matters defend a biometric-privacy class action over voiceprints retained after customer-service calls?",
+      "Find a client asking for privacy and security program advice before any breach or lawsuit."
+    ],
+    "matters": [
+      "A retailer asks counsel to coordinate forensic investigation, preserve evidence, and prepare customer notices after attackers accessed account data.",
+      "Consumers bring a putative class action alleging a mobile app retained voiceprints from customer-support calls without meaningful consent or a retention limit.",
+      "A healthcare software company asks counsel to revise privacy policies and incident procedures before launching a new patient portal.",
+      "A bank disputes whether its cyber policy covers interruption losses after ransomware disabled online banking services."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The saved section links privacy, cyber, and technology work; biometric retention tests the privacy-litigation boundary against incident response."
+  },
+  {
+    "group": 34,
+    "source": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+    "basis": "The saved description presents strategic guidance where government and business decisions meet, supporting advisory and policy-oriented work.",
+    "questions": [
+      "Find counsel's work tracking proposed legislation that could change a client's operating requirements.",
+      "Which engagements advise a county on tax-increment financing for a brownfield redevelopment project?",
+      "Find public-private contracting advice for a local government considering a private operator for a regional transit service."
+    ],
+    "matters": [
+      "A regional employer asks counsel to track proposed state legislation changing reporting duties for its industry.",
+      "A county seeks advice structuring tax-increment financing and public-private incentives for a brownfield redevelopment requiring staged environmental approvals.",
+      "A city official asks counsel to defend a civil-rights suit alleging unconstitutional enforcement of a permit rule.",
+      "A city asks counsel to structure a procurement for a private operator of regional transit, including performance terms and public oversight."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "The saved description frames guidance at the government-business boundary; redevelopment financing is a concrete public-private decision context."
+  },
+  {
+    "group": 36,
+    "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+    "basis": "The saved page describes carrier-side coverage advising and advocacy across policy issues, coverage litigation, claims investigations, and extra-contractual defense.",
+    "questions": [
+      "Find a carrier's dispute over its duty to defend an insured in an underlying injury suit.",
+      "Find an insurer's excess-exposure dispute after it rejected a within-limits settlement demand despite clear liability.",
+      "Find work advising an insurer on a coverage dispute, not defending the insured's underlying tort case."
+    ],
+    "matters": [
+      "A liability insurer asks counsel whether allegations in a restaurant injury complaint trigger a duty to defend its insured.",
+      "An insurer faces an excess judgment after rejecting a within-limits demand despite clear liability, and the insured alleges bad-faith failure to settle.",
+      "A hotel defends a guest's premises-injury suit; the insurer has accepted the tender and assigned defense counsel.",
+      "Two regional carriers dispute allocation of defense costs for overlapping claims under successive commercial general-liability policies."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "The source describes carrier-side coverage advice and extra-contractual defense; excess exposure makes settlement conduct distinct from coverage analysis."
+  },
+  {
+    "group": 38,
+    "source": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+    "basis": "The directory lists on-call and trial advocacy as a distinct section, supporting trial-stage representation and rapid counsel engagement.",
+    "questions": [
+      "Find a matter where replacement counsel took over an approaching civil trial.",
+      "Which clients needed trial counsel after lead counsel withdrew on the eve of jury selection?",
+      "Find an engagement limited to trial advocacy, distinct from ongoing appellate representation."
+    ],
+    "matters": [
+      "New counsel assumes responsibility for a commercial jury trial three weeks before voir dire after lead counsel withdraws.",
+      "An insurer requests local trial counsel after prior lead counsel withdraws on the eve of jury selection in a catastrophic-injury case.",
+      "A public entity asks appellate counsel to brief an appeal from a final judgment entered after trial.",
+      "A manufacturer hires a trial team for a five-day bench trial while existing counsel continues handling discovery and settlement talks."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "The directory names on-call trial advocacy; late substitution tests actual trial takeover rather than ordinary litigation support."
+  },
+  {
+    "group": 40,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+    "basis": "The saved section describes representing corporations and insurers in general liability, professional liability, and coverage matters, including catastrophic exposures.",
+    "questions": [
+      "Find a corporate defendant's premises-liability case involving a serious guest injury.",
+      "Which matters defend a transportation company after a multi-vehicle highway crash caused permanent traumatic injuries?",
+      "Find a liability defense engagement, rather than the insurer's separate coverage dispute about the same loss."
+    ],
+    "matters": [
+      "A hotel guest alleges a broken balcony rail caused a fall and permanent spinal injuries; the hotel denies notice of a defect.",
+      "A trucking company and driver defend a multi-vehicle highway collision involving permanent traumatic injuries and substantial future-care damages.",
+      "An insurer seeks a declaration whether its policy covers the hotel's defense and indemnity for the balcony claim.",
+      "A patient alleges a surgeon negligently performed a procedure, causing permanent nerve damage and lost earning capacity."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "edge_basis": "The saved page spans general liability and catastrophic claims; catastrophic transport injury and medical negligence are adjacent liability matters."
+  },
+  {
+    "group": 42,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+    "basis": "The saved page describes employer representation in ADA and Rehabilitation Act claims involving termination, retaliation, and accommodation disputes.",
+    "questions": [
+      "Find an employer defense involving a denied accommodation request under the ADA.",
+      "Find an ADA retaliation claim after an employee requested a modified return-to-work schedule following disability leave.",
+      "Find an accommodation dispute brought by an employee, not a property owner's public-access claim."
+    ],
+    "matters": [
+      "An employee alleges the employer refused a schedule adjustment recommended for a documented disability and then terminated her.",
+      "A worker alleges the employer demoted her after she sought a modified schedule returning from disability leave, then terminated her after she complained.",
+      "A wheelchair user alleges a restaurant's entrance and restroom were inaccessible to customers with disabilities.",
+      "A worker alleges unpaid overtime after answering work messages outside scheduled hours despite the employer's written timekeeping rules."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "edge_basis": "The source identifies employer ADA and Rehabilitation Act claims involving accommodation, termination, and retaliation; return-to-work facts matter."
+  },
+  {
+    "group": 44,
+    "source": "https://www.fmglaw.com/practices/construction-and-design-law/architects-engineers-design-liability-2/",
+    "basis": "The saved page describes representing design and construction professionals in professional-liability and errors-and-omissions claims.",
+    "questions": [
+      "Find a claim alleging an engineer's plans caused structural defects in a completed building.",
+      "Find an architect's professional-liability claim over code-required fire separations in a public-school design.",
+      "Find a design-professional claim where the asserted error is in the plans, not the contractor's execution."
+    ],
+    "matters": [
+      "A building owner alleges the structural engineer omitted required load calculations, causing cracking after construction.",
+      "A school district claims its architect failed to specify code-required fire separations in a public-school design, spreading smoke during a classroom fire.",
+      "A developer alleges the general contractor used substandard concrete despite plans that specified the correct mix.",
+      "An engineering firm faces a professional-liability claim after a retaining wall failed during construction; the cause remains disputed."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "edge_basis": "The saved source emphasizes design-professional E&O; fire-separation specifications distinguish design error from construction workmanship."
+  },
+  {
+    "group": 46,
+    "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/class-action/",
+    "basis": "The saved page emphasizes defending class actions and class-certification proceedings across federal and state courts and substantive subject areas.",
+    "questions": [
+      "Find a putative consumer class action challenging a company's uniform subscription-renewal practices.",
+      "Which class matters allege a multi-state employer misclassified workers and denied overtime under a common policy?",
+      "Find a single-plaintiff claim involving the same alleged conduct, without class or collective treatment."
+    ],
+    "matters": [
+      "Subscribers seek class certification alleging a streaming service renewed memberships without clear notice of recurring charges.",
+      "Warehouse employees in several states allege a common classification policy treated them as independent contractors and denied overtime for required pre-shift work.",
+      "One subscriber sues the streaming service over an undisclosed renewal charge; no class allegations are asserted.",
+      "A shareholders' class action alleges directors concealed material risks before approving a merger transaction affecting retirement funds."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The source describes class defense and certification; worker classification adds a substantive wage issue alongside the class procedure."
+  },
+  {
+    "group": 48,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+    "basis": "The saved team page describes insurer-side policy wording, coverage analysis and litigation, claims investigations, training, and bad-faith defense.",
+    "questions": [
+      "Find an insurer's analysis of whether a cyber policy covers ransomware-related business interruption.",
+      "Which insurer matters require revising cyber policy wording for social-engineering losses and vendor outages?",
+      "Find a cyber incident response engagement without a dispute about insurance coverage."
+    ],
+    "matters": [
+      "A cyber insurer asks whether a ransomware exclusion bars the policyholder's claim for lost revenue during system restoration.",
+      "An insurer retains coverage counsel to revise cyber policy wording for social-engineering losses and vendor outages after claims exposed ambiguous terms.",
+      "A retailer asks breach counsel to coordinate forensics and consumer notices after customer credentials were stolen.",
+      "A policyholder sues its cyber carrier alleging bad faith denial of coverage for forensic and restoration costs."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The saved page covers insurer policy wording, coverage analysis, claims work, and bad-faith defense; cyber triggers differ."
+  },
+  {
+    "group": 50,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+    "basis": "The saved page describes defense of complex litigation from cyber incidents, consumer privacy claims, data-driven business practices, and regulatory enforcement.",
+    "questions": [
+      "Find defense of a consumer privacy class action after a company's data practices were challenged.",
+      "Which matters defend privacy claims over a platform's retention and sale of users' precise location histories?",
+      "Find a data incident case where plaintiffs filed suit, not a pre-suit response or notification project."
+    ],
+    "matters": [
+      "Consumers allege a retailer failed to protect payment data and seek class relief after a database intrusion.",
+      "Consumers allege a social platform retained precise location histories after users disabled tracking and seek class relief under state privacy laws.",
+      "A company asks counsel to prepare breach notices and coordinate forensics; no lawsuit or agency action has begun.",
+      "A software customer alleges a vendor's outage breached service commitments, with no privacy or security allegation."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "The source identifies privacy litigation, class claims, individual suits, and regulatory enforcement; location-history retention is a concrete allegation."
+  },
+  {
+    "group": 52,
+    "source": "https://www.fmglaw.com/practices/government-law/education-3/",
+    "basis": "The saved page describes representing universities, private and charter schools, and districts in litigation and government investigations, including Title IX matters.",
+    "questions": [
+      "Find a school district defense in a student civil-rights lawsuit over discipline.",
+      "Which university matters involve a Title IX investigation and alleged retaliation against a reporting student?",
+      "Find an education-sector dispute where the institution is responding to an agency investigation rather than a private lawsuit."
+    ],
+    "matters": [
+      "A student sues a district alleging administrators violated civil rights by imposing discipline without required process.",
+      "A university retains counsel for a Title IX investigation after a student reports assault and alleges the school retaliated by restricting campus access.",
+      "A charter school responds to a state education agency investigation concerning student services and recordkeeping.",
+      "A professor sues a university alleging disability discrimination in employment and denial of workplace accommodation."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The saved page lists schools and districts plus Title IX litigation and agency investigations; forum and retaliation facts matter."
+  },
+  {
+    "group": 54,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+    "basis": "The saved environmental summary highlights complex matters under environmental and natural-resources laws, including CERCLA and environmental litigation.",
+    "questions": [
+      "Find a CERCLA cost-recovery dispute involving a former industrial site.",
+      "Find an environmental dispute over CERCLA arranger liability for waste sent to an off-site disposal facility.",
+      "Find a regulatory environmental matter about cleanup obligations, not a bodily-injury tort claim."
+    ],
+    "matters": [
+      "A manufacturer seeks contribution from former site operators for CERCLA cleanup costs at a contaminated industrial property.",
+      "A former facility operator disputes CERCLA arranger liability, arguing its solvent waste was sent to a recycler rather than an off-site dump.",
+      "A property owner asks counsel to negotiate an agency cleanup order for petroleum contamination; no personal-injury claim is filed.",
+      "A chemical distributor seeks review of an agency order requiring groundwater monitoring after a solvent leak at a nearby storage site."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The saved summary identifies CERCLA, environmental law, and natural-resources work; arranger liability differs from exposure torts."
+  },
+  {
+    "group": 56,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+    "basis": "The saved page describes fair-housing obligations for landlords and property managers, including equal treatment and reasonable accommodation duties.",
+    "questions": [
+      "Find a landlord defense involving an alleged refusal to make a disability-related housing accommodation.",
+      "Which fair-housing matters challenge a landlord's blanket criminal-record screening policy in tenant selection?",
+      "Find a housing accessibility dispute under fair-housing law, not a premises-injury claim at the property."
+    ],
+    "matters": [
+      "A tenant alleges a property manager refused an assistance-animal accommodation and threatened eviction after repeated written requests.",
+      "An applicant alleges a landlord rejected her rental application because of national origin despite meeting its published income criteria.",
+      "A tenant with mobility limitations alleges the owner refused a reasonable modification to an apartment entrance.",
+      "A visitor alleges a loose stair at the same apartment building caused a fall and bodily injury."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "edge_basis": "The source explains landlord duties, equal treatment, and accommodation; screening and access are distinct fair-housing issues."
+  },
+  {
+    "group": 58,
+    "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/professional-liability/healthcare-management-liability/",
+    "basis": "The saved page describes tailored litigation support for healthcare organizations, including hospitals, physician groups, and behavioral-health providers.",
+    "questions": [
+      "Find a hospital's defense of a claim arising from its credentialing or governance decision.",
+      "Which matters concern a behavioral-health board's alleged failure to oversee suicide-risk safeguards at its facilities?",
+      "Find an institutional-liability dispute, not a patient's claim that a clinician negligently treated them."
+    ],
+    "matters": [
+      "A hospital faces negligent-credentialing allegations after granting privileges to a physician with prior disciplinary findings.",
+      "A behavioral-health provider's directors face claims alleging inadequate oversight of patient-safety policies after repeated incident reports.",
+      "A patient alleges a physician negligently delayed diagnosis during a hospital admission, worsening an otherwise treatable condition.",
+      "A physician group disputes whether its management-liability insurer must defend a board-level governance claim alleging inadequate oversight."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "edge_basis": "The source names healthcare organizations, hospitals, physician groups, and behavioral health; governance and clinical treatment are distinct."
+  },
+  {
+    "group": 60,
+    "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+    "basis": "The saved page describes litigation to collect unpaid premiums and deductibles, including contested retrospective premium calculations and claims handling.",
+    "questions": [
+      "Find an insurer's suit to collect a retrospective premium adjustment from a policyholder.",
+      "Find a policyholder's challenge to a retrospective-premium audit that reclassified payroll into higher-rated job codes.",
+      "Find an unpaid-premium case, not a policyholder's separate dispute over whether a loss is covered."
+    ],
+    "matters": [
+      "A carrier seeks a substantial retrospective premium adjustment after an insured's audited payroll exceeded estimates.",
+      "A policyholder challenges the carrier's calculation of a deductible following several liability claims across multiple policy years.",
+      "An insurer sues to collect unpaid annual premiums after the policyholder ceased operations and stopped responding to billing notices.",
+      "A homeowner asks whether an exclusion bars coverage for water damage; no premium or deductible debt is claimed."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "edge_basis": "The saved page covers premium and deductible collection, retrospective adjustments, and calculation disputes; payroll coding drives the amount."
+  },
+  {
+    "group": 62,
+    "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+    "basis": "The saved page describes representing law firms and their insurers in malpractice claims and advising firms on preventive policies.",
+    "questions": [
+      "Find a legal malpractice claim alleging counsel missed a filing deadline.",
+      "Which engagements help a law firm revise conflict checks when lateral partners bring clients from former firms?",
+      "Find a lawyer-liability matter where the client is suing the law firm, not the firm's insurer disputing coverage."
+    ],
+    "matters": [
+      "A former client alleges its lawyers missed a limitations deadline, causing dismissal of a valuable commercial claim.",
+      "A law firm asks counsel to revise conflict checks after a lateral partner joins with clients from a competing former firm.",
+      "A malpractice insurer seeks a declaration that its policy excludes claims arising from a partner's prior representation.",
+      "A client alleges its accountant negligently prepared financial statements used in a lending application that later defaulted."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "The source covers law-firm malpractice claims and preventive policies; lateral-partner conflicts test preventive advice."
+  },
+  {
+    "group": 64,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+    "basis": "The saved page identifies PFAS, pharmaceutical, medical-product, toxic-substance, and catastrophic environmental litigation for insured and self-insured companies.",
+    "questions": [
+      "Find coordinated PFAS exposure litigation involving multiple plaintiffs and an industrial defendant.",
+      "Which matters involve alleged failure to warn about serious cardiac risks from a prescription drug?",
+      "Find mass tort coordination without assuming class certification or a single class action."
+    ],
+    "matters": [
+      "Residents in coordinated proceedings allege PFAS contamination from a chemical plant harmed private wells and caused illness.",
+      "Patients allege a pharmaceutical manufacturer failed to warn of serious cardiac risks after long-term use of its widely prescribed medication.",
+      "One worker sues over solvent exposure from the same release; no coordinated proceedings or additional plaintiffs are involved.",
+      "One factory worker sues over solvent exposure from the same release; no coordinated proceedings or additional plaintiffs are involved."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "edge_basis": "The saved page names pharmaceutical, medical-product, toxic-substance, and catastrophic environmental litigation; coordinated exposure differs from individual claims."
+  },
+  {
+    "group": 66,
+    "source": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+    "basis": "The saved page describes handling complex legal issues confronting healthcare institutions and professionals, combining trial skills with healthcare-sector experience.",
+    "questions": [
+      "Find a patient's claim alleging negligent diagnosis by a treating physician.",
+      "Find a post-surgical malpractice claim alleging clinicians failed to diagnose an infection before discharge.",
+      "Find a healthcare case about clinical treatment, not a hospital's credentialing or management decision."
+    ],
+    "matters": [
+      "A patient alleges an emergency physician failed to diagnose a stroke, causing delayed treatment and lasting impairment.",
+      "A patient claims a surgeon negligently performed a procedure and caused permanent nerve damage requiring ongoing rehabilitation.",
+      "A hospital faces a negligent-credentialing claim based on its review of a surgeon's prior privileges.",
+      "A family alleges a nursing facility failed to prevent pressure injuries during a resident's stay."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "edge_basis": "The source addresses healthcare professionals and institutions; clinical treatment is distinct from credentialing and management decisions."
+  },
+  {
+    "group": 68,
+    "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+    "basis": "The saved page describes insurer-side first-party property and business-interruption advising and litigation involving commercial, personal, and inland-marine policies.",
+    "questions": [
+      "Find a first-party property coverage dispute over the cause of a commercial building loss.",
+      "Which matters seek contingent business-interruption benefits after a supplier's plant was damaged by fire?",
+      "Find insurer-side coverage work on an inland-marine policy, not the insured's property-damage liability to a third party."
+    ],
+    "matters": [
+      "A carrier disputes whether wind or excluded flooding caused damage to a commercial warehouse under a property policy.",
+      "A manufacturer seeks contingent business-interruption benefits after fire damaged its sole component supplier and interrupted production for months.",
+      "An insurer evaluates a claim for damaged construction equipment in transit under an inland-marine policy after a highway collision.",
+      "A contractor defends a negligence suit alleging its work caused a neighbor's building to crack."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The saved page includes first-party property, business interruption, and inland-marine policies; supplier dependency tests contingent interruption."
+  },
+  {
+    "group": 70,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+    "basis": "The saved page describes representation of hotels, restaurants, bars, clubs, and venues in hospitality-sector litigation and employment disputes.",
+    "questions": [
+      "Find a hotel defense of a guest's serious slip-and-fall injury claim.",
+      "Which hospitality-employment matters challenge a tip pool that includes managers or supervisors?",
+      "Find a hospitality matter where the issue is employment law, not a guest's premises injury."
+    ],
+    "matters": [
+      "A hotel guest alleges a wet lobby floor caused a fall and serious hip injury; the hotel disputes notice.",
+      "Restaurant servers allege a common tip-pooling policy included shift supervisors and violated wage laws, seeking collective relief for unpaid nightly shifts.",
+      "A bar patron alleges negligent security after an assault; the venue disputes foreseeability and staffing.",
+      "A restaurant manager alleges disability discrimination after requesting a modified work schedule and being removed from customer-facing duties."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "edge_basis": "The source identifies hotels, restaurants, bars, and venues and discusses employment disputes; tip-pool structure contrasts with premises claims."
+  },
+  {
+    "group": 72,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+    "basis": "The saved page describes technology E&O representation for technology companies and service providers facing breach reporting and regulator investigations, including no-breach probes.",
+    "questions": [
+      "Find a regulator investigation into a technology provider's security practices despite no reported breach.",
+      "Which disputes allege a cloud provider failed contractual uptime commitments, causing a customer's business interruption?",
+      "Find a regulatory inquiry where no data breach has been reported, rather than litigation after a confirmed breach."
+    ],
+    "matters": [
+      "A regulator investigates a cloud provider's system safeguards after complaints, although no data breach has been reported.",
+      "A customer alleges a cloud platform repeatedly missed contracted uptime guarantees, interrupting payment processing and causing documented business losses.",
+      "A technology company reports a confirmed breach and asks counsel to coordinate notices and forensic investigation.",
+      "A cyber insurer disputes coverage for a provider's breach-response expenses under a technology policy after a confirmed intrusion."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "The saved source identifies technology E&O litigation and regulator investigations, including no-breach probes; uptime duties differ from privacy response."
+  },
+  {
+    "group": 74,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+    "basis": "The saved page describes defense of motor-vehicle liability claims against companies and drivers in trucking and transportation operations.",
+    "questions": [
+      "Find a trucking company's defense of a serious collision claim involving its driver.",
+      "Find a shipper's carrier-selection case where it allegedly ignored prior safety violations before tendering freight.",
+      "Find a transportation claim where the defendant is the freight broker, not the motor carrier or driver."
+    ],
+    "matters": [
+      "A motor carrier and its driver defend a highway collision suit involving a commercial tractor-trailer and multiple injuries.",
+      "A shipper is sued after a freight crash; plaintiffs allege it ignored a carrier's prior safety violations when selecting the motor carrier.",
+      "A freight broker faces a claim alleging it negligently arranged a load with an unqualified carrier.",
+      "A passenger sues an airline alleging injury from severe turbulence during a commercial flight between two domestic cities."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "The source describes motor-vehicle claims against trucking companies and drivers; carrier selection and broker arrangement change duty and defendant."
+  },
+  {
+    "group": 76,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+    "basis": "The directory classifies Workplace Health & Safety within labor and employment; the saved linked source supports employer workplace-safety topics.",
+    "questions": [
+      "Find an employer's advice on workplace-safety compliance after an agency inspection notice.",
+      "Which workplace-safety matters involve repeated employee reports of an unguarded machine before a serious injury?",
+      "Find a workplace-safety dispute involving employer compliance duties, not a visitor's premises-injury claim."
+    ],
+    "matters": [
+      "An employer asks counsel to respond to an agency inspection citation involving machine guarding and employee training.",
+      "A worker alleges the employer ignored repeated reports that a machine guard was missing before the unguarded press caused a serious hand injury.",
+      "A visitor alleges a loose stair at a factory entrance caused a fall; no employee-safety rule is implicated.",
+      "A labor agency investigates whether an employer retaliated against workers who reported safety violations to the plant manager."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "edge_basis": "The directory places workplace safety under labor and employment; inspection duties differ from visitor premises liability."
+  }
+]

@@ -1,0 +1,857 @@
+{
+  "scope": "Rows 0–24 of courts/practice-noncourt.json in exact order: 13 sections plus first 12 teams. Scenario grades rate direct usefulness, partial contextual/lead value, or gap; not measured coverage.",
+  "date": "2026-11-25",
+  "source_limits": "Opened portals and selected opinions only; no sensitive files downloaded, no systematic case search or actual group coverage inferred. Source can be direct for a class of records without proving the exact hypothetical scenario.",
+  "rows": [
+    {
+      "index": 0,
+      "group_id": 28,
+      "group_name": "Appellate Advocacy",
+      "kind": "section",
+      "source": {
+        "name": "Federal judicial statistical tables",
+        "url": "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
+        "kind": "official aggregate tables",
+        "scope": "Federal appellate and district workload; not individual case files",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q82105f3",
+          "query": "Find appeals where counsel is challenging dismissal of a plaintiff's complaint.",
+          "grade": "partial",
+          "exception_route": "Aggregate appeals cannot identify counsel, case stage or amicus role."
+        },
+        "unusual": {
+          "query_id": "qef5af30",
+          "query": "Which matters involve merits-stage amicus briefing before the U.S. Supreme Court after a circuit split?",
+          "grade": "partial",
+          "exception_route": "Aggregate appeals cannot identify counsel, case stage or amicus role."
+        },
+        "confusable": {
+          "query_id": "q05e6050",
+          "query": "Find an appellate engagement where our client defended at trial but is now the appellant.",
+          "grade": "partial",
+          "exception_route": "Aggregate appeals cannot identify counsel, case stage or amicus role."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 1,
+      "group_id": 29,
+      "group_name": "Banking & Financial Services",
+      "kind": "section",
+      "source": {
+        "name": "CFPB Consumer Complaint Database",
+        "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+        "kind": "official complaint database portal",
+        "scope": "Consumer financial-product complaints and company responses, not litigation census",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q9cf6c59",
+          "query": "Who has defended banks against borrower claims over lending terms or charges?",
+          "grade": "partial",
+          "exception_route": "Complaints can suggest lending-charge disputes; transactions and workout advice are private."
+        },
+        "unusual": {
+          "query_id": "q8bf7017",
+          "query": "Has anyone handled bank financing advice before closing?",
+          "grade": "gap",
+          "exception_route": "Complaints can suggest lending-charge disputes; transactions and workout advice are private."
+        },
+        "confusable": {
+          "query_id": "q6c8dfe6",
+          "query": "Who advised a lender on a workout after a borrower defaulted?",
+          "grade": "gap",
+          "exception_route": "Complaints can suggest lending-charge disputes; transactions and workout advice are private."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 2,
+      "group_id": 30,
+      "group_name": "Commercial Litigation / Directors & Officers",
+      "kind": "section",
+      "source": {
+        "name": "Delaware Courts Opinions and Orders",
+        "url": "https://courts.delaware.gov/OPINIONS/",
+        "kind": "official opinion series portal",
+        "scope": "Selected Delaware judicial opinions, including Court of Chancery",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qbf48405",
+          "query": "Find a shareholder suit alleging directors breached fiduciary duties in approving a merger.",
+          "grade": "direct",
+          "exception_route": "Opinion text can reveal merger fiduciary, earn-out or coverage claims when selected; no systematic count or counsel engagement inference."
+        },
+        "unusual": {
+          "query_id": "qbaadb8b",
+          "query": "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+          "grade": "partial",
+          "exception_route": "Opinion text can reveal merger fiduciary, earn-out or coverage claims when selected; no systematic count or counsel engagement inference."
+        },
+        "confusable": {
+          "query_id": "q8a8bda5",
+          "query": "Find a dispute where a D&O insurer's coverage position is being litigated, rather than the directors' underlying liability.",
+          "grade": "partial",
+          "exception_route": "Opinion text can reveal merger fiduciary, earn-out or coverage claims when selected; no systematic count or counsel engagement inference."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 3,
+      "group_id": 31,
+      "group_name": "Construction & Design",
+      "kind": "section",
+      "source": {
+        "name": "OSHA construction engineering reports",
+        "url": "https://www.osha.gov/construction/engineering",
+        "kind": "official investigation report collection",
+        "scope": "Selected catastrophic construction incidents investigated in enforcement inspections",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q2df9c2a",
+          "query": "Has anyone handled design professional claims?",
+          "grade": "partial",
+          "exception_route": "Engineering incidents provide failure facts, not a comprehensive design claim or preconstruction advice."
+        },
+        "unusual": {
+          "query_id": "q1f47b51",
+          "query": "Has anyone handled construction contract advice before work starts?",
+          "grade": "gap",
+          "exception_route": "Engineering incidents provide failure facts, not a comprehensive design claim or preconstruction advice."
+        },
+        "confusable": {
+          "query_id": "qf3fa6c7",
+          "query": "Who defended a contractor accused of deficient construction work?",
+          "grade": "partial",
+          "exception_route": "Engineering incidents provide failure facts, not a comprehensive design claim or preconstruction advice."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 4,
+      "group_id": 32,
+      "group_name": "Data Security, Privacy & Technology",
+      "kind": "section",
+      "source": {
+        "name": "HHS OCR breach reporting portal",
+        "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "kind": "official agency portal",
+        "scope": "Reported unsecured health-information breaches affecting 500 or more people; investigation subset",
+        "access": "official portal lead; sibling official breach page opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q24dbc02",
+          "query": "Find an incident-response engagement coordinating forensic investigation and customer notices after unauthorized access.",
+          "grade": "partial",
+          "exception_route": "Only qualifying health-information incidents; voiceprint litigation and pre-breach advice are outside its scope."
+        },
+        "unusual": {
+          "query_id": "q868b8d8",
+          "query": "Which matters defend a biometric-privacy class action over voiceprints retained after customer-service calls?",
+          "grade": "gap",
+          "exception_route": "Only qualifying health-information incidents; voiceprint litigation and pre-breach advice are outside its scope."
+        },
+        "confusable": {
+          "query_id": "q7f11834",
+          "query": "Find a client asking for privacy and security program advice before any breach or lawsuit.",
+          "grade": "gap",
+          "exception_route": "Only qualifying health-information incidents; voiceprint litigation and pre-breach advice are outside its scope."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 5,
+      "group_id": 33,
+      "group_name": "Government",
+      "kind": "section",
+      "source": {
+        "name": "Department of Education OCR reading room",
+        "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/office-civil-rights-ocr-reading-room",
+        "kind": "official agency portal",
+        "scope": "Education civil-rights pending investigations and searchable resolution agreements",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q50e5346",
+          "query": "Has anyone handled local government civil disputes?",
+          "grade": "partial",
+          "exception_route": "OCR investigation and school resolutions are agency matters; county program advice and all local-government disputes are not covered."
+        },
+        "unusual": {
+          "query_id": "qa228a23",
+          "query": "Has anyone handled public school disputes?",
+          "grade": "direct",
+          "exception_route": "OCR investigation and school resolutions are agency matters; county program advice and all local-government disputes are not covered."
+        },
+        "confusable": {
+          "query_id": "qa39b684",
+          "query": "Who advised a county on a public program before a lawsuit was filed?",
+          "grade": "gap",
+          "exception_route": "OCR investigation and school resolutions are agency matters; county program advice and all local-government disputes are not covered."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 6,
+      "group_id": 34,
+      "group_name": "Government Relations – Freeman Mathis Decisions",
+      "kind": "section",
+      "source": {
+        "name": "Congress.gov API documentation",
+        "url": "https://api.congress.gov/",
+        "kind": "official legislative API documentation",
+        "scope": "Federal bills, actions, text and subjects; API key needed",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q209055b",
+          "query": "Find counsel's work tracking proposed legislation that could change a client's operating requirements.",
+          "grade": "partial",
+          "exception_route": "Federal bill actions support tracking a proposal; local finance and transit contracting advice are not established."
+        },
+        "unusual": {
+          "query_id": "q10d646c",
+          "query": "Which engagements advise a county on tax-increment financing for a brownfield redevelopment project?",
+          "grade": "gap",
+          "exception_route": "Federal bill actions support tracking a proposal; local finance and transit contracting advice are not established."
+        },
+        "confusable": {
+          "query_id": "q47515ef",
+          "query": "Find public-private contracting advice for a local government considering a private operator for a regional transit service.",
+          "grade": "gap",
+          "exception_route": "Federal bill actions support tracking a proposal; local finance and transit contracting advice are not established."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 7,
+      "group_id": 35,
+      "group_name": "Healthcare",
+      "kind": "section",
+      "source": {
+        "name": "NY official medical malpractice opinion",
+        "url": "https://www.nycourts.gov/REPORTER/3dseries/2026/2026_00350.htm",
+        "kind": "official opinion opened",
+        "scope": "One hospital and physician malpractice and wrongful-death defense",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q343465d",
+          "query": "Who has defended a hospital against a patient injury claim?",
+          "grade": "direct",
+          "exception_route": "One opened hospital malpractice defense; not long-term-care coverage or management advice."
+        },
+        "unusual": {
+          "query_id": "qb7211eb",
+          "query": "Has anyone handled long-term care claims?",
+          "grade": "partial",
+          "exception_route": "One opened hospital malpractice defense; not long-term-care coverage or management advice."
+        },
+        "confusable": {
+          "query_id": "qf9a3773",
+          "query": "Who advised a healthcare operator about its management responsibilities?",
+          "grade": "gap",
+          "exception_route": "One opened hospital malpractice defense; not long-term-care coverage or management advice."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 8,
+      "group_id": 36,
+      "group_name": "Insurance Coverage & Extra-Contractual Liability",
+      "kind": "section",
+      "source": {
+        "name": "NY official insurance opinion",
+        "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_51871.htm",
+        "kind": "official opinion opened",
+        "scope": "Specific homeowner-policy defense dispute; nuisance not bodily-injury underlying action",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qff1c845",
+          "query": "Find a carrier's dispute over its duty to defend an insured in an underlying injury suit.",
+          "grade": "partial",
+          "exception_route": "Opened duty-to-defend decision concerns tree nuisance, not the requested bodily injury or excess-settlement case."
+        },
+        "unusual": {
+          "query_id": "qea72787",
+          "query": "Find an insurer's excess-exposure dispute after it rejected a within-limits settlement demand despite clear liability.",
+          "grade": "gap",
+          "exception_route": "Opened duty-to-defend decision concerns tree nuisance, not the requested bodily injury or excess-settlement case."
+        },
+        "confusable": {
+          "query_id": "qfc3cb5d",
+          "query": "Find work advising an insurer on a coverage dispute, not defending the insured's underlying tort case.",
+          "grade": "partial",
+          "exception_route": "Opened duty-to-defend decision concerns tree nuisance, not the requested bodily injury or excess-settlement case."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 9,
+      "group_id": 37,
+      "group_name": "Labor & Employment",
+      "kind": "section",
+      "source": {
+        "name": "EEOC enforcement and litigation statistics",
+        "url": "https://www.eeoc.gov/data/enforcement-and-litigation-statistics",
+        "kind": "official aggregate statistics",
+        "scope": "Employment discrimination charges and resolutions; statute, basis and issue tables",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q50acd80",
+          "query": "Has anyone handled unpaid overtime defense?",
+          "grade": "partial",
+          "exception_route": "ADA charge statistics give aggregated agency context, not overtime defense, individual advice, or safety-inspection representation."
+        },
+        "unusual": {
+          "query_id": "qe262049",
+          "query": "Has anyone handled workplace disability accommodation advice?",
+          "grade": "partial",
+          "exception_route": "ADA charge statistics give aggregated agency context, not overtime defense, individual advice, or safety-inspection representation."
+        },
+        "confusable": {
+          "query_id": "q41208e9",
+          "query": "Who advised an employer facing a workplace safety inspection?",
+          "grade": "gap",
+          "exception_route": "ADA charge statistics give aggregated agency context, not overtime defense, individual advice, or safety-inspection representation."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 10,
+      "group_id": 38,
+      "group_name": "On-Call / Trial Advocacy",
+      "kind": "section",
+      "source": {
+        "name": "Federal judicial statistical tables",
+        "url": "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
+        "kind": "official aggregate tables",
+        "scope": "Federal appellate and district workload; not individual case files",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q99ee504",
+          "query": "Find a matter where replacement counsel took over an approaching civil trial.",
+          "grade": "gap",
+          "exception_route": "Aggregates cannot identify replacement counsel, withdrawal, trial engagement scope or trial dates."
+        },
+        "unusual": {
+          "query_id": "qb858c99",
+          "query": "Which clients needed trial counsel after lead counsel withdrew on the eve of jury selection?",
+          "grade": "gap",
+          "exception_route": "Aggregates cannot identify replacement counsel, withdrawal, trial engagement scope or trial dates."
+        },
+        "confusable": {
+          "query_id": "qd97a087",
+          "query": "Find an engagement limited to trial advocacy, distinct from ongoing appellate representation.",
+          "grade": "gap",
+          "exception_route": "Aggregates cannot identify replacement counsel, withdrawal, trial engagement scope or trial dates."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 11,
+      "group_id": 39,
+      "group_name": "Professional Liability / E&O",
+      "kind": "section",
+      "source": {
+        "name": "PCAOB enforcement actions",
+        "url": "https://pcaobus.org/oversight/enforcement/enforcement-actions",
+        "kind": "public regulatory order collection",
+        "scope": "Published settled and adjudicated accounting/audit disciplinary orders; publication and stay rules apply",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qef50d70",
+          "query": "Has anyone handled claims against lawyers for professional mistakes?",
+          "grade": "partial",
+          "exception_route": "Regulatory audit discipline is not lawyer malpractice, private accountant civil defense or risk advice."
+        },
+        "unusual": {
+          "query_id": "qfcd354e",
+          "query": "Has anyone handled accountant liability claims?",
+          "grade": "partial",
+          "exception_route": "Regulatory audit discipline is not lawyer malpractice, private accountant civil defense or risk advice."
+        },
+        "confusable": {
+          "query_id": "q908a928",
+          "query": "Who advised a real estate professional on reducing liability risk?",
+          "grade": "gap",
+          "exception_route": "Regulatory audit discipline is not lawyer malpractice, private accountant civil defense or risk advice."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 12,
+      "group_id": 40,
+      "group_name": "Tort & Catastrophic Liability",
+      "kind": "section",
+      "source": {
+        "name": "NY official trucking opinion",
+        "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_03712.htm",
+        "kind": "official opinion opened",
+        "scope": "One delivery-truck collision, counsel appears for defendants; insurer engagement unknown",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q413cefc",
+          "query": "Find a corporate defendant's premises-liability case involving a serious guest injury.",
+          "grade": "partial",
+          "exception_route": "Opened trucking defense involves one collision; no multi-vehicle permanent injury or insurer engagement established."
+        },
+        "unusual": {
+          "query_id": "qd8b2e43",
+          "query": "Which matters defend a transportation company after a multi-vehicle highway crash caused permanent traumatic injuries?",
+          "grade": "partial",
+          "exception_route": "Opened trucking defense involves one collision; no multi-vehicle permanent injury or insurer engagement established."
+        },
+        "confusable": {
+          "query_id": "q107c3cb",
+          "query": "Find a liability defense engagement, rather than the insurer's separate coverage dispute about the same loss.",
+          "grade": "partial",
+          "exception_route": "Opened trucking defense involves one collision; no multi-vehicle permanent injury or insurer engagement established."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 13,
+      "group_id": 41,
+      "group_name": "Accountants Professional Liability",
+      "kind": "team",
+      "source": {
+        "name": "PCAOB enforcement actions",
+        "url": "https://pcaobus.org/oversight/enforcement/enforcement-actions",
+        "kind": "public regulatory order collection",
+        "scope": "Published settled and adjudicated accounting/audit disciplinary orders; publication and stay rules apply",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qc59529d",
+          "query": "Who defended an accounting firm against a claim arising from an audit?",
+          "grade": "partial",
+          "exception_route": "Published audit enforcement may show regulatory inquiry; not all private audit claims or tax-preparer suits."
+        },
+        "unusual": {
+          "query_id": "qf5fc974",
+          "query": "Who advised an accounting firm responding to a regulator’s inquiry?",
+          "grade": "direct",
+          "exception_route": "Published audit enforcement may show regulatory inquiry; not all private audit claims or tax-preparer suits."
+        },
+        "confusable": {
+          "query_id": "q3676fc7",
+          "query": "Who defended a tax preparer against an allegation of a defective return?",
+          "grade": "gap",
+          "exception_route": "Published audit enforcement may show regulatory inquiry; not all private audit claims or tax-preparer suits."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 14,
+      "group_id": 42,
+      "group_name": "ADA & Accessibility",
+      "kind": "team",
+      "source": {
+        "name": "EEOC enforcement and litigation statistics",
+        "url": "https://www.eeoc.gov/data/enforcement-and-litigation-statistics",
+        "kind": "official aggregate statistics",
+        "scope": "Employment discrimination charges and resolutions; statute, basis and issue tables",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q6e56e82",
+          "query": "Find an employer defense involving a denied accommodation request under the ADA.",
+          "grade": "partial",
+          "exception_route": "ADA and retaliation charge statistics are aggregated; employment-versus-public-access individual cases need separate evidence."
+        },
+        "unusual": {
+          "query_id": "q51e5e98",
+          "query": "Find an ADA retaliation claim after an employee requested a modified return-to-work schedule following disability leave.",
+          "grade": "partial",
+          "exception_route": "ADA and retaliation charge statistics are aggregated; employment-versus-public-access individual cases need separate evidence."
+        },
+        "confusable": {
+          "query_id": "qcf15dec",
+          "query": "Find an accommodation dispute brought by an employee, not a property owner's public-access claim.",
+          "grade": "partial",
+          "exception_route": "ADA and retaliation charge statistics are aggregated; employment-versus-public-access individual cases need separate evidence."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 15,
+      "group_id": 43,
+      "group_name": "Aging Services & Long-Term Care",
+      "kind": "team",
+      "source": {
+        "name": "CMS nursing-home data",
+        "url": "https://data.cms.gov/provider-data/topics/nursing-homes",
+        "kind": "official provider datasets",
+        "scope": "Medicare/Medicaid certified nursing home quality and inspection data",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q89832c6",
+          "query": "Has anyone handled resident care claims against nursing facilities?",
+          "grade": "partial",
+          "exception_route": "Facility quality/inspection data can contextualize care complaints, but do not prove a civil claim or advice."
+        },
+        "unusual": {
+          "query_id": "q446c460",
+          "query": "Has anyone handled advice for senior living operators before a claim?",
+          "grade": "gap",
+          "exception_route": "Facility quality/inspection data can contextualize care complaints, but do not prove a civil claim or advice."
+        },
+        "confusable": {
+          "query_id": "q96d4871",
+          "query": "Who advised a long-term care facility after a resident care complaint?",
+          "grade": "partial",
+          "exception_route": "Facility quality/inspection data can contextualize care complaints, but do not prove a civil claim or advice."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 16,
+      "group_id": 44,
+      "group_name": "Architects & Engineers Design Liability",
+      "kind": "team",
+      "source": {
+        "name": "OSHA construction engineering reports",
+        "url": "https://www.osha.gov/construction/engineering",
+        "kind": "official investigation report collection",
+        "scope": "Selected catastrophic construction incidents investigated in enforcement inspections",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q2d0c751",
+          "query": "Find a claim alleging an engineer's plans caused structural defects in a completed building.",
+          "grade": "partial",
+          "exception_route": "Engineering incident reports can identify failure context, not whether plans or execution caused loss or a school design claim."
+        },
+        "unusual": {
+          "query_id": "qea5ff74",
+          "query": "Find an architect's professional-liability claim over code-required fire separations in a public-school design.",
+          "grade": "gap",
+          "exception_route": "Engineering incident reports can identify failure context, not whether plans or execution caused loss or a school design claim."
+        },
+        "confusable": {
+          "query_id": "qcde3247",
+          "query": "Find a design-professional claim where the asserted error is in the plans, not the contractor's execution.",
+          "grade": "partial",
+          "exception_route": "Engineering incident reports can identify failure context, not whether plans or execution caused loss or a school design claim."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 17,
+      "group_id": 45,
+      "group_name": "Aviation",
+      "kind": "team",
+      "source": {
+        "name": "NTSB aviation investigation search",
+        "url": "https://www.ntsb.gov/pages/aviationqueryv2.aspx",
+        "kind": "official investigation database portal",
+        "scope": "US civil aviation accidents and selected incidents; certain international investigations",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q32b2426",
+          "query": "Has anyone handled aircraft accident injury defense?",
+          "grade": "partial",
+          "exception_route": "Accident reports may include aircraft or ground events; no defense engagement or subrogation role is implied."
+        },
+        "unusual": {
+          "query_id": "q618079a",
+          "query": "Who defended an aviation operator against a hangar damage claim?",
+          "grade": "partial",
+          "exception_route": "Accident reports may include aircraft or ground events; no defense engagement or subrogation role is implied."
+        },
+        "confusable": {
+          "query_id": "q7d5736e",
+          "query": "Who pursued recovery for damage to a hangar following an aircraft ground incident?",
+          "grade": "partial",
+          "exception_route": "Accident reports may include aircraft or ground events; no defense engagement or subrogation role is implied."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 18,
+      "group_id": 46,
+      "group_name": "Class Action",
+      "kind": "team",
+      "source": {
+        "name": "Delaware Courts Opinions and Orders",
+        "url": "https://courts.delaware.gov/OPINIONS/",
+        "kind": "official opinion series portal",
+        "scope": "Selected Delaware judicial opinions, including Court of Chancery",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qc9d2bc2",
+          "query": "Find a putative consumer class action challenging a company's uniform subscription-renewal practices.",
+          "grade": "partial",
+          "exception_route": "Selected published opinions may disclose class proceedings or individual disputes; no nationwide class census or target scenario guarantee."
+        },
+        "unusual": {
+          "query_id": "qdc1f524",
+          "query": "Which class matters allege a multi-state employer misclassified workers and denied overtime under a common policy?",
+          "grade": "partial",
+          "exception_route": "Selected published opinions may disclose class proceedings or individual disputes; no nationwide class census or target scenario guarantee."
+        },
+        "confusable": {
+          "query_id": "q90c34c7",
+          "query": "Find a single-plaintiff claim involving the same alleged conduct, without class or collective treatment.",
+          "grade": "partial",
+          "exception_route": "Selected published opinions may disclose class proceedings or individual disputes; no nationwide class census or target scenario guarantee."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 19,
+      "group_id": 47,
+      "group_name": "Compliance & Cyber Risk Management",
+      "kind": "team",
+      "source": {
+        "name": "HHS OCR breach reporting portal",
+        "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "kind": "official agency portal",
+        "scope": "Reported unsecured health-information breaches affecting 500 or more people; investigation subset",
+        "access": "official portal lead; sibling official breach page opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qb4f7e65",
+          "query": "Has anyone handled privacy compliance work before a breach?",
+          "grade": "gap",
+          "exception_route": "Breach reports are retrospective health-sector events and cannot identify pre-breach preparedness advice."
+        },
+        "unusual": {
+          "query_id": "qa241f87",
+          "query": "Has anyone handled cyber incident preparedness advice?",
+          "grade": "gap",
+          "exception_route": "Breach reports are retrospective health-sector events and cannot identify pre-breach preparedness advice."
+        },
+        "confusable": {
+          "query_id": "q6dba7bf",
+          "query": "Who advised on cyber compliance before any security incident?",
+          "grade": "gap",
+          "exception_route": "Breach reports are retrospective health-sector events and cannot identify pre-breach preparedness advice."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 20,
+      "group_id": 48,
+      "group_name": "Cyber Risk Insurance Coverage",
+      "kind": "team",
+      "source": {
+        "name": "NY official insurance opinion",
+        "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_51871.htm",
+        "kind": "official opinion opened",
+        "scope": "Specific homeowner-policy defense dispute; nuisance not bodily-injury underlying action",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q908ebd6",
+          "query": "Find an insurer's analysis of whether a cyber policy covers ransomware-related business interruption.",
+          "grade": "partial",
+          "exception_route": "An opened coverage opinion is noncyber; ransomware policy, wording advice and response-only cases remain unresolved."
+        },
+        "unusual": {
+          "query_id": "q9720101",
+          "query": "Which insurer matters require revising cyber policy wording for social-engineering losses and vendor outages?",
+          "grade": "gap",
+          "exception_route": "An opened coverage opinion is noncyber; ransomware policy, wording advice and response-only cases remain unresolved."
+        },
+        "confusable": {
+          "query_id": "q866088e",
+          "query": "Find a cyber incident response engagement without a dispute about insurance coverage.",
+          "grade": "gap",
+          "exception_route": "An opened coverage opinion is noncyber; ransomware policy, wording advice and response-only cases remain unresolved."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 21,
+      "group_id": 49,
+      "group_name": "Data Breach & Incident Response",
+      "kind": "team",
+      "source": {
+        "name": "HHS OCR breach reporting portal",
+        "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "kind": "official agency portal",
+        "scope": "Reported unsecured health-information breaches affecting 500 or more people; investigation subset",
+        "access": "official portal lead; sibling official breach page opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qc7f90db",
+          "query": "Has anyone handled actual data breach response?",
+          "grade": "partial",
+          "exception_route": "Reported PHI breach can show access incident; employee records, response counsel and coordination are not established."
+        },
+        "unusual": {
+          "query_id": "q94c51f9",
+          "query": "Has anyone handled employee records exposed by unauthorized access?",
+          "grade": "partial",
+          "exception_route": "Reported PHI breach can show access incident; employee records, response counsel and coordination are not established."
+        },
+        "confusable": {
+          "query_id": "qfa81c38",
+          "query": "Who coordinated investigation of unauthorized access to employee records?",
+          "grade": "partial",
+          "exception_route": "Reported PHI breach can show access incident; employee records, response counsel and coordination are not established."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 22,
+      "group_id": 50,
+      "group_name": "Data Breach & Privacy",
+      "kind": "team",
+      "source": {
+        "name": "HHS OCR breach reporting portal",
+        "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "kind": "official agency portal",
+        "scope": "Reported unsecured health-information breaches affecting 500 or more people; investigation subset",
+        "access": "official portal lead; sibling official breach page opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qf397e85",
+          "query": "Find defense of a consumer privacy class action after a company's data practices were challenged.",
+          "grade": "partial",
+          "exception_route": "Breach reporting does not show consumer privacy litigation, location-history claims or filing of suit."
+        },
+        "unusual": {
+          "query_id": "q62b2d8a",
+          "query": "Which matters defend privacy claims over a platform's retention and sale of users' precise location histories?",
+          "grade": "gap",
+          "exception_route": "Breach reporting does not show consumer privacy litigation, location-history claims or filing of suit."
+        },
+        "confusable": {
+          "query_id": "qdfe555e",
+          "query": "Find a data incident case where plaintiffs filed suit, not a pre-suit response or notification project.",
+          "grade": "gap",
+          "exception_route": "Breach reporting does not show consumer privacy litigation, location-history claims or filing of suit."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 23,
+      "group_id": 51,
+      "group_name": "eDiscovery & Records Management",
+      "kind": "team",
+      "source": {
+        "name": "Federal judicial statistical tables",
+        "url": "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
+        "kind": "official aggregate tables",
+        "scope": "Federal appellate and district workload; not individual case files",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "q53769d4",
+          "query": "Has anyone handled electronic discovery assistance?",
+          "grade": "gap",
+          "exception_route": "Aggregate federal court tables do not identify discovery projects, prelitigation records management or preservation advice."
+        },
+        "unusual": {
+          "query_id": "q61fc44f",
+          "query": "Has anyone handled records management before litigation?",
+          "grade": "gap",
+          "exception_route": "Aggregate federal court tables do not identify discovery projects, prelitigation records management or preservation advice."
+        },
+        "confusable": {
+          "query_id": "q462a0f8",
+          "query": "Who advised on preserving electronic evidence when litigation was anticipated?",
+          "grade": "gap",
+          "exception_route": "Aggregate federal court tables do not identify discovery projects, prelitigation records management or preservation advice."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    },
+    {
+      "index": 24,
+      "group_id": 52,
+      "group_name": "Education",
+      "kind": "team",
+      "source": {
+        "name": "Department of Education OCR reading room",
+        "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/office-civil-rights-ocr-reading-room",
+        "kind": "official agency portal",
+        "scope": "Education civil-rights pending investigations and searchable resolution agreements",
+        "access": "official source or portal opened via web reader"
+      },
+      "scenarios": {
+        "routine": {
+          "query_id": "qb46d586",
+          "query": "Find a school district defense in a student civil-rights lawsuit over discipline.",
+          "grade": "partial",
+          "exception_route": "OCR pending and resolved agency investigations provide targeted education civil-rights leads; private suit and particular Title IX retaliation require further evidence."
+        },
+        "unusual": {
+          "query_id": "qab7665a",
+          "query": "Which university matters involve a Title IX investigation and alleged retaliation against a reporting student?",
+          "grade": "partial",
+          "exception_route": "OCR pending and resolved agency investigations provide targeted education civil-rights leads; private suit and particular Title IX retaliation require further evidence."
+        },
+        "confusable": {
+          "query_id": "qb16abce",
+          "query": "Find an education-sector dispute where the institution is responding to an agency investigation rather than a private lawsuit.",
+          "grade": "direct",
+          "exception_route": "OCR pending and resolved agency investigations provide targeted education civil-rights leads; private suit and particular Title IX retaliation require further evidence."
+        }
+      },
+      "representation_limit": "Source is not ground truth for representation, client engagement, private advice, or FMG work; verify the specific public record and actual matter separately."
+    }
+  ]
+}

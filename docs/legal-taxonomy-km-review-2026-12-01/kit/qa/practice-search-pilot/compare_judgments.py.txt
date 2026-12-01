@@ -1,0 +1,122 @@
+"""Compare independent synthetic judgments and audit top-five retrieval against agreement."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def load_panel(path, task_ids, record_ids):
+    panel = read(path)
+    if panel["record_order"] != record_ids or str(panel["rubric_version"]) != "1":
+        raise ValueError(f"{path.name}: record order or rubric mismatch")
+    graded = {}
+    incomplete_reasons = []
+    for row in panel["tasks"]:
+        grades = row["grades"]
+        if row["id"] in graded or len(grades) != len(record_ids) or set(grades) - set("RLHNU"):
+            raise ValueError(f"{path.name}: invalid grades for {row['id']}")
+        graded[row["id"]] = dict(zip(record_ids, grades, strict=True))
+        reasons = row["reasons"]
+        for record, grade in graded[row["id"]].items():
+            if grade in "RHU" and not reasons.get(record):
+                incomplete_reasons.append([row["id"], record, grade])
+        if "L" in grades and not any(graded[row["id"]].get(k) == "L" and v for k, v in reasons.items()):
+            incomplete_reasons.append([row["id"], "at least one lead", "L"])
+    if set(graded) != set(task_ids):
+        raise ValueError(f"{path.name}: missing or unexpected task IDs")
+    return graded, incomplete_reasons
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("predictions", type=Path)
+    p.add_argument("--output", required=True, type=Path)
+    args = p.parse_args()
+    task_path = HERE / "tasks.json"
+    record_paths = [HERE / name for name in ("tort-health.json", "coverage-employment-other.json")]
+    tasks = read(task_path)["tasks"]
+    task_ids = [row["id"] for row in tasks]
+    records = sorted(row["id"] for path in record_paths for row in read(path)["cases"])
+    ja, jb = HERE / "judge-a.json", HERE / "judge-b.json"
+    a, missing_a = load_panel(ja, task_ids, records)
+    b, missing_b = load_panel(jb, task_ids, records)
+    run = read(args.predictions)
+    for source in [task_path, *record_paths]:
+        if sha(source) != run["sha256"][source.name]:
+            raise ValueError(f"source changed after retrieval: {source}")
+    if set(run["results"]) != set(task_ids):
+        raise ValueError("missing predictions")
+    votes = Counter()
+    disputes = []
+    details = []
+    totals = {}
+    for task in tasks:
+        tid = task["id"]
+        methods = run["results"][tid]
+        if set(methods) != {"lexical", "sali_only", "sali_with_context"}:
+            raise ValueError(f"missing or unexpected search arm: {tid}")
+        for record in records:
+            left, right = a[tid][record], b[tid][record]
+            votes[left + "/" + right] += 1
+            if left != right:
+                disputes.append([tid, record, left, right])
+        eligible = {r for r in records if a[tid][r] == b[tid][r] == "R"}
+        for arm, result in methods.items():
+            hits = [h["id"] for h in result["hits"]]
+            if len(hits) != len(set(hits)) or len(hits) > 5 or not set(hits) <= set(records):
+                raise ValueError(f"invalid ranking: {tid} {arm}")
+            if [h["rank"] for h in result["hits"]] != list(range(1, len(hits) + 1)):
+                raise ValueError(f"invalid ordinal rank: {tid} {arm}")
+            allowed = {"candidates"} if arm != "sali_with_context" else {"evidence-backed-fixture-match"}
+            if result["status"] not in (allowed if hits else {"no-supported-match", "unavailable"}):
+                raise ValueError(f"status inconsistent with returned hits: {tid} {arm}")
+            counts = totals.setdefault(arm, Counter())
+            counts["tasks"] += 1
+            counts["empty_returns"] += int(not hits)
+            counts["tasks_with_agreed_usable"] += int(bool(eligible))
+            counts["hit_at_3_on_answerable"] += int(bool(eligible.intersection(hits[:3])))
+            counts["agreed_usable_pairs"] += len(eligible)
+            counts["agreed_usable_found_at_5"] += len(eligible.intersection(hits))
+            verified = result["status"] == "evidence-backed-fixture-match"
+            counts["verified_hits"] += len(hits) if verified else 0
+            ranked = []
+            for i, record in enumerate(hits, 1):
+                left, right = a[tid][record], b[tid][record]
+                grade = left if left == right else "disputed"
+                counts["displayed_" + grade] += 1
+                if verified:
+                    counts["verified_" + grade] += 1
+                ranked.append({"rank": i, "id": record, "judge_a": left, "judge_b": right})
+            details.append(dict(task_id=tid, practice=task["practice"], arm=arm, status=result["status"],
+                                agreed_usable_in_corpus=sorted(eligible), ranking=ranked))
+    result = {
+        "schema_version": 1, "evidence_level": "synthetic, independent model judgments; disagreement retained",
+        "purpose": "Descriptive audit only. A zero exit checks completeness and says nothing about quality thresholds.",
+        "limits": "Verified counts describe the search engine's claim; verified_H means both judges deemed that claimed hit materially misleading. "
+                  "Counts of agreed usable records are relative to agreement. An unresolved pair is never a confirmed negative. "
+                  "A related lead may help exploration. A verified hit must meet every required fact. No attorney or tenant evaluation.",
+        "hashes": {p.name: sha(p) for p in [Path(__file__), ja, jb, args.predictions, task_path, *record_paths]},
+        "pair_count": len(records) * len(tasks), "vote_table": dict(sorted(votes.items())),
+        "exact_agreement_count": sum(n for pair, n in votes.items() if pair[0] == pair[-1]),
+        "disputes": disputes, "missing_required_rationales": {"a": missing_a, "b": missing_b},
+        "by_arm": totals, "task_results": details,
+    }
+    args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({"pairs": result["pair_count"], "agreement": result["exact_agreement_count"], "metrics": totals,
+                      "missing_required_rationales": [len(missing_a), len(missing_b)]}, indent=2))
+    return int(bool(missing_a or missing_b))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

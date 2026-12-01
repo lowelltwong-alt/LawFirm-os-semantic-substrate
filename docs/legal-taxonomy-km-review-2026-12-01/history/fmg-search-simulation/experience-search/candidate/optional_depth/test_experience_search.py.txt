@@ -1,0 +1,302 @@
+import copy
+import json
+import subprocess
+import sys
+import unittest
+from engagement import read_bundle
+from interop import Vocabulary
+from .option import HERE, load_vocabulary
+from .role_search import search
+from .experience_search import experience_search
+
+
+class ExperienceTests(unittest.TestCase):
+    def setUp(self):
+        self.data = read_bundle(HERE / "experience.example.json")
+        self.model = Vocabulary(load_vocabulary(True))
+
+    def result(self):
+        return experience_search(self.model, self.data)["results"]["example"]
+
+    def test_cli_and_public_witness(self):
+        run = subprocess.run(
+            [
+                sys.executable,
+                "-B",
+                "-m",
+                "optional_depth.experience_search",
+                str(HERE / "experience.example.json"),
+            ],
+            cwd=HERE.parent,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(0, run.returncode, run.stderr)
+        hit = json.loads(run.stdout)["results"]["example"][0]
+        self.assertEqual(
+            ("claim-1", "2026-01-10", ["actual-pleading"]),
+            (hit["claim_id"], hit["witness_date"], hit["claim_evidence"]),
+        )
+
+    def test_concluded_engagement_baseline_and_prior_window(self):
+        p = self.data["packet"]
+        for collection in ("engagements", "roles"):
+            for row in p["bundle"][collection]:
+                if row.get("engagement", row.get("id")) == "actual-broker":
+                    row["period"]["until"] = "2026-02-01"
+        for collection in ("representations", "assertions"):
+            for row in p[collection]:
+                if row["engagement"] == "actual-broker":
+                    row["period"]["until"] = "2026-02-01"
+        self.data["claims"][0]["period"]["until"] = "2026-02-01"
+        self.data["generic_representations"][0]["period"]["until"] = "2026-02-01"
+        self.assertEqual([], search(self.model, p)["our-broker-defense"])
+        self.assertEqual("2026-01-10", self.result()[0]["witness_date"])
+
+    def test_counterclaim_does_not_erase_original_defense(self):
+        p = self.data["packet"]
+        r = next(
+            r
+            for r in p["bundle"]["roles"]
+            if r["engagement"] == "actual-broker" and r["role"] == "defendant"
+        )
+        p["bundle"]["roles"].append(dict(r, role="plaintiff"))
+        self.assertEqual("claim-1", self.result()[0]["claim_id"])
+
+    def test_defended_counterclaim_is_directional(self):
+        self.data["claims"][0]["claim_kind"] = "counterclaim"
+        self.data["claim_proof"][0]["claim_kind"] = "counterclaim"
+        self.assertEqual("counterclaim", self.result()[0]["claim_kind"])
+        self.data["claims"][0]["claimant"] = "broker"
+        self.data["claims"][0]["respondent"] = "carrier"
+        self.assertEqual([], self.result())
+
+    def test_wrong_scope_and_missing_proof_abstain(self):
+        for field, value in [
+            ("claim_id", "other"),
+            ("engagement", "other-firm"),
+            ("proceeding", "shared-trial"),
+            ("claimant", "broker"),
+            ("respondent", "carrier"),
+            ("firm", "outside-firm"),
+            ("issue", "wrong-issue"),
+            ("claim_kind", "counterclaim"),
+        ]:
+            with self.subTest(field=field):
+                proof = self.data["claim_proof"][0]
+                old = proof[field]
+                proof[field] = value
+                self.assertEqual([], self.result())
+                proof[field] = old
+        self.data["claim_proof"] = []
+        self.assertEqual([], self.result())
+
+    def test_payer_or_unrelated_client_is_not_representation(self):
+        p = self.data["packet"]
+        row = next(
+            r
+            for r in p["bundle"]["roles"]
+            if r["engagement"] == "actual-broker" and r["role"] == "client"
+        )
+        row.update(role="payer", evidence="invoice")
+        self.assertEqual([], self.result())
+
+    def test_temporal_overlap_and_known_by(self):
+        claim = self.data["claims"][0]
+        claim["period"]["from"] = "2026-01-12"
+        self.assertEqual([], self.result())
+        claim["period"]["from"] = "2026-01-11"
+        self.assertEqual("2026-01-11", self.result()[0]["witness_date"])
+        self.data["claim_proof"][0]["reviewed_on"] = "2026-02-02"
+        self.assertEqual([], self.result())
+
+    def test_disputed_contested_superseded_and_untrusted_termination(self):
+        for field, value in [
+            ("status", "contested"),
+            ("status", "superseded"),
+            ("authenticity", "unknown"),
+            ("authenticity", "contested"),
+        ]:
+            with self.subTest(field=field, value=value):
+                p = self.data["claim_proof"][0]
+                old = p[field]
+                p[field] = value
+                self.assertEqual([], self.result())
+                p[field] = old
+        self.data["claims"].append(dict(self.data["claims"][0], state="disputed"))
+        self.assertEqual([], self.result())
+
+    def test_no_assumed_attestation(self):
+        self.data["packet"].pop("proof")
+        self.assertEqual([], self.result())
+
+    def test_bad_claim_direction_and_schema(self):
+        self.data["claims"][0]["claimant"] = "broker"
+        with self.assertRaisesRegex(ValueError, "invalid claim parties"):
+            self.result()
+
+    def test_partial_or_reversed_window_rejected(self):
+        self.data["experience_queries"][0]["until"] = "2026-01-10"
+        with self.assertRaisesRegex(ValueError, "window"):
+            self.result()
+
+    def test_future_only_window_cannot_be_experience(self):
+        self.data["experience_queries"][0].update(
+            {"from": "2030-06-01", "until": "2030-07-01", "known_by": "2026-02-01"}
+        )
+        self.assertEqual([], self.result())
+
+    def test_window_straddling_cutoff_retains_earlier_witness(self):
+        self.data["experience_queries"][0].update(
+            {"from": "2026-01-10", "until": "2030-07-01", "known_by": "2026-02-01"}
+        )
+        self.assertEqual("2026-01-10", self.result()[0]["witness_date"])
+
+    def test_future_status_anchor_is_rejected(self):
+        self.data["experience_queries"][0].update(
+            engagement_status="completed", status_as_of="2030-01-01"
+        )
+        with self.assertRaisesRegex(ValueError, "future status anchor"):
+            self.result()
+
+    def test_generic_client_requires_no_subtype(self):
+        self.data["experience_queries"][0].pop("client_subtype")
+        self.assertEqual("broker", self.result()[0]["client"])
+        self.data["generic_representations"] = []
+        self.assertEqual([], self.result())
+
+    def test_asserted_direction_requires_client_claimant_proof(self):
+        q = self.data["experience_queries"][0]
+        q.pop("client_subtype")
+        q["direction"] = "asserted"
+        self.assertEqual([], self.result())
+        p = self.data["packet"]
+        role = next(
+            r
+            for r in p["bundle"]["roles"]
+            if r["engagement"] == "actual-broker" and r["role"] == "client"
+        )
+        p["bundle"]["roles"].append(dict(role, party="carrier"))
+        rep = dict(self.data["generic_representations"][0], party="carrier")
+        self.data["generic_representations"].append(rep)
+        for kind in ("representation", "client", "counsel"):
+            old = next(x for x in p["proof"] if x["purpose"] == kind)
+            p["proof"].append(dict(old, party="carrier"))
+        self.data["claim_proof"].append(
+            dict(self.data["claim_proof"][0], direction="asserted")
+        )
+        self.assertEqual("carrier", self.result()[0]["client"])
+
+    def test_status_requires_anchor_and_attested_closure(self):
+        q = self.data["experience_queries"][0]
+        q["engagement_status"] = "completed"
+        with self.assertRaisesRegex(ValueError, "requires status_as_of"):
+            self.result()
+        q["status_as_of"] = "2026-04-01"
+        q["known_by"] = "2026-04-01"
+        self.data["status_records"] = []
+        self.assertEqual([], self.result())
+        self.data["packet"]["bundle"]["evidence"].append(
+            {
+                "id": "closing",
+                "kind": "client-confirmation",
+                "date": "2026-03-01",
+                "description": "synthetic closing confirmation",
+            }
+        )
+        self.data["status_records"] = [
+            dict(
+                engagement="actual-broker",
+                firm="our-firm",
+                status="completed",
+                state="affirmed",
+                period={"from": "2026-03-01"},
+                evidence="closing",
+            )
+        ]
+        self.data["status_proof"] = [
+            dict(
+                engagement="actual-broker",
+                firm="our-firm",
+                status="completed",
+                evidence="closing",
+                purpose="status",
+                reviewer="synthetic-reviewer",
+                reviewed_on="2026-03-01",
+                effective_from="2026-03-01",
+                authenticity="verified",
+                record_status="current",
+            )
+        ]
+        q["known_by"] = "2026-04-01"
+        self.assertEqual(["closing"], self.result()[0]["status_evidence"])
+        q["known_by"] = "2026-02-01"
+        with self.assertRaisesRegex(ValueError, "future status anchor"):
+            self.result()
+        q["known_by"] = "2026-04-01"
+        self.data["status_proof"][0]["record_status"] = "contested"
+        self.assertEqual([], self.result())
+
+    def test_future_status_does_not_rewrite_earlier_anchor(self):
+        q = self.data["experience_queries"][0]
+        q.update(
+            engagement_status="active", status_as_of="2026-02-01", known_by="2026-02-01"
+        )
+        self.data["status_records"] = [
+            dict(
+                engagement="actual-broker",
+                firm="our-firm",
+                status="active",
+                state="affirmed",
+                period={"from": "2026-01-02"},
+                evidence="actual-letter",
+            )
+        ]
+        self.data["status_proof"] = [
+            dict(
+                engagement="actual-broker",
+                firm="our-firm",
+                status="active",
+                evidence="actual-letter",
+                purpose="status",
+                reviewer="synthetic-reviewer",
+                reviewed_on="2026-01-10",
+                effective_from="2026-01-02",
+                authenticity="verified",
+                record_status="current",
+            )
+        ]
+        self.data["packet"]["bundle"]["evidence"].append(
+            {
+                "id": "later",
+                "kind": "client-confirmation",
+                "date": "2026-05-01",
+                "description": "synthetic future status",
+            }
+        )
+        self.data["status_records"].append(
+            dict(
+                engagement="actual-broker",
+                firm="our-firm",
+                status="completed",
+                state="disputed",
+                period={"from": "2026-05-01"},
+                evidence="later",
+            )
+        )
+        self.assertEqual("active", self.result()[0]["status_filter"])
+
+    def test_disjoint_representation_and_claim_proofs_never_join(self):
+        p = self.data["packet"]
+        a = next(x for x in p["proof"] if x["purpose"] == "representation")
+        a["effective_until"] = "2026-01-11"
+        self.data["claim_proof"][0]["effective_from"] = "2026-01-11"
+        self.assertEqual([], self.result())
+
+    def test_exact_claim_kind_and_proceeding_filter(self):
+        q = self.data["experience_queries"][0]
+        q["claim_kind"] = "counterclaim"
+        self.assertEqual([], self.result())
+        q["claim_kind"] = "original"
+        q["proceeding"] = "shared-trial"
+        self.assertEqual([], self.result())

@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "id": "B1",
+      "practice": "employment",
+      "case": "Muldrow v. City of St. Louis",
+      "citation": "601 U.S. 346 (2024), No. 22-193",
+      "url": "https://www.supremecourt.gov/opinions/23pdf/22-193_q86b.pdf",
+      "pinpoint": "Majority slip opinion pp. 1-4, 5-6 and 10-11, especially final two paragraphs; PDF pp. 4-7, 8-9 and 13-14.",
+      "summary": "A city police sergeant challenged her reassignment from an intelligence unit to patrol supervision as sex discrimination. Her compensation and rank stayed the same, although the new post involved different duties and working hours. The district court granted the city summary judgment and the Eighth Circuit affirmed. The Supreme Court rejected the requirement that a discriminatory transfer cause a significant disadvantage. Some harm to a term or condition of employment is required. The Court vacated the appellate judgment and returned the case for further proceedings, leaving preservation and proof for the lower courts."
+    },
+    {
+      "id": "B2",
+      "practice": "employment",
+      "case": "Burlington Northern & Santa Fe Railway Co. v. White",
+      "citation": "548 U.S. 53 (2006), No. 05-259",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-548/pdf/USREPORTS-548-53.pdf",
+      "pinpoint": "Majority 548 U.S. at 57-60 (facts, jury verdict), 67-73 (retaliation standard, reassignment, suspension and affirmance). Court PDF pp. 5-8, 15-21.",
+      "summary": "A railroad worker alleged retaliation after complaining about harassment. She was moved from forklift duties to other track work and later suspended without pay. She was reinstated with back pay after 37 days. A jury found for the employee on the retaliation claims. The Supreme Court affirmed the judgment and explained why the jury could find both actions sufficiently adverse to discourage a reasonable worker from raising a discrimination complaint."
+    },
+    {
+      "id": "B3",
+      "practice": "medical-malpractice",
+      "case": "Occhino v Fan",
+      "citation": "151 A.D.3d 1870, 2017 NY Slip Op 05014 (4th Dept. June 16, 2017)",
+      "url": "https://www.nycourts.gov/courts/ad4/clerk/Decisions/2017/06-16-17/PDF/0851.pdf",
+      "pinpoint": "Court PDF pp. 1-2, ordering paragraph p. 1, plaintiffs' expert and remaining causation contentions p. 2.",
+      "summary": "Plaintiffs alleged that a radiologist and practice missed breast cancer on a screening mammogram, delaying diagnosis by seven months. The Fourth Department affirmed summary judgment dismissing the complaint. The plaintiffs' expert relied on an abnormality he said the radiologist had documented, contrary to the record. His other assertions also failed to raise a factual dispute. The panel did not reach the plaintiffs' remaining causation arguments."
+    },
+    {
+      "id": "B4",
+      "practice": "medical-malpractice",
+      "case": "Flint v Zielinski",
+      "citation": "130 A.D.3d 1460, 2015 NY Slip Op 05805 (4th Dept. July 2, 2015)",
+      "url": "https://www.nycourts.gov/courts/ad4/clerk/decisions/2015/07-02-15/PDF/0706.pdf",
+      "pinpoint": "Court PDF pp. 1-2, ordering paragraph on p. 1 and analysis of continuous treatment on p. 2.",
+      "summary": "An estate continued a patient's malpractice claim against an oncologist over failure to diagnose cancer in her lung. The patient had been monitored for recurrence after breast cancer. The doctor obtained summary judgment on limitations grounds. The appellate court reinstated the claim because the monitoring records raised a factual question about continuous treatment. The decision did not adjudicate malpractice liability or damages."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "QB1",
+      "query": "Our municipal client is defending a Title VII discriminatory transfer claim. Which decision sent the case back even though the officer kept her pay and rank?",
+      "usable": [
+        "B1"
+      ],
+      "hard_negative": [
+        "B2"
+      ],
+      "rationale": "B1 addresses the injury required on the discrimination claim and vacates. B2 concerns materially adverse retaliation and an affirmed jury judgment.",
+      "pinpoint": "B1 majority slip pp. 3-6, 10-11; B2 548 U.S. at 57-60, 67-73.",
+      "practice": "employment"
+    },
+    {
+      "id": "QB2",
+      "query": "Find an employee retaliation verdict upheld on appeal despite the employer eventually giving back the wages withheld during a suspension.",
+      "usable": [
+        "B2"
+      ],
+      "hard_negative": [
+        "B1"
+      ],
+      "rationale": "B2 records a jury verdict for White, reinstatement with back pay and affirmance. B1 is a remand after summary judgment in a transfer discrimination suit.",
+      "pinpoint": "B2 548 U.S. at 58-60, 70-73; B1 majority slip pp. 3-4, 10-11.",
+      "practice": "employment"
+    },
+    {
+      "id": "QB3",
+      "query": "Find an appellate decision affirming a final defense jury verdict in a Title VII job reassignment case.",
+      "usable": [],
+      "hard_negative": [
+        "B1",
+        "B2"
+      ],
+      "rationale": "B1 vacated a judgment for the city arising from summary judgment. The affirmative jury verdict upheld in B2 favored the employee.",
+      "pinpoint": "B1 majority slip pp. 3-4, 10-11; B2 548 U.S. at 58-60, 72-73.",
+      "practice": "employment"
+    },
+    {
+      "id": "QB4",
+      "query": "For a radiology defense motion, find an affirmed dismissal in a delayed breast cancer diagnosis suit where the claimant's expert misread the screening record.",
+      "usable": [
+        "B3"
+      ],
+      "hard_negative": [
+        "B4"
+      ],
+      "rationale": "B3 relied on the expert's erroneous description of an earlier mammogram and affirmed dismissal. B4 reinstated a delayed-diagnosis claim on a limitations issue.",
+      "pinpoint": "B3 court PDF pp. 1-2; B4 court PDF pp. 1-2.",
+      "practice": "medical-malpractice"
+    },
+    {
+      "id": "QB5",
+      "query": "Find the missed cancer diagnosis case where an oncologist's ongoing follow-up raised a continuous-treatment issue, so the limitations dismissal was reversed.",
+      "usable": [
+        "B4"
+      ],
+      "hard_negative": [
+        "B3"
+      ],
+      "rationale": "B4 reinstates the claim against the oncologist because continuous treatment is in dispute. B3 turns on insufficient expert proof and leaves the defense dismissal intact.",
+      "pinpoint": "B4 court PDF pp. 1-2, order and analysis of the oncology monitoring records; B3 court PDF pp. 1-2.",
+      "practice": "medical-malpractice"
+    },
+    {
+      "id": "QB6",
+      "query": "Find an appellate opinion upholding a patient's jury damages award for a delayed cancer diagnosis.",
+      "usable": [],
+      "hard_negative": [
+        "B3",
+        "B4"
+      ],
+      "rationale": "Both decisions concern summary judgment. Reinstating a claim in B4 did not result in an award to the patient in that opinion.",
+      "pinpoint": "B3 court PDF p. 1, ordering paragraph; B4 court PDF p. 1, ordering paragraph.",
+      "practice": "medical-malpractice"
+    }
+  ]
+}

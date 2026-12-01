@@ -1,0 +1,242 @@
+"""Open development probes for search requirements. Run before and after a repair.
+
+From the package root:
+  python -B qa/probe_search_requirements.py --sali-owl ../sali-v2.0.0-LMSS.owl
+The JSON report goes to stdout. Exit 1 means at least one expectation is unmet.
+"""
+import argparse
+from copy import deepcopy
+import hashlib
+import json
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "reference"))
+from evidence_anchors import anchor_text
+from evidence_search import EvidenceSearch
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+REASON_CODES = frozenset({"unsupported_filing_forum", "unsupported_filing_date", "unsupported_disjunction",
+                          "unsupported_motion_outcome", "unsupported_qualifier"})
+REASON_DETAILS = {
+    "unsupported_filing_forum": ("filing record", "filing evidence", "tribunal", "jurisdiction evidence"),
+    "unsupported_filing_date": ("effective", "observation", "filing record", "filing evidence"),
+    "unsupported_disjunction": ("separate requests", "structured or", "separate searches"),
+    "unsupported_motion_outcome": ("reviewed outcome", "linked outcome", "outcome evidence", "specific request"),
+    "unsupported_qualifier": ("reviewed evidence", "specific evidence"),
+}
+QUALIFICATION = re.compile(r"\b(?:cannot|unable|unsupported|unknown|unavailable|requires?|needed|need|not (?:established|supported|verified|provided|available)|does not (?:establish|verify|support))\b", re.I)
+
+
+def grade(result, corpus, expected, expected_scopes, *, reason_terms=(), reason_codes=(), query="", must_explain_empty=False):
+    """Expected maps hit IDs to (kind, claim, source, quote) tuples for these fixed sources."""
+    hits = result["matches"]
+    ids = [hit["id"] for hit in hits]
+    sources = {row["id"]: row for row in corpus}
+    proofs = []
+    status = result["status"]
+    if not hits:
+        reason = result.get("reason") or ""
+        # A generic prefix plus an echoed question carries no explanation.
+        residue = re.sub(re.escape(query), "", reason, flags=re.I) if query else reason
+        residue = re.sub(r"unsupported requirements? in (?:the )?query\s*:?", "", residue, flags=re.I)
+        codes = result.get("reason_codes")
+        valid_codes = (isinstance(codes, list) and all(isinstance(code, str) and code in REASON_CODES for code in codes)
+                       and len(codes) == len(set(codes)) and set(reason_codes) <= set(codes))
+        explains = (bool(reason_codes) and valid_codes and bool(QUALIFICATION.search(residue)) and
+                    any(re.search(r"\b" + re.escape(term) + r"\b", residue, re.I) for term in reason_terms) and
+                    all(any(detail in residue.casefold() for detail in REASON_DETAILS[code]) for code in reason_codes))
+        if status == "unavailable" and explains:
+            return "explicitly-deferred", proofs
+        if not expected and status == "no-supported-match" and (not must_explain_empty or explains):
+            return "fulfilled", proofs
+        return "unmet", proofs
+
+    correct = status == "evidence-backed-fixture-match" and len(ids) == len(expected) and set(ids) == set(expected)
+    for hit in hits:
+        hit_id = hit["id"]
+        scope = (hit.get("engagement"), hit.get("proceeding"))
+        correct = correct and scope == expected_scopes.get(hit_id)
+        assertions = [("term", term["iri"], anchor) for term in hit.get("terms", []) for anchor in term["evidence"]]
+        assertions.extend(("source-fact", fact["label"], anchor)
+                          for fact in hit.get("source_facts", []) for anchor in fact["evidence"])
+        role = result.get("requested_representation", {})
+        assertions.extend(("representation", (role.get("firm"), role.get("client")), anchor)
+                          for anchor in hit.get("representation_evidence", []))
+        actual = set()
+        for kind, claim, anchor in assertions:
+            source = sources.get(anchor["source_id"])
+            valid, quote = False, None
+            if source is not None:
+                text = source["text"]
+                quote = text[anchor["start"]:anchor["end"]]
+                try:
+                    valid = anchor == anchor_text(source_id=source["id"], text=text, quote=quote, start=anchor["start"])
+                except ValueError:
+                    pass
+            correct = correct and valid
+            actual.add((kind, claim, anchor["source_id"], quote))
+            proofs.append(dict(hit=hit_id, kind=kind, claim=claim, source=anchor["source_id"],
+                               span=anchor["span_id"], quote=quote, valid=valid))
+        correct = correct and actual == expected.get(hit_id)
+    return ("fulfilled" if correct else "unmet"), proofs
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", type=Path, required=True)
+    args = parser.parse_args()
+    fixture = ROOT / "reference" / "search-example.json"
+    base = json.loads(fixture.read_text(encoding="utf-8-sig"))["cases"]
+    hotel, carrier = (row["id"] for row in base)
+    cutoffs = {"as_of": "2026-06-20", "known_by": "2026-06-20"}
+    pair = {"firm": "Atlas Counsel", "client": "Shore Hotel"}
+    outcomes = []
+    entries = json.loads((ROOT / "reference" / "sali-search-lexicon.json").read_text(encoding="utf-8-sig"))["entries"]
+    iris = {entry["label"]: entry["iri"] for entry in entries}
+    term_requirements = {
+        hotel: ("Deposition Transcript", "deposition transcript"),
+        carrier: ("Deposition", "deposition event"),
+    }
+    role_requirements = {
+        hotel: (("atlas counsel", "shore hotel"), "Atlas Counsel represented Shore Hotel"),
+        carrier: (("harper counsel", "delta indemnity"), "Harper Counsel represented Delta Indemnity"),
+    }
+    captures = {}
+
+    def run(engine, corpus, name, query, expected, *, reason_terms=(), reason_codes=(), scope=None,
+            rationale, role_source=None, must_explain_empty=False, outcome_quote=None):
+        controls = {**cutoffs, **(scope or {})}
+        needs = {}
+        scopes = {}
+        for hit_id in expected:
+            label, quote = term_requirements.get(hit_id, ("Motion for Summary Judgment", "Motion for summary judgment"))
+            needs[hit_id] = {("term", iris[label], hit_id, quote)}
+            if role_source:
+                required_pair, role_quote = role_requirements[hit_id]
+                needs[hit_id].add(("representation", required_pair, role_source, role_quote))
+            if outcome_quote:
+                needs[hit_id].add(("source-fact", "granted", hit_id, outcome_quote))
+            row = next(row for row in corpus if row["id"] == hit_id)
+            scopes[hit_id] = (row["engagement"], row["proceeding"])
+        result = engine.search(query, **controls)
+        options = dict(reason_terms=reason_terms, reason_codes=reason_codes, query=query, must_explain_empty=must_explain_empty)
+        disposition, proofs = grade(result, corpus, needs, scopes, **options)
+        captures[name] = (result, corpus, needs, scopes, options)
+        outcomes.append(dict(case=name, query=query, controls=controls, rationale=rationale,
+                             expected_proof={i: sorted(v) for i, v in needs.items()}, expected_scope=scopes,
+                             deferral_reason_terms=reason_terms, required_reason_codes=reason_codes, must_explain_empty=must_explain_empty,
+                             status=result["status"], ids=[hit["id"] for hit in result["matches"]],
+                             reason=result.get("reason"), reason_codes=result.get("reason_codes"), evidence=proofs, disposition=disposition))
+
+    engine = EvidenceSearch(args.sali_owl, base)
+    transcript = "Find a deposition transcript"
+    event = "Find a deposition event"
+    run(engine, base, "document-control", transcript, [hotel], rationale="Only the hotel file contains the transcript.")
+    run(engine, base, "event-control", event, [carrier], rationale="Only the coverage file records the deposition event as a tag.")
+    run(engine, base, "unknown-forum", transcript + " filed in Alaska", [], must_explain_empty=True,
+        reason_terms=("jurisdiction", "forum", "filing location"), reason_codes=("unsupported_filing_forum",),
+        rationale="Neither record establishes filing in Alaska.")
+    run(engine, base, "unknown-filing-date", transcript + " filed before 2020", [], must_explain_empty=True,
+        reason_terms=("filing date", "date of filing"), reason_codes=("unsupported_filing_date",),
+        rationale="The supplied cutoffs concern visibility. Neither record establishes a pre-2020 filing.")
+    run(engine, base, "observed-date-control", transcript + " observed by the end of 2025", [],
+        rationale="Both records were observed in 2026, so an observed-year visibility cutoff excludes them.")
+    run(engine, base, "either-document-or-event", transcript + " or a deposition event", [hotel, carrier],
+        reason_terms=("disjunction", "boolean or", "alternatives", "structured or"), reason_codes=("unsupported_disjunction",), rationale="Either suffices. Unsupported OR must be disclosed instead of an apparent empty search.")
+    run(engine, base, "explicit-carrier", event, [carrier],
+        scope={"firm": "Harper Counsel", "client": "Delta Indemnity"}, role_source=carrier,
+        rationale="An affirmed source identifies the named parties.")
+    run(engine, base, "carrier-in-prose", event + " where Harper Counsel represented Delta Indemnity", [carrier], role_source=carrier,
+        rationale="Same firm and client as the explicit-fields control. Indemnity occurs in the client's name.")
+    run(engine, base, "role-on-document", transcript, [hotel], scope=pair, role_source=hotel,
+        rationale="The same record supplies both the document and the representation evidence.")
+
+    split = deepcopy(base)
+    letter = deepcopy(split[0])
+    letter.update(id="hotel-engagement-letter", tags=[], text="Atlas Counsel represented Shore Hotel in Tort Trial.")
+    split[0]["text"] = split[0]["text"].split(". ", 1)[1]
+    split[0]["representation"] = []
+    split.append(letter)
+    run(EvidenceSearch(args.sali_owl, split), split, "role-on-related-record", transcript, [hotel],
+        scope=pair, role_source=letter["id"],
+        rationale="Independent documents prove the transcript and client for the identical engagement and proceeding.")
+    foreign = deepcopy(split)
+    foreign[-1]["engagement"] = "other-engagement"
+    run(EvidenceSearch(args.sali_owl, foreign), foreign, "role-on-unrelated-record", transcript, [], scope=pair,
+        rationale="Identical party names and proceeding text cannot bridge distinct engagements.")
+
+    misassigned = deepcopy(base)
+    misassigned[0]["text"] = misassigned[0]["text"].replace("A deposition transcript is present. ", "")
+    misassigned[0]["tags"][1]["quote"] = "The carrier paid defense invoices."
+    run(EvidenceSearch(args.sali_owl, misassigned), misassigned, "irrelevant-but-valid-span", transcript, [],
+        rationale="The document tag cites only a payment sentence. The synthetic source supplies no transcript evidence.")
+
+    motions = []
+    for name, history in [
+        ("granted", "The insurer filed the motion. The court granted it in a signed order."),
+        ("denied", "The insurer filed the motion. The court denied it in a signed order."),
+        ("draft", "Counsel prepared a draft for discussion. It was never filed or decided."),
+    ]:
+        doc = deepcopy(base[0])
+        doc.update(id="property-" + name, engagement="property-" + name, proceeding="Property Action",
+                   text="Wind damage to a warehouse. Motion for summary judgment. " + history,
+                   representation=[], tags=[{"facet": "document", "label": "Motion for Summary Judgment",
+                                             "quote": "Motion for summary judgment"}])
+        motions.append(doc)
+    engine = EvidenceSearch(args.sali_owl, motions)
+    run(engine, motions, "all-motions", "Show me the motion for summary judgment", [m["id"] for m in motions],
+        rationale="Each file contains that type of work product, including a draft.")
+    run(engine, motions, "winning-motion", "Show me the motion for summary judgment the court granted in the wind damage files",
+        ["property-granted"], reason_terms=("outcome", "disposition"), reason_codes=("unsupported_motion_outcome",), outcome_quote="The court granted it in a signed order.",
+        rationale="Only the granted motion fits. The denied motion and unfiled draft are plausible but unusable precedents for this request.")
+    counts = {v: sum(r["disposition"] == v for r in outcomes) for v in ("fulfilled", "explicitly-deferred", "unmet")}
+    # Deliberate corruption of a correct answer tests the diagnostic itself.
+    good, corpus, needs, scopes, options = captures["role-on-document"]
+    role_hit = good["matches"][0]
+    mutations = {}
+    for change in ("return nothing", "wrong proceeding", "duplicate hit", "wrong role evidence", "wrong SALI ID"):
+        bad = deepcopy(good)
+        hit = bad["matches"][0]
+        if change == "return nothing":
+            bad.update(matches=[], status="no-supported-match")
+        elif change == "wrong proceeding":
+            hit["proceeding"] = "Coverage Trial"
+        elif change == "duplicate hit":
+            bad["matches"].append(deepcopy(hit))
+        elif change == "wrong role evidence":
+            hit["representation_evidence"] = role_hit["terms"][0]["evidence"]
+        else:
+            hit["terms"][0]["iri"] = iris["Trial Transcript"]
+        mutations[change] = grade(bad, corpus, needs, scopes, **options)[0] == "unmet"
+    _, corpus, needs, scopes, options = captures["unknown-forum"]
+    empty = dict(status="unavailable", matches=[], reason="parser error")
+    mutations["off-topic abstention"] = grade(empty, corpus, needs, scopes, **options)[0] == "unmet"
+    specific = {**empty, "reason": "Cannot verify filing jurisdiction without reviewed filing evidence",
+                "reason_codes": ["unsupported_filing_forum"]}
+    targeted_deferral = grade(specific, corpus, needs, scopes, **options)[0] == "explicitly-deferred"
+    for label, changed in (
+        ("missing reason code", {k:v for k,v in specific.items() if k != "reason_codes"}),
+        ("wrong reason code", {**specific, "reason_codes":["unsupported_filing_date"]}),
+        ("unknown reason code", {**specific, "reason_codes":["unsupported_filing_forum", "invented"]}),
+        ("generic question echo", {**specific, "reason":"unsupported requirements in query: " + options["query"]}),
+        ("generic unsupported label", {**specific, "reason":"Unsupported filing jurisdiction"}),
+    ):
+        mutations[label] = grade(changed, corpus, needs, scopes, **options)[0] == "unmet"
+    print(json.dumps({"kind": "open synthetic diagnostics", "sha256": {
+        "probe": sha(Path(__file__)), "engine": sha(ROOT / "reference" / "evidence_search.py"),
+        "anchor": sha(ROOT / "reference" / "evidence_anchors.py"),
+        "lexicon": sha(ROOT / "reference" / "sali-search-lexicon.json"),
+        "fixture": sha(fixture), "owl": sha(args.sali_owl)}, "counts": counts, "cases": outcomes,
+        "deliberately_bad_answers_rejected": mutations, "specific_deferral_recognized": targeted_deferral}, indent=2))
+    return int(counts["unmet"] > 0 or not all(mutations.values()) or not targeted_deferral)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

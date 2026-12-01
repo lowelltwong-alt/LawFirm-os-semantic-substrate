@@ -1,0 +1,28 @@
+import unittest
+import screen
+class ScreeningTest(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  cls.nodes=screen.extract.load();cls.inputs=screen.load_inputs();cls.results=screen.build(cls.nodes,cls.inputs)
+ def test_scope_and_no_automatic_mapping(self):
+  self.assertEqual(len(self.results),124)
+  self.assertTrue(all(not x['mapping_approved'] for x in self.results))
+  self.assertEqual({x['id'] for x in self.results},{x['id'] for x in self.inputs})
+ def test_composite_cannot_collapse_to_one_agency(self):
+  r=next(x for x in self.results if x['label']=='EEOC and state/local FEPAs')
+  self.assertTrue(r['composite_lexical_flag']);self.assertIn('retain family scope',r['family_scope'])
+  self.assertFalse(r['mapping_approved']);self.assertTrue(any('Equal Employment Opportunity Commission' in c['label'] for c in r['candidates']))
+ def test_practice_forum_document_collision(self):
+  def one(label):return next((i,v) for i,v in self.nodes.items() if label in v['labels'])
+  pi,p=one('Mediation Practice');fi,f=one('Mediation Forum');ai,a=one('Arbitration Award')
+  self.assertEqual(len({pi,fi,ai}),3)
+  self.assertTrue(any('Practice' in lab for x in p['parents'] for lab in self.nodes.get(x,{}).get('labels',[])))
+  self.assertTrue(any('Forum' in lab for x in f['parents'] for lab in self.nodes.get(x,{}).get('labels',[])))
+  # The award has remedy ancestry: do not force it to be a document merely from the word award.
+  self.assertTrue(any('Remedies' in lab for x in a['parents'] for lab in self.nodes.get(x,{}).get('labels',[])))
+ def test_matching_item_does_not_turn_proceeding_into_document(self):
+  matches=[x for x in self.results if x['kind']=='family_item' and x['label']=='investigation']
+  self.assertTrue(matches)
+  self.assertTrue(all(not r['mapping_approved'] for r in matches))
+  self.assertTrue(any(c['label']=='Investigation Practice' for r in matches for c in r['candidates']))
+if __name__=='__main__':unittest.main()

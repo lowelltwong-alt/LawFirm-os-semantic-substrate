@@ -1,0 +1,158 @@
+{
+  "release": "v2.0.0",
+  "synthetic": true,
+  "assignments": [
+    {
+      "id": "hotel-negligent-security",
+      "iri": "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5",
+      "facet": "claim",
+      "engagement": "underlying-defense",
+      "proceeding": "tort-trial",
+      "effective": "2026-02-03",
+      "observed": "2026-02-03",
+      "evidence": [
+        "defense-letter",
+        "trial-pleading"
+      ],
+      "basis": "explicit",
+      "review": "accepted",
+      "access": "public-synthetic"
+    },
+    {
+      "id": "carrier-defense-obligation",
+      "iri": "http://lmss.sali.org/RBluMnjS1pikwQisQrzYrOn",
+      "facet": "claim",
+      "engagement": "coverage-declaration",
+      "proceeding": "coverage-trial",
+      "effective": "2026-02-12",
+      "observed": "2026-02-12",
+      "evidence": [
+        "coverage-letter",
+        "declaratory-docket"
+      ],
+      "basis": "explicit",
+      "review": "accepted",
+      "access": "public-synthetic"
+    },
+    {
+      "id": "retailer-privacy-advice",
+      "iri": "http://lmss.sali.org/R8hJCf4Ih6iuFXsxeK7e6zU",
+      "facet": "area-of-law",
+      "engagement": "notice-advice",
+      "proceeding": null,
+      "effective": "2026-03-01",
+      "observed": "2026-03-01",
+      "evidence": [
+        "privacy-letter"
+      ],
+      "basis": "explicit",
+      "review": "accepted",
+      "access": "public-synthetic"
+    },
+    {
+      "id": "hotel-appellate-work",
+      "iri": "http://lmss.sali.org/RBKT1I6J8ce2Gs6xwwFcUTr",
+      "facet": "service",
+      "engagement": "underlying-defense",
+      "proceeding": "tort-appeal",
+      "effective": "2026-06-04",
+      "observed": "2026-06-04",
+      "evidence": [
+        "defense-letter",
+        "appeal-docket"
+      ],
+      "basis": "explicit",
+      "review": "accepted",
+      "access": "public-synthetic"
+    }
+  ],
+  "representation": [
+    {
+      "engagement": "underlying-defense",
+      "proceeding": null,
+      "firm": "our-firm",
+      "client": "hotel",
+      "effective": "2026-02-02",
+      "observed": "2026-02-02",
+      "evidence": [
+        "defense-letter"
+      ],
+      "status": "affirmed"
+    },
+    {
+      "engagement": "underlying-defense",
+      "proceeding": "tort-trial",
+      "firm": "our-firm",
+      "client": "hotel",
+      "effective": "2026-02-03",
+      "observed": "2026-02-03",
+      "evidence": [
+        "defense-letter",
+        "trial-pleading"
+      ],
+      "status": "affirmed"
+    },
+    {
+      "engagement": "underlying-defense",
+      "proceeding": "tort-appeal",
+      "firm": "our-firm",
+      "client": "hotel",
+      "effective": "2026-06-04",
+      "observed": "2026-06-04",
+      "evidence": [
+        "defense-letter",
+        "appeal-docket"
+      ],
+      "status": "affirmed"
+    },
+    {
+      "engagement": "coverage-declaration",
+      "proceeding": null,
+      "firm": "outside-firm",
+      "client": "carrier",
+      "effective": "2026-02-04",
+      "observed": "2026-02-04",
+      "evidence": [
+        "coverage-letter"
+      ],
+      "status": "affirmed"
+    },
+    {
+      "engagement": "coverage-declaration",
+      "proceeding": "coverage-trial",
+      "firm": "outside-firm",
+      "client": "carrier",
+      "effective": "2026-02-12",
+      "observed": "2026-02-12",
+      "evidence": [
+        "coverage-letter",
+        "declaratory-docket"
+      ],
+      "status": "affirmed"
+    },
+    {
+      "engagement": "first-party-advice",
+      "proceeding": null,
+      "firm": "our-firm",
+      "client": "carrier",
+      "effective": "2026-02-03",
+      "observed": "2026-02-03",
+      "evidence": [
+        "property-letter"
+      ],
+      "status": "affirmed"
+    },
+    {
+      "engagement": "notice-advice",
+      "proceeding": null,
+      "firm": "our-firm",
+      "client": "retailer",
+      "effective": "2026-03-01",
+      "observed": "2026-03-01",
+      "evidence": [
+        "privacy-letter"
+      ],
+      "status": "affirmed"
+    }
+  ]
+}

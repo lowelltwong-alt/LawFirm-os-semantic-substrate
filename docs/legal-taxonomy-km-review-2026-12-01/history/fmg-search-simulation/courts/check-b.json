@@ -1,0 +1,240 @@
+[
+  {
+    "state": "LA",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Louisiana.gov Judicial Branch expressly names Louisiana Supreme Court highest.",
+      "trial": "Same official overview lists 43 District Courts and separately lists family or juvenile courts. Constitution art. V addresses allocation of jurisdiction.",
+      "doc": "Legislature, CCP art. 891(A): names and domiciles, causes and material facts, and prayer for relief. A pleading does not establish service or judgment."
+    },
+    "corrections": {
+      "apex_url": "https://www.louisiana.gov/government/judicial-branch/"
+    }
+  },
+  {
+    "state": "ME",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Maine Judicial Branch SJC overview names the highest court and court of last resort.",
+      "trial": "Superior Court overview confirms trial court of general jurisdiction and sole jury-trial level. District Court civil work is nonjury.",
+      "doc": "Maine Rules of Civil Procedure, Chapter II, Rule 4 Process governs summons and service; issuance differs from proof of service and judgment."
+    }
+  },
+  {
+    "state": "MD",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Supreme Court of Maryland overview expressly names highest state court.",
+      "trial": "About Maryland Courts identifies Circuit Court and District Court as trial levels, major civil matters and juries in Circuit Court, and no District Court jury trials.",
+      "doc": "District Court forms index DC-002 describes requesting an order. The combined form contains separate service certification and order functions; the request alone proves neither service nor grant."
+    }
+  },
+  {
+    "state": "MA",
+    "apex_status": "supported",
+    "trial_status": "incorrect",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "Official About the Supreme Judicial Court identifies highest appellate court.",
+      "trial": "Official SJC procedural-amount order supersedes $25,000 with $50,000 effective January 1, 2020 for civil money-damages classification. Equitable relief is a separate category; Superior Court remains a Trial Court department.",
+      "doc": "Rule 5(d) explicitly requires a certificate pursuant to Mass. Rules of Electronic Filing Rule 7 for electronically filed documents. The general claim lacks this scope and the identity of Rule 7."
+    },
+    "corrections": {
+      "trial_url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-amount-in-controversy-requirement-under-gl-c-218-ss-19-and-gl-c-212-ss-3",
+      "local_note": "Superior Court is a Trial Court department that hears civil actions for equitable relief and is subject to a $50,000 procedural amount for civil money-damages actions under G.L. c. 212, § 3 and the SJC order.",
+      "doc_meaning": "Mass. R. Civ. P. 5(d) requires documents filed through the court's electronic filing system to be served and to include a certificate of service pursuant to Rule 7 of the Massachusetts Rules of Electronic Filing. Filing alone does not establish service."
+    }
+  },
+  {
+    "state": "MI",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "State Judicial Branch organization places Michigan Supreme Court above intermediate and trial courts.",
+      "trial": "Michigan Judicial Institute Civil Proceedings Benchbook, Circuit Court Subject-Matter Jurisdiction and MCL 600.605 support broad circuit jurisdiction; courts roster distinguishes trial types.",
+      "doc": "Michigan Court Rules 2.101(B) and 2.102(A) specify commencement by complaint filing and issuance of summons; this does not establish completed service."
+    },
+    "corrections": {
+      "apex_url": "https://www.michigan.gov/som/government/branches-of-government/judicial-branch"
+    }
+  },
+  {
+    "state": "MN",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Minnesota Supreme Court overview identifies court of last resort.",
+      "trial": "Judicial Branch Fast Facts identifies District Courts as trial level and its statewide district/county organization.",
+      "doc": "Civil Actions FAQ calls the affidavit proof of service and distinguishes it from the summons and complaint and from any merits adjudication."
+    },
+    "corrections": {
+      "doc_url": "https://mncourts.gov/help-topics/civil-actions/faqs"
+    }
+  },
+  {
+    "state": "MS",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Original court site blocked; Mississippi official government agency profile identifies the court of last resort.",
+      "trial": "Official Mississippi First Circuit About Circuit Courts describes civil, felony, and specified appellate work; original statewide trial page blocked.",
+      "doc": "Official Uniform Circuit and County Court Rules PDF Rule 2.06 covers service of copies and certification for papers after original pleading."
+    },
+    "corrections": {
+      "apex_url": "https://www.ms.gov/agencies/mississippi-supreme-court",
+      "trial_url": "https://www.firstcircuitcourt.ms.gov/about-circuit-courts"
+    }
+  },
+  {
+    "state": "MO",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Missouri Courts About the Courts identifies Missouri Supreme Court highest.",
+      "trial": "Same page explains three levels and names circuit trial subdivisions.",
+      "doc": "Missouri Rules governing Circuit Court civil procedure lists Rule 53 for commencement and Rule 55 for pleadings, including petition form. The petition is an initiating pleading rather than proof of service or adjudication."
+    },
+    "corrections": {
+      "doc_url": "https://www.courts.mo.gov/page.jsp?id=199606"
+    }
+  },
+  {
+    "state": "MT",
+    "apex_status": "supported",
+    "trial_status": "partial",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Montana Judicial Branch Civil Forms overview names Montana Supreme Court the highest court after original endpoint timed out.",
+      "trial": "Official Civil Forms says there are 22 judicial districts with general jurisdiction. Its sentence describes several counties per district, but actual county count varies; original directory was unavailable.",
+      "doc": "Civil Forms overview distinguishes a generally initiating complaint, family-type exceptions, and motions seeking action after initiation."
+    },
+    "corrections": {
+      "apex_url": "https://courts.mt.gov/Forms/CivilForms",
+      "trial_url": "https://courts.mt.gov/Forms/CivilForms",
+      "local_note": "Montana District Courts exercise general jurisdiction across 22 judicial districts. Use the underlying record to identify the district and county."
+    }
+  },
+  {
+    "state": "NE",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "Nebraska Judicial Branch official court overview material identifies Supreme Court as court of last resort.",
+      "trial": "District Court overview gives general trial jurisdiction and expressly mentions county and juvenile appeals.",
+      "doc": "§ 6-1112(a)(1)(A) says serve an answer within 30 days after service of summons and complaint or completion of service by publication. Include publication explicitly."
+    },
+    "corrections": {
+      "doc_meaning": "Nebraska Court Rule § 6-1112(a)(1)(A) generally requires service of an answer within 30 days after service of summons and complaint or completion of service by publication, subject to the rule's exceptions. The answer deadline does not simply run from filing."
+    }
+  },
+  {
+    "state": "NV",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Overview of Supreme Court and Court of Appeals names Nevada Supreme Court highest and describes case assignment.",
+      "trial": "Nevada Judicial Branch About the Nevada Judiciary identifies District Courts as general-jurisdiction trial courts.",
+      "doc": "Summons PDF pp. 1–2 expressly specifies the 21-day response period after service in that form; no universal deadline inferred."
+    },
+    "corrections": {
+      "trial_url": "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary"
+    }
+  },
+  {
+    "state": "NH",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "Official judiciary court history and Legislature RSA ch. 490 substantiate appellate supervisory authority; direct court endpoint blocked.",
+      "trial": "Official judiciary Superior Court page indexed as statewide general jurisdiction and jury trials; District Division remains a distinct trial level.",
+      "doc": "Indexed official Rule 4 supports complaint filing date and summons for service, but direct 403 prevented full current-text confirmation of deadline and hearing wording."
+    },
+    "corrections": {
+      "apex_url": "https://gc.nh.gov/rsa/html/li/490/490-mrg.htm",
+      "doc_meaning": "Superior Court Civil Rule 4 provides for a summons in preliminary process and identifies the complaint filing date. The summons alone does not establish completed service."
+    }
+  },
+  {
+    "state": "NJ",
+    "apex_status": "supported",
+    "trial_status": "partial",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "NJ Legislature Constitution art. VI §§ I, II and V names Supreme Court and establishes appeals to it from Appellate Division among others. Direct court page blocked.",
+      "trial": "Constitution art. VI § III separates Law, Chancery and Appellate divisions. Law Division Civil Part is officially documented. Superior Court as a whole has appellate functions, so trial identification should be division-specific.",
+      "doc": "Indexed official Form 11210 shows the Law Division Civil Part complaint caption. W.S. v. Hildreth, NJ Supreme Court A-46-21, separately confirms Rule 4:2-2 commencement on filing and illustrates that service is distinct. Direct PDF fetch was blocked, indexed official text supplied contents."
+    },
+    "corrections": {
+      "apex_url": "https://www.njleg.state.nj.us/constitution",
+      "trial": "Superior Court — Law Division and Chancery Division (trial divisions)",
+      "trial_url": "https://www.njleg.state.nj.us/constitution",
+      "local_note": "The Superior Court has Law and Chancery trial divisions and an Appellate Division. The Civil Part sits in the Law Division. Confirm venue and division from the record.",
+      "doc_meaning": "Form 11210 is a Superior Court Law Division Civil Part complaint. Rule 4:2-2 provides for commencing a civil action by filing a complaint. Filing does not establish service, proper jurisdiction, or merits.",
+      "doc_rule_url": "https://www.njcourts.gov/system/files/court-opinions/2023/a_46_21.pdf"
+    }
+  },
+  {
+    "state": "NM",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "First Judicial District overview's Supreme Court section names it the court of last resort.",
+      "trial": "First Judicial District court-system overview separates general-jurisdiction district trial courts, intermediate Court of Appeals and Supreme Court review. Civil appeal does not by itself identify the apex.",
+      "doc": "Fifth Judicial District page specifically identifies Civil Summons Form 4-206; it provides initial notice rather than proof of service or adjudication."
+    },
+    "corrections": {
+      "apex_url": "https://firstdistrict.nmcourts.gov/",
+      "doc_url": "https://fifthdistrict.nmcourts.gov/formsfiles/civil-summons-form-4-206/"
+    }
+  },
+  {
+    "state": "NY",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Unified Court System Appellate Courts identifies Court of Appeals as highest; intermediate and permission-to-appeal path applies in most situations.",
+      "trial": "Eighth Judicial District Court Structure distinguishes Supreme Court trial jurisdiction from other local courts.",
+      "doc": "Official court guidance explicitly says a summons with notice may commence an action as alternative to summons and complaint and includes brief case nature and relief; it does not establish venue or service."
+    }
+  },
+  {
+    "state": "NC",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Judicial Branch Supreme Court page names highest court and last word on state law.",
+      "trial": "Judicial Branch Superior Court page Civil section describes above-threshold cases; Small Claims guidance separates District Court and magistrate paths.",
+      "doc": "AOC-CV-100 official forms entry plus N.C.G.S. 1A-1 Rules 3 and 4 distinguish commencement and service of process; the summons is neither pleading, service proof, nor disposition."
+    },
+    "corrections": {
+      "doc_rule_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_1A.html"
+    }
+  },
+  {
+    "state": "ND",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Court System About Us calls Supreme Court the state's highest court and describes appellate jurisdiction.",
+      "trial": "Same source describes District Court as sole general-jurisdiction trial level; district courts can also review matters in a distinct appellate capacity.",
+      "doc": "Answering a District Court Civil Action, Why Isn’t the Case Number on the Summons and Complaint, expressly describes commencement by service and filing/case-number assignment afterward; summary is context-limited."
+    }
+  }
+]

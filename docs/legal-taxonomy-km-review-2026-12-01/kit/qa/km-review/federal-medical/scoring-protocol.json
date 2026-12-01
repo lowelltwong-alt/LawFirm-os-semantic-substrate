@@ -1,0 +1,14 @@
+{
+  "sealed_utc": "2026-12-01T21:29:47.490893+00:00",
+  "coding_readers": [
+    "b",
+    "c"
+  ],
+  "selection_reason": "B retained six prior judgments. C is a new blind reader of all eight. A's replacement-panel file had not appeared when this selection was made; preserve any subsequent A file as an extra audit only.",
+  "rule": "Use the practice only when B and C agree; derive search relevance only from the separately frozen source panel judgments. Compare keyword vs explicit-practice filter on the same eight full PDFs. Count useful first, useful in top three, no-answer leads, results displayed, and listed near misses displayed.",
+  "files": {
+    "fresh_public.py": "e5dddcb04849ec039b81c6364d6943378b437511411ba6e39be4ed85bb450a4a",
+    "federal-medical/source-lock.json": "34870f89a21e032de2846d1447d116a03b9702af529e568e28695c2f397dbf78",
+    "federal-medical/panel-review.md": "3231f2b6da3be97241e163462b2acf23157d2afaa025532e416a2e178b2d3dfb"
+  }
+}

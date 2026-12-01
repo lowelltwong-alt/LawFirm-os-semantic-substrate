@@ -1,0 +1,73 @@
+{
+  "scope": "synthetic rehearsal; target scheme is the local reference vocabulary",
+  "distinct_code_strings": 21,
+  "dictionary_sizes": [
+    20,
+    20
+  ],
+  "dictionary_versions": [
+    "2026-11-demo",
+    "2027-01-demo"
+  ],
+  "assignments": 26,
+  "derived_statuses_original": {
+    "mapped": 14,
+    "partial": 7,
+    "needs-review": 5
+  },
+  "lossy_inverse": {
+    "status": "needs-review",
+    "candidates": [
+      "DOC-17",
+      "DOC-ALT",
+      "DP-LOG"
+    ]
+  },
+  "withdrawal_changed_target_sets": [
+    "a-fleet-tort",
+    "a-second-fleet"
+  ],
+  "original_assignment_digest": "8b4c3703b80338d2337bb545434e2b3833297d4ea0fddf56c880b5a9d24647f2",
+  "projection_digests_before_withdrawn_restored": [
+    "e62bd72d51d9b8184bb00ff9dd91e9d36d01ddd5b72b0d7f89cbdb168ee39599",
+    "cd13272428d592eeafeb59b71289722ed40cf38874b78664baae1079a27eb71f",
+    "e62bd72d51d9b8184bb00ff9dd91e9d36d01ddd5b72b0d7f89cbdb168ee39599"
+  ],
+  "historical_report": {
+    "2026-11-demo": {
+      "ADR-MED": 1,
+      "APPEAL-X": 1,
+      "CARR-COV": 1,
+      "CITY-TORT": 1,
+      "DELAY-DX": 1,
+      "DOC-17": 1,
+      "DOC-ALT": 1,
+      "DP-LOG": 1,
+      "DUTY-OP": 1,
+      "EEOC-POS": 1,
+      "EMP-WAGE": 1,
+      "FLEET-TORT": 2,
+      "GC-DES": 1,
+      "GEN-DD": 1,
+      "GL-WALK": 1,
+      "PREM-NSEC": 1,
+      "PRIV-AD": 1,
+      "PROP-COV": 1,
+      "RESERVE": 1,
+      "WORK-DEP": 1
+    },
+    "2027-01-demo": {
+      "ADR-MED": 1,
+      "CARR-COV": 1,
+      "DOC-17": 1,
+      "DP-LOG": 1,
+      "FLEET-LIT": 1
+    }
+  },
+  "checks_passed": true,
+  "limitations": [
+    "No FMG codebook, billing system or document access.",
+    "Tests fixture-level mapping mechanics and manually specified examples. SALI equivalence, FMG code usage and real migration quality require separate evidence.",
+    "Rollback uses local serialized fixture snapshots; source system and production deployment were not exercised."
+  ]
+}

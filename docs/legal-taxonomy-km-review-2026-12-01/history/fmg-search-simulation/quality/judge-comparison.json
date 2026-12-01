@@ -1,0 +1,96 @@
+{
+  "pairs": 248,
+  "agreements": 237,
+  "either_relevant": 16,
+  "both_relevant": 14,
+  "disagreements": [
+    {
+      "query": "qd97a087",
+      "matter": "m989d6fe",
+      "question": "Find an engagement limited to trial advocacy, distinct from ongoing appellate representation.",
+      "text": "New counsel assumes responsibility for a commercial jury trial three weeks before voir dire after lead counsel withdraws.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "qd97a087",
+      "matter": "mc42a53e",
+      "question": "Find an engagement limited to trial advocacy, distinct from ongoing appellate representation.",
+      "text": "An insurer requests local trial counsel after prior lead counsel withdraws on the eve of jury selection in a catastrophic-injury case.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "qbaadb8b",
+      "matter": "m59a7824",
+      "question": "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+      "text": "A buyer alleges a portfolio company manipulated earn-out calculations after acquisition by shifting revenue into a later accounting period under the purchase agreement.",
+      "first": "yes",
+      "second": "uncertain"
+    },
+    {
+      "query": "q3018bd8",
+      "matter": "m883ddaf",
+      "question": "Has anyone handled real estate professional negligence claims?",
+      "text": "An association’s management company defended an owner’s claim that it mishandled requests for common-area repairs.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "q1c42bda",
+      "matter": "m466d429",
+      "question": "Find an environmental dispute over CERCLA arranger liability for waste sent to an off-site disposal facility.",
+      "text": "A former facility operator disputes CERCLA arranger liability, arguing its solvent waste was sent to a recycler rather than an off-site dump.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "q343465d",
+      "matter": "m7269bee",
+      "question": "Who has defended a hospital against a patient injury claim?",
+      "text": "A hospital faces a negligent-credentialing claim based on its review of a surgeon's prior privileges.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "q343465d",
+      "matter": "m8a11327",
+      "question": "Who has defended a hospital against a patient injury claim?",
+      "text": "A patient alleges a physician negligently delayed diagnosis during a hospital admission, worsening an otherwise treatable condition.",
+      "first": "uncertain",
+      "second": "no"
+    },
+    {
+      "query": "q343465d",
+      "matter": "m98322db",
+      "question": "Who has defended a hospital against a patient injury claim?",
+      "text": "A hospital faces negligent-credentialing allegations after granting privileges to a physician with prior disciplinary findings.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "qfcd354e",
+      "matter": "m0a2757a",
+      "question": "Has anyone handled accountant liability claims?",
+      "text": "An accounting practice retained counsel to respond to a regulator’s inquiry concerning its audit procedures.",
+      "first": "no",
+      "second": "uncertain"
+    },
+    {
+      "query": "qfcd354e",
+      "matter": "m976aa09",
+      "question": "Has anyone handled accountant liability claims?",
+      "text": "A tax preparation firm defended a client’s suit alleging an incorrectly prepared return resulted in penalties.",
+      "first": "yes",
+      "second": "uncertain"
+    },
+    {
+      "query": "q18cd9cd",
+      "matter": "m3e47238",
+      "question": "Find mass tort coordination without assuming class certification or a single class action.",
+      "text": "Patients allege a pharmaceutical manufacturer failed to warn of serious cardiac risks after long-term use of its widely prescribed medication.",
+      "first": "no",
+      "second": "uncertain"
+    }
+  ]
+}

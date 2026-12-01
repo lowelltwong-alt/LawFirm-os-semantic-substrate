@@ -1,0 +1,16 @@
+import unittest
+import generate as g
+PLACE='census2020:place:1221850'
+class ScenarioTests(unittest.TestCase):
+ def test_inventory_and_group_isolation(self):
+  o,q,r,t=g.source(); self.assertEqual((len({x['group'] for x in o.values()}),len(q),len(r)),(49,147,196))
+  rows=list(g.overlay(74,PLACE)); self.assertEqual(len(rows),12); self.assertEqual({x['group_id'] for x in rows},{74}); self.assertTrue(all(x['location']['location_id']==PLACE for x in rows))
+ def test_geo_and_relationship(self):
+  a=list(g.overlay(74,county_id='census2020:county:12041',intent='unusual')); self.assertTrue(a); self.assertIn(PLACE,{x['location']['location_id'] for x in a}); self.assertTrue(all(x['location']['relationship_county_id']=='census2020:county:12041' for x in a))
+  self.assertIn(PLACE,{x['location']['location_id'] for x in g.overlay(74,county_id='census2020:county:12075',intent='unusual')})
+ def test_invalid_ids_and_no_fuzzy_match(self):
+  for kw in ({'group':999,'place_id':PLACE},{'group':74,'place_id':'Fanning Springs'},{'group':74,'county_id':PLACE}):
+   with self.assertRaises(ValueError): list(g.overlay(**kw))
+ def test_tag_filter_and_no_labels(self):
+  rows=list(g.overlay(74,PLACE,tag='practice-transport')); self.assertTrue(rows); self.assertTrue(all('practice-transport' in x['native_tags'] for x in rows)); self.assertTrue(all('author_expected' not in x and 'relevance' not in x for x in rows))
+if __name__=='__main__': unittest.main()

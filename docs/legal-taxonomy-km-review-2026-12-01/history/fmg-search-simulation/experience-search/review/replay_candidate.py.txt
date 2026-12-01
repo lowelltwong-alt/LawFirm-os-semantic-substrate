@@ -1,0 +1,81 @@
+"""Read-only replay of frozen local candidate; writes receipts beside this script."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+REVIEW = Path(__file__).resolve().parent
+CANDIDATE = REVIEW.parent / "candidate"
+WORKSPACE = REVIEW.parents[2]
+OWL = WORKSPACE / "sali-v2.0.0-LMSS.owl"
+OWL_SHA256 = "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+COMMON = [
+    "test_engagement", "test_interop", "test_release", "optional_depth.test_depth",
+    "optional_depth.test_role_search", "optional_depth.test_scoped_proof",
+]
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def frozen_inputs():
+    result = []
+    for line in (CANDIDATE / "INPUTS-SHA256.txt").read_text(encoding="utf-8").splitlines():
+        expected, name = line.split("  ", 1)
+        path = CANDIDATE / name
+        actual = digest(path) if path.is_file() else None
+        result.append({"path": name, "expected": expected, "actual": actual, "matches": actual == expected})
+    return result
+
+
+def run(args, env):
+    process = subprocess.run(args, cwd=CANDIDATE, env=env, text=True, capture_output=True)
+    match = re.search(r"Ran (\d+) tests? in ", process.stderr)
+    return {"command": args, "cwd": str(CANDIDATE), "exit_code": process.returncode,
+            "test_count": int(match.group(1)) if match else None,
+            "stdout": process.stdout, "stderr": process.stderr}
+
+
+def main():
+    result = {"python": sys.version, "candidate": str(CANDIDATE), "owl": str(OWL),
+              "owl_expected_sha256": OWL_SHA256, "blockers": []}
+    try:
+        result["owl_actual_sha256"] = digest(OWL)
+        result["inputs_before"] = frozen_inputs()
+        if result["owl_actual_sha256"] != OWL_SHA256:
+            raise ValueError("pinned v2 OWL hash mismatch")
+        if not all(row["matches"] for row in result["inputs_before"]):
+            raise ValueError("candidate input hash mismatch before replay")
+        env = os.environ.copy()
+        env["LAWFIRM_TAXONOMY_SALI_OWL"] = str(OWL)
+        result["existing_tests"] = run([sys.executable, "-B", "-m", "unittest", *COMMON, "-v"], env)
+        result["experience_tests"] = run([sys.executable, "-B", "-m", "unittest", "optional_depth.test_experience_search", "-v"], env)
+        result["cli"] = run([sys.executable, "-B", "-m", "optional_depth.experience_search", "optional_depth/experience.example.json"], env)
+        expected_path = CANDIDATE / "EXAMPLE-OUTPUT.json"
+        result["expected_example_sha256"] = digest(expected_path)
+        result["example_matches_frozen"] = json.loads(result["cli"]["stdout"]) == json.loads(expected_path.read_text(encoding="utf-8"))
+        result["inputs_after"] = frozen_inputs()
+        result["passed"] = (result["existing_tests"]["exit_code"] == 0 and result["existing_tests"]["test_count"] == 78
+                            and result["experience_tests"]["exit_code"] == 0 and result["experience_tests"]["test_count"] == 20
+                            and result["cli"]["exit_code"] == 0 and result["example_matches_frozen"]
+                            and all(row["matches"] for row in result["inputs_after"]))
+    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        result["blockers"].append(str(exc))
+        result["passed"] = False
+    (REVIEW / "replay-results.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    summary = (f"Passed: {result['passed']}\n"
+               f"Existing tests: {result.get('existing_tests', {}).get('test_count')}\n"
+               f"Experience tests: {result.get('experience_tests', {}).get('test_count')}\n"
+               f"Example matches frozen: {result.get('example_matches_frozen')}\n"
+               f"Blockers: {result['blockers']}\n")
+    (REVIEW / "replay-summary.txt").write_text(summary, encoding="utf-8")
+    print(summary, end="")
+    return 0 if result["passed"] else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

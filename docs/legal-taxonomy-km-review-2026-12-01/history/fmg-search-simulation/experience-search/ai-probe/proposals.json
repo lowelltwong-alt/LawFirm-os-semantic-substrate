@@ -1,0 +1,10 @@
+{
+  "A": {"direction": "defend", "direction_evidence": ["A1", "A2"], "assignment_state": "ended", "state_evidence": ["A1", "A2", "A4"], "rationale": "Delta retained the firm to answer the specified count; the closing letter ended the assignment. The fee counterclaim is separate."},
+  "B": {"direction": "defend", "direction_evidence": ["B2"], "assignment_state": "active", "state_evidence": ["B2", "B3"], "rationale": "The firm accepted instructions to defend the named counterclaim and the recent status letter says that defense continues."},
+  "C": {"direction": "unknown", "direction_evidence": [], "assignment_state": "unknown", "state_evidence": [], "rationale": "The firm appeared for the co-defendant driver, not Pine; the insurer's payment does not establish a Pine engagement."},
+  "D": {"direction": "unknown", "direction_evidence": [], "assignment_state": "unknown", "state_evidence": [], "rationale": "Reservation-of-rights advice and a hypothetical count do not establish an assignment to litigate the named issue."},
+  "E": {"direction": "defend", "direction_evidence": ["E1"], "assignment_state": "unknown", "state_evidence": [], "rationale": "The answer identifies defense of the named claim. It is undated, and a draft settlement neither ends nor confirms continuation of the assignment on the target date."},
+  "F": {"direction": "assert", "direction_evidence": ["F1"], "assignment_state": "ended", "state_evidence": ["F1", "F2"], "rationale": "Cypress retained the firm to pursue the named warranty count; the closing memorandum expressly closed both assignments."},
+  "G": {"direction": "unknown", "direction_evidence": [], "assignment_state": "unknown", "state_evidence": [], "rationale": "The representation letter is only proposed and unsigned; prior counsel filed the answer, so North Quay's directed assignment is unestablished."},
+  "H": {"direction": "defend", "direction_evidence": ["H1"], "assignment_state": "unknown", "state_evidence": [], "rationale": "Written authority identifies a defense assignment for Coral on the named claim. The invoice reimbursement does not establish whether it remained open on the target date."}
+}

@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-11-25",
+  "method": "Read-only inspection of public official source descriptions and reporting instructions. No individual records, claimant names, bulk downloads, account access, or paid resources. Synthetic fixtures below are invented and not source rows.",
+  "sources": [
+    {
+      "id": "FL-PLCR",
+      "recommendation": "Highest-value directly confirmed public professional-liability closed-claim search and aggregate financial evidence; inspect public interface and applicable terms before extracting records.",
+      "authority": "Florida Office of Insurance Regulation (OIR)",
+      "urls": ["https://floir.gov/tools-and-data/professional-liability-tracking-system", "https://floir.gov/docs-sf/default-source/property-and-casualty/plcr_instructions.pdf", "https://floir.com/docs-sf/default-source/property-and-casualty/medical-malpractice-closed-claim-database-and-rate-filing-annual-report/october-1-2024-medical-malpractice-report-%281%29.pdf?sfvrsn=949e7af6_3"],
+      "pinpoints": "Search landing page and disclaimer; PLCR instructions PDF pp. 1–2, 18; 2024 annual report PDF pp. 9, 85–86 (printed pagination differs).",
+      "availability": "OIR describes a public searchable database for medical professional, lawyers professional and directors and officers liability. No individual search executed; bulk access, current coverage years, export functionality, record-level public field list and current availability not verified. Reporting portal is separate and requires an account.",
+      "reported_fields": "2024 annual report aggregates 2023 medical closed claims by indemnity paid, loss adjustment expense paid to defense counsel, other LAE, economic and noneconomic loss; narrative also reports claim location and injury severity. Do not assume all these columns or counsel identity are exposed per public record.",
+      "selection_and_missingness": "Per linked instructions, professional-liability triggers include final judgment after appeal rights exhausted/expired, executed qualifying settlement with at least $1 indemnity, final indemnity payment, or zero-indemnity final disposition with LAE over $5,000; read exact applicable category and reporting rule. D&O reporting has its own triggers. Report says economic and noneconomic fields are not submitted for every claim. OIR cautions source records are not complete or necessarily accurate; site notes some HMO and below-deductible claims may be absent.",
+      "redaction_license": "Public search interface and annual report exist; specific record redactions, bulk reuse license and machine access terms not established in inspected pages. Do not assume CC0 or permission to republish identifiable records.",
+      "what_it_proves": "A source explicitly reporting defense-counsel LAE can support an aggregate statement that such expenses were reported for the specified closed-claim cohort, not a named firm engagement.",
+      "synthetic_fixture": {"closed_year": 2023, "indemnity": 0, "reported_defense_counsel_lae": 8000, "expected": "retain as synthetic zero-indemnity claim with a reported defense-cost value; no named counsel or lawsuit inferred"},
+      "dangerous_proxy": "Equating settlement or payment with malpractice, liability, a particular law firm's work, or a court judgment."
+    },
+    {
+      "id": "TX-HISTORICAL-CLOSED",
+      "recommendation": "Promising historical TDI-origin commercial bodily-injury closed-claim corpus; public 2008 catalog and historical state documentation verified, current TDI open-data download not established.",
+      "authority": "Texas Department of Insurance (origin); U.S. National Library of Medicine dataset catalog describes Harvard Dataverse copy",
+      "urls": ["https://www.tdi.texas.gov/reports/sunset/documents/07i-agency-programs-property-casualty.pdf", "https://datasetcatalog.nlm.nih.gov/dataset?q=0000080257", "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/E6R91Z"],
+      "pinpoints": "TDI 2007 self-evaluation, Data Services Division printed pp. 51–52; NLM catalog 2008 dataset description and rights.",
+      "availability": "TDI's 2007 document describes a Texas Liability Closed Claim Report with final disposition of claims over $10,000 as of that period. NLM catalogs a 2008 TDI-origin dataset at Harvard, reporting public calendar-year data historically. Dataverse page could not be opened in this pass; no live TDI current download, current coverage, schema, file content or completeness verified.",
+      "reported_fields": "TDI's historical document explicitly describes final disposition and a payment threshold, not a validated public record-level field dictionary. NLM describes commercial liability bodily injury claims and short versus long report forms. Counsel and defense expense fields remain unverified for this copy.",
+      "selection_and_missingness": "NLM describes short-form and long-form thresholds changing on 2009-09-01: historical short form over $10,000 and under $25,000, long form $25,000 or more; later short over $25,000 and under $75,000, long $75,000 or more. Treat as catalog's historical description, not current law; exact boundary $25,000 in later short form is not resolved by this wording. Thresholds and reported population exclude a complete universe of all claims.",
+      "redaction_license": "NLM catalog lists CC0 1.0 for its described Harvard dataset; repository's current actual license and privacy/redactions were not independently confirmed. No claim that a TDI original is CC0.",
+      "what_it_proves": "Historical existence of TDI closed-claim collection and cataloged public 2008 copy; no specific firm, retained attorney, or case identity is proven without independent evidence.",
+      "synthetic_fixture": {"closed_year": 2008, "bodily_injury_payment": 20000, "expected": "historical short-form candidate per NLM description; verify original file and rules before real classification"},
+      "dangerous_proxy": "Treating historical paid-claim observations or the absence of a reported claim as an exhaustive litigation or insurance-defense docket."
+    },
+    {
+      "id": "FL-PROPERTY-CALL",
+      "recommendation": "Useful structural template for QA of attorney and defense-cost fields, but public access to actual submissions is not established; not a professional liability database.",
+      "authority": "Florida OIR",
+      "urls": ["https://floir.com/docs-sf/default-source/rule-hearings-workshops/copy-of-2022-florida-property-claims-litigation-data-call-reporting-form-2-9-2022-final.pdf?sfvrsn=79ec05b8_2", "https://www.floir.gov/resources-and-reports/public-records-requests"],
+      "pinpoints": "2022 template PDF pp. 2, 7: data-call scope, row grain, trade-secret and defense-cost fields.",
+      "availability": "Public instruction/template is available. Actual public record-level responses, export access, later form versions, individual redactions and license not verified. Template permits trade-secret submissions with affidavit; that does not establish each submission is exempt.",
+      "reported_fields": "Template asks for policy type, county, peril, repair type, attorney information and amount of insurer's defense costs. Its attorney expenses definition includes certain expert, investigation and litigation-management expenses; it is not simply attorney fees.",
+      "selection_and_missingness": "Prior-calendar-year Florida personal or commercial residential property closed claims for specified lines; reporting is company-level, not group. One row per claim in A-1, multiple rows possible in A-2 through A-4 for multiple vendors. Reporting template does not prove actual completeness.",
+      "redaction_license": "Trade secret claims can be submitted with an affidavit; final confidentiality determinations and dataset license unknown. Public-record request may be necessary; no request was made.",
+      "what_it_proves": "The form requests a defense-cost amount and attorney attributes; completed, attributed source evidence would still need to establish the identity and role of a particular attorney and engagement.",
+      "synthetic_fixture": {"claim_id": "SYN-1", "a1_rows": 1, "a2_vendor_rows": 2, "expected": "count one claim and two vendor rows, not two claims"},
+      "dangerous_proxy": "Inferring attorney fees equal the entire defense-cost value or counting every joined vendor row as a separate claim."
+    },
+    {
+      "id": "NAIC-MCAS",
+      "recommendation": "Public aggregate context and denominator QA only, not claim-level defense evidence.",
+      "authority": "National Association of Insurance Commissioners; South Carolina Department of Insurance",
+      "urls": ["https://content.naic.org/mcas_data_dashboard.htm", "https://content.naic.org/resource-center/mcas-homeowners-insurance-report", "https://doi.sc.gov/869/Market-Conduct-Annual-Statement-MCAS"],
+      "pinpoints": "NAIC dashboard explanation and snapshot; homeowners report notes company-level confidentiality; SC department MCAS page confidentiality statement.",
+      "availability": "NAIC publishes dashboard aggregates and downloadable scorecard compilations by line. Dashboard is a snapshot as of first business day 60 days after filing deadline. SC regulator says company-specific submissions are confidential and not publicly reportable; NAIC homeowners report says company-level MCAS data confidential and only aggregate may be released. Do not generalize a specific jurisdiction's legal basis to every state without checking. Dataset reuse license not established.",
+      "reported_fields": "Published ratios are sums of reported numerators divided by sums of denominators at state or national granularity; selected values, distributions and state/national views vary by line. Source does not establish underlying claim-level facts or counsel names.",
+      "selection_and_missingness": "Participating jurisdictions, line and filing deadlines vary. Dashboard is a dated snapshot, not a continuously updated census; NAIC notes a 2026 posting extension for New York. Health aggregate scorecards in small states may be withheld per SC page.",
+      "redaction_license": "Company-specific underlying submissions restricted as described above; an aggregate public dashboard is not permission to seek or infer restricted company records. Specific download terms unknown.",
+      "what_it_proves": "Published aggregate ratios for an identified scope and snapshot, not any individual claim, defense engagement, or company-specific rate.",
+      "synthetic_fixture": {"numerators": [2, 18], "denominators": [10, 90], "expected": "aggregate ratio is 20/100 = 0.20; preserve reported scope and snapshot"},
+      "dangerous_proxy": "Assigning a state aggregate ratio to a specific carrier, case, or defense firm."
+    },
+    {
+      "id": "TX-DWC-MEDICAL-PUDF",
+      "recommendation": "Free, documented public data useful for workers-compensation medical-billing QA; it is not a closed-liability or attorney-engagement dataset.",
+      "authority": "Texas Department of Insurance Division of Workers' Compensation",
+      "urls": ["https://tdi.texas.gov/WC/information/pudfpricelist.html"],
+      "pinpoints": "What's in these datasets; What's not in these datasets; Injured employee confidentiality; Citation.",
+      "availability": "Free open data portal header and detail files; current services past five years and a separate older file back to 2010, according to page. No data were downloaded.",
+      "reported_fields": "Header includes provider name and identifier, detail includes service code, and Bill ID joins header and detail; service categories include professional, institutional and pharmacy bills.",
+      "selection_and_missingness": "Rejected EDI records, replaced/updated/deleted submissions and duplicates are excluded; optional or conditional variables can be unpopulated. A bill is not necessarily a claim or a lawsuit.",
+      "redaction_license": "Injured employee and beneficiary identities must not be disclosed under cited Texas Labor Code provisions; certain source elements removed or encrypted. TDI specifies an attribution citation. Other reuse license not established.",
+      "what_it_proves": "A reported medical billing event in the data's scope and snapshot, not causation, liability, legal defense, counsel identity or outcome.",
+      "synthetic_fixture": {"bill_id": "SYN-B1", "header_rows": 1, "detail_rows": 3, "expected": "join three service lines to one bill; do not count three separate claims"},
+      "dangerous_proxy": "Treating provider billing volume or treatment codes as litigation, attorney representation, or proof of a compensable injury."
+    }
+  ]
+}

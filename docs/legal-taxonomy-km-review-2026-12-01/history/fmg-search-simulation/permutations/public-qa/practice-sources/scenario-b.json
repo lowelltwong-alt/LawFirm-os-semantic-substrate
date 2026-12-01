@@ -1,0 +1,725 @@
+{
+  "scope": "Source-fit judgment only; no scenario search executed. direct means chosen source can answer full query with appropriate record; partial means supports only some criteria; gap means cannot establish requested scenario. Private representation, confidential advice and agreements are not inferred.",
+  "entries": [
+    {
+      "group_index": 25,
+      "group": "Employer Restrictive Covenants",
+      "id": "q89eaa19",
+      "intent": "routine",
+      "query": "Has anyone handled enforcement of former employee restrictions?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "partial",
+      "reason": "FTC enforcement cases may involve restrictions; a private former-employee engagement is not established."
+    },
+    {
+      "group_index": 25,
+      "group": "Employer Restrictive Covenants",
+      "id": "qa5f850f",
+      "intent": "unusual",
+      "query": "Has anyone handled drafting advice on a noncompetition agreement?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "gap",
+      "reason": "FTC public cases do not establish private noncompete drafting advice."
+    },
+    {
+      "group_index": 25,
+      "group": "Employer Restrictive Covenants",
+      "id": "qe026810",
+      "intent": "confusable",
+      "query": "Who defended a former employee against an employer’s noncompete enforcement claim?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "gap",
+      "reason": "FTC case listing does not establish representation of a former employee in a private noncompete claim."
+    },
+    {
+      "group_index": 26,
+      "group": "Environment",
+      "id": "q17bbacc",
+      "intent": "routine",
+      "query": "Find a CERCLA cost-recovery dispute involving a former industrial site.",
+      "source_url": "https://echo.epa.gov/",
+      "judgment": "partial",
+      "reason": "ECHO can show EPA enforcement cases and facilities; a particular CERCLA cost-recovery dispute requires case documents."
+    },
+    {
+      "group_index": 26,
+      "group": "Environment",
+      "id": "q1c42bda",
+      "intent": "unusual",
+      "query": "Find an environmental dispute over CERCLA arranger liability for waste sent to an off-site disposal facility.",
+      "source_url": "https://echo.epa.gov/",
+      "judgment": "partial",
+      "reason": "EPA enforcement search can identify environmental cases; arranger status and off-site waste require specific underlying evidence."
+    },
+    {
+      "group_index": 26,
+      "group": "Environment",
+      "id": "qebdcd75",
+      "intent": "confusable",
+      "query": "Find a regulatory environmental matter about cleanup obligations, not a bodily-injury tort claim.",
+      "source_url": "https://echo.epa.gov/",
+      "judgment": "partial",
+      "reason": "ECHO can show cleanup enforcement but source records must establish obligations and distinguish any injury claim."
+    },
+    {
+      "group_index": 27,
+      "group": "ERISA & Employee Benefits",
+      "id": "q0846146",
+      "intent": "routine",
+      "query": "Has anyone handled employee benefit plan disputes?",
+      "source_url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets",
+      "judgment": "partial",
+      "reason": "Form 5500 documents plan operations, not whether anyone handled a plan dispute."
+    },
+    {
+      "group_index": 27,
+      "group": "ERISA & Employee Benefits",
+      "id": "q07cc3a7",
+      "intent": "unusual",
+      "query": "Has anyone handled benefit administration advice?",
+      "source_url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets",
+      "judgment": "gap",
+      "reason": "Annual plan filings do not establish private benefit administration advice."
+    },
+    {
+      "group_index": 27,
+      "group": "ERISA & Employee Benefits",
+      "id": "qb5a5238",
+      "intent": "confusable",
+      "query": "Who represented a participant seeking benefits under an employer plan?",
+      "source_url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets",
+      "judgment": "gap",
+      "reason": "Plan filing does not identify a participant representative seeking benefits."
+    },
+    {
+      "group_index": 28,
+      "group": "Fair Housing",
+      "id": "q786f63d",
+      "intent": "routine",
+      "query": "Find a landlord defense involving an alleged refusal to make a disability-related housing accommodation.",
+      "source_url": "https://www.hud.gov/stat/fheo/intake-investigation",
+      "judgment": "gap",
+      "reason": "HUD process explains investigation but does not identify landlord defense counsel in an accommodation matter."
+    },
+    {
+      "group_index": 28,
+      "group": "Fair Housing",
+      "id": "qbe87039",
+      "intent": "unusual",
+      "query": "Which fair-housing matters challenge a landlord's blanket criminal-record screening policy in tenant selection?",
+      "source_url": "https://www.hud.gov/stat/fheo/intake-investigation",
+      "judgment": "gap",
+      "reason": "HUD process does not supply a searchable set of criminal-screening matters or representation evidence."
+    },
+    {
+      "group_index": 28,
+      "group": "Fair Housing",
+      "id": "q3f1e349",
+      "intent": "confusable",
+      "query": "Find a housing accessibility dispute under fair-housing law, not a premises-injury claim at the property.",
+      "source_url": "https://www.hud.gov/stat/fheo/intake-investigation",
+      "judgment": "partial",
+      "reason": "HUD process covers housing discrimination, but a specific accessibility dispute requires case-level evidence."
+    },
+    {
+      "group_index": 29,
+      "group": "Financial Services",
+      "id": "qd449d82",
+      "intent": "routine",
+      "query": "Who defended a financial services company against a customer fee claim?",
+      "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "judgment": "gap",
+      "reason": "CFPB complaint data do not identify defense counsel for a particular customer fee claim."
+    },
+    {
+      "group_index": 29,
+      "group": "Financial Services",
+      "id": "q25a1fed",
+      "intent": "unusual",
+      "query": "Who advised a financial services company responding to a nonparty subpoena?",
+      "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "judgment": "gap",
+      "reason": "CFPB complaint database does not establish nonparty subpoena advice."
+    },
+    {
+      "group_index": 29,
+      "group": "Financial Services",
+      "id": "q7656c34",
+      "intent": "confusable",
+      "query": "Who represented a securities broker facing a customer arbitration?",
+      "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "judgment": "gap",
+      "reason": "CFPB complaints do not establish representation in FINRA arbitration."
+    },
+    {
+      "group_index": 30,
+      "group": "Healthcare Management Liability",
+      "id": "qb1838ab",
+      "intent": "routine",
+      "query": "Find a hospital's defense of a claim arising from its credentialing or governance decision.",
+      "source_url": "https://data.cms.gov/provider-data/topics/nursing-homes/data-sources",
+      "judgment": "gap",
+      "reason": "CMS inspection data do not show hospital defense of a credentialing or governance claim."
+    },
+    {
+      "group_index": 30,
+      "group": "Healthcare Management Liability",
+      "id": "q83e5407",
+      "intent": "unusual",
+      "query": "Which matters concern a behavioral-health board's alleged failure to oversee suicide-risk safeguards at its facilities?",
+      "source_url": "https://data.cms.gov/provider-data/topics/nursing-homes/data-sources",
+      "judgment": "gap",
+      "reason": "Nursing home inspections do not establish a behavioral-health board oversight claim."
+    },
+    {
+      "group_index": 30,
+      "group": "Healthcare Management Liability",
+      "id": "q38eb7b4",
+      "intent": "confusable",
+      "query": "Find an institutional-liability dispute, not a patient's claim that a clinician negligently treated them.",
+      "source_url": "https://data.cms.gov/provider-data/topics/nursing-homes/data-sources",
+      "judgment": "gap",
+      "reason": "CMS provider information does not establish the requested institutional-liability dispute."
+    },
+    {
+      "group_index": 31,
+      "group": "Homeowners Associations (HOA)",
+      "id": "qe1fefa1",
+      "intent": "routine",
+      "query": "Has anyone handled claims against homeowners associations?",
+      "source_url": "https://www.hud.gov/stat/fheo/intake-investigation",
+      "judgment": "gap",
+      "reason": "HUD process cannot establish who handled a particular HOA claim."
+    },
+    {
+      "group_index": 31,
+      "group": "Homeowners Associations (HOA)",
+      "id": "qdc50e0f",
+      "intent": "unusual",
+      "query": "Has anyone handled association advice before litigation?",
+      "source_url": "https://www.hud.gov/stat/fheo/intake-investigation",
+      "judgment": "gap",
+      "reason": "HUD process does not contain private pre-litigation association advice."
+    },
+    {
+      "group_index": 31,
+      "group": "Homeowners Associations (HOA)",
+      "id": "q19e82ef",
+      "intent": "confusable",
+      "query": "Who defended an association manager against an owner’s claim about maintenance decisions?",
+      "source_url": "https://www.hud.gov/stat/fheo/intake-investigation",
+      "judgment": "gap",
+      "reason": "HUD process does not identify defense representation for an association manager."
+    },
+    {
+      "group_index": 32,
+      "group": "Insurance Premium & Deductible Collection",
+      "id": "q9cfdab5",
+      "intent": "routine",
+      "query": "Find an insurer's suit to collect a retrospective premium adjustment from a policyholder.",
+      "source_url": "https://content.naic.org/mcas_data_dashboard.htm",
+      "judgment": "gap",
+      "reason": "MCAS aggregate ratios cannot identify an insurer collection suit or retrospective premium adjustment."
+    },
+    {
+      "group_index": 32,
+      "group": "Insurance Premium & Deductible Collection",
+      "id": "q962a4ca",
+      "intent": "unusual",
+      "query": "Find a policyholder's challenge to a retrospective-premium audit that reclassified payroll into higher-rated job codes.",
+      "source_url": "https://content.naic.org/mcas_data_dashboard.htm",
+      "judgment": "gap",
+      "reason": "Aggregate scorecards cannot identify a policyholder payroll reclassification challenge."
+    },
+    {
+      "group_index": 32,
+      "group": "Insurance Premium & Deductible Collection",
+      "id": "q12d9419",
+      "intent": "confusable",
+      "query": "Find an unpaid-premium case, not a policyholder's separate dispute over whether a loss is covered.",
+      "source_url": "https://content.naic.org/mcas_data_dashboard.htm",
+      "judgment": "gap",
+      "reason": "Statewide aggregates cannot distinguish an individual unpaid-premium action from a coverage dispute."
+    },
+    {
+      "group_index": 33,
+      "group": "Intellectual Property",
+      "id": "q6d1981f",
+      "intent": "routine",
+      "query": "Who has litigated a dispute over intellectual property rights?",
+      "source_url": "https://www.uspto.gov/patents/ptab/decisions",
+      "judgment": "partial",
+      "reason": "Public PTAB decisions can establish some patent proceedings, but cannot answer who handled all IP litigation."
+    },
+    {
+      "group_index": 33,
+      "group": "Intellectual Property",
+      "id": "q9635e34",
+      "intent": "unusual",
+      "query": "Has anyone handled claims brought by software companies against competitors?",
+      "source_url": "https://www.uspto.gov/patents/ptab/decisions",
+      "judgment": "gap",
+      "reason": "PTAB patent decisions do not identify unspecified software company competitor claims as a general set."
+    },
+    {
+      "group_index": 33,
+      "group": "Intellectual Property",
+      "id": "q9bf58a2",
+      "intent": "confusable",
+      "query": "Who negotiated permission to use another company’s intellectual property?",
+      "source_url": "https://www.uspto.gov/patents/ptab/decisions",
+      "judgment": "gap",
+      "reason": "PTAB decisions cannot establish private licensing negotiations."
+    },
+    {
+      "group_index": 34,
+      "group": "Lawyers Professional Liability",
+      "id": "q5672be6",
+      "intent": "routine",
+      "query": "Find a legal malpractice claim alleging counsel missed a filing deadline.",
+      "source_url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+      "judgment": "partial",
+      "reason": "Florida OIR search covers legal professional closed claims; specific missed deadline and actual claimant allegations need a record."
+    },
+    {
+      "group_index": 34,
+      "group": "Lawyers Professional Liability",
+      "id": "q5b986b2",
+      "intent": "unusual",
+      "query": "Which engagements help a law firm revise conflict checks when lateral partners bring clients from former firms?",
+      "source_url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+      "judgment": "gap",
+      "reason": "Closed-claim search does not disclose preventive lateral-partner conflict-check advice."
+    },
+    {
+      "group_index": 34,
+      "group": "Lawyers Professional Liability",
+      "id": "q705e047",
+      "intent": "confusable",
+      "query": "Find a lawyer-liability matter where the client is suing the law firm, not the firm's insurer disputing coverage.",
+      "source_url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+      "judgment": "partial",
+      "reason": "Legal professional claims may be searchable, but client-versus-insurer role requires actual claim evidence."
+    },
+    {
+      "group_index": 35,
+      "group": "Life Sciences",
+      "id": "qb55bddd",
+      "intent": "routine",
+      "query": "Who defended a device maker against a product injury claim?",
+      "source_url": "https://www.fda.gov/drugs/cder-conversations/understanding-cders-postmarket-safety-surveillance-programs-and-public-data",
+      "judgment": "gap",
+      "reason": "FAERS reports do not establish a manufacturer defense of a device injury claim."
+    },
+    {
+      "group_index": 35,
+      "group": "Life Sciences",
+      "id": "q6b1881c",
+      "intent": "unusual",
+      "query": "Who advised a life sciences company responding to a regulator?",
+      "source_url": "https://www.fda.gov/drugs/cder-conversations/understanding-cders-postmarket-safety-surveillance-programs-and-public-data",
+      "judgment": "gap",
+      "reason": "Drug adverse-event reports cannot establish counsel advice responding to a device regulator."
+    },
+    {
+      "group_index": 35,
+      "group": "Life Sciences",
+      "id": "qef7c748",
+      "intent": "confusable",
+      "query": "Who advised a medical device sponsor about clinical trial consent?",
+      "source_url": "https://www.fda.gov/drugs/cder-conversations/understanding-cders-postmarket-safety-surveillance-programs-and-public-data",
+      "judgment": "gap",
+      "reason": "FAERS does not disclose private clinical-trial consent advice."
+    },
+    {
+      "group_index": 36,
+      "group": "Mass Tort Litigation",
+      "id": "qa4c04c4",
+      "intent": "routine",
+      "query": "Find coordinated PFAS exposure litigation involving multiple plaintiffs and an industrial defendant.",
+      "source_url": "https://www.cpsc.gov/Data",
+      "judgment": "gap",
+      "reason": "CPSC recalls do not identify coordinated PFAS exposure litigation or plaintiffs."
+    },
+    {
+      "group_index": 36,
+      "group": "Mass Tort Litigation",
+      "id": "q48621b0",
+      "intent": "unusual",
+      "query": "Which matters involve alleged failure to warn about serious cardiac risks from a prescription drug?",
+      "source_url": "https://www.cpsc.gov/Data",
+      "judgment": "gap",
+      "reason": "CPSC product reports are not a source of prescription-drug failure-to-warn litigation."
+    },
+    {
+      "group_index": 36,
+      "group": "Mass Tort Litigation",
+      "id": "q18cd9cd",
+      "intent": "confusable",
+      "query": "Find mass tort coordination without assuming class certification or a single class action.",
+      "source_url": "https://www.cpsc.gov/Data",
+      "judgment": "gap",
+      "reason": "CPSC data do not establish coordinated tort proceedings or class status."
+    },
+    {
+      "group_index": 37,
+      "group": "Media",
+      "id": "qa5b0beb",
+      "intent": "routine",
+      "query": "Has anyone handled claims arising from published content?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "partial",
+      "reason": "FTC enforcement cases can involve published advertising, but private published-content claims are outside this source."
+    },
+    {
+      "group_index": 37,
+      "group": "Media",
+      "id": "q1093ecf",
+      "intent": "unusual",
+      "query": "Has anyone handled prepublication legal review?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "gap",
+      "reason": "FTC public enforcement files do not prove private prepublication review."
+    },
+    {
+      "group_index": 37,
+      "group": "Media",
+      "id": "qed0a118",
+      "intent": "confusable",
+      "query": "Who represented a newsroom responding to a subpoena for reporting materials?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "gap",
+      "reason": "FTC cases do not establish representation of a newsroom responding to subpoena."
+    },
+    {
+      "group_index": 38,
+      "group": "Medical Malpractice",
+      "id": "q007ec8f",
+      "intent": "routine",
+      "query": "Find a patient's claim alleging negligent diagnosis by a treating physician.",
+      "source_url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+      "judgment": "partial",
+      "reason": "Florida medical professional closed claims are searchable; diagnosis allegation requires actual record detail."
+    },
+    {
+      "group_index": 38,
+      "group": "Medical Malpractice",
+      "id": "q127aa58",
+      "intent": "unusual",
+      "query": "Find a post-surgical malpractice claim alleging clinicians failed to diagnose an infection before discharge.",
+      "source_url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+      "judgment": "partial",
+      "reason": "Closed claims may include medical treatment, but postoperative infection and discharge facts must be verified separately."
+    },
+    {
+      "group_index": 38,
+      "group": "Medical Malpractice",
+      "id": "q84a044d",
+      "intent": "confusable",
+      "query": "Find a healthcare case about clinical treatment, not a hospital's credentialing or management decision.",
+      "source_url": "https://floir.gov/tools-and-data/professional-liability-tracking-system",
+      "judgment": "partial",
+      "reason": "OIR includes medical professional claims; clinical versus governance theory requires underlying claim evidence."
+    },
+    {
+      "group_index": 39,
+      "group": "Products Liability",
+      "id": "q062368b",
+      "intent": "routine",
+      "query": "Has anyone handled defective product injury defense?",
+      "source_url": "https://www.cpsc.gov/Data",
+      "judgment": "partial",
+      "reason": "CPSC incident and recall data may concern defective products but do not establish injury defense counsel."
+    },
+    {
+      "group_index": 39,
+      "group": "Products Liability",
+      "id": "q2cad78f",
+      "intent": "unusual",
+      "query": "Has anyone handled product defect property damage without injury?",
+      "source_url": "https://www.cpsc.gov/Data",
+      "judgment": "partial",
+      "reason": "Product reports may include property damage, but absence of injury and legal claim need independent facts."
+    },
+    {
+      "group_index": 39,
+      "group": "Products Liability",
+      "id": "q1807754",
+      "intent": "confusable",
+      "query": "Who defended a distributor in a defective equipment property damage claim?",
+      "source_url": "https://www.cpsc.gov/Data",
+      "judgment": "gap",
+      "reason": "CPSC reports do not establish representation of a distributor in a property-damage claim."
+    },
+    {
+      "group_index": 40,
+      "group": "Property Insurance Coverage",
+      "id": "q4bd16e9",
+      "intent": "routine",
+      "query": "Find a first-party property coverage dispute over the cause of a commercial building loss.",
+      "source_url": "https://www.floir.com/docs-sf/default-source/rule-hearings-workshops/copy-of-2022-florida-property-claims-litigation-data-call-reporting-form-2-9-2022-final.pdf?sfvrsn=79ec05b8_2",
+      "judgment": "partial",
+      "reason": "OIR property reporting template asks property-loss fields; public underlying claim responses and coverage dispute not established."
+    },
+    {
+      "group_index": 40,
+      "group": "Property Insurance Coverage",
+      "id": "q5d47aa4",
+      "intent": "unusual",
+      "query": "Which matters seek contingent business-interruption benefits after a supplier's plant was damaged by fire?",
+      "source_url": "https://www.floir.com/docs-sf/default-source/rule-hearings-workshops/copy-of-2022-florida-property-claims-litigation-data-call-reporting-form-2-9-2022-final.pdf?sfvrsn=79ec05b8_2",
+      "judgment": "gap",
+      "reason": "The reporting template does not establish supplier fire contingent business-interruption claims."
+    },
+    {
+      "group_index": 40,
+      "group": "Property Insurance Coverage",
+      "id": "qab1f34d",
+      "intent": "confusable",
+      "query": "Find insurer-side coverage work on an inland-marine policy, not the insured's property-damage liability to a third party.",
+      "source_url": "https://www.floir.com/docs-sf/default-source/rule-hearings-workshops/copy-of-2022-florida-property-claims-litigation-data-call-reporting-form-2-9-2022-final.pdf?sfvrsn=79ec05b8_2",
+      "judgment": "gap",
+      "reason": "The residential reporting template does not establish insurer-side inland-marine coverage advice."
+    },
+    {
+      "group_index": 41,
+      "group": "Real Estate Professional Liability",
+      "id": "q3018bd8",
+      "intent": "routine",
+      "query": "Has anyone handled real estate professional negligence claims?",
+      "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "judgment": "gap",
+      "reason": "CFPB consumer finance complaints do not establish real estate professional negligence work."
+    },
+    {
+      "group_index": 41,
+      "group": "Real Estate Professional Liability",
+      "id": "qa793bc9",
+      "intent": "unusual",
+      "query": "Has anyone handled preventive advice for real estate brokers?",
+      "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "judgment": "gap",
+      "reason": "CFPB complaints do not disclose preventive broker advice."
+    },
+    {
+      "group_index": 41,
+      "group": "Real Estate Professional Liability",
+      "id": "q5f21fc4",
+      "intent": "confusable",
+      "query": "Who defended a real estate agent against a buyer’s disclosure claim?",
+      "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "judgment": "gap",
+      "reason": "CFPB database does not identify a lawyer defending an agent against a disclosure claim."
+    },
+    {
+      "group_index": 42,
+      "group": "Retail, Hospitality & Beverage",
+      "id": "q0f94ad4",
+      "intent": "routine",
+      "query": "Find a hotel defense of a guest's serious slip-and-fall injury claim.",
+      "source_url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+      "judgment": "gap",
+      "reason": "WHD enforcement data cannot establish a hotel guest slip-and-fall defense."
+    },
+    {
+      "group_index": 42,
+      "group": "Retail, Hospitality & Beverage",
+      "id": "q246cd66",
+      "intent": "unusual",
+      "query": "Which hospitality-employment matters challenge a tip pool that includes managers or supervisors?",
+      "source_url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+      "judgment": "partial",
+      "reason": "Concluded WHD wage actions may involve hospitality and tips; exact manager participation requires a case record."
+    },
+    {
+      "group_index": 42,
+      "group": "Retail, Hospitality & Beverage",
+      "id": "q8361b04",
+      "intent": "confusable",
+      "query": "Find a hospitality matter where the issue is employment law, not a guest's premises injury.",
+      "source_url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+      "judgment": "partial",
+      "reason": "WHD actions can show employment enforcement, but a specific hospitality matter requires record-level evidence."
+    },
+    {
+      "group_index": 43,
+      "group": "Sexual Misconduct & Human Trafficking",
+      "id": "q13f6fd8",
+      "intent": "routine",
+      "query": "Has anyone handled hospitality trafficking civil claims?",
+      "source_url": "https://www.eeoc.gov/field-office",
+      "judgment": "gap",
+      "reason": "EEOC office directory is not a database of trafficking civil claims or handling counsel."
+    },
+    {
+      "group_index": 43,
+      "group": "Sexual Misconduct & Human Trafficking",
+      "id": "qb712ee6",
+      "intent": "unusual",
+      "query": "Has anyone handled organizational defense of sexual misconduct claims?",
+      "source_url": "https://www.eeoc.gov/field-office",
+      "judgment": "gap",
+      "reason": "Directory does not establish organizational defense of misconduct claims."
+    },
+    {
+      "group_index": 43,
+      "group": "Sexual Misconduct & Human Trafficking",
+      "id": "q0c6288b",
+      "intent": "confusable",
+      "query": "Who represented a hospitality business facing a civil trafficking allegation?",
+      "source_url": "https://www.eeoc.gov/field-office",
+      "judgment": "gap",
+      "reason": "Directory does not identify representation of a hospitality business in a trafficking case."
+    },
+    {
+      "group_index": 44,
+      "group": "Tech E&O Litigation",
+      "id": "qc9b6ecf",
+      "intent": "routine",
+      "query": "Find a regulator investigation into a technology provider's security practices despite no reported breach.",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "partial",
+      "reason": "FTC public enforcement proceedings can concern security practices; absence of a reported breach requires case-specific evidence."
+    },
+    {
+      "group_index": 44,
+      "group": "Tech E&O Litigation",
+      "id": "q0bb5871",
+      "intent": "unusual",
+      "query": "Which disputes allege a cloud provider failed contractual uptime commitments, causing a customer's business interruption?",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "gap",
+      "reason": "FTC cases are not a reliable record of private cloud uptime contract disputes."
+    },
+    {
+      "group_index": 44,
+      "group": "Tech E&O Litigation",
+      "id": "q44cca2e",
+      "intent": "confusable",
+      "query": "Find a regulatory inquiry where no data breach has been reported, rather than litigation after a confirmed breach.",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "judgment": "partial",
+      "reason": "FTC public inquiry or proceeding may be relevant, but no-breach status must be independently shown."
+    },
+    {
+      "group_index": 45,
+      "group": "Transactional Risks / Representations & Warranties",
+      "id": "q124c477",
+      "intent": "routine",
+      "query": "Has anyone handled representations and warranties insurance coverage advice?",
+      "source_url": "https://www.sec.gov/edgar/search/",
+      "judgment": "gap",
+      "reason": "EDGAR transaction disclosures do not establish private warranty insurance coverage advice."
+    },
+    {
+      "group_index": 45,
+      "group": "Transactional Risks / Representations & Warranties",
+      "id": "q275584b",
+      "intent": "unusual",
+      "query": "Who advised an insurer assessing a post-closing warranty claim?",
+      "source_url": "https://www.sec.gov/edgar/search/",
+      "judgment": "gap",
+      "reason": "Public transaction filings do not establish counsel advice on a post-closing insurer claim."
+    },
+    {
+      "group_index": 45,
+      "group": "Transactional Risks / Representations & Warranties",
+      "id": "qceba15f",
+      "intent": "confusable",
+      "query": "Who advised an insured buyer on giving notice under a warranty policy after closing?",
+      "source_url": "https://www.sec.gov/edgar/search/",
+      "judgment": "gap",
+      "reason": "EDGAR does not establish advice to an insured buyer on policy notice."
+    },
+    {
+      "group_index": 46,
+      "group": "Transportation",
+      "id": "q0b6c696",
+      "intent": "routine",
+      "query": "Find a trucking company's defense of a serious collision claim involving its driver.",
+      "source_url": "https://www.ntsb.gov/safety/data/Pages/Data_Stats.aspx",
+      "judgment": "gap",
+      "reason": "NTSB investigation data do not establish a trucking company defense of a collision claim."
+    },
+    {
+      "group_index": 46,
+      "group": "Transportation",
+      "id": "q6984304",
+      "intent": "unusual",
+      "query": "Find a shipper's carrier-selection case where it allegedly ignored prior safety violations before tendering freight.",
+      "source_url": "https://www.ntsb.gov/safety/data/Pages/Data_Stats.aspx",
+      "judgment": "gap",
+      "reason": "NTSB accident data do not establish a shipper carrier-selection theory or its knowledge."
+    },
+    {
+      "group_index": 46,
+      "group": "Transportation",
+      "id": "q8a30e2e",
+      "intent": "confusable",
+      "query": "Find a transportation claim where the defendant is the freight broker, not the motor carrier or driver.",
+      "source_url": "https://www.ntsb.gov/safety/data/Pages/Data_Stats.aspx",
+      "judgment": "gap",
+      "reason": "NTSB investigations do not establish whether a broker rather than carrier is civil defendant."
+    },
+    {
+      "group_index": 47,
+      "group": "Wage & Hour",
+      "id": "q8d380a8",
+      "intent": "routine",
+      "query": "Has anyone handled unpaid overtime claims?",
+      "source_url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+      "judgment": "partial",
+      "reason": "Concluded WHD compliance actions may identify overtime violations, not all private claims or counsel."
+    },
+    {
+      "group_index": 47,
+      "group": "Wage & Hour",
+      "id": "q999e76c",
+      "intent": "unusual",
+      "query": "Has anyone handled group claims for unpaid work?",
+      "source_url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+      "judgment": "partial",
+      "reason": "WHD aggregate and action data may concern multiple employees; group-claim posture needs separate evidence."
+    },
+    {
+      "group_index": 47,
+      "group": "Wage & Hour",
+      "id": "qf0c3405",
+      "intent": "confusable",
+      "query": "Who advised an employer on classifying workers for overtime purposes?",
+      "source_url": "https://www.dol.gov/agencies/whd/data/charts/additional-resources",
+      "judgment": "gap",
+      "reason": "Concluded wage enforcement data do not identify preventive classification advice to an employer."
+    },
+    {
+      "group_index": 48,
+      "group": "Workplace Health & Safety",
+      "id": "q9505597",
+      "intent": "routine",
+      "query": "Find an employer's advice on workplace-safety compliance after an agency inspection notice.",
+      "source_url": "https://www.osha.gov/ords/imis/establishment.html",
+      "judgment": "gap",
+      "reason": "OSHA inspection data cannot establish a lawyer advised an employer after notice."
+    },
+    {
+      "group_index": 48,
+      "group": "Workplace Health & Safety",
+      "id": "q0b73003",
+      "intent": "unusual",
+      "query": "Which workplace-safety matters involve repeated employee reports of an unguarded machine before a serious injury?",
+      "source_url": "https://www.osha.gov/ords/imis/establishment.html",
+      "judgment": "partial",
+      "reason": "OSHA inspections may document machinery hazards; prior repeated reports and injury need the actual case file."
+    },
+    {
+      "group_index": 48,
+      "group": "Workplace Health & Safety",
+      "id": "q3858d2f",
+      "intent": "confusable",
+      "query": "Find a workplace-safety dispute involving employer compliance duties, not a visitor's premises-injury claim.",
+      "source_url": "https://www.osha.gov/ords/imis/establishment.html",
+      "judgment": "partial",
+      "reason": "Inspection and citation can support employer safety duties; distinguish any visitor tort through underlying records."
+    }
+  ]
+}

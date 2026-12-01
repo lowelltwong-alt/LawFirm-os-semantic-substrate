@@ -1,0 +1,26 @@
+"""Replay a bounded four-source aggregate smoke test. Requires openpyxl."""
+import csv,gzip,hashlib,io,json,pathlib,zipfile
+import openpyxl
+P=pathlib.Path(__file__).resolve().parent; S=P/'sources'
+URL={'ftc.zip':'https://www.ftc.gov/system/files/ftc_gov/data/csn-data-book-2024-csv.zip','courts.xlsx':'https://www.uscourts.gov/sites/default/files/2025-03/stfj_c2_1231.2024.xlsx','bls.xlsx':'https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-1-2024.xlsx','bjs.zip':'https://bjs.ojp.gov/redirect-legacy/content/pub/sheets/tbjtsc05.zip'}
+EXPECTED={'ftc.zip':'20d75251cc08b9cd7943c5709efe8b2dae288dff44d1cae39debf06aaec22b0b','courts.xlsx':'31f23961be25a8d5380c33e890e3ddcddb51bcad2510647e741ae532b738ff9a','bls.xlsx':'d8ced0e02cfee38879cc0e60951332fd5952503b67a87e2b9cac4cb8a694efa1','bjs.zip':'8a5d30c10caef5b9edfd499baf7f3b9a39e5747c34dc437ce944cd559f0d8b9c'}
+def rows(z,member):
+ with zipfile.ZipFile(S/z) as a:
+  assert member in a.namelist()
+  return list(csv.reader(io.StringIO(a.read(member).decode('utf-8-sig').replace('\r\r\n','\n'))))
+def excel(file):
+ w=openpyxl.load_workbook(S/file,read_only=True,data_only=True);return w,w.active
+# A deliberately narrow claim gate: data source can support aggregate categories only.
+ALLOWED={'ftc':{'aggregate_unverified_consumer_reports'},'courts':{'aggregate_federal_civil_filings'},'bls':{'aggregate_fatal_occupational_injuries'},'bjs':{'aggregate_state_tort_trials'}}
+def permits(source,claim):return claim in ALLOWED[source]
+def main():
+ for n,h in EXPECTED.items():assert hashlib.sha256((S/n).read_bytes()).hexdigest()==h, 'source hash changed: '+n
+ f=rows('ftc.zip','CSVs/2024_CSN_Report_Type.csv');fr=next(r for r in f if r and r[0]=='Fraud');assert fr[1]=='2,600,678' and '40.2%' in fr[2]
+ b=rows('bjs.zip','tbjtsc05t01.csv');total=next(r for r in b if len(r)>2 and r[1]=='All tort trials'); auto=next(r for r in b if r and r[0]=='Automobile accident');assert total[2]=='16,397' and auto[2]=='9,431'
+ cw,cs=excel('courts.xlsx');assert cw.sheetnames==['Table C-2'];assert cs['A3'].value=='Nature of Suit' and cs['A7'].value.strip()=='Total Cases' and cs['C7'].value==268242;assert cs['A10'].value.strip()=='Insurance' and cs['C10'].value==12364
+ bw,bs=excel('bls.xlsx');assert bw.sheetnames==['2024'];assert 'industry and event or exposure' in bs['A1'].value and bs['A6'].value=='Total' and bs['C6'].value==5070 and bs['E6'].value==1937
+ tests=[('ftc','aggregate_unverified_consumer_reports',True),('ftc','verified_fraud_or_lawsuit',False),('courts','aggregate_federal_civil_filings',True),('courts','represented_insurer_or_court_outcome',False),('bls','aggregate_fatal_occupational_injuries',True),('bls','workers_compensation_claim_or_lawsuit',False),('bjs','aggregate_state_tort_trials',True),('bjs','all_claims_or_all_civil_filings',False)]
+ for s,claim,expected in tests:assert permits(s,claim)==expected,(s,claim)
+ out={'retrieved_utc':'2026-11-25','sources':{n:{'url':URL[n],'sha256':EXPECTED[n],'bytes':(S/n).stat().st_size} for n in URL},'observations':{'ftc':{'cutoff':'2024 data book','unit':'unverified consumer reports','denominator':'all 2024 Sentinel reports; fraud share shown by source; categories may overlap','fraud_reports':2600678,'source_percent_of_total':40.2},'courts':{'cutoff':'12 months ending 2024-12-31','unit':'federal district civil cases commenced','denominator':'268242 total cases','insurance_contract_filings':12364},'bls':{'cutoff':'calendar year 2024','unit':'fatal occupational injuries','denominator':'5070 total fatalities across all US industry','transportation_incidents':1937},'bjs':{'cutoff':'2005 survey estimates','unit':'state court tort trials disposed by bench or jury trial','denominator':'16397 tort trials with case and disposition type available','automobile_trials':9431}},'guards':[{'source':s,'claim':c,'permitted':e} for s,c,e in tests],'result':'pass','limits':'These aggregates do not establish an actual attorney, client, insurer, venue, injury claim, or matter; coverage is bounded to source populations and time windows.'}
+ (P/'results.json').write_text(json.dumps(out,indent=2,sort_keys=True)+'\n',encoding='utf-8');print(json.dumps({'result':'pass','datasets':len(URL),'guard_checks':len(tests),'observations':out['observations']},indent=2))
+if __name__=='__main__':main()

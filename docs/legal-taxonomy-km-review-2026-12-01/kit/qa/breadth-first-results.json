@@ -1,0 +1,1200 @@
+{
+  "scope": "One public practice-inspired development question per directory entry, rank one only. Two independent model readers judged explicit text.",
+  "distinct_pairs": 60,
+  "sha256": {
+    "practice-breadth-run.json": "4f44e92012ec543dfd549aa1fee69f10fe0dc2dfd28a669c1fd6a40b125dbcc5",
+    "breadth-blind-input.json": "e338ff50572e34824f8e1b8f15a54ea66e52071824b6f73a2ef0322e170887c7",
+    "breadth-panel-a.json": "403e73bff4aa0e35f13877608106039bdb20a6ea8b9050b63051cee1038acf0d",
+    "breadth-panel-b.json": "5fe31d95fe4b992aa08047be72fea62184c865d135476721e2ab0b5b2735696c"
+  },
+  "by_arm": {
+    "lexical": {
+      "partial": 16,
+      "wrong": 17,
+      "usable": 12,
+      "disagreed": 4
+    },
+    "discovery": {
+      "partial": 16,
+      "wrong": 15,
+      "usable": 13,
+      "no_result": 1,
+      "disagreed": 4
+    }
+  },
+  "tasks": [
+    {
+      "practice": "Appellate Advocacy",
+      "id": "section-appellate-advocacy",
+      "query": "Find appellate briefs preserving an issue for review?",
+      "source": "https://www.fmglaw.com/practices/appellate-advocacy/",
+      "lexical": {
+        "record_id": "DEV-EVEN-28-1",
+        "token": "f23054493bd2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-28-1",
+        "token": "f23054493bd2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Banking & Financial Services",
+      "id": "section-banking-financial-services",
+      "query": "Find bank lending disputes over loan defaults?",
+      "source": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+      "lexical": {
+        "record_id": "DEV-ODD-29-3",
+        "token": "22fc2a773334",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-29-3",
+        "token": "22fc2a773334",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Commercial Litigation / Directors & Officers",
+      "id": "section-commercial-litigation-directors-officers",
+      "query": "Find directors defending shareholder claims about corporate decisions?",
+      "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+      "lexical": {
+        "record_id": "DEV-ODD-59-1",
+        "token": "7211e909497f",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-59-1",
+        "token": "7211e909497f",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Construction & Design",
+      "id": "section-construction-design",
+      "query": "Find construction defect claims involving a contractor's workmanship?",
+      "source": "https://www.fmglaw.com/practices/construction-and-design-law/",
+      "lexical": {
+        "record_id": "DEV-ODD-31-3",
+        "token": "8987c8ad1cea",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-31-3",
+        "token": "8987c8ad1cea",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Data Security, Privacy & Technology",
+      "id": "section-data-security-privacy-technology",
+      "query": "Find technology matters addressing a system security failure?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+      "lexical": {
+        "record_id": "NEW-044",
+        "token": "cbcf5c87bc65",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-044",
+        "token": "cbcf5c87bc65",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Government",
+      "id": "section-government",
+      "query": "Find claims against a municipality for official conduct?",
+      "source": "https://www.fmglaw.com/practices/government-law/",
+      "lexical": {
+        "record_id": "NEW-009",
+        "token": "6b43e0b43927",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-34-3",
+        "token": "2ebc28acaa33",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Government Relations – Freeman Mathis Decisions",
+      "id": "section-government-relations-freeman-mathis-decisions",
+      "query": "Find legislative advocacy on a proposed state bill?",
+      "source": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+      "lexical": {
+        "record_id": "DEV-EVEN-34-1",
+        "token": "071f822a53b2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-34-1",
+        "token": "071f822a53b2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Healthcare",
+      "id": "section-healthcare",
+      "query": "Find healthcare matters about a provider's delivery of care?",
+      "source": "https://www.fmglaw.com/practices/healthcare/",
+      "lexical": {
+        "record_id": "DEV-ODD-43-2",
+        "token": "414bff59978d",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-048",
+        "token": "62e86e45830f",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Insurance Coverage & Extra-Contractual Liability",
+      "id": "section-insurance-coverage-extra-contractual-liability",
+      "query": "Find insurer matters disputing the duty to defend under a liability policy?",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+      "lexical": {
+        "record_id": "DEV-EVEN-36-1",
+        "token": "8465df1b74ef",
+        "grade": "disagreed",
+        "votes": [
+          "partial",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-009",
+        "token": "289942a39533",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Labor & Employment",
+      "id": "section-labor-employment",
+      "query": "Find employers facing discrimination claims by employees?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+      "lexical": {
+        "record_id": "DEV-EVEN-70-4",
+        "token": "a6146cc6cd2e",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-70-4",
+        "token": "a6146cc6cd2e",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "On-Call / Trial Advocacy",
+      "id": "section-on-call-trial-advocacy",
+      "query": "Find trial counsel brought in shortly before trial?",
+      "source": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+      "lexical": {
+        "record_id": "DEV-ODD-35-2",
+        "token": "a3fbc4e59e5a",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": null,
+        "token": null,
+        "grade": "no_result",
+        "votes": []
+      }
+    },
+    {
+      "practice": "Professional Liability / E&O",
+      "id": "section-professional-liability-e-o",
+      "query": "Find professionals accused of negligent services to a client?",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+      "lexical": {
+        "record_id": "NEW-003",
+        "token": "7d40b5a057f3",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-003",
+        "token": "7d40b5a057f3",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Tort & Catastrophic Liability",
+      "id": "section-tort-catastrophic-liability",
+      "query": "Find catastrophic injury suits involving multiple defendants?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+      "lexical": {
+        "record_id": "DEV-EVEN-74-1",
+        "token": "d61f8a511ddb",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-74-1",
+        "token": "d61f8a511ddb",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Accountants Professional Liability",
+      "id": "team-accountants-professional-liability",
+      "query": "Find accountants sued over an allegedly deficient audit?",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+      "lexical": {
+        "record_id": "NEW-071",
+        "token": "258796d4c72a",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-073",
+        "token": "21b70e8437ee",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "ADA & Accessibility",
+      "id": "team-ada-accessibility",
+      "query": "Find accessibility accommodation disputes under the ADA?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+      "lexical": {
+        "record_id": "SM015",
+        "token": "3116c9ec203f",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-009",
+        "token": "49b880ad90d9",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Aging Services & Long-Term Care",
+      "id": "team-aging-services-long-term-care",
+      "query": "Find nursing home claims concerning resident falls?",
+      "source": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+      "lexical": {
+        "record_id": "DEV-ODD-35-4",
+        "token": "f8575ffeb698",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-35-4",
+        "token": "f8575ffeb698",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Architects & Engineers Design Liability",
+      "id": "team-architects-engineers-design-liability",
+      "query": "Find architect claims alleging faulty building design?",
+      "source": "https://www.fmglaw.com/practices/construction-and-design-law/architects-engineers-design-liability-2/",
+      "lexical": {
+        "record_id": "DEV-EVEN-44-2",
+        "token": "27ba76f2fcb6",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-44-2",
+        "token": "27ba76f2fcb6",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Aviation",
+      "id": "team-aviation",
+      "query": "Find aviation injury claims arising from an aircraft incident?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+      "lexical": {
+        "record_id": "DEV-ODD-45-4",
+        "token": "881ab1b2cfd3",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-45-4",
+        "token": "881ab1b2cfd3",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Class Action",
+      "id": "team-class-action",
+      "query": "Find class actions challenging a common business practice?",
+      "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/class-action/",
+      "lexical": {
+        "record_id": "NEW-042",
+        "token": "cbd10d7764a2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-042",
+        "token": "cbd10d7764a2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Compliance & Cyber Risk Management",
+      "id": "team-compliance-cyber-risk-management",
+      "query": "Find cyber risk assessments before a security incident?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+      "lexical": {
+        "record_id": "DEV-ODD-47-2",
+        "token": "b38ebac982f7",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-47-2",
+        "token": "b38ebac982f7",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Cyber Risk Insurance Coverage",
+      "id": "team-cyber-risk-insurance-coverage",
+      "query": "Find disputes over cyber policy coverage for a ransomware loss?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+      "lexical": {
+        "record_id": "DEV-EVEN-32-4",
+        "token": "5cf09f3c4436",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-32-4",
+        "token": "5cf09f3c4436",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Data Breach & Incident Response",
+      "id": "team-data-breach-incident-response",
+      "query": "Find incident response matters involving containment of a data breach?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+      "lexical": {
+        "record_id": "DEV-EVEN-72-1",
+        "token": "070068e330b3",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-72-1",
+        "token": "070068e330b3",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Data Breach & Privacy",
+      "id": "team-data-breach-privacy",
+      "query": "Find privacy claims over disclosure of personal information?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+      "lexical": {
+        "record_id": "NEW-037",
+        "token": "a26b559b067f",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-037",
+        "token": "a26b559b067f",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "eDiscovery & Records Management",
+      "id": "team-ediscovery-records-management",
+      "query": "Find records preservation matters involving a litigation hold?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+      "lexical": {
+        "record_id": "DEV-ODD-51-1",
+        "token": "8b1da91a8476",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-51-3",
+        "token": "3df3518e51aa",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Education",
+      "id": "team-education",
+      "query": "Find claims against schools arising from student discipline?",
+      "source": "https://www.fmglaw.com/practices/government-law/education-3/",
+      "lexical": {
+        "record_id": "DEV-EVEN-62-3",
+        "token": "a151b6277878",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-52-1",
+        "token": "706ca91ddbda",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Employer Restrictive Covenants",
+      "id": "team-employer-restrictive-covenants",
+      "query": "Find disputes enforcing an employee noncompete agreement?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+      "lexical": {
+        "record_id": "NEW-076",
+        "token": "2f1433a27a3a",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-53-3",
+        "token": "59f1e94f7508",
+        "grade": "disagreed",
+        "votes": [
+          "partial",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Environment",
+      "id": "team-environment",
+      "query": "Find environmental claims involving contamination of land?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+      "lexical": {
+        "record_id": "NEW-040",
+        "token": "b17e937018c2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-040",
+        "token": "b17e937018c2",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "ERISA & Employee Benefits",
+      "id": "team-erisa-employee-benefits",
+      "query": "Find disputes over denial of employee benefit plan claims?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+      "lexical": {
+        "record_id": "DEV-ODD-55-3",
+        "token": "e599c0674b3b",
+        "grade": "disagreed",
+        "votes": [
+          "partial",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-55-3",
+        "token": "e599c0674b3b",
+        "grade": "disagreed",
+        "votes": [
+          "partial",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Fair Housing",
+      "id": "team-fair-housing",
+      "query": "Find housing discrimination claims involving a disability accommodation?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+      "lexical": {
+        "record_id": "DEV-EVEN-52-4",
+        "token": "15945f30ed47",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-52-4",
+        "token": "15945f30ed47",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Financial Services",
+      "id": "team-financial-services",
+      "query": "Find consumer financial services claims concerning loan servicing?",
+      "source": "https://www.fmglaw.com/practices/financial-services-and-banking/financial-services/",
+      "lexical": {
+        "record_id": "DEV-EVEN-52-3",
+        "token": "84b024e76a38",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-52-3",
+        "token": "84b024e76a38",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Healthcare Management Liability",
+      "id": "team-healthcare-management-liability",
+      "query": "Find claims against healthcare executives for management decisions?",
+      "source": "https://www.fmglaw.com/practices/healthcare-management-liability/",
+      "lexical": {
+        "record_id": "NEW-009",
+        "token": "36f719564e76",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-59-1",
+        "token": "6a403aad69cd",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Homeowners Associations (HOA)",
+      "id": "team-homeowners-associations-hoa",
+      "query": "Find disputes involving an HOA board's enforcement of community rules?",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+      "lexical": {
+        "record_id": "NEW-062",
+        "token": "60d74a4d5f44",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-58-4",
+        "token": "6fa0f98eb6cb",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Insurance Premium & Deductible Collection",
+      "id": "team-insurance-premium-deductible-collection",
+      "query": "Find insurer actions seeking unpaid premiums or deductibles?",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+      "lexical": {
+        "record_id": "DEV-EVEN-60-3",
+        "token": "563b31316801",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-60-3",
+        "token": "563b31316801",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Intellectual Property",
+      "id": "team-intellectual-property",
+      "query": "Find trademark infringement disputes over confusing branding?",
+      "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/intellectual-property-2/",
+      "lexical": {
+        "record_id": "NEW-064",
+        "token": "74e7dda28cd5",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-064",
+        "token": "74e7dda28cd5",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Lawyers Professional Liability",
+      "id": "team-lawyers-professional-liability",
+      "query": "Find legal malpractice claims alleging a missed filing deadline?",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+      "lexical": {
+        "record_id": "DEV-ODD-39-4",
+        "token": "deb7c611aecb",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-39-4",
+        "token": "deb7c611aecb",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Life Sciences",
+      "id": "team-life-sciences",
+      "query": "Find life sciences disputes involving a clinical trial?",
+      "source": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+      "lexical": {
+        "record_id": "DEV-ODD-63-1",
+        "token": "6c97b97b95c7",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-63-1",
+        "token": "6c97b97b95c7",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Mass Tort Litigation",
+      "id": "team-mass-tort-litigation",
+      "query": "Find coordinated claims from many plaintiffs alleging exposure to one product?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+      "lexical": {
+        "record_id": "DEV-EVEN-64-3",
+        "token": "59b1652bc1d2",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-64-3",
+        "token": "59b1652bc1d2",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Media",
+      "id": "team-media",
+      "query": "Find defamation claims arising from a published news report?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+      "lexical": {
+        "record_id": "DEV-EVEN-62-3",
+        "token": "9a297dc183f1",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-62-3",
+        "token": "9a297dc183f1",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Medical Malpractice",
+      "id": "team-medical-malpractice",
+      "query": "Find medical malpractice claims alleging delayed diagnosis?",
+      "source": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+      "lexical": {
+        "record_id": "DEV-EVEN-58-3",
+        "token": "c1f64dd0d7bc",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-58-3",
+        "token": "c1f64dd0d7bc",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Products Liability",
+      "id": "team-products-liability",
+      "query": "Find product defect suits alleging an unsafe design?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+      "lexical": {
+        "record_id": "SM005",
+        "token": "373eef605f07",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "SM005",
+        "token": "373eef605f07",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Property Insurance Coverage",
+      "id": "team-property-insurance-coverage",
+      "query": "Find property insurance disputes about storm damage exclusions?",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+      "lexical": {
+        "record_id": "NEW-045",
+        "token": "d94bc6391350",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "NEW-045",
+        "token": "d94bc6391350",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Real Estate Professional Liability",
+      "id": "team-real-estate-professional-liability",
+      "query": "Find claims against real estate brokers for failure to disclose a property defect?",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+      "lexical": {
+        "record_id": "DEV-ODD-69-2",
+        "token": "fae093625642",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-69-2",
+        "token": "fae093625642",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Retail, Hospitality & Beverage",
+      "id": "team-retail-hospitality-beverage",
+      "query": "Find hospitality premises claims involving guest security?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+      "lexical": {
+        "record_id": "DEV-ODD-71-4",
+        "token": "8d29fd41b59e",
+        "grade": "disagreed",
+        "votes": [
+          "partial",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-71-4",
+        "token": "8d29fd41b59e",
+        "grade": "disagreed",
+        "votes": [
+          "partial",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Sexual Misconduct & Human Trafficking",
+      "id": "team-sexual-misconduct-human-trafficking",
+      "query": "Find institutional liability claims involving alleged sexual abuse?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+      "lexical": {
+        "record_id": "SM012",
+        "token": "1c4e3a27006d",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "SM012",
+        "token": "1c4e3a27006d",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      }
+    },
+    {
+      "practice": "Tech E&O Litigation",
+      "id": "team-tech-e-o-litigation",
+      "query": "Find claims that a software vendor failed to deliver contracted services?",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+      "lexical": {
+        "record_id": "NEW-002",
+        "token": "6b7e3f32b034",
+        "grade": "wrong",
+        "votes": [
+          "wrong",
+          "wrong"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-50-4",
+        "token": "5ea4ca899d4e",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Transactional Risks / Representations & Warranties",
+      "id": "team-transactional-risks-representations-warranties",
+      "query": "Find representation and warranty insurance disputes after an acquisition?",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+      "lexical": {
+        "record_id": "DEV-ODD-73-2",
+        "token": "cec860069cd5",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-73-2",
+        "token": "cec860069cd5",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Transportation",
+      "id": "team-transportation",
+      "query": "Find trucking negligence claims involving a commercial driver?",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+      "lexical": {
+        "record_id": "DEV-EVEN-40-2",
+        "token": "e203bad71846",
+        "grade": "disagreed",
+        "votes": [
+          "usable",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-EVEN-40-2",
+        "token": "e203bad71846",
+        "grade": "disagreed",
+        "votes": [
+          "usable",
+          "partial"
+        ]
+      }
+    },
+    {
+      "practice": "Wage & Hour",
+      "id": "team-wage-hour",
+      "query": "Find employer disputes about unpaid overtime wages?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+      "lexical": {
+        "record_id": "DEV-ODD-37-1",
+        "token": "aba2fdd2a040",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-37-1",
+        "token": "aba2fdd2a040",
+        "grade": "usable",
+        "votes": [
+          "usable",
+          "usable"
+        ]
+      }
+    },
+    {
+      "practice": "Workplace Health & Safety",
+      "id": "team-workplace-health-safety",
+      "query": "Find workplace injury matters involving OSHA inspections?",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+      "lexical": {
+        "record_id": "DEV-ODD-37-2",
+        "token": "837bd074be95",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      },
+      "discovery": {
+        "record_id": "DEV-ODD-37-2",
+        "token": "837bd074be95",
+        "grade": "partial",
+        "votes": [
+          "partial",
+          "partial"
+        ]
+      }
+    }
+  ]
+}

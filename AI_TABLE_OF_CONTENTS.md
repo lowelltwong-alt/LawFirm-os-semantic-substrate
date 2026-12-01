@@ -182,3 +182,10 @@ The synthetic 0.2.2 example includes matter-finding, a fictional-code crosswalk,
 - [KM director brief](examples/slices/04-legal-taxonomy-reference/review/KM_REVIEW.md)
 - [AI review guide and endpoint map](examples/slices/04-legal-taxonomy-reference/review/ai/START_HERE.md)
 - [QA and scope limits](examples/slices/04-legal-taxonomy-reference/review/ai/QA.md)
+
+## Legal taxonomy stakeholder review edition
+
+- [Stakeholder review package](docs/legal-taxonomy-km-review-2026-12-01/README.md) — archival, non-canonical review material.
+- [AI review guide](docs/legal-taxonomy-km-review-2026-12-01/AI_START_HERE.md)
+- [Decisions and evidence](docs/legal-taxonomy-km-review-2026-12-01/DECISIONS.md)
+- [KM review and QA](docs/legal-taxonomy-km-review-2026-12-01/kit/qa/km-review/README.md)

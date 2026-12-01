@@ -1,0 +1,362 @@
+[
+  {
+    "token": "070068e330b3",
+    "grade": "wrong",
+    "quote": "A regulator investigates a cloud provider's system safeguards after complai",
+    "reason": "No breach or containment is reported."
+  },
+  {
+    "token": "071f822a53b2",
+    "grade": "partial",
+    "quote": "A regional employer asks counsel to track proposed state legislation changi",
+    "reason": "Tracking legislation does not establish advocacy."
+  },
+  {
+    "token": "15945f30ed47",
+    "grade": "wrong",
+    "quote": "A professor sues a university alleging disability discrimination in employm",
+    "reason": "The accommodation concerns employment, not housing."
+  },
+  {
+    "token": "1c4e3a27006d",
+    "grade": "wrong",
+    "quote": "Our firm defends a long-term care operator against a filed institutional ne",
+    "reason": "The institutional claim concerns a fall, not sexual abuse."
+  },
+  {
+    "token": "21b70e8437ee",
+    "grade": "wrong",
+    "quote": "A managed service provider is sued for allegedly failing to maintain backup",
+    "reason": "The claim concerns a service provider and backups, not an accountant or audit."
+  },
+  {
+    "token": "22fc2a773334",
+    "grade": "partial",
+    "quote": "Bank defended a borrower’s suit over fees under a commercial loan.",
+    "reason": "The loan dispute concerns fees, with no default specified."
+  },
+  {
+    "token": "258796d4c72a",
+    "grade": "wrong",
+    "quote": "An appraiser faces a negligence suit over an allegedly inflated property va",
+    "reason": "The claim concerns an appraiser and valuation, not an audit."
+  },
+  {
+    "token": "27ba76f2fcb6",
+    "grade": "usable",
+    "quote": "A school district claims its architect failed to specify code-required fire",
+    "reason": "An architect faces a claim alleging faulty school design."
+  },
+  {
+    "token": "289942a39533",
+    "grade": "partial",
+    "quote": "A healthcare organization disputes coverage for a claim against its officer",
+    "reason": "Coverage is disputed, but a duty to defend is not identified."
+  },
+  {
+    "token": "2ebc28acaa33",
+    "grade": "partial",
+    "quote": "A city official asks counsel to defend a civil-rights suit alleging unconst",
+    "reason": "A city official is sued, but a municipality is not identified as a defendant."
+  },
+  {
+    "token": "2f1433a27a3a",
+    "grade": "wrong",
+    "quote": "An employee reports unsafe chemical storage through an internal hotline.",
+    "reason": "The matter is a safety report, not a noncompete dispute."
+  },
+  {
+    "token": "3116c9ec203f",
+    "grade": "partial",
+    "quote": "A school district defends a filed student disability accommodation action. ",
+    "reason": "The disability accommodation action does not specify the ADA."
+  },
+  {
+    "token": "36f719564e76",
+    "grade": "partial",
+    "quote": "A healthcare organization disputes coverage for a claim against its officer",
+    "reason": "A claim against healthcare officers is mentioned, but the management decisions are unspecified."
+  },
+  {
+    "token": "373eef605f07",
+    "grade": "usable",
+    "quote": "A self-insured manufacturer hires and pays counsel to defend a design defec",
+    "reason": "The manufacturer defends a product design defect suit alleging burns."
+  },
+  {
+    "token": "3df3518e51aa",
+    "grade": "partial",
+    "quote": "Counsel helped collect and review electronic documents in pending litigatio",
+    "reason": "Document collection in litigation does not establish a litigation hold."
+  },
+  {
+    "token": "414bff59978d",
+    "grade": "usable",
+    "quote": "Counsel advised a nursing facility after a resident’s family complained abo",
+    "reason": "The matter concerns a nursing facility’s delivery of resident care."
+  },
+  {
+    "token": "49b880ad90d9",
+    "grade": "wrong",
+    "quote": "A healthcare organization disputes coverage for a claim against its officer",
+    "reason": "The insurance coverage matter contains no accessibility dispute."
+  },
+  {
+    "token": "563b31316801",
+    "grade": "usable",
+    "quote": "An insurer sues to collect unpaid annual premiums after the policyholder ce",
+    "reason": "The insurer sues for unpaid premiums."
+  },
+  {
+    "token": "59b1652bc1d2",
+    "grade": "wrong",
+    "quote": "One worker sues over solvent exposure from the same release; no coordinated",
+    "reason": "The narrative expressly excludes additional plaintiffs and coordination."
+  },
+  {
+    "token": "59f1e94f7508",
+    "grade": "wrong",
+    "quote": "Company reviewed a proposed noncompetition agreement before hiring.",
+    "reason": "Reviewing a proposed agreement is not an enforcement dispute."
+  },
+  {
+    "token": "5cf09f3c4436",
+    "grade": "usable",
+    "quote": "A bank disputes whether its cyber policy covers interruption losses after r",
+    "reason": "The bank disputes cyber policy coverage for ransomware losses."
+  },
+  {
+    "token": "5ea4ca899d4e",
+    "grade": "usable",
+    "quote": "A software customer alleges a vendor's outage breached service commitments,",
+    "reason": "The customer alleges the software vendor breached service commitments."
+  },
+  {
+    "token": "60d74a4d5f44",
+    "grade": "partial",
+    "quote": "An HOA seeks collection of overdue assessments from a unit owner.",
+    "reason": "An HOA seeks assessments, but board enforcement of community rules is not established."
+  },
+  {
+    "token": "62e86e45830f",
+    "grade": "wrong",
+    "quote": "A shipper disputes a delayed freight delivery; no bodily injury is alleged.",
+    "reason": "The delivery concerns freight, not healthcare."
+  },
+  {
+    "token": "6a403aad69cd",
+    "grade": "wrong",
+    "quote": "Homeowners association defended residents’ claims about board decisions.",
+    "reason": "The claim concerns an HOA, not healthcare executives."
+  },
+  {
+    "token": "6b43e0b43927",
+    "grade": "wrong",
+    "quote": "A healthcare organization disputes coverage for a claim against its officer",
+    "reason": "The insurance matter identifies no municipality or official conduct."
+  },
+  {
+    "token": "6b7e3f32b034",
+    "grade": "wrong",
+    "quote": "An insurance broker defends a claim that it failed to procure requested cov",
+    "reason": "The claim concerns an insurance broker rather than software services."
+  },
+  {
+    "token": "6c97b97b95c7",
+    "grade": "wrong",
+    "quote": "A life sciences employee sought personal advice about a home purchase, unre",
+    "reason": "The personal home purchase matter is unrelated to a clinical trial."
+  },
+  {
+    "token": "6fa0f98eb6cb",
+    "grade": "wrong",
+    "quote": "A physician group disputes whether its management-liability insurer must de",
+    "reason": "A physician group insurance dispute is not an HOA enforcement dispute."
+  },
+  {
+    "token": "706ca91ddbda",
+    "grade": "usable",
+    "quote": "A student sues a district alleging administrators violated civil rights by ",
+    "reason": "A student sues the school district over disciplinary process."
+  },
+  {
+    "token": "7211e909497f",
+    "grade": "wrong",
+    "quote": "Homeowners association defended residents’ claims about board decisions.",
+    "reason": "The claim involves HOA residents rather than corporate shareholders."
+  },
+  {
+    "token": "74e7dda28cd5",
+    "grade": "partial",
+    "quote": "A manufacturer defends a trademark claim concerning its product packaging.",
+    "reason": "A trademark claim over packaging is present, but confusion is not specified."
+  },
+  {
+    "token": "7d40b5a057f3",
+    "grade": "usable",
+    "quote": "A tax preparer is accused of omitting a deduction and causing a client to o",
+    "reason": "A tax preparer is accused of a service error harming a client."
+  },
+  {
+    "token": "837bd074be95",
+    "grade": "partial",
+    "quote": "Counsel advised a manufacturer after a workplace safety inspector cited con",
+    "reason": "A safety inspection is identified, but neither OSHA nor an injury is specified."
+  },
+  {
+    "token": "8465df1b74ef",
+    "grade": "usable",
+    "quote": "A liability insurer asks counsel whether allegations in a restaurant injury",
+    "reason": "A liability insurer seeks advice on whether a complaint triggers its duty to defend."
+  },
+  {
+    "token": "84b024e76a38",
+    "grade": "wrong",
+    "quote": "A charter school responds to a state education agency investigation concern",
+    "reason": "The education investigation is unrelated to loan servicing."
+  },
+  {
+    "token": "881ab1b2cfd3",
+    "grade": "usable",
+    "quote": "Aircraft operator defended passenger injury claims following a landing inci",
+    "reason": "An aircraft operator defends passenger injury claims from a landing incident."
+  },
+  {
+    "token": "8987c8ad1cea",
+    "grade": "wrong",
+    "quote": "Contractor negotiated project terms before construction commenced.",
+    "reason": "Preconstruction negotiations do not establish a workmanship defect claim."
+  },
+  {
+    "token": "8b1da91a8476",
+    "grade": "wrong",
+    "quote": "A company negotiated a document storage vendor contract; it sought neither ",
+    "reason": "The storage contract does not involve a litigation hold."
+  },
+  {
+    "token": "8d29fd41b59e",
+    "grade": "wrong",
+    "quote": "A hotel sought counsel to review its premises safety policies before any gu",
+    "reason": "A prospective safety policy review is not a guest security claim."
+  },
+  {
+    "token": "9a297dc183f1",
+    "grade": "wrong",
+    "quote": "A malpractice insurer seeks a declaration that its policy excludes claims a",
+    "reason": "The insurance coverage action is unrelated to a news defamation claim."
+  },
+  {
+    "token": "a151b6277878",
+    "grade": "wrong",
+    "quote": "A malpractice insurer seeks a declaration that its policy excludes claims a",
+    "reason": "The insurance dispute involves neither a school nor student discipline."
+  },
+  {
+    "token": "a26b559b067f",
+    "grade": "usable",
+    "quote": "A former employee claims a business disclosed her medical information witho",
+    "reason": "The claim alleges unauthorized disclosure of personal medical information."
+  },
+  {
+    "token": "a3fbc4e59e5a",
+    "grade": "wrong",
+    "quote": "Counsel advised a healthcare organization on management responsibilities be",
+    "reason": "Healthcare advice before a claim does not show trial counsel joining shortly before trial."
+  },
+  {
+    "token": "a6146cc6cd2e",
+    "grade": "usable",
+    "quote": "A restaurant manager alleges disability discrimination after requesting a m",
+    "reason": "An employee alleges disability discrimination arising from workplace treatment."
+  },
+  {
+    "token": "aba2fdd2a040",
+    "grade": "usable",
+    "quote": "Retailer defended an employee’s unpaid overtime allegations.",
+    "reason": "An employer defended an employee’s unpaid overtime allegations."
+  },
+  {
+    "token": "b17e937018c2",
+    "grade": "partial",
+    "quote": "A buyer requests environmental diligence before acquiring a former industri",
+    "reason": "Environmental diligence is relevant, but no land contamination claim is identified."
+  },
+  {
+    "token": "b38ebac982f7",
+    "grade": "partial",
+    "quote": "A company purchased cyber insurance after a broker presentation; no complia",
+    "reason": "Cyber insurance was purchased, but no cyber risk assessment is identified."
+  },
+  {
+    "token": "c1f64dd0d7bc",
+    "grade": "usable",
+    "quote": "A patient alleges a physician negligently delayed diagnosis during a hospit",
+    "reason": "A patient alleges a physician negligently delayed diagnosis."
+  },
+  {
+    "token": "cbcf5c87bc65",
+    "grade": "wrong",
+    "quote": "A company investigates a potential product recall after receiving failure r",
+    "reason": "The unspecified product failures do not identify a technology security failure."
+  },
+  {
+    "token": "cbd10d7764a2",
+    "grade": "partial",
+    "quote": "A court considers coordination of actions alleging harm from the same consu",
+    "reason": "Coordinated product actions are mentioned, but a class action and common business practice are not established."
+  },
+  {
+    "token": "cec860069cd5",
+    "grade": "partial",
+    "quote": "After an acquisition closed, counsel advised the insured buyer on notifying",
+    "reason": "Post-acquisition warranty insurance advice is relevant, but no insurance dispute is identified."
+  },
+  {
+    "token": "d61f8a511ddb",
+    "grade": "partial",
+    "quote": "A motor carrier and its driver defend a highway collision suit involving a ",
+    "reason": "Multiple defendants and injuries are present, but catastrophic severity is unspecified."
+  },
+  {
+    "token": "d94bc6391350",
+    "grade": "partial",
+    "quote": "An insurer reserves rights while investigating a roof damage claim after a ",
+    "reason": "A storm damage claim is investigated, but no exclusion or dispute is identified."
+  },
+  {
+    "token": "deb7c611aecb",
+    "grade": "usable",
+    "quote": "Law firm defended a former client’s missed-deadline claim.",
+    "reason": "A law firm defended a former client’s missed-deadline claim."
+  },
+  {
+    "token": "e203bad71846",
+    "grade": "partial",
+    "quote": "A trucking company and driver defend a multi-vehicle highway collision invo",
+    "reason": "A trucking company and driver defend a collision suit, but negligence is not expressly alleged."
+  },
+  {
+    "token": "e599c0674b3b",
+    "grade": "wrong",
+    "quote": "Employer requested benefit plan administration guidance before any claim.",
+    "reason": "Plan guidance preceded any benefit claim or denial dispute."
+  },
+  {
+    "token": "f23054493bd2",
+    "grade": "partial",
+    "quote": "A software vendor appeals dismissal of its contract complaint; appellate co",
+    "reason": "Briefs are being prepared, but no existing brief or issue-preservation purpose is established."
+  },
+  {
+    "token": "f8575ffeb698",
+    "grade": "partial",
+    "quote": "Nursing home defended allegations concerning a resident’s care.",
+    "reason": "The nursing home claim concerns resident care but does not identify a fall."
+  },
+  {
+    "token": "fae093625642",
+    "grade": "partial",
+    "quote": "Real estate agent defended a buyer’s claim of professional errors.",
+    "reason": "The broker faces a professional error claim, but failure to disclose a defect is unspecified."
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "status": "evidence-backed-fixture-match",
+  "mode": "sali_with_context",
+  "release": "v2.0.0",
+  "source_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "as_of": "2026-06-20",
+  "known_by": "2026-06-20",
+  "query_iris": [
+    "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB"
+  ],
+  "requested_facts": [],
+  "matches": [
+    {
+      "id": "example-hotel-transcript",
+      "engagement": "hotel-tort-defense",
+      "proceeding": "Tort Trial",
+      "observed": "2026-06-05",
+      "effective": "2026-06-01",
+      "terms": [
+        {
+          "iri": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "facet": "document",
+          "evidence": [
+            {
+              "source_id": "example-hotel-transcript",
+              "source_sha256": "26932a8e902c28114fa76f1eb4208d6488bbf94ab36ea642bcdb97df0e7b6fc5",
+              "start": 118,
+              "end": 139,
+              "quote_sha256": "45343f040480a336b9c5d9b908db5b88bb42c0f31eaf6f90a45715b26708277f",
+              "span_id": "3ea13332741e80bbeecf7bbec6b2c8e0f2280009cebec6196fa27522bad09325"
+            }
+          ]
+        }
+      ],
+      "source_facts": [],
+      "representation_evidence": [
+        {
+          "source_id": "example-hotel-transcript",
+          "source_sha256": "26932a8e902c28114fa76f1eb4208d6488bbf94ab36ea642bcdb97df0e7b6fc5",
+          "start": 0,
+          "end": 37,
+          "quote_sha256": "cc1dd523be55c58f8a37bbddf337dd77ea97f51199752160e3a75063dc2f2a1b",
+          "span_id": "ec19078a0a49d7ac10d13378999ce10be08fcd974cb7cc49b8d362e05b6830da"
+        }
+      ]
+    }
+  ],
+  "reason": null,
+  "requested_representation": {
+    "firm": "atlas counsel",
+    "client": "shore hotel"
+  }
+}

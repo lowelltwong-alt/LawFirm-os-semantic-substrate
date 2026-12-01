@@ -1,0 +1,53 @@
+{
+  "packaged": "2026-12-01",
+  "inputs": {
+    "challenge.json": {
+      "origin_at_packaging": "../fmg-search-simulation/permutations/public-qa/public-holdout/challenge.json",
+      "sha256": "b1ba7dc0d5f407dedbdfb47d40749e0684ab119db7735a49a2f88b1dffb92244",
+      "scope": "Six project-authored paraphrases (dated 2026-11-25).",
+      "source_locators": [
+        {
+          "id": "R8Q2",
+          "official_citation": "2025 NY Slip Op 51871(U)",
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_51871.htm",
+          "pinpoint": "Introduction, Background, Discussion, [*1]\u2013[*4]"
+        },
+        {
+          "id": "K4M7",
+          "official_citation": "2025 NY Slip Op 03712",
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_03712.htm",
+          "pinpoint": "[*1], appearances and first four substantive paragraphs"
+        },
+        {
+          "id": "T9B3",
+          "official_citation": "2026 NY Slip Op 00363",
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2026/2026_00363.htm",
+          "pinpoint": "[*1]\u2013[*2], factual and disposition paragraphs"
+        },
+        {
+          "id": "V2J8",
+          "official_citation": "2026 NY Slip Op 00350",
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2026/2026_00350.htm",
+          "pinpoint": "[*1], appearances and procedural paragraphs; [*2], conclusion"
+        },
+        {
+          "id": "H6N1",
+          "official_citation": "2025 NY Slip Op 03580",
+          "url": "https://www.nycourts.gov/reporter/3dseries/2025/2025_03580.htm",
+          "pinpoint": "[*1]\u2013[*2], factual and disposition paragraphs"
+        },
+        {
+          "id": "P3D5",
+          "official_citation": "ADJ7445107, 2025-EB-03",
+          "url": "https://dir.ca.gov/wcab/EnBancdecisions2025/Jillian-DiFusco.pdf",
+          "pinpoint": "pp. 1\u20132, opinion after reconsideration and holdings"
+        }
+      ]
+    },
+    "manifest.json": {
+      "origin_at_packaging": "../fmg-search-simulation/permutations/public-qa/court/manifest.json",
+      "sha256": "eb4ce82ea687df06d3a22978fb06ec8bfb137770701e27ef354a94aa5ca13432",
+      "scope": "Project-authored metadata and checks for two GovInfo PDFs; PDF contents remain at the publisher."
+    }
+  }
+}

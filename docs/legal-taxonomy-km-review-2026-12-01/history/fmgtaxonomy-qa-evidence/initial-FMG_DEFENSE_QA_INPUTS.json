@@ -1,0 +1,818 @@
+{
+  "directory_source": "https://www.fmglaw.com/service-areas/",
+  "date": "2026-11-24",
+  "assessment": "Analyst-authored, disclosed design conformance fixtures; no independent legal labels or extraction tests.",
+  "directory": [
+    {
+      "directory_link": 28,
+      "kind": "practice area",
+      "name": "Appellate Advocacy"
+    },
+    {
+      "directory_link": 29,
+      "kind": "practice area",
+      "name": "Banking & Financial Services"
+    },
+    {
+      "directory_link": 30,
+      "kind": "practice area",
+      "name": "Commercial Litigation / Directors & Officers"
+    },
+    {
+      "directory_link": 31,
+      "kind": "practice area",
+      "name": "Construction & Design"
+    },
+    {
+      "directory_link": 32,
+      "kind": "practice area",
+      "name": "Data Security, Privacy & Technology"
+    },
+    {
+      "directory_link": 33,
+      "kind": "practice area",
+      "name": "Government"
+    },
+    {
+      "directory_link": 34,
+      "kind": "practice area",
+      "name": "Government Relations – Freeman Mathis Decisions"
+    },
+    {
+      "directory_link": 35,
+      "kind": "practice area",
+      "name": "Healthcare"
+    },
+    {
+      "directory_link": 36,
+      "kind": "practice area",
+      "name": "Insurance Coverage & Extra-Contractual Liability"
+    },
+    {
+      "directory_link": 37,
+      "kind": "practice area",
+      "name": "Labor & Employment"
+    },
+    {
+      "directory_link": 38,
+      "kind": "practice area",
+      "name": "On-Call / Trial Advocacy"
+    },
+    {
+      "directory_link": 39,
+      "kind": "practice area",
+      "name": "Professional Liability / E&O"
+    },
+    {
+      "directory_link": 40,
+      "kind": "practice area",
+      "name": "Tort & Catastrophic Liability"
+    },
+    {
+      "directory_link": 41,
+      "kind": "team",
+      "name": "Accountants Professional Liability"
+    },
+    {
+      "directory_link": 42,
+      "kind": "team",
+      "name": "ADA & Accessibility"
+    },
+    {
+      "directory_link": 43,
+      "kind": "team",
+      "name": "Aging Services & Long-Term Care"
+    },
+    {
+      "directory_link": 44,
+      "kind": "team",
+      "name": "Architects & Engineers Design Liability"
+    },
+    {
+      "directory_link": 45,
+      "kind": "team",
+      "name": "Aviation"
+    },
+    {
+      "directory_link": 46,
+      "kind": "team",
+      "name": "Class Action"
+    },
+    {
+      "directory_link": 47,
+      "kind": "team",
+      "name": "Compliance & Cyber Risk Management"
+    },
+    {
+      "directory_link": 48,
+      "kind": "team",
+      "name": "Cyber Risk Insurance Coverage"
+    },
+    {
+      "directory_link": 49,
+      "kind": "team",
+      "name": "Data Breach & Incident Response"
+    },
+    {
+      "directory_link": 50,
+      "kind": "team",
+      "name": "Data Breach & Privacy"
+    },
+    {
+      "directory_link": 51,
+      "kind": "team",
+      "name": "eDiscovery & Records Management"
+    },
+    {
+      "directory_link": 52,
+      "kind": "team",
+      "name": "Education"
+    },
+    {
+      "directory_link": 53,
+      "kind": "team",
+      "name": "Employer Restrictive Covenants"
+    },
+    {
+      "directory_link": 54,
+      "kind": "team",
+      "name": "Environment"
+    },
+    {
+      "directory_link": 55,
+      "kind": "team",
+      "name": "ERISA & Employee Benefits"
+    },
+    {
+      "directory_link": 56,
+      "kind": "team",
+      "name": "Fair Housing"
+    },
+    {
+      "directory_link": 57,
+      "kind": "team",
+      "name": "Financial Services"
+    },
+    {
+      "directory_link": 58,
+      "kind": "team",
+      "name": "Healthcare Management Liability"
+    },
+    {
+      "directory_link": 59,
+      "kind": "team",
+      "name": "Homeowners Associations (HOA)"
+    },
+    {
+      "directory_link": 60,
+      "kind": "team",
+      "name": "Insurance Premium & Deductible Collection"
+    },
+    {
+      "directory_link": 61,
+      "kind": "team",
+      "name": "Intellectual Property"
+    },
+    {
+      "directory_link": 62,
+      "kind": "team",
+      "name": "Lawyers Professional Liability"
+    },
+    {
+      "directory_link": 63,
+      "kind": "team",
+      "name": "Life Sciences"
+    },
+    {
+      "directory_link": 64,
+      "kind": "team",
+      "name": "Mass Tort Litigation"
+    },
+    {
+      "directory_link": 65,
+      "kind": "team",
+      "name": "Media"
+    },
+    {
+      "directory_link": 66,
+      "kind": "team",
+      "name": "Medical Malpractice"
+    },
+    {
+      "directory_link": 67,
+      "kind": "team",
+      "name": "Products Liability"
+    },
+    {
+      "directory_link": 68,
+      "kind": "team",
+      "name": "Property Insurance Coverage"
+    },
+    {
+      "directory_link": 69,
+      "kind": "team",
+      "name": "Real Estate Professional Liability"
+    },
+    {
+      "directory_link": 70,
+      "kind": "team",
+      "name": "Retail, Hospitality & Beverage"
+    },
+    {
+      "directory_link": 71,
+      "kind": "team",
+      "name": "Sexual Misconduct & Human Trafficking"
+    },
+    {
+      "directory_link": 72,
+      "kind": "team",
+      "name": "Tech E&O Litigation"
+    },
+    {
+      "directory_link": 73,
+      "kind": "team",
+      "name": "Transactional Risks / Representations & Warranties"
+    },
+    {
+      "directory_link": 74,
+      "kind": "team",
+      "name": "Transportation"
+    },
+    {
+      "directory_link": 75,
+      "kind": "team",
+      "name": "Wage & Hour"
+    },
+    {
+      "directory_link": 76,
+      "kind": "team",
+      "name": "Workplace Health & Safety"
+    }
+  ],
+  "cases": [
+    {
+      "id": "T01",
+      "family": "tort / premises",
+      "facts": "Counsel represents a hotel in a filed negligent-security suit after a guest was shot. The liability carrier pays but the hotel directs counsel.",
+      "fields": {
+        "incident": "hotel",
+        "service": "defense",
+        "topic": "premises",
+        "issue": "negligent-security",
+        "client": "insured",
+        "counsel": "our-firm",
+        "payer": "insurer",
+        "instructor": "insured",
+        "stage": "filed",
+        "side": "defendant",
+        "harm": "bodily-injury"
+      }
+    },
+    {
+      "id": "C01",
+      "family": "third-party coverage",
+      "facts": "For the same hotel incident, another firm represents the insurer as plaintiff in a filed duty-to-defend declaration. The insurer reserved rights. No coverage result is supplied.",
+      "fields": {
+        "incident": "hotel",
+        "service": "coverage-litigation",
+        "issue": "duty-to-defend",
+        "client": "insurer",
+        "counsel": "outside-firm",
+        "stage": "filed",
+        "side": "plaintiff",
+        "relationship": "third-party",
+        "position": "reserved"
+      }
+    },
+    {
+      "id": "T02",
+      "family": "tort / transport",
+      "facts": "Our firm represents the trucking company in a filed collision suit. Carrier pays. Negligent hiring is alleged. Harm is unspecified.",
+      "fields": {
+        "service": "defense",
+        "topic": "transport",
+        "issue": "negligent-hiring",
+        "industry": "trucking",
+        "client": "insured",
+        "counsel": "our-firm",
+        "payer": "insurer",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "T03",
+      "family": "tort / transport",
+      "facts": "Our firm defends a freight broker in a collision suit involving a truck. Freight brokerage is the client's industry.",
+      "fields": {
+        "service": "defense",
+        "topic": "transport",
+        "industry": "freight-broker",
+        "counsel": "our-firm",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "T04",
+      "family": "tort / products",
+      "facts": "A self-insured manufacturer hires and pays counsel to defend a design defect suit alleging burns.",
+      "fields": {
+        "service": "defense",
+        "topic": "products",
+        "issue": "design-defect",
+        "client": "manufacturer",
+        "payer": "self",
+        "instructor": "manufacturer",
+        "harm": "bodily-injury",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "T05",
+      "family": "tort / mass tort",
+      "facts": "Our firm defends a supplier in consolidated solvent exposure suits. Claimants allege toxic injury. Neither insurance nor a class is stated.",
+      "fields": {
+        "service": "defense",
+        "topic": "mass-tort",
+        "issue": "toxic-exposure",
+        "counsel": "our-firm",
+        "stage": "filed",
+        "side": "defendant",
+        "harm": "bodily-injury"
+      }
+    },
+    {
+      "id": "T06",
+      "family": "tort / catastrophic",
+      "facts": "An estate retains counsel to pursue an airline for alleged wrongful death. An insurer is mentioned as a witness.",
+      "fields": {
+        "service": "claimant-representation",
+        "topic": "aviation",
+        "issue": "wrongful-death",
+        "client": "estate",
+        "harm": "death"
+      }
+    },
+    {
+      "id": "C02",
+      "family": "first-party coverage",
+      "facts": "Our firm advises a carrier on a water exclusion and lost-business claim following the policyholder's flood. Filing status is unknown.",
+      "fields": {
+        "service": "coverage-advice",
+        "issue": "water-exclusion",
+        "topic": "business-interruption",
+        "relationship": "first-party",
+        "line": "property",
+        "client": "insurer",
+        "counsel": "our-firm"
+      }
+    },
+    {
+      "id": "C03",
+      "family": "first-party coverage",
+      "facts": "A property insurer retains our firm over an equipment-breakdown claim. No suit as of the opinion date. Its notice denies the claim. No later finding is supplied.",
+      "fields": {
+        "service": "coverage-advice",
+        "issue": "equipment-breakdown",
+        "relationship": "first-party",
+        "line": "property",
+        "client": "insurer",
+        "counsel": "our-firm",
+        "stage": "not-filed",
+        "stage_date": "2026-11-14",
+        "position": "claim-denied"
+      }
+    },
+    {
+      "id": "C04",
+      "family": "third-party coverage",
+      "facts": "Our firm represents a subcontractor's insurer in filed litigation over an additional-insured tender and indemnity. Its documented duty to indemnify was determined by judgment. Side is not supplied.",
+      "fields": {
+        "incident": "site",
+        "service": "coverage-litigation",
+        "issue": "additional-insured-tender",
+        "relationship": "third-party",
+        "line": "liability",
+        "client": "insurer",
+        "counsel": "our-firm",
+        "stage": "filed",
+        "outcome": "indemnity-owed"
+      }
+    },
+    {
+      "id": "D01",
+      "family": "construction",
+      "facts": "Our firm defends the contractor in a site-injury suit. A worker alleges a falling scaffold injured her. Insurance facts are absent.",
+      "fields": {
+        "incident": "site",
+        "service": "defense",
+        "topic": "construction",
+        "issue": "site-injury",
+        "counsel": "our-firm",
+        "client": "contractor",
+        "side": "defendant",
+        "stage": "filed",
+        "harm": "bodily-injury"
+      }
+    },
+    {
+      "id": "D02",
+      "family": "construction / architects",
+      "facts": "Counsel defends a design engineer in a filed building-envelope defect suit. The complaint seeks repair costs only.",
+      "fields": {
+        "service": "defense",
+        "topic": "construction",
+        "issue": "design-professional-negligence",
+        "client": "engineer",
+        "harm": "property",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "P01",
+      "family": "professional liability",
+      "facts": "A law firm retains counsel for a filed malpractice suit. Carrier assigned panel counsel. The alleged loss is purely financial.",
+      "fields": {
+        "service": "defense",
+        "topic": "professional",
+        "issue": "legal-malpractice",
+        "client": "insured",
+        "instructor": "insurer",
+        "harm": "economic",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "P02",
+      "family": "professional liability",
+      "facts": "An accountant retains counsel in a filed audit-negligence action. Its E&O insurer pays.",
+      "fields": {
+        "service": "defense",
+        "topic": "professional",
+        "issue": "accounting-malpractice",
+        "line": "E&O",
+        "client": "insured",
+        "payer": "insurer",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "M01",
+      "family": "commercial / D&O",
+      "facts": "Our firm defends directors in a filed shareholder class action alleging breach of fiduciary duty. D&O carrier pays.",
+      "fields": {
+        "service": "defense",
+        "topic": "commercial",
+        "issue": "fiduciary-duty",
+        "procedure": "class-action",
+        "stage": "filed",
+        "side": "defendant",
+        "client": "insured",
+        "counsel": "our-firm",
+        "payer": "insurer",
+        "line": "D&O"
+      }
+    },
+    {
+      "id": "E01",
+      "family": "employment",
+      "facts": "A carrier assigns our firm to defend an employer against a filed retaliation action. Letter identifies the employer as client. It gives no payment terms.",
+      "fields": {
+        "service": "defense",
+        "topic": "employment",
+        "issue": "retaliation",
+        "client": "insured",
+        "counsel": "our-firm",
+        "instructor": "insurer",
+        "line": "EPLI",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "E02",
+      "family": "employment",
+      "facts": "Counsel represents a retail employee in a filed wage-and-hour class action.",
+      "fields": {
+        "service": "claimant-representation",
+        "topic": "employment",
+        "issue": "wage-and-hour",
+        "procedure": "class-action",
+        "client": "employee",
+        "stage": "filed",
+        "side": "plaintiff"
+      }
+    },
+    {
+      "id": "E03",
+      "family": "workers compensation",
+      "facts": "Counsel represents a self-insured employer contesting compensability before a compensation board.",
+      "fields": {
+        "service": "defense",
+        "topic": "employment",
+        "issue": "compensability",
+        "forum": "compensation-board",
+        "client": "employer",
+        "payer": "self"
+      }
+    },
+    {
+      "id": "H01",
+      "family": "healthcare",
+      "facts": "Our firm defends a long-term care operator against a filed institutional neglect suit. A fall caused an alleged fracture.",
+      "fields": {
+        "service": "defense",
+        "topic": "healthcare",
+        "issue": "institutional-neglect",
+        "stage": "filed",
+        "side": "defendant",
+        "harm": "bodily-injury",
+        "counsel": "our-firm"
+      }
+    },
+    {
+      "id": "H02",
+      "family": "healthcare",
+      "facts": "Hospital defense counsel is retained in a filed medical malpractice action. The source disputes whether the injury was caused by surgery.",
+      "fields": {
+        "service": "defense",
+        "topic": "healthcare",
+        "issue": "medical-malpractice",
+        "stage": "filed",
+        "side": "defendant",
+        "causation_state": "disputed"
+      }
+    },
+    {
+      "id": "G01",
+      "family": "public entity / appeal",
+      "facts": "Our firm represents a city appealing a civil-rights ruling. The city was the trial defendant and is the appellant.",
+      "fields": {
+        "service": "appellate-advocacy",
+        "topic": "government",
+        "issue": "civil-rights",
+        "stage": "appeal",
+        "side": "appellant",
+        "trial_side": "defendant",
+        "counsel": "our-firm",
+        "client": "city"
+      }
+    },
+    {
+      "id": "G02",
+      "family": "education",
+      "facts": "A school district defends a filed student disability accommodation action. The filing identifies the district as defendant.",
+      "fields": {
+        "service": "defense",
+        "topic": "education",
+        "issue": "accommodation",
+        "stage": "filed",
+        "side": "defendant",
+        "client": "district"
+      }
+    },
+    {
+      "id": "G03",
+      "family": "government relations",
+      "facts": "A trade association retains counsel to advise on proposed procurement legislation. No representation in litigation is described.",
+      "fields": {
+        "service": "policy-advice",
+        "topic": "government-relations",
+        "client": "association"
+      }
+    },
+    {
+      "id": "Y01",
+      "family": "cyber response",
+      "facts": "Our firm advises a retailer on notice obligations after ransomware. A cyber insurer reimburses costs. No insurer client engagement is stated.",
+      "fields": {
+        "service": "incident-response",
+        "topic": "cyber",
+        "issue": "breach-notice",
+        "client": "retailer",
+        "counsel": "our-firm",
+        "payer": "insurer"
+      }
+    },
+    {
+      "id": "Y02",
+      "family": "cyber coverage",
+      "facts": "Separately, our firm is retained by a fictional insurer to interpret a cyber policy exclusion for an unrelated incident.",
+      "fields": {
+        "service": "coverage-advice",
+        "topic": "cyber",
+        "issue": "cyber-exclusion",
+        "client": "insurer",
+        "counsel": "our-firm",
+        "line": "cyber"
+      }
+    },
+    {
+      "id": "F01",
+      "family": "financial services",
+      "facts": "A bank retains counsel to defend a filed lending-discrimination case. No carrier appears.",
+      "fields": {
+        "service": "defense",
+        "topic": "financial-services",
+        "issue": "lending-discrimination",
+        "client": "bank",
+        "stage": "filed",
+        "side": "defendant"
+      }
+    },
+    {
+      "id": "R01",
+      "family": "recovery",
+      "facts": "The insurer retains our firm to bring a subrogation action against a sprinkler installer after paying a property loss.",
+      "fields": {
+        "service": "recovery",
+        "topic": "subrogation",
+        "client": "insurer",
+        "counsel": "our-firm",
+        "side": "plaintiff",
+        "stage": "filed"
+      }
+    },
+    {
+      "id": "X01",
+      "family": "excess / retention",
+      "facts": "Manufacturer retains and instructs defense counsel. It initially pays within its retention. An excess insurer reimburses expenses after attachment.",
+      "fields": {
+        "service": "defense",
+        "topic": "products",
+        "client": "manufacturer",
+        "instructor": "manufacturer",
+        "payer": "insurer",
+        "funding_history": [
+          "retention",
+          "excess-reimbursement"
+        ]
+      }
+    },
+    {
+      "id": "A01",
+      "family": "transactions",
+      "facts": "Buyer retains counsel for M&A diligence. The deal has representations and warranties insurance.",
+      "fields": {
+        "service": "deal-diligence",
+        "topic": "M&A",
+        "client": "buyer",
+        "line": "R&W",
+        "side_state": "inapplicable"
+      }
+    },
+    {
+      "id": "A02",
+      "family": "privacy advisory",
+      "facts": "A retailer asks our firm to review a privacy notice. No incident is described.",
+      "fields": {
+        "service": "regulatory-advice",
+        "topic": "privacy",
+        "client": "retailer",
+        "counsel": "our-firm"
+      }
+    },
+    {
+      "id": "A03",
+      "family": "operations",
+      "facts": "An eDiscovery vendor prepares an index for outside counsel. The source is a billing line.",
+      "fields": {
+        "service": "litigation-support",
+        "topic": "eDiscovery",
+        "work_product": "document-index"
+      }
+    },
+    {
+      "id": "A04",
+      "family": "trial support",
+      "facts": "Trial counsel joins a filed hospitality negligence case for the defendant only at trial.",
+      "fields": {
+        "service": "trial-advocacy",
+        "topic": "premises",
+        "issue": "negligence",
+        "side": "defendant",
+        "stage": "trial"
+      }
+    }
+  ],
+  "expected": [
+    [
+      "premises_defense",
+      [
+        "T01"
+      ]
+    ],
+    [
+      "coverage_litigation",
+      [
+        "C01",
+        "C04"
+      ]
+    ],
+    [
+      "our_insurer_clients",
+      [
+        "C02",
+        "C03",
+        "C04",
+        "R01",
+        "Y02"
+      ]
+    ],
+    [
+      "insurer_instructed_defense",
+      [
+        "E01",
+        "P01"
+      ]
+    ],
+    [
+      "insurer_paid_defense",
+      [
+        "M01",
+        "P02",
+        "T01",
+        "T02",
+        "X01"
+      ]
+    ],
+    [
+      "presuit_first_party_property_our_insurer",
+      [
+        "C03"
+      ]
+    ],
+    [
+      "bodily_injury_defense",
+      [
+        "D01",
+        "H01",
+        "T01",
+        "T04",
+        "T05"
+      ]
+    ],
+    [
+      "known_coverage_outcome",
+      [
+        "C04"
+      ]
+    ],
+    [
+      "coverage_denial_position",
+      [
+        "C03"
+      ]
+    ],
+    [
+      "trucking_client_defense",
+      [
+        "T02"
+      ]
+    ],
+    [
+      "class_actions",
+      [
+        "E02",
+        "M01"
+      ]
+    ],
+    [
+      "appeal_with_civil_rights",
+      [
+        "G01"
+      ]
+    ],
+    [
+      "nondefense_roles",
+      [
+        "A01",
+        "A02",
+        "A03",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "E02",
+        "G01",
+        "G03",
+        "R01",
+        "T06",
+        "Y01",
+        "Y02"
+      ]
+    ],
+    [
+      "one_loss_hotel_defense_vs_coverage",
+      [
+        "C01",
+        "T01"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,5 @@
+# Execution receipt
+
+2026-11-25 UTC: Sandbox `urllib.request.urlretrieve` failed with `URLError: [Errno 11001] getaddrinfo failed`. Retried the same public OIR aggregate PDF through an approved network escalation; download completed with exit 0. SHA-256: `6a41b32bfb7f8c24b7fb0c448bb06c8a0555f3d5b99df7aa2e5d54fef203612f`; 2,119,002 bytes. Exact download time was not recorded; date is known. Verification receipt in baseline.json carries its execution timestamp.
+
+`python verify.py`: 3 tests passed. Extracts 3,651 reported closed professional-liability claims, and separately $1,165,204,753 indemnity, $238,304,372 defense-counsel LAE, and $46,242,150 other LAE. The source says economic and noneconomic loss fields are not submitted for all claims. These aggregates do not identify cases or counsel; missing lawsuit and settlement counts remain null. These tests verify extraction and limited inference, not a case-level dataset or any law firm's engagement. Rights beyond public availability were not established.

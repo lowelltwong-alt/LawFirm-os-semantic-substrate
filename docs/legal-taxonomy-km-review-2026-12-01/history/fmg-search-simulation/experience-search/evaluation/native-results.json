@@ -1,0 +1,1106 @@
+{
+  "input_sha256": "a92b9e3fae1e88c1da11d46fe608d7532a8e4b1e588422682d9ceb890e45f762",
+  "adapter_sha256": "57178d7a9220490168ce2b65865a617b841ccc8f2a2465916225c390ecad9b20",
+  "adapted_input_sha256": "00ce90bcd03e6c827ed60c237434457edde3544a68c83a593d42eed00f127ce8",
+  "id_mapping": {
+    "zid-6d61747465722d4e3031": "matter-N01",
+    "zid-696e636964656e742d4e3031": "incident-N01",
+    "zid-6d61747465722d4e3032": "matter-N02",
+    "zid-696e636964656e742d4e3032": "incident-N02",
+    "zid-6d61747465722d4e3033": "matter-N03",
+    "zid-696e636964656e742d4e3033": "incident-N03",
+    "zid-6d61747465722d4e3034": "matter-N04",
+    "zid-696e636964656e742d4e3034": "incident-N04",
+    "zid-6d61747465722d4e3035": "matter-N05",
+    "zid-696e636964656e742d4e3035": "incident-N05",
+    "zid-6d61747465722d4e3036": "matter-N06",
+    "zid-696e636964656e742d4e3036": "incident-N06",
+    "zid-6d61747465722d4e3037": "matter-N07",
+    "zid-696e636964656e742d4e3037": "incident-N07",
+    "zid-6d61747465722d4e3038": "matter-N08",
+    "zid-696e636964656e742d4e3038": "incident-N08",
+    "zid-6d61747465722d4e3039": "matter-N09",
+    "zid-696e636964656e742d4e3039": "incident-N09",
+    "zid-62726f6b65722d4e3031": "broker-N01",
+    "zid-6f70706f6e656e742d4e3031": "opponent-N01",
+    "zid-62726f6b65722d4e3032": "broker-N02",
+    "zid-6f70706f6e656e742d4e3032": "opponent-N02",
+    "zid-62726f6b65722d4e3033": "broker-N03",
+    "zid-6f70706f6e656e742d4e3033": "opponent-N03",
+    "zid-62726f6b65722d4e3034": "broker-N04",
+    "zid-6f70706f6e656e742d4e3034": "opponent-N04",
+    "zid-62726f6b65722d4e3035": "broker-N05",
+    "zid-6f70706f6e656e742d4e3035": "opponent-N05",
+    "zid-62726f6b65722d4e3036": "broker-N06",
+    "zid-6f70706f6e656e742d4e3036": "opponent-N06",
+    "zid-62726f6b65722d4e3037": "broker-N07",
+    "zid-6f70706f6e656e742d4e3037": "opponent-N07",
+    "zid-62726f6b65722d4e3038": "broker-N08",
+    "zid-6f70706f6e656e742d4e3038": "opponent-N08",
+    "zid-62726f6b65722d4e3039": "broker-N09",
+    "zid-6f70706f6e656e742d4e3039": "opponent-N09",
+    "zid-6c65747465722d4e3031": "letter-N01",
+    "zid-706c656164696e672d4e3031": "pleading-N01",
+    "zid-6c65747465722d4e3032": "letter-N02",
+    "zid-706c656164696e672d4e3032": "pleading-N02",
+    "zid-6c65747465722d4e3033": "letter-N03",
+    "zid-706c656164696e672d4e3033": "pleading-N03",
+    "zid-6c65747465722d4e3034": "letter-N04",
+    "zid-706c656164696e672d4e3034": "pleading-N04",
+    "zid-6c65747465722d4e3035": "letter-N05",
+    "zid-706c656164696e672d4e3035": "pleading-N05",
+    "zid-6c65747465722d4e3036": "letter-N06",
+    "zid-706c656164696e672d4e3036": "pleading-N06",
+    "zid-6c65747465722d4e3037": "letter-N07",
+    "zid-706c656164696e672d4e3037": "pleading-N07",
+    "zid-6c65747465722d4e3038": "letter-N08",
+    "zid-706c656164696e672d4e3038": "pleading-N08",
+    "zid-6c65747465722d4e3039": "letter-N09",
+    "zid-706c656164696e672d4e3039": "pleading-N09",
+    "zid-656e672d4e3031": "eng-N01",
+    "zid-656e672d4e3032": "eng-N02",
+    "zid-656e672d4e3033": "eng-N03",
+    "zid-656e672d4e3034": "eng-N04",
+    "zid-656e672d4e3035": "eng-N05",
+    "zid-656e672d4e3036": "eng-N06",
+    "zid-656e672d4e3037": "eng-N07",
+    "zid-656e672d4e3038": "eng-N08",
+    "zid-656e672d4e3039": "eng-N09",
+    "zid-70726f632d4e3031": "proc-N01",
+    "zid-70726f632d4e3032": "proc-N02",
+    "zid-70726f632d4e3033": "proc-N03",
+    "zid-70726f632d4e3034": "proc-N04",
+    "zid-70726f632d4e3035": "proc-N05",
+    "zid-70726f632d4e3036": "proc-N06",
+    "zid-70726f632d4e3037": "proc-N07",
+    "zid-70726f632d4e3038": "proc-N08",
+    "zid-70726f632d4e3039": "proc-N09",
+    "zid-4f31": "O1",
+    "zid-4f32": "O2",
+    "zid-4f33": "O3",
+    "zid-4f34": "O4",
+    "zid-636c61696d2d4e3031": "claim-N01",
+    "zid-636c61696d2d4e3032": "claim-N02",
+    "zid-636c61696d2d4e3033": "claim-N03",
+    "zid-636c61696d2d4e3034": "claim-N04",
+    "zid-636c61696d2d4e3035": "claim-N05",
+    "zid-636c61696d2d4e3036": "claim-N06",
+    "zid-636c61696d2d4e3037": "claim-N07",
+    "zid-636c61696d2d4e3038": "claim-N08",
+    "zid-636c61696d2d4e3039": "claim-N09",
+    "zid-5831": "X1",
+    "zid-5832": "X2",
+    "zid-5833": "X3",
+    "zid-5834": "X4",
+    "zid-5835": "X5",
+    "zid-5836": "X6"
+  },
+  "candidate_hashes": {
+    "experience_search.py": "d67416fb9e28e974bef14c35b83cbcdf417eac1ac8dc7f618824c5bae3d8151a",
+    "experience.schema.json": "66eb5ba155b71e006534882c8fb1d4bddc90dbab98b1e552251f021ad8c5f0b5",
+    "role_search.py": "b45bdcf7adede5aebbe79cec48701eb9ded0a4babcdc59ed73665844f8d5ce0a",
+    "role-search.schema.json": "1503c97739769481530028e8e4bfb3a1f4cf63578ddd71358b9cefe92eb6b437"
+  },
+  "old_raw": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "results": {
+      "O1": [
+        {
+          "engagement": "eng-N01",
+          "proceeding": "proc-N01",
+          "party": "broker-N01",
+          "representation_evidence": [
+            "letter-N01"
+          ],
+          "assertion_evidence": [
+            "pleading-N01"
+          ],
+          "client_evidence": [
+            "letter-N01"
+          ],
+          "counsel_evidence": [
+            "letter-N01"
+          ],
+          "litigation_role_evidence": [
+            "pleading-N01"
+          ]
+        },
+        {
+          "engagement": "eng-N02",
+          "proceeding": "proc-N02",
+          "party": "broker-N02",
+          "representation_evidence": [
+            "letter-N02"
+          ],
+          "assertion_evidence": [
+            "pleading-N02"
+          ],
+          "client_evidence": [
+            "letter-N02"
+          ],
+          "counsel_evidence": [
+            "letter-N02"
+          ],
+          "litigation_role_evidence": [
+            "pleading-N02"
+          ]
+        },
+        {
+          "engagement": "eng-N03",
+          "proceeding": "proc-N03",
+          "party": "broker-N03",
+          "representation_evidence": [
+            "letter-N03"
+          ],
+          "assertion_evidence": [
+            "pleading-N03"
+          ],
+          "client_evidence": [
+            "letter-N03"
+          ],
+          "counsel_evidence": [
+            "letter-N03"
+          ],
+          "litigation_role_evidence": [
+            "pleading-N03"
+          ]
+        }
+      ],
+      "O2": [
+        {
+          "engagement": "eng-N04",
+          "proceeding": "proc-N04",
+          "party": "broker-N04",
+          "representation_evidence": [
+            "letter-N04"
+          ],
+          "assertion_evidence": [
+            "pleading-N04"
+          ],
+          "client_evidence": [
+            "letter-N04"
+          ],
+          "counsel_evidence": [
+            "letter-N04"
+          ],
+          "litigation_role_evidence": [
+            "pleading-N04"
+          ]
+        }
+      ],
+      "O3": [
+        {
+          "engagement": "eng-N08",
+          "proceeding": "proc-N08",
+          "party": "broker-N08",
+          "representation_evidence": [
+            "letter-N08"
+          ],
+          "assertion_evidence": [
+            "pleading-N08"
+          ],
+          "client_evidence": [
+            "letter-N08"
+          ],
+          "counsel_evidence": [
+            "letter-N08"
+          ],
+          "litigation_role_evidence": [
+            "pleading-N08"
+          ]
+        }
+      ],
+      "O4": [
+        {
+          "engagement": "eng-N09",
+          "proceeding": "proc-N09",
+          "party": "broker-N09",
+          "representation_evidence": [
+            "letter-N09"
+          ],
+          "assertion_evidence": [
+            "pleading-N09"
+          ],
+          "client_evidence": [
+            "letter-N09"
+          ],
+          "counsel_evidence": [
+            "letter-N09"
+          ],
+          "litigation_role_evidence": [
+            "pleading-N09"
+          ]
+        }
+      ]
+    }
+  },
+  "new_raw": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "vocabulary": {
+      "id": "lawfirm-reference-demo",
+      "version": "0.1.1+depth.3"
+    },
+    "results": {
+      "X1": [
+        {
+          "claim_id": "claim-N04",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N04",
+          "engagement": "eng-N04",
+          "proceeding": "proc-N04",
+          "claimant": "opponent-N04",
+          "respondent": "broker-N04",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2024-03-01",
+          "claim_evidence": [
+            "pleading-N04"
+          ],
+          "representation_evidence": [
+            "letter-N04"
+          ],
+          "client_evidence": [
+            "letter-N04"
+          ],
+          "counsel_evidence": [
+            "letter-N04"
+          ],
+          "status_filter": "any"
+        },
+        {
+          "claim_id": "claim-N01",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N01",
+          "engagement": "eng-N01",
+          "proceeding": "proc-N01",
+          "claimant": "opponent-N01",
+          "respondent": "broker-N01",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N01"
+          ],
+          "representation_evidence": [
+            "letter-N01"
+          ],
+          "client_evidence": [
+            "letter-N01"
+          ],
+          "counsel_evidence": [
+            "letter-N01"
+          ],
+          "status_filter": "any"
+        },
+        {
+          "claim_id": "claim-N03",
+          "claim_kind": "counterclaim",
+          "direction": "defended",
+          "client": "broker-N03",
+          "engagement": "eng-N03",
+          "proceeding": "proc-N03",
+          "claimant": "opponent-N03",
+          "respondent": "broker-N03",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N03"
+          ],
+          "representation_evidence": [
+            "letter-N03"
+          ],
+          "client_evidence": [
+            "letter-N03"
+          ],
+          "counsel_evidence": [
+            "letter-N03"
+          ],
+          "status_filter": "any"
+        }
+      ],
+      "X2": [
+        {
+          "claim_id": "claim-N02",
+          "claim_kind": "counterclaim",
+          "direction": "asserted",
+          "client": "broker-N02",
+          "engagement": "eng-N02",
+          "proceeding": "proc-N02",
+          "claimant": "broker-N02",
+          "respondent": "opponent-N02",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N02"
+          ],
+          "representation_evidence": [
+            "letter-N02"
+          ],
+          "client_evidence": [
+            "letter-N02"
+          ],
+          "counsel_evidence": [
+            "letter-N02"
+          ],
+          "status_filter": "any"
+        }
+      ],
+      "X3": [
+        {
+          "claim_id": "claim-N08",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N08",
+          "engagement": "eng-N08",
+          "proceeding": "proc-N08",
+          "claimant": "opponent-N08",
+          "respondent": "broker-N08",
+          "firm": "firm-a",
+          "issue": "issue-negligent-driver-hiring",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N08"
+          ],
+          "representation_evidence": [
+            "letter-N08"
+          ],
+          "client_evidence": [
+            "letter-N08"
+          ],
+          "counsel_evidence": [
+            "letter-N08"
+          ],
+          "status_filter": "any"
+        }
+      ],
+      "X4": [
+        {
+          "claim_id": "claim-N09",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N09",
+          "engagement": "eng-N09",
+          "proceeding": "proc-N09",
+          "claimant": "opponent-N09",
+          "respondent": "broker-N09",
+          "firm": "firm-a",
+          "issue": "issue-premises-security",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N09"
+          ],
+          "representation_evidence": [
+            "letter-N09"
+          ],
+          "client_evidence": [
+            "letter-N09"
+          ],
+          "counsel_evidence": [
+            "letter-N09"
+          ],
+          "status_filter": "any"
+        }
+      ],
+      "X5": [
+        {
+          "claim_id": "claim-N04",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N04",
+          "engagement": "eng-N04",
+          "proceeding": "proc-N04",
+          "claimant": "opponent-N04",
+          "respondent": "broker-N04",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2024-03-01",
+          "claim_evidence": [
+            "pleading-N04"
+          ],
+          "representation_evidence": [
+            "letter-N04"
+          ],
+          "client_evidence": [
+            "letter-N04"
+          ],
+          "counsel_evidence": [
+            "letter-N04"
+          ],
+          "status_filter": "any"
+        }
+      ],
+      "X6": [
+        {
+          "claim_id": "claim-N01",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N01",
+          "engagement": "eng-N01",
+          "proceeding": "proc-N01",
+          "claimant": "opponent-N01",
+          "respondent": "broker-N01",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N01"
+          ],
+          "representation_evidence": [
+            "letter-N01"
+          ],
+          "client_evidence": [
+            "letter-N01"
+          ],
+          "counsel_evidence": [
+            "letter-N01"
+          ],
+          "status_filter": "any"
+        },
+        {
+          "claim_id": "claim-N03",
+          "claim_kind": "counterclaim",
+          "direction": "defended",
+          "client": "broker-N03",
+          "engagement": "eng-N03",
+          "proceeding": "proc-N03",
+          "claimant": "opponent-N03",
+          "respondent": "broker-N03",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N03"
+          ],
+          "representation_evidence": [
+            "letter-N03"
+          ],
+          "client_evidence": [
+            "letter-N03"
+          ],
+          "counsel_evidence": [
+            "letter-N03"
+          ],
+          "status_filter": "any"
+        },
+        {
+          "claim_id": "claim-N06",
+          "claim_kind": "original",
+          "direction": "defended",
+          "client": "broker-N06",
+          "engagement": "eng-N06",
+          "proceeding": "proc-N06",
+          "claimant": "opponent-N06",
+          "respondent": "broker-N06",
+          "firm": "firm-a",
+          "issue": "issue-negligent-carrier-selection",
+          "witness_date": "2025-02-01",
+          "claim_evidence": [
+            "pleading-N06"
+          ],
+          "representation_evidence": [
+            "letter-N06"
+          ],
+          "client_evidence": [
+            "letter-N06"
+          ],
+          "counsel_evidence": [
+            "letter-N06"
+          ],
+          "status_filter": "any"
+        }
+      ]
+    }
+  },
+  "new_exit": 0,
+  "new_error": "",
+  "old_predictions": {
+    "O1": [
+      "eng-N01",
+      "eng-N02",
+      "eng-N03"
+    ],
+    "O2": [
+      "eng-N04"
+    ],
+    "O3": [
+      "eng-N08"
+    ],
+    "O4": [
+      "eng-N09"
+    ]
+  },
+  "new_predictions": {
+    "X1": [
+      "eng-N01",
+      "eng-N03",
+      "eng-N04"
+    ],
+    "X2": [
+      "eng-N02"
+    ],
+    "X3": [
+      "eng-N08"
+    ],
+    "X4": [
+      "eng-N09"
+    ],
+    "X5": [
+      "eng-N04"
+    ],
+    "X6": [
+      "eng-N01",
+      "eng-N03",
+      "eng-N06"
+    ]
+  },
+  "query_engagement_matrix": [
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N01",
+      "matched": true
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N02",
+      "matched": true
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N03",
+      "matched": true
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O1",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N04",
+      "matched": true
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O2",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N08",
+      "matched": true
+    },
+    {
+      "engine": "old",
+      "query_id": "O3",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "old",
+      "query_id": "O4",
+      "engagement": "eng-N09",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N01",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N03",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N04",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X1",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N02",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X2",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N08",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X3",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X4",
+      "engagement": "eng-N09",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N01",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N03",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N04",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N06",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X5",
+      "engagement": "eng-N09",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N01",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N02",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N03",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N04",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N05",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N06",
+      "matched": true
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N07",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N08",
+      "matched": false
+    },
+    {
+      "engine": "new",
+      "query_id": "X6",
+      "engagement": "eng-N09",
+      "matched": false
+    }
+  ],
+  "method": "Both use original native fixture and shipped vocabulary. Synthetic scoped attestations are fixture-only, not real authentication. Old results are snapshot defense-role search; new results are claim-level interval search. Query intents differ; compare only mapped comparable queries.",
+  "execution": "old: optional_depth.role_search.verified_search; new: python -m optional_depth.experience_search native-input.json"
+}

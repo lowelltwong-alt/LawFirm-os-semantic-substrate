@@ -1,0 +1,18 @@
+import json,sys
+from pathlib import Path
+from interop import Vocabulary
+from optional_depth.option import load_vocabulary
+from optional_depth.role_search import verified_search,search
+p=Path(sys.argv[1]);model=Vocabulary(load_vocabulary(True)); result={}
+def load(n):return json.loads((p/n).read_text(encoding='utf-8-sig'))
+x=load('patched-F01-attested.json'); y=verified_search(model,x); assert y['proof_mode']=='scoped-v1' and y['provenance']=='human-attested-not-independently-authenticated' and len(y['results']['our-broker-defense'])==1;result['strict_positive']=y
+for mode in [None,'scoped-vI']:
+ a=load('patched-F01-attested.json')
+ if mode is None:a.pop('proof_mode'); a.pop('proof')
+ else:a['proof_mode']=mode
+ try:verified_search(model,a);raise AssertionError('missing or invalid mode accepted')
+ except ValueError as e:result['reject_'+str(mode)]=str(e)
+legacy=load('F01.json');v=search(model,legacy);assert len(v['our-broker-defense'])==1;result['legacy_normal_search']=v
+for name in ['F02','F03','F04','F07']:
+ v=verified_search(model,load('patched-'+name+'-adversarial.json'));assert v['results']['our-broker-defense']==[];result[name]=v
+(p/'verified-search-results.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8');print('verified API: strict marker, missing/typo rejection, legacy normal search and four scoped negatives passed')

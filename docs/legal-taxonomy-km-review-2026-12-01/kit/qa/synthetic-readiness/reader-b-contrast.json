@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SX1",
+    "fields": {"defense_counsel_retained_by_carrier": "established", "indemnity_obligation_decided": "contradicted"},
+    "quote": "Its liability insurer signed a retention letter hiring counsel to defend the hotel. In a separate order on the policyholder's suit, the court declared a duty to defend and expressly reserved indemnity for later decision.",
+    "note": "The insurer hired counsel, while the court explicitly deferred indemnity."
+  },
+  {
+    "id": "SX2",
+    "fields": {"defense_counsel_retained_by_carrier": "contradicted", "indemnity_obligation_decided": "unknown"},
+    "quote": "The insurer reimbursed invoices but expressly did not retain that lawyer.",
+    "note": "Reimbursement does not establish retention, and the opinion is silent about indemnity."
+  },
+  {
+    "id": "SX3",
+    "fields": {"defense_counsel_retained_by_carrier": "unknown", "indemnity_obligation_decided": "established"},
+    "quote": "The court expressly decided that the insurer had no duty to indemnify the policyholder for the loss.",
+    "note": "The indemnity question was decided against the policyholder, while counsel retention is unidentified."
+  }
+]

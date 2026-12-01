@@ -1,0 +1,62 @@
+{
+  "date_frozen": "2026-11-25",
+  "evidence_units": 6,
+  "distinct_underlying_cases": 6,
+  "method": "Web-reader retrieved official court opinions and official agency decision; minimally paraphrased, no source files redistributed. Case identity below is for adjudicators only. Pinpoints refer to document page markers or PDF pages. Record text intentionally omits names and addresses.",
+  "entries": [
+    {
+      "id": "R8Q2",
+      "date": "2025-11-25",
+      "body": "New York Supreme Court, Kings County",
+      "official_citation": "2025 NY Slip Op 51871(U)",
+      "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_51871.htm",
+      "pinpoint": "Introduction, Background, Discussion, [*1]–[*4]"
+    },
+    {
+      "id": "K4M7",
+      "date": "2025-06-18",
+      "body": "New York Appellate Division, Second Department",
+      "official_citation": "2025 NY Slip Op 03712",
+      "url": "https://www.nycourts.gov/REPORTER/3dseries/2025/2025_03712.htm",
+      "pinpoint": "[*1], appearances and first four substantive paragraphs"
+    },
+    {
+      "id": "T9B3",
+      "date": "2026-01-28",
+      "body": "New York Appellate Division, Second Department",
+      "official_citation": "2026 NY Slip Op 00363",
+      "url": "https://www.nycourts.gov/REPORTER/3dseries/2026/2026_00363.htm",
+      "pinpoint": "[*1]–[*2], factual and disposition paragraphs"
+    },
+    {
+      "id": "V2J8",
+      "date": "2026-01-28",
+      "body": "New York Appellate Division, Second Department",
+      "official_citation": "2026 NY Slip Op 00350",
+      "url": "https://www.nycourts.gov/REPORTER/3dseries/2026/2026_00350.htm",
+      "pinpoint": "[*1], appearances and procedural paragraphs; [*2], conclusion"
+    },
+    {
+      "id": "H6N1",
+      "date": "2025-06-11",
+      "body": "New York Appellate Division, Second Department",
+      "official_citation": "2025 NY Slip Op 03580",
+      "url": "https://www.nycourts.gov/reporter/3dseries/2025/2025_03580.htm",
+      "pinpoint": "[*1]–[*2], factual and disposition paragraphs"
+    },
+    {
+      "id": "P3D5",
+      "date": "2025-10-13",
+      "body": "California Workers’ Compensation Appeals Board",
+      "official_citation": "ADJ7445107, 2025-EB-03",
+      "url": "https://dir.ca.gov/wcab/EnBancdecisions2025/Jillian-DiFusco.pdf",
+      "pinpoint": "pp. 1–2, opinion after reconsideration and holdings"
+    }
+  ],
+  "limitations": [
+    "Five of six matters are New York; this is a small convenience holdout, not representative testing.",
+    "The challenge tests only the provided paraphrases; unsupported facets must remain unknown.",
+    "Official sources are public; source links can change and full originals were viewed via web reader, not independently hashed or archived.",
+    "The agency case has insurance disclosure, not proof of insurer-appointed defense counsel."
+  ]
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "state": "AL",
+    "apex": "Supreme Court of Alabama",
+    "apex_url": "https://judicial.alabama.gov/",
+    "trial": null,
+    "trial_url": null,
+    "local_note": "The official Judiciary home identifies its appellate courts and library rules, but the retrievable official material used here did not establish a trial-court name/function. Trial court role left unverified.",
+    "doc": "Alabama Rules of Civil Procedure, Rule 4 (Process: General and miscellaneous provisions)",
+    "doc_url": "https://judicial.alabama.gov/docs/library/rules/cv4.pdf",
+    "doc_meaning": "Governs issuance and methods/proof of civil process. A summons or its issuance alone does not establish that service was completed."
+  },
+  {
+    "state": "AK",
+    "apex": "Alaska Supreme Court",
+    "apex_url": "https://www.courts.alaska.gov/main/ctinfo.htm",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.alaska.gov/main/ctinfo.htm",
+    "local_note": "Official court-system page identifies the Supreme Court as highest and Superior/District Courts as trial courts; Superior Court is general jurisdiction and District Court is limited jurisdiction.",
+    "doc": "CIV-100, Summons & Notice to Both Parties of Judicial Assignment",
+    "doc_url": "https://public.courts.alaska.gov/web/forms/docs/civ-100.pdf",
+    "doc_meaning": "Notifies a defendant of the filed action and response obligation. Issuance does not establish service or prove the complaint's allegations."
+  },
+  {
+    "state": "AZ",
+    "apex": "Arizona Supreme Court",
+    "apex_url": "https://www.azcourts.gov/GuidetoAZCourts/HowArizonaCourtsareOrganized",
+    "trial": "Superior Court",
+    "trial_url": "https://www.azcourts.gov/GuidetoAZCourts/TodaysCourtSystemHasThreeLevels",
+    "local_note": "Judicial Branch chart includes Justice and Municipal Courts; its three-level guide describes Superior Court as general-jurisdiction trial court and Justice/Municipal as limited jurisdiction.",
+    "doc": "Complaint (civil lawsuit)",
+    "doc_url": "https://www.azcourts.gov/GuidetoAZCourts/Civil-Law-Resources",
+    "doc_meaning": "The official civil-law guide describes the complaint as stating grounds and requested relief to start a civil lawsuit. Filing does not itself establish delivery/service or adjudicate the claims."
+  },
+  {
+    "state": "AR",
+    "apex": "Arkansas Supreme Court",
+    "apex_url": "https://arcourts.gov/courts/supreme-court",
+    "trial": "Circuit Courts",
+    "trial_url": "https://arcourts.gov/courts/circuit-courts",
+    "local_note": "Circuit Courts are general-jurisdiction trial courts with civil, criminal, probate, domestic-relations, and juvenile divisions; official court structure also lists district courts.",
+    "doc": "Official Form of Summons, Arkansas Rule of Civil Procedure 4",
+    "doc_url": "https://arcourts.gov/content/official-form-summons-arkansas-rule-civil-procedure-4",
+    "doc_meaning": "Summons accompanies the complaint and tells the defendant of the action and response requirement. Form/issuance alone does not prove service or the truth of allegations."
+  },
+  {
+    "state": "CA",
+    "apex": "California Supreme Court",
+    "apex_url": "https://supreme.courts.ca.gov/about-court/court-and-judicial-branch/california-courts-overview",
+    "trial": "Superior Courts",
+    "trial_url": "https://supreme.courts.ca.gov/about-court/court-and-judicial-branch/california-courts-overview",
+    "local_note": "Statewide overview calls the Supreme Court highest and identifies 58 county Superior Courts as trial courts.",
+    "doc": "SUM-100, Summons",
+    "doc_url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/sum100.pdf",
+    "doc_meaning": "Tells a defendant that a lawsuit has been filed and how to respond. A summons copy or issuance alone does not prove service or liability."
+  },
+  {
+    "state": "CO",
+    "apex": "Colorado Supreme Court",
+    "apex_url": "https://www.coloradojudicial.gov/supreme-court",
+    "trial": "District Court",
+    "trial_url": "https://www.coloradojudicial.gov/trial-courts-county",
+    "local_note": "Official trial-courts directory identifies district and county courts; District Court is the general civil trial forum, with county courts also handling limited civil matters.",
+    "doc": "JDF 600, District Court Civil Summons",
+    "doc_url": "https://www.coloradojudicial.gov/sites/default/files/2023-07/JDF600.pdf",
+    "doc_meaning": "Summons requires a response to the attached complaint and warns of possible default. Issuance does not establish completed service or merits."
+  },
+  {
+    "state": "CT",
+    "apex": null,
+    "apex_url": null,
+    "trial": null,
+    "trial_url": null,
+    "local_note": "Connecticut Judicial Branch court-structure pages were blocked from retrieval in this research pass; court names/roles are left unverified rather than inferred from partial e-services references.",
+    "doc": "JD-CV-001, Summons - Civil",
+    "doc_url": "https://portal.ct.gov/das/communications/state-marshal-commission-manual/state-of-connecticut-state-marshal-commission-manual/section-4-civil-process",
+    "doc_meaning": "The official State Marshal Commission manual defines a writ of summons and complaint as notice of a civil action, with complaint specifics. A writ or filed case-initiation documents alone do not establish completed marshal service."
+  },
+  {
+    "state": "DE",
+    "apex": "Supreme Court",
+    "apex_url": "https://courts.delaware.gov/overview.aspx",
+    "trial": "Superior Court",
+    "trial_url": "https://courts.delaware.gov/overview.aspx",
+    "local_note": "Official overview identifies Supreme Court as apex, Superior Court as general-jurisdiction trial court, and Justice of the Peace Court as entry-level with limited civil jurisdiction.",
+    "doc": "Complaint (Superior Court form)",
+    "doc_url": "https://courts.delaware.gov/forms/download.aspx?id=10828",
+    "doc_meaning": "The official complaint form asks that the case be docketed and summons issued. Filing the complaint alone does not establish that a summons was served or that the requested relief is warranted."
+  },
+  {
+    "state": "FL",
+    "apex": "Supreme Court of Florida",
+    "apex_url": "https://www.flcourts.gov/florida-courts",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.flcourts.gov/florida-courts",
+    "local_note": "Official structure page identifies the Supreme Court as highest; Circuit Courts are general-jurisdiction trial courts and County Courts are limited-jurisdiction trial courts.",
+    "doc": "Form 1.997, Civil Cover Sheet",
+    "doc_url": "https://supremecourt.flcourts.gov/content/download/2496090/opinion/Opinion_SC2025-0646%20%26%20SC2025-0660.pdf",
+    "doc_meaning": "Florida Rule 1.100(d) describes the cover sheet as a classification filing accompanying an initial complaint or petition. It summarizes case type; it is not a pleading, proof of service, or adjudication."
+  },
+  {
+    "state": "GA",
+    "apex": "Supreme Court of Georgia",
+    "apex_url": "https://georgiacourts.gov/georgia-supreme-court/",
+    "trial": "Superior Courts",
+    "trial_url": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+    "local_note": "Judicial Branch identifies Superior Court among trial-level classes; other current classes named include State, Juvenile, Probate, Magistrate, and Municipal Courts.",
+    "doc": null,
+    "doc_url": null,
+    "doc_meaning": "A sufficiently specific general civil summons/form source was not verified in this pass; left unverified."
+  },
+  {
+    "state": "HI",
+    "apex": "Hawaiʻi Supreme Court",
+    "apex_url": "https://www.courts.state.hi.us/courts/court_structure",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.courts.state.hi.us/courts/court_structure",
+    "local_note": "Judiciary structure page lists Supreme, Circuit, Family, and District Courts; Circuit Courts exercise general jurisdiction, with district courts limited jurisdiction.",
+    "doc": "1C-P-787, Summons to Answer Civil Complaint",
+    "doc_url": "https://www.courts.state.hi.us/docs/1CP/1CP787.pdf",
+    "doc_meaning": "Directs the defendant to answer the attached complaint. The summons itself does not prove personal service or establish the truth of the complaint."
+  },
+  {
+    "state": "ID",
+    "apex": "Idaho Supreme Court",
+    "apex_url": "https://isc.idaho.gov/about-the-courts",
+    "trial": "District Courts and magistrate divisions",
+    "trial_url": "https://isc.idaho.gov/about-the-courts",
+    "local_note": "Official overview identifies the Supreme Court as highest and district courts/magistrate divisions as the trial level.",
+    "doc": "Idaho Rules of Civil Procedure, Rule 3 (Commencement of Action)",
+    "doc_url": "https://isc.idaho.gov/rules-procedure/ircp",
+    "doc_meaning": "Rule 3 says a civil action commences by filing a complaint, petition, or application. Commencement by filing alone is not proof of service or a merits determination."
+  },
+  {
+    "state": "IL",
+    "apex": "Supreme Court of Illinois",
+    "apex_url": "https://www.illinoiscourts.gov/courts/supreme-court/",
+    "trial": "Circuit Courts",
+    "trial_url": "https://www.illinoiscourts.gov/public/how-cases-proceed-through-the-courts/",
+    "local_note": "Illinois Courts identifies the Supreme Court as highest; Circuit Courts exercise original jurisdiction and are the trial courts.",
+    "doc": "Complaint or Petition (Approved Statewide Forms)",
+    "doc_url": "https://www.illinoiscourts.gov/documents-and-forms/approved-forms/circuit-court-standardized-forms-suites/complaint-or-petition/",
+    "doc_meaning": "Official forms guidance says the complaint/petition explains who the case is against, why the filer sues, and requested relief. Filing does not establish service or prove allegations."
+  },
+  {
+    "state": "IN",
+    "apex": "Indiana Supreme Court",
+    "apex_url": "https://www.in.gov/courts/supreme/about",
+    "trial": "Circuit, Superior, and local city/town courts",
+    "trial_url": "https://www.in.gov/courts/about/",
+    "local_note": "Judiciary says trial courts include circuit, superior, and local city/town courts; Supreme Court page identifies its highest appellate role.",
+    "doc": "Appearance by Self Represented Party in Civil Case",
+    "doc_url": "https://www.in.gov/courts/publications/forms/index",
+    "doc_meaning": "Official form directory lists this civil appearance form. It records a party's participation/appearance; filing one alone does not establish a merits ruling or necessarily prove earlier service."
+  },
+  {
+    "state": "IA",
+    "apex": "Iowa Supreme Court",
+    "apex_url": "https://www.iowacourts.gov/iowa-courts",
+    "trial": "Iowa District Court",
+    "trial_url": "https://www.iowacourts.gov/iowa-courts/district-court",
+    "local_note": "Official court pages state cases begin in District Court, the trial court of general jurisdiction, and appeals proceed to the appellate courts.",
+    "doc": "Original Notice for Personal Service",
+    "doc_url": "https://www.iowacourts.gov/browse/files/categories/bae5ab50017040fc95fe7427d03361a1",
+    "doc_meaning": "Official civil forms library lists the original notice for personal service and directions for service. A notice form alone does not establish that service occurred or that a claim is true."
+  },
+  {
+    "state": "KS",
+    "apex": "Kansas Supreme Court",
+    "apex_url": "https://kscourts.gov/About-the-Courts/Supreme-Court",
+    "trial": "District Courts",
+    "trial_url": "https://kscourts.gov/About-the-Courts/District-Courts",
+    "local_note": "Judicial Branch identifies Supreme Court as highest and district courts as trial courts with general original jurisdiction.",
+    "doc": null,
+    "doc_url": null,
+    "doc_meaning": "A current official local civil form or rule with a directly retrievable source was not verified in this pass; left unverified."
+  },
+  {
+    "state": "KY",
+    "apex": "Supreme Court of Kentucky",
+    "apex_url": "https://www.kycourts.gov/Courts/Pages/default.aspx",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx",
+    "local_note": "Official Court of Justice overview calls Supreme Court court of last resort and Circuit Court general jurisdiction; District Court is limited and Family Court a Circuit Court division.",
+    "doc": "AOC-105, Civil Summons",
+    "doc_url": "https://www.kycourts.gov/Legal-Forms/Legal%20Forms/105.pdf",
+    "doc_meaning": "Summons says a lawsuit was filed and directs the defendant to answer; includes a proof-of-service section. The issued summons alone does not establish completed service or the claim's truth."
+  }
+]

@@ -1,0 +1,209 @@
+{
+  "scope": "Synthetic authored development checks. The legacy fire record appears in broad discovery but lacks a confirmed physical injury issue tag.",
+  "records": [
+    {
+      "id": "driver-retention",
+      "summary": "A freight carrier retained a driver after recorded safety incidents.",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-retention-supervision"
+      ]
+    },
+    {
+      "id": "driver-hire",
+      "summary": "A freight carrier allegedly overlooked prior violations when it first employed a driver.",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-driver-hiring"
+      ]
+    },
+    {
+      "id": "loaned-truck",
+      "summary": "A fleet owner lent a tractor-trailer to a person allegedly known to lack commercial driving qualifications.",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-entrustment"
+      ]
+    },
+    {
+      "id": "vicarious",
+      "summary": "The carrier is sued only for a driver's alleged negligence while making a delivery.",
+      "terms": [
+        "practice-transport",
+        "issue-negligence"
+      ]
+    },
+    {
+      "id": "walkway",
+      "summary": "A customer alleges a broken walkway caused bodily injury.",
+      "terms": [
+        "practice-premises",
+        "issue-premises-condition"
+      ]
+    },
+    {
+      "id": "wall-damage",
+      "summary": "Tenant alleges a leak damaged stock without bodily injury.",
+      "terms": [
+        "practice-premises",
+        "issue-negligence"
+      ]
+    },
+    {
+      "id": "fire-generic",
+      "summary": "A legacy building-fire record has only a premises and generic negligence tag. It gives no details of the claim.",
+      "terms": [
+        "practice-premises",
+        "issue-negligence"
+      ]
+    },
+    {
+      "id": "outside-limits",
+      "summary": "Insured alleges bad faith for refusing to pursue a within-limits settlement and claims an excess judgment followed.",
+      "terms": [
+        "practice-coverage",
+        "issue-failure-to-settle"
+      ]
+    },
+    {
+      "id": "delay-only",
+      "summary": "Policyholder alleges an unreasonable delay in adjustment as bad faith.",
+      "terms": [
+        "practice-property",
+        "issue-claims-handling-bad-faith"
+      ]
+    },
+    {
+      "id": "broker-procurement",
+      "summary": "Business alleges its insurance broker failed to obtain requested flood insurance.",
+      "terms": [
+        "practice-professional",
+        "issue-insurance-producer-liability"
+      ]
+    },
+    {
+      "id": "broker-selection",
+      "summary": "A shipment broker allegedly selected an unsafe motor carrier.",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-carrier-selection"
+      ]
+    },
+    {
+      "id": "preparedness",
+      "summary": "A bank commissions security policy work and a tabletop exercise. No incident is reported.",
+      "terms": [
+        "practice-cyber",
+        "work-compliance-program"
+      ]
+    },
+    {
+      "id": "incident-forensics",
+      "summary": "Bank's counsel coordinates forensic investigation of a specific breach.",
+      "terms": [
+        "practice-cyber",
+        "work-incident-investigation"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "retention",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-retention-supervision"
+      ],
+      "expected": [
+        "driver-retention"
+      ],
+      "broad_query": [
+        "practice-transport"
+      ]
+    },
+    {
+      "id": "entrustment",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-entrustment"
+      ],
+      "expected": [
+        "loaned-truck"
+      ],
+      "broad_query": [
+        "practice-transport"
+      ]
+    },
+    {
+      "id": "premises-condition",
+      "terms": [
+        "practice-premises",
+        "issue-premises-condition"
+      ],
+      "expected": [
+        "walkway"
+      ],
+      "broad_query": [
+        "practice-premises"
+      ]
+    },
+    {
+      "id": "failure-to-settle",
+      "terms": [
+        "issue-failure-to-settle"
+      ],
+      "expected": [
+        "outside-limits"
+      ]
+    },
+    {
+      "id": "broader-bad-faith",
+      "terms": [
+        "issue-claims-handling-bad-faith"
+      ],
+      "expected": [
+        "delay-only",
+        "outside-limits"
+      ]
+    },
+    {
+      "id": "producer-liability",
+      "terms": [
+        "issue-insurance-producer-liability"
+      ],
+      "expected": [
+        "broker-procurement"
+      ],
+      "broad_query": [
+        "practice-professional"
+      ]
+    },
+    {
+      "id": "compliance-program",
+      "terms": [
+        "work-compliance-program"
+      ],
+      "expected": [
+        "preparedness"
+      ],
+      "broad_query": [
+        "practice-cyber"
+      ]
+    },
+    {
+      "id": "broad-premises-review",
+      "terms": [
+        "practice-premises",
+        "issue-negligence"
+      ],
+      "expected": [
+        "fire-generic",
+        "walkway",
+        "wall-damage"
+      ],
+      "broad_query": [
+        "practice-premises",
+        "issue-negligence"
+      ]
+    }
+  ]
+}

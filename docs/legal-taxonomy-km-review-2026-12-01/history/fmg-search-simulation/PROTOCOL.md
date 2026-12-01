@@ -1,0 +1,11 @@
+# Search simulation protocol
+
+Frozen design before retrieval. The target is the 53-concept opt-in depth.3. All cases are invented. Public practice pages establish topical plausibility. Actual frequency and local firm labels are unknown.
+
+Two authors own disjoint groups. Each writes three natural searches and four distinct matter descriptions per group. Routine work, a plausible unusual situation and a commonly confused question are separate searches. Narrative relevance requires the requested facts. A mere keyword, negation, unspecified side or fee payment cannot establish work performed. An indeterminate fact can receive an uncertain judgment. The author key is a checkable hypothesis.
+
+Mask and shuffle the texts with opaque identifiers. Record SHA-256 input and dependency hashes. Taggers see only cases and the vocabulary. Query translators see only questions and the vocabulary. Pool judges see text and questions without source-group labels, keys, tags, rankings or methods. For each question, review the whole predefined topical pool including records from another plausible group. Record relevant, uncertain and a reason for a close negative. Unlisted records inside an expressly assessed pool are judged nonrelevant. Records outside it are unjudged. Report disagreements with authors and carry uncertain cases separately.
+
+Run the installed tag engine against the complete mixed corpus. Separately run lexical BM25 and an experimental tag-assisted BM25 top five. Freeze the retrieval implementation before scoring. A tag query returns all matching IDs. The experimental ranker multiplies positive lexical scores by 1.5 for a tag match; it cannot retrieve a case without lexical overlap. The corpus is never filtered by the originating team. Preserve all outputs, check reverse input order, and evaluate ranked results both inside the judged pool and globally with unjudged results explicit.
+
+Report distinct searches, distinct narratives, reviewed query/record pairs and mechanical comparisons separately. Include near negatives, role confusion, indeterminate records and positive and negative controls. Seek high-reasoning review of fixture realism, worker output, grading disagreements and replay. Document any gaps. Historical Claude cases belong to a separate regression lane.

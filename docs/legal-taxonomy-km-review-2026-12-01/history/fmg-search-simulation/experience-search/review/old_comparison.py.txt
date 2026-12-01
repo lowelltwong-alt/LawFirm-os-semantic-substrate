@@ -1,0 +1,17 @@
+import json,sys,copy,pathlib
+base=pathlib.Path(__file__).resolve().parents[2]/'claude-replay'/'slice'; sys.path.insert(0,str(base))
+from optional_depth.role_search import search
+from optional_depth.option import load_vocabulary
+from interop import Vocabulary
+p=json.loads((base/'optional_depth/role-search.example.json').read_text(encoding='utf8')); model=Vocabulary(load_vocabulary(True))
+p['queries']=[{'id':'q','firm':'our-firm','client_subtype':'freight-broker','issue':'issue-negligent-carrier-selection','proceeding':'actual-trial','as_of':'2026-02-01','known_by':'2026-03-01'}]
+def run(x): return [z['engagement'] for z in search(model,x)['q']]
+a=run(p); dual=copy.deepcopy(p); row=copy.deepcopy(next(x for x in dual['bundle']['roles'] if x['engagement']=='actual-broker' and x['role']=='defendant'));row['role']='plaintiff';dual['bundle']['roles'].append(row)
+closed=copy.deepcopy(p)
+for e in closed['bundle']['engagements']:
+ if e['id']=='actual-broker': e['period']['until']='2026-02-15'
+for coll in [closed['bundle']['roles'],closed['representations'],closed['assertions']]:
+ for x in coll:
+  if x['engagement']=='actual-broker': x['period']['until']='2026-02-15'
+closed['queries'][0]['as_of']='2026-03-01'; end=run(closed); closed['queries'][0]['as_of']='2026-02-01'; historical=run(closed)
+print(json.dumps({'active':a,'dual_roles':run(dual),'closed_endpoint':end,'closed_prior_as_of':historical}))

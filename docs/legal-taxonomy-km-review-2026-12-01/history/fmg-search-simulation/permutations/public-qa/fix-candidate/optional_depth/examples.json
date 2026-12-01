@@ -1,0 +1,540 @@
+{
+  "scope": "Synthetic development examples. All assignments and expected results are hand-specified for testing. Comparison tags approximate an available broader search where appropriate.",
+  "records": [
+    {
+      "id": "road-a",
+      "summary": "Road collision pleading alleges negligent selection of the hauler by the freight broker.",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-carrier-selection"
+      ]
+    },
+    {
+      "id": "road-b",
+      "summary": "Road collision suit challenges the employer's initial hiring of a driver.",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-driver-hiring"
+      ]
+    },
+    {
+      "id": "road-c",
+      "summary": "Carrier defends a collision case alleging driver inattention alone.",
+      "terms": [
+        "practice-transport",
+        "issue-negligence"
+      ]
+    },
+    {
+      "id": "premises",
+      "summary": "Guest alleges deficient door security allowed a criminal assault.",
+      "terms": [
+        "practice-premises",
+        "issue-premises-security"
+      ]
+    },
+    {
+      "id": "tile",
+      "summary": "Guest alleges injury from an unrepaired tile.",
+      "terms": [
+        "practice-premises",
+        "issue-negligence"
+      ]
+    },
+    {
+      "id": "plant",
+      "summary": "An adjuster requests advice on interrupted production under a property policy.",
+      "terms": [
+        "practice-property",
+        "issue-business-interruption"
+      ]
+    },
+    {
+      "id": "wind",
+      "summary": "A dispute concerns whether wind or deterioration caused the claimed property loss and whether an exclusion applies.",
+      "terms": [
+        "practice-property",
+        "issue-property-causation",
+        "issue-policy-exclusion"
+      ]
+    },
+    {
+      "id": "delay",
+      "summary": "Policyholder alleges bad-faith handling of a property claim.",
+      "terms": [
+        "practice-property",
+        "issue-claims-handling-bad-faith"
+      ]
+    },
+    {
+      "id": "trade",
+      "summary": "Supplier alleges its customer's contract breach caused lost operating income.",
+      "terms": [
+        "practice-commercial",
+        "issue-breach-contract"
+      ]
+    },
+    {
+      "id": "bridge",
+      "summary": "Engineer faces a claim concerning load calculations in a bridge design.",
+      "terms": [
+        "practice-construction",
+        "practice-professional",
+        "issue-design-defect"
+      ]
+    },
+    {
+      "id": "seals",
+      "summary": "Claim alleges that the installed seals depart from the design drawings.",
+      "terms": [
+        "practice-construction",
+        "issue-construction-workmanship"
+      ]
+    },
+    {
+      "id": "draft",
+      "summary": "Counsel revises a design-build contract before signature.",
+      "terms": [
+        "practice-construction",
+        "work-construction-contract-drafting"
+      ]
+    },
+    {
+      "id": "appeal",
+      "summary": "Counsel filed an appellate brief raising qualified immunity for a public official.",
+      "terms": [
+        "practice-appellate",
+        "practice-government",
+        "issue-qualified-immunity",
+        "document-appellate-brief"
+      ]
+    },
+    {
+      "id": "argument",
+      "summary": "Counsel presented oral argument on an appeal of a private contract case.",
+      "terms": [
+        "practice-appellate",
+        "practice-commercial",
+        "work-appellate-argument",
+        "issue-breach-contract"
+      ]
+    },
+    {
+      "id": "city",
+      "summary": "City seeks advice on a commercial agreement; no individual officer or immunity defense identified.",
+      "terms": [
+        "practice-government"
+      ]
+    },
+    {
+      "id": "privileges",
+      "summary": "Hospital requests advice on contested clinical privileges.",
+      "terms": [
+        "practice-healthcare",
+        "issue-clinical-credentialing"
+      ]
+    },
+    {
+      "id": "license",
+      "summary": "Clinician appears before state board in a license suspension proceeding.",
+      "terms": [
+        "practice-healthcare",
+        "issue-professional-licensure"
+      ]
+    },
+    {
+      "id": "wages",
+      "summary": "Employees allege unpaid overtime for weekend shifts.",
+      "terms": [
+        "practice-employment",
+        "issue-wage-hour"
+      ]
+    },
+    {
+      "id": "mobility",
+      "summary": "Client requests guidance on a non-solicitation clause for incoming staff.",
+      "terms": [
+        "practice-employment",
+        "issue-employment-restriction"
+      ]
+    },
+    {
+      "id": "arbitration",
+      "summary": "Broker-dealer retains counsel for arbitration over a securities customer account.",
+      "terms": [
+        "practice-securities-arbitration"
+      ]
+    },
+    {
+      "id": "bank-notice",
+      "summary": "Bank requests notification analysis following data exposure.",
+      "terms": [
+        "practice-cyber",
+        "practice-privacy",
+        "work-breach-notification"
+      ]
+    },
+    {
+      "id": "forensics",
+      "summary": "Breach counsel retained solely to coordinate forensic investigation.",
+      "terms": [
+        "practice-cyber",
+        "work-incident-investigation"
+      ]
+    },
+    {
+      "id": "notice",
+      "summary": "Bank reviews a new product privacy notice before launch.",
+      "terms": [
+        "practice-privacy"
+      ]
+    },
+    {
+      "id": "legislation",
+      "summary": "A trade group asks for monitoring of a pending bill.",
+      "terms": [
+        "work-policy-monitoring"
+      ]
+    },
+    {
+      "id": "development",
+      "summary": "County commissions a strategy for attracting investment to a vacant industrial site.",
+      "terms": [
+        "work-economic-development"
+      ]
+    },
+    {
+      "id": "trial",
+      "summary": "Replacement counsel assumes responsibility for an impending premises trial.",
+      "terms": [
+        "practice-premises",
+        "work-trial-takeover"
+      ]
+    },
+    {
+      "id": "roundtable",
+      "summary": "Original trial counsel consults an adviser about a premises case and retains responsibility.",
+      "terms": [
+        "practice-premises"
+      ]
+    },
+    {
+      "id": "deadline",
+      "summary": "Former client alleges a lawyer failed to file suit on time.",
+      "terms": [
+        "practice-professional",
+        "issue-legal-malpractice"
+      ]
+    },
+    {
+      "id": "bare",
+      "summary": "An intake stub gives no confirmed engagement facts.",
+      "terms": []
+    }
+  ],
+  "queries": [
+    {
+      "id": "carrier-selection",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-carrier-selection"
+      ],
+      "expected": [
+        "road-a"
+      ],
+      "broad_query": [
+        "practice-transport"
+      ]
+    },
+    {
+      "id": "driver-hiring",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-driver-hiring"
+      ],
+      "expected": [
+        "road-b"
+      ],
+      "broad_query": [
+        "practice-transport"
+      ]
+    },
+    {
+      "id": "premises-security",
+      "terms": [
+        "practice-premises",
+        "issue-premises-security"
+      ],
+      "expected": [
+        "premises"
+      ],
+      "broad_query": [
+        "practice-premises"
+      ]
+    },
+    {
+      "id": "income-coverage",
+      "terms": [
+        "practice-property",
+        "issue-business-interruption"
+      ],
+      "expected": [
+        "plant"
+      ],
+      "broad_query": [
+        "practice-property"
+      ]
+    },
+    {
+      "id": "causation-exclusion",
+      "terms": [
+        "issue-property-causation",
+        "issue-policy-exclusion"
+      ],
+      "expected": [
+        "wind"
+      ],
+      "broad_query": [
+        "practice-property"
+      ]
+    },
+    {
+      "id": "bad-faith",
+      "terms": [
+        "issue-claims-handling-bad-faith"
+      ],
+      "expected": [
+        "delay"
+      ],
+      "broad_query": [
+        "practice-property"
+      ]
+    },
+    {
+      "id": "commercial-contract",
+      "terms": [
+        "practice-commercial",
+        "issue-breach-contract"
+      ],
+      "expected": [
+        "argument",
+        "trade"
+      ],
+      "broad_query": [
+        "practice-commercial"
+      ]
+    },
+    {
+      "id": "design-eo",
+      "terms": [
+        "practice-professional",
+        "issue-design-defect"
+      ],
+      "expected": [
+        "bridge"
+      ],
+      "broad_query": [
+        "practice-professional"
+      ]
+    },
+    {
+      "id": "workmanship",
+      "terms": [
+        "issue-construction-workmanship"
+      ],
+      "expected": [
+        "seals"
+      ],
+      "broad_query": [
+        "practice-construction"
+      ]
+    },
+    {
+      "id": "draft-contract",
+      "terms": [
+        "work-construction-contract-drafting"
+      ],
+      "expected": [
+        "draft"
+      ],
+      "broad_query": [
+        "practice-construction"
+      ]
+    },
+    {
+      "id": "immunity-on-appeal",
+      "terms": [
+        "practice-appellate",
+        "issue-qualified-immunity"
+      ],
+      "expected": [
+        "appeal"
+      ],
+      "broad_query": [
+        "practice-appellate"
+      ]
+    },
+    {
+      "id": "argument-only",
+      "terms": [
+        "work-appellate-argument"
+      ],
+      "expected": [
+        "argument"
+      ],
+      "broad_query": [
+        "practice-appellate"
+      ]
+    },
+    {
+      "id": "privileges",
+      "terms": [
+        "issue-clinical-credentialing"
+      ],
+      "expected": [
+        "privileges"
+      ],
+      "broad_query": [
+        "practice-healthcare"
+      ]
+    },
+    {
+      "id": "license",
+      "terms": [
+        "issue-professional-licensure"
+      ],
+      "expected": [
+        "license"
+      ],
+      "broad_query": [
+        "practice-healthcare"
+      ]
+    },
+    {
+      "id": "overtime-scope",
+      "terms": [
+        "issue-wage-hour"
+      ],
+      "expected": [
+        "wages"
+      ],
+      "broad_query": [
+        "practice-employment"
+      ]
+    },
+    {
+      "id": "covenant",
+      "terms": [
+        "issue-employment-restriction"
+      ],
+      "expected": [
+        "mobility"
+      ],
+      "broad_query": [
+        "practice-employment"
+      ]
+    },
+    {
+      "id": "securities-arb",
+      "terms": [
+        "practice-securities-arbitration"
+      ],
+      "expected": [
+        "arbitration"
+      ]
+    },
+    {
+      "id": "breach-notice",
+      "terms": [
+        "work-breach-notification"
+      ],
+      "expected": [
+        "bank-notice"
+      ],
+      "broad_query": [
+        "practice-privacy"
+      ]
+    },
+    {
+      "id": "investigation",
+      "terms": [
+        "work-incident-investigation"
+      ],
+      "expected": [
+        "forensics"
+      ],
+      "broad_query": [
+        "practice-cyber"
+      ]
+    },
+    {
+      "id": "legislative",
+      "terms": [
+        "work-policy-monitoring"
+      ],
+      "expected": [
+        "legislation"
+      ]
+    },
+    {
+      "id": "local-development",
+      "terms": [
+        "work-economic-development"
+      ],
+      "expected": [
+        "development"
+      ]
+    },
+    {
+      "id": "takeover",
+      "terms": [
+        "work-trial-takeover"
+      ],
+      "expected": [
+        "trial"
+      ],
+      "broad_query": [
+        "practice-premises"
+      ]
+    },
+    {
+      "id": "lawyer-eo",
+      "terms": [
+        "issue-legal-malpractice"
+      ],
+      "expected": [
+        "deadline"
+      ],
+      "broad_query": [
+        "practice-professional"
+      ]
+    },
+    {
+      "id": "no-takeover-on-appeal",
+      "terms": [
+        "practice-appellate",
+        "work-trial-takeover"
+      ],
+      "expected": [],
+      "broad_query": [
+        "practice-appellate"
+      ]
+    },
+    {
+      "id": "broader-negligence",
+      "terms": [
+        "issue-negligence"
+      ],
+      "expected": [
+        "premises",
+        "road-a",
+        "road-b",
+        "road-c",
+        "tile"
+      ],
+      "broad_query": [
+        "issue-negligence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+AI front door validation failed:
+- integration anchor missing file: legal_knowledge_runtime:src/lawfirm_os_legal_knowledge/evals.py
+- integration anchor missing file: legal_knowledge_runtime:src/lawfirm_os_legal_knowledge/safety.py
+- integration anchor missing file: legal_knowledge_runtime:src/lawfirm_os_legal_knowledge/document_integrity.py
+- integration anchor missing file: skills_registry:skills/draft/legal-document-integrity-verifier/SKILL.md
+- integration anchor missing file: skills_registry:skills/draft/legal-adversarial-eval-builder/SKILL.md
+- integration anchor missing file: skills_registry:skills/draft/legal-prompt-injection-boundary-review/SKILL.md
+- integration anchor missing file: skills_registry:skills/draft/legal-subgoal-claim-verifier/SKILL.md
+- integration anchor missing file: exception_lake:examples/legal_document_integrity_check_event.json
+- integration anchor missing file: orchestrator:docs/LEGAL_KNOWLEDGE_RESEARCH_DELTA_INTEGRATION.md
+- endpoint orch.legal_knowledge.adapter.local_client related_docs missing on orchestrator: docs/LEGAL_KNOWLEDGE_RUNTIME_INTEGRATION.md
+- endpoint orch.legal_knowledge.adapter.local_client related_docs missing on orchestrator: docs/LEGAL_KNOWLEDGE_RESEARCH_DELTA_INTEGRATION.md
+- missing skills draft index <review-workspace>\sali-complete-candidate\repository-qa\LawFirm-os-skills-registry\registry\proposed-draft-skill-index.json
+- event example missing: examples/legal_document_integrity_check_event.json

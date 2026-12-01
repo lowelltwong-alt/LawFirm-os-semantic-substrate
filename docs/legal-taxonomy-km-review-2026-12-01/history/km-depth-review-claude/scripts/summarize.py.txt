@@ -1,0 +1,58 @@
+"""Summarize compare-results.json on fair subsets and by contrast group.
+
+Usage: python -E -B summarize.py <OUT dir>
+The proposal expresses every holdout query by construction, so totals over all 30 queries
+overstate it. Subset rows restrict to queries that every compared vocabulary can express.
+"""
+import json
+import sys
+from pathlib import Path
+
+OUT = Path(sys.argv[1])
+d = json.loads((OUT / "results" / "compare-results.json").read_text(encoding="utf-8"))
+configs = {(c["vocabulary"], c["tag_source"], c["schema"]): c for c in d["configs"]}
+
+
+def agg(rows):
+    hits = sum(len(r["hits"]) for r in rows)
+    rel = hits + sum(len(r["missed"]) for r in rows)
+    fi = sum(len(r["false_inclusions"]) for r in rows)
+    return {"queries": len(rows), "hits": hits, "relevant": rel, "false_inclusions": fi,
+            "exact": sum(1 for r in rows if r["expressible"] and not r["missed"] and not r["false_inclusions"]),
+            "precision": round(hits / (hits + fi), 3) if hits + fi else None,
+            "recall": round(hits / rel, 3) if rel else None}
+
+
+def expressible(vocab, schema):
+    c = configs[(vocab, "supplied-gold", schema)]
+    return {r["query"] for r in c["queries"] if r["expressible"]}
+
+
+summary = {"note": __doc__.strip().splitlines()[1:], "subsets": {}, "by_contrast": {}}
+for schema in ("tags-only", "proposed-schema"):
+    all3 = expressible("base", schema) & expressible("preview", schema) & expressible("proposal", schema)
+    pp = expressible("preview", schema) & expressible("proposal", schema)
+    for label, qs in (("all-three-express", all3), ("preview-and-proposal-express", pp)):
+        for (v, src, s), c in configs.items():
+            if s != schema or (label != "all-three-express" and v == "base"):
+                continue
+            rows = [r for r in c["queries"] if r["query"] in qs]
+            summary["subsets"].setdefault(f"{schema}/{label}", {"query_ids": sorted(qs)})[f"{v}/{src}"] = agg(rows)
+for (v, src, s), c in configs.items():
+    if s != "proposed-schema":
+        continue
+    groups = {}
+    for r in c["queries"]:
+        groups.setdefault(r["contrast"], []).append(r)
+    summary["by_contrast"][f"{v}/{src}"] = {
+        g: {**agg(rows), "expressible": sum(r["expressible"] for r in rows)} for g, rows in groups.items()}
+(OUT / "results" / "summary.json").write_text(json.dumps(summary, indent=1), encoding="utf-8")
+for key, block in summary["subsets"].items():
+    print("==", key, "queries:", ",".join(block["query_ids"]))
+    for name, a in block.items():
+        if name != "query_ids":
+            print(f"   {name:26} hits {a['hits']:3}/{a['relevant']:<3} FI {a['false_inclusions']:3} exact {a['exact']:2}/{a['queries']} P {a['precision']} R {a['recall']}")
+print("== by contrast (proposed-schema): expressible, hits/relevant, FI")
+groups = sorted({g for b in summary["by_contrast"].values() for g in b})
+for name, b in summary["by_contrast"].items():
+    print(f"   {name:26}" + " ".join(f"{g[:14]}:{b[g]['expressible']}q {b[g]['hits']}/{b[g]['relevant']} FI{b[g]['false_inclusions']}" for g in groups))

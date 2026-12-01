@@ -1,0 +1,615 @@
+{
+  "status": "model-reviewed proposals; not formal approvals",
+  "release": "v2.0.0",
+  "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "scope": "All 22 entries from the original SALI-first profile, assessed against their original vocabulary definitions and the pinned OWL. Preserve stable legacy IDs; candidate mappings require evidence and do not authorize automatic migration. Named parents omit anonymous OWL restrictions.",
+  "decisions": [
+    {
+      "legacy_id": "practice-tort",
+      "legacy_label": "Tort litigation",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work involving an asserted civil tort claim.",
+      "decision": "reuse-SALI",
+      "reason": "Tort Claims captures asserted tort claims; preserve the local practice ID as a search alias only when the asserted-claim evidence exists. A claim does not establish a litigation service.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R7MK1XmyjtYxZKg8Iw4ZN4K",
+          "label": "Personal Injury and Tort Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law which allows an injured person to obtain compensation from the person who caused the injury."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/RDqSn32zsjxExcBFzIYxT2D",
+          "label": "Tort Claims",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-premises",
+      "legacy_label": "Premises liability",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work involving a claimed duty tied to the condition, use, or security of a premises.",
+      "decision": "reuse-SALI",
+      "reason": "Property & Premises Liability Claims captures the claimed duty tied to premises. Do not infer the narrower negligent-security child without evidence; the practice ID remains readable.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RDSBerlLWg1ntpLqDQn1eVn",
+          "label": "Property & Premises Liability Claims",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            }
+          ],
+          "definitions": []
+        },
+        {
+          "iri": "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5",
+          "label": "Negligent Security on Property",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RCfunX4u69LUQ3gbhckE0oI",
+              "label": "Negligence Claims"
+            },
+            {
+              "iri": "http://lmss.sali.org/RDSBerlLWg1ntpLqDQn1eVn",
+              "label": "Property & Premises Liability Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-insurance",
+      "legacy_label": "Insurance law",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work addressing insurance rights, obligations, or relationships.",
+      "decision": "alias",
+      "reason": "Insurance Law covers work on insurance rights and obligations. Mere insurer payment does not establish this topic or any insurer role.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC",
+          "label": "Insurance Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law surrounding insurance, including insurance policies and claims."
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-coverage",
+      "legacy_label": "Insurance coverage",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work examining whether and how a policy responds to a claim or loss.",
+      "decision": "retain justified extension",
+      "reason": "Insurance Law is broader and Insurance Claims is an asserted-claim branch; neither captures cross-engagement work examining policy response including advice on loss. Do not infer a coverage dispute or duty to indemnify.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC",
+          "label": "Insurance Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law surrounding insurance, including insurance policies and claims."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/R9q0hyYnNxQC475BKXOxjbm",
+          "label": "Insurance Claims",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-property",
+      "legacy_label": "Property insurance coverage",
+      "legacy_facet": "practice",
+      "legacy_definition": "Coverage work on an insurance policy covering property or related losses.",
+      "decision": "retain justified extension",
+      "reason": "The definition combines coverage analysis with property or related loss. Insurance Law alone does not represent the insurance line or this coverage-work rollup; no exact replacement established.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC",
+          "label": "Insurance Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law surrounding insurance, including insurance policies and claims."
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-employment",
+      "legacy_label": "Labor and employment",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work addressing employment, labor relations, or employment-law obligations.",
+      "decision": "alias",
+      "reason": "Labor and Employment Law includes employment and labor relations; assign only where employment rights or obligations are actually in scope, not simply an employee party.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH",
+          "label": "Labor and Employment Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law relating to the relationship between trade individuals, unions, employers and the government."
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-privacy",
+      "legacy_label": "Privacy law",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work addressing duties about personal information and privacy rights.",
+      "decision": "retain justified extension",
+      "reason": "Privacy Law source definition concerns storage and use of personally identifiable information; the legacy definition also covers privacy rights more generally. Use the SALI term when its narrower meaning is supported.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R8hJCf4Ih6iuFXsxeK7e6zU",
+          "label": "Privacy Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R7kUD6H5adQ83mCKuHjT5JD",
+              "label": "Information Security Law"
+            }
+          ],
+          "definitions": [
+            "Laws regulating the storing, and using of personally identifiable information of individuals."
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-appellate",
+      "legacy_label": "Appellate practice",
+      "legacy_facet": "practice",
+      "legacy_definition": "Legal work on the review of decisions in an appellate forum.",
+      "decision": "retain justified extension",
+      "reason": "Appellate Practice is explicitly service before a court of law; legacy appellate forum can include administrative appellate review. Use SALI for court work where evidenced, not all reviews.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RBKT1I6J8ce2Gs6xwwFcUTr",
+          "label": "Appellate Practice",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+              "label": "Litigation Practice"
+            }
+          ],
+          "definitions": [
+            "Any service before a court oflaw that is empowered to hear an appeal of a trial court or other lower tribunal."
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-transport",
+      "legacy_label": "Transportation liability",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work involving legal liability from transportation operations.",
+      "decision": "retain justified extension",
+      "reason": "Transportation Law includes infrastructure and regulatory work beyond liability; the local definition spans liability from transportation operations without requiring a tort claim or a trucking industry classification.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R9qjABGONgw3rbekxhtcxZh",
+          "label": "Transportation Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law involving transportation infrastructure and all forms of road, railway, water and air transport."
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-products",
+      "legacy_label": "Products liability",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work involving allegations of harm from a product subject to product liability claims.",
+      "decision": "reuse-SALI",
+      "reason": "Product Liability Claims covers allegations of product harm subject to product liability. Product Liability Law is a broader topic and does not itself establish allegations.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RBId9f3jW4zEqooPvShqi6Q",
+          "label": "Product Liability Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R7MK1XmyjtYxZKg8Iw4ZN4K",
+              "label": "Personal Injury and Tort Law"
+            }
+          ],
+          "definitions": [
+            "Law relating to liability for injuries caused by defective or unsafe products."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/R7MsH9WtTPf14W1GB1m8zrB",
+          "label": "Product Liability Claims",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            },
+            {
+              "iri": "http://lmss.sali.org/RDqSn32zsjxExcBFzIYxT2D",
+              "label": "Tort Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-professional",
+      "legacy_label": "Professional liability",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work involving responsibility for the standard of professional services.",
+      "decision": "retain justified extension",
+      "reason": "Malpractice Claims is narrower than professional standard-of-service responsibility work, which can include assessment before a claim. Do not assert malpractice merely from professional engagement.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RGm7jrTspmRi606c5XWZ1z",
+          "label": "Malpractice Claims",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            },
+            {
+              "iri": "http://lmss.sali.org/RCfunX4u69LUQ3gbhckE0oI",
+              "label": "Negligence Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-construction",
+      "legacy_label": "Construction",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work addressing building, design or construction relationships and obligations.",
+      "decision": "alias",
+      "reason": "Construction and Development Law covers building, engineering and related legal work, consistent with the local broad construction obligations. Add Construction Liability only when an actual claim is evidenced.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R7o4TiXsYQ6vV6MrJMTfnS7",
+          "label": "Construction and Development Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RDb8aZxNJsmCvQGbfiFyfI7",
+              "label": "Real Property Law"
+            }
+          ],
+          "definitions": [
+            "Law dealing with matters relating to building construction, engineering, and related fields."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/R36wLJ9yrSSbgRsE4xKJGM",
+          "label": "Construction Liability",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-healthcare",
+      "legacy_label": "Healthcare",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work about healthcare provision, institutions or healthcare law.",
+      "decision": "retain justified extension",
+      "reason": "Health Law emphasizes operations, regulatory and transactional healthcare legal issues; local definition also encompasses healthcare provision and institutions. Health Care Law Claims cannot stand for all such work.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/Rd6ivGOMbi4Slsu4ynPmMX",
+          "label": "Health Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law, rules, regulations and other jurisprudence among providers, payers and vendors to the health care industry and its patients; and (2) delivery of health care services; all with an emphasis on operations, regulatory and transactional legal issues."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/RCidddiy9X9fqxmBCyYguuE",
+          "label": "Health Care Law Claims",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            },
+            {
+              "iri": "http://lmss.sali.org/R9LVBKjvGRuzwgtlhuLST36",
+              "label": "Statutory and Regulatory Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-government",
+      "legacy_label": "Government and public entity",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work addressing public entity authority, obligations or liability.",
+      "decision": "retain justified extension",
+      "reason": "Governmental Entity is an entity type and Governmental Tort Liability a claim; neither captures all work addressing public authority, obligations or liability, including employment and civil rights.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R9Ssnolzs98skM2RcQkIjkY",
+          "label": "Governmental Entity",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R7oBWHStfmqTLn2MypkW3Pj",
+              "label": "Entity"
+            }
+          ],
+          "definitions": [
+            "Any government or any governmental agency, semi-governmental or judicial entity or authority (including, without limitation, any stock exchange or any self-regulatory organization established under statute)."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/RBREngQZS9QIgeWCOMPBLIo",
+          "label": "Governmental Tort Liability",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "label": "Civil Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-commercial",
+      "legacy_label": "Commercial disputes",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work involving disputes over commercial rights or obligations.",
+      "decision": "retain justified extension",
+      "reason": "Commercial and Trade Law includes nondisputes; Litigation Practice includes official proceedings and may miss disputes before proceedings. Their intersection is not equivalent to all commercial disputes.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RqNYDJtQ1pAsGPKZNEUlET",
+          "label": "Commercial and Trade Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "label": "Area of Law"
+            }
+          ],
+          "definitions": [
+            "Law that applies to the rights, relations, and conduct of persons and businesses engaged in commerce, merchandising, trade, and sales."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "label": "Litigation Practice",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+              "label": "Dispute Service"
+            }
+          ],
+          "definitions": [
+            "Matters that include official proceedings (e.g., court case, arbitration, mediation)"
+          ]
+        }
+      ]
+    },
+    {
+      "legacy_id": "practice-cyber",
+      "legacy_label": "Cybersecurity",
+      "legacy_facet": "practice",
+      "legacy_definition": "Work addressing security of systems or digital information.",
+      "decision": "alias",
+      "reason": "Cybersecurity Law covers legal work on protection of information and systems; do not infer a negligence claim or treat a privacy notice alone as security work.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R7853Mll9OjFtCT4tq2VxvV",
+          "label": "Cybersecurity Law",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R7kUD6H5adQ83mCKuHjT5JD",
+              "label": "Information Security Law"
+            }
+          ],
+          "definitions": [
+            "Law and rules related to the protection of information and information systems."
+          ]
+        },
+        {
+          "iri": "http://lmss.sali.org/RDdGnNOWg4a966477kSTb42",
+          "label": "Cybersecurity Negligence",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RCfunX4u69LUQ3gbhckE0oI",
+              "label": "Negligence Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "issue-negligence",
+      "legacy_label": "Negligence",
+      "legacy_facet": "issue",
+      "legacy_definition": "An asserted negligence claim or topic requiring legal review. Assertion status is separate.",
+      "decision": "retain justified extension",
+      "reason": "SALI Negligence is under Negligence Claims, while legacy includes a legal topic under review before assertion. Assertion status must remain separate; do not convert an incident alone into an allegation.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R7nqxxlAfhYqqSA2UQ5UxpX",
+          "label": "Negligence",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RCfunX4u69LUQ3gbhckE0oI",
+              "label": "Negligence Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "issue-med-mal",
+      "legacy_label": "Medical malpractice",
+      "legacy_facet": "issue",
+      "legacy_definition": "A theory alleging breach of a healthcare professional standard of care.",
+      "decision": "retain justified extension",
+      "reason": "Medical Malpractice is under Medical Malpractice Claims; a theory alleging a professional breach may be examined before a formal claim. Use the source term only when claim status is established.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF",
+          "label": "Medical Malpractice",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8nVhrBlasGIc7jxw1D0vbm",
+              "label": "Medical Malpractice Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "issue-duty-defend",
+      "legacy_label": "Duty to defend",
+      "legacy_facet": "issue",
+      "legacy_definition": "An issue about an insurer's contractual defense obligation.",
+      "decision": "retain justified extension",
+      "reason": "SALI Duty to Defend is under Insurance Claims. The legacy issue can arise in advice or policy analysis without an asserted claim; a carrier payment or defense role alone does not establish an obligation or breach.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RBluMnjS1pikwQisQrzYrOn",
+          "label": "Duty to Defend",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R9q0hyYnNxQC475BKXOxjbm",
+              "label": "Insurance Claims"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "work-deposition",
+      "legacy_label": "Deposition",
+      "legacy_facet": "work-event",
+      "legacy_definition": "A deposition event involving recorded sworn testimony outside trial.",
+      "decision": "reuse-SALI",
+      "reason": "Deposition is a Discovery Event matching the legacy proceeding. Attendance, taking, defending and observing are postures; a transcript is a separate document.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "label": "Deposition",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW",
+              "label": "Discovery Events"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "document-deposition",
+      "legacy_label": "Deposition transcript",
+      "legacy_facet": "document",
+      "legacy_definition": "A written transcript of deposition testimony.",
+      "decision": "reuse-SALI",
+      "reason": "Deposition Transcript is a written record in Transcripts and Recordings. An event, recording, exhibit or counsel summary alone does not establish this document.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "label": "Deposition Transcript",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/RCn0LN18AxXoXv6siHJN9XM",
+              "label": "Transcripts and Recordings"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    {
+      "legacy_id": "work-acquisition-dd",
+      "legacy_label": "Acquisition due diligence",
+      "legacy_facet": "work-event",
+      "legacy_definition": "An event in which information is investigated for a proposed acquisition.",
+      "decision": "retain justified extension",
+      "reason": "SALI Due Diligence is an M&A event, which also covers mergers; local event is limited to proposed acquisitions. SALI is a useful broader candidate but cannot alone preserve the acquisition boundary.",
+      "sali_sources": [
+        {
+          "iri": "http://lmss.sali.org/RXAOdy7NJAxWjMtDJP9Bw6",
+          "label": "Due Diligence",
+          "named_parents": [
+            {
+              "iri": "http://lmss.sali.org/R9amI1PJs7oW7XvMDtXomF9",
+              "label": "Mergers and Acquisitions (M&A) Events"
+            }
+          ],
+          "definitions": []
+        }
+      ]
+    }
+  ]
+}

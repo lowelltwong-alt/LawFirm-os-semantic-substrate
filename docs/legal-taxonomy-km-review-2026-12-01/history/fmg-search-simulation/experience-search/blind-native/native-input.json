@@ -1,0 +1,1913 @@
+{
+  "packet": {
+    "bundle": {
+      "version": "draft-1",
+      "synthetic": true,
+      "matters": [
+        {
+          "id": "matter-N01",
+          "incident": "incident-N01",
+          "label": "Synthetic freight or premises dispute N01"
+        },
+        {
+          "id": "matter-N02",
+          "incident": "incident-N02",
+          "label": "Synthetic freight or premises dispute N02"
+        },
+        {
+          "id": "matter-N03",
+          "incident": "incident-N03",
+          "label": "Synthetic freight or premises dispute N03"
+        },
+        {
+          "id": "matter-N04",
+          "incident": "incident-N04",
+          "label": "Synthetic freight or premises dispute N04"
+        },
+        {
+          "id": "matter-N05",
+          "incident": "incident-N05",
+          "label": "Synthetic freight or premises dispute N05"
+        },
+        {
+          "id": "matter-N06",
+          "incident": "incident-N06",
+          "label": "Synthetic freight or premises dispute N06"
+        },
+        {
+          "id": "matter-N07",
+          "incident": "incident-N07",
+          "label": "Synthetic freight or premises dispute N07"
+        },
+        {
+          "id": "matter-N08",
+          "incident": "incident-N08",
+          "label": "Synthetic freight or premises dispute N08"
+        },
+        {
+          "id": "matter-N09",
+          "incident": "incident-N09",
+          "label": "Synthetic freight or premises dispute N09"
+        }
+      ],
+      "parties": [
+        {
+          "id": "firm-a",
+          "kind": "law-firm"
+        },
+        {
+          "id": "firm-b",
+          "kind": "law-firm"
+        },
+        {
+          "id": "broker-N01",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N01",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N02",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N02",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N03",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N03",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N04",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N04",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N05",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N05",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N06",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N06",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N07",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N07",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N08",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N08",
+          "kind": "organization"
+        },
+        {
+          "id": "broker-N09",
+          "kind": "organization"
+        },
+        {
+          "id": "opponent-N09",
+          "kind": "organization"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "letter-N01",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N01 in proc-N01 under eng-N01."
+        },
+        {
+          "id": "pleading-N01",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N01: broker-N01 defended issue-negligent-carrier-selection; opposing party is opponent-N01."
+        },
+        {
+          "id": "letter-N02",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N02 in proc-N02 under eng-N02."
+        },
+        {
+          "id": "pleading-N02",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic counterclaim in proc-N02: broker-N02 asserted issue-negligent-carrier-selection; opposing party is opponent-N02."
+        },
+        {
+          "id": "letter-N03",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N03 in proc-N03 under eng-N03."
+        },
+        {
+          "id": "pleading-N03",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic counterclaim in proc-N03: broker-N03 defended issue-negligent-carrier-selection; opposing party is opponent-N03."
+        },
+        {
+          "id": "letter-N04",
+          "kind": "engagement-letter",
+          "date": "2024-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N04 in proc-N04 under eng-N04."
+        },
+        {
+          "id": "pleading-N04",
+          "kind": "pleading",
+          "date": "2024-03-01",
+          "description": "Synthetic original in proc-N04: broker-N04 defended issue-negligent-carrier-selection; opposing party is opponent-N04."
+        },
+        {
+          "id": "letter-N05",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-b represents freight broker broker-N05 in proc-N05 under eng-N05."
+        },
+        {
+          "id": "pleading-N05",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N05: broker-N05 defended issue-negligent-carrier-selection; opposing party is opponent-N05."
+        },
+        {
+          "id": "letter-N06",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N06 in proc-N06 under eng-N06."
+        },
+        {
+          "id": "pleading-N06",
+          "kind": "pleading",
+          "date": "2025-08-01",
+          "description": "Synthetic original in proc-N06: broker-N06 defended issue-negligent-carrier-selection; opposing party is opponent-N06."
+        },
+        {
+          "id": "letter-N07",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N07 in proc-N07 under eng-N07."
+        },
+        {
+          "id": "pleading-N07",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N07: broker-N07 defended issue-negligent-carrier-selection; opposing party is opponent-N07."
+        },
+        {
+          "id": "letter-N08",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N08 in proc-N08 under eng-N08."
+        },
+        {
+          "id": "pleading-N08",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N08: broker-N08 defended issue-negligent-driver-hiring; opposing party is opponent-N08."
+        },
+        {
+          "id": "letter-N09",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N09 in proc-N09 under eng-N09."
+        },
+        {
+          "id": "pleading-N09",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N09: broker-N09 defended issue-premises-security; opposing party is opponent-N09."
+        }
+      ],
+      "engagements": [
+        {
+          "id": "eng-N01",
+          "matter": "matter-N01",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N02",
+          "matter": "matter-N02",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N03",
+          "matter": "matter-N03",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N04",
+          "matter": "matter-N04",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N05",
+          "matter": "matter-N05",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N06",
+          "matter": "matter-N06",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N07",
+          "matter": "matter-N07",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N08",
+          "matter": "matter-N08",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "eng-N09",
+          "matter": "matter-N09",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        }
+      ],
+      "proceedings": [
+        {
+          "id": "proc-N01",
+          "matter": "matter-N01",
+          "engagements": [
+            "eng-N01"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N02",
+          "matter": "matter-N02",
+          "engagements": [
+            "eng-N02"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N03",
+          "matter": "matter-N03",
+          "engagements": [
+            "eng-N03"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N04",
+          "matter": "matter-N04",
+          "engagements": [
+            "eng-N04"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N05",
+          "matter": "matter-N05",
+          "engagements": [
+            "eng-N05"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N06",
+          "matter": "matter-N06",
+          "engagements": [
+            "eng-N06"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N07",
+          "matter": "matter-N07",
+          "engagements": [
+            "eng-N07"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N08",
+          "matter": "matter-N08",
+          "engagements": [
+            "eng-N08"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "proc-N09",
+          "matter": "matter-N09",
+          "engagements": [
+            "eng-N09"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        }
+      ],
+      "policies": [],
+      "roles": [
+        {
+          "engagement": "eng-N01",
+          "party": "firm-a",
+          "evidence": "letter-N01",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N01",
+          "party": "broker-N01",
+          "evidence": "letter-N01",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N01",
+          "party": "broker-N01",
+          "evidence": "pleading-N01",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N01"
+        },
+        {
+          "engagement": "eng-N02",
+          "party": "firm-a",
+          "evidence": "letter-N02",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N02",
+          "party": "broker-N02",
+          "evidence": "letter-N02",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N02",
+          "party": "broker-N02",
+          "evidence": "pleading-N02",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N02"
+        },
+        {
+          "engagement": "eng-N03",
+          "party": "firm-a",
+          "evidence": "letter-N03",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N03",
+          "party": "broker-N03",
+          "evidence": "letter-N03",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N03",
+          "party": "broker-N03",
+          "evidence": "pleading-N03",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N03"
+        },
+        {
+          "engagement": "eng-N04",
+          "party": "firm-a",
+          "evidence": "letter-N04",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N04",
+          "party": "broker-N04",
+          "evidence": "letter-N04",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N04",
+          "party": "broker-N04",
+          "evidence": "pleading-N04",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N04"
+        },
+        {
+          "engagement": "eng-N05",
+          "party": "firm-b",
+          "evidence": "letter-N05",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N05",
+          "party": "broker-N05",
+          "evidence": "letter-N05",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N05",
+          "party": "broker-N05",
+          "evidence": "pleading-N05",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N05"
+        },
+        {
+          "engagement": "eng-N06",
+          "party": "firm-a",
+          "evidence": "letter-N06",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N06",
+          "party": "broker-N06",
+          "evidence": "letter-N06",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N06",
+          "party": "broker-N06",
+          "evidence": "pleading-N06",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N06"
+        },
+        {
+          "engagement": "eng-N07",
+          "party": "firm-a",
+          "evidence": "letter-N07",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N07",
+          "party": "broker-N07",
+          "evidence": "letter-N07",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N07",
+          "party": "broker-N07",
+          "evidence": "pleading-N07",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N07"
+        },
+        {
+          "engagement": "eng-N08",
+          "party": "firm-a",
+          "evidence": "letter-N08",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N08",
+          "party": "broker-N08",
+          "evidence": "letter-N08",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N08",
+          "party": "broker-N08",
+          "evidence": "pleading-N08",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N08"
+        },
+        {
+          "engagement": "eng-N09",
+          "party": "firm-a",
+          "evidence": "letter-N09",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "eng-N09",
+          "party": "broker-N09",
+          "evidence": "letter-N09",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "eng-N09",
+          "party": "broker-N09",
+          "evidence": "pleading-N09",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "proc-N09"
+        }
+      ],
+      "coverage": [],
+      "filing": []
+    },
+    "proof_mode": "scoped-v1",
+    "proof": [
+      {
+        "evidence": "letter-N01",
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N01",
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N01",
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N01",
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N01",
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N02",
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N02",
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N02",
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N02",
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N02",
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N03",
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N03",
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N03",
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N03",
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N03",
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N04",
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-01-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "letter-N04",
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-01-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "letter-N04",
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-01-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "pleading-N04",
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-03-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N04",
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-03-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "letter-N05",
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "firm": "firm-b",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N05",
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "firm": "firm-b",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N05",
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "firm": "firm-b",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N05",
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "firm": "firm-b",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N05",
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "firm": "firm-b",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N06",
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N06",
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N06",
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N06",
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-08-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N06",
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-08-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N07",
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N07",
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N07",
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N07",
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "pleading-N07",
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N08",
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N08",
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N08",
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N08",
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-driver-hiring"
+      },
+      {
+        "evidence": "pleading-N08",
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N09",
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N09",
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "letter-N09",
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "pleading-N09",
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-premises-security"
+      },
+      {
+        "evidence": "pleading-N09",
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      }
+    ],
+    "representations": [
+      {
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N01"
+      },
+      {
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N02"
+      },
+      {
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N03"
+      },
+      {
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2024-01-01",
+          "until": "2025-01-01"
+        },
+        "evidence": "letter-N04"
+      },
+      {
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "firm": "firm-b",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N05"
+      },
+      {
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N06"
+      },
+      {
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "disputed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N07"
+      },
+      {
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N08"
+      },
+      {
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "letter-N09"
+      }
+    ],
+    "assertions": [
+      {
+        "engagement": "eng-N01",
+        "proceeding": "proc-N01",
+        "party": "broker-N01",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N01"
+      },
+      {
+        "engagement": "eng-N02",
+        "proceeding": "proc-N02",
+        "party": "broker-N02",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N02"
+      },
+      {
+        "engagement": "eng-N03",
+        "proceeding": "proc-N03",
+        "party": "broker-N03",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N03"
+      },
+      {
+        "engagement": "eng-N04",
+        "proceeding": "proc-N04",
+        "party": "broker-N04",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2024-03-01",
+          "until": "2025-01-01"
+        },
+        "evidence": "pleading-N04"
+      },
+      {
+        "engagement": "eng-N05",
+        "proceeding": "proc-N05",
+        "party": "broker-N05",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N05"
+      },
+      {
+        "engagement": "eng-N06",
+        "proceeding": "proc-N06",
+        "party": "broker-N06",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N06"
+      },
+      {
+        "engagement": "eng-N07",
+        "proceeding": "proc-N07",
+        "party": "broker-N07",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N07"
+      },
+      {
+        "engagement": "eng-N08",
+        "proceeding": "proc-N08",
+        "party": "broker-N08",
+        "issue": "issue-negligent-driver-hiring",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N08"
+      },
+      {
+        "engagement": "eng-N09",
+        "proceeding": "proc-N09",
+        "party": "broker-N09",
+        "issue": "issue-premises-security",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "pleading-N09"
+      }
+    ],
+    "queries": [
+      {
+        "id": "O1",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-negligent-carrier-selection",
+        "as_of": "2025-06-30",
+        "known_by": "2025-06-30"
+      },
+      {
+        "id": "O2",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-negligent-carrier-selection",
+        "as_of": "2024-06-30",
+        "known_by": "2024-06-30"
+      },
+      {
+        "id": "O3",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-negligent-driver-hiring",
+        "as_of": "2025-06-30",
+        "known_by": "2025-06-30"
+      },
+      {
+        "id": "O4",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-premises-security",
+        "as_of": "2025-06-30",
+        "known_by": "2025-06-30"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "claim-N01",
+      "engagement": "eng-N01",
+      "proceeding": "proc-N01",
+      "claimant": "opponent-N01",
+      "respondent": "broker-N01",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N01"
+    },
+    {
+      "claim_id": "claim-N02",
+      "engagement": "eng-N02",
+      "proceeding": "proc-N02",
+      "claimant": "broker-N02",
+      "respondent": "opponent-N02",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N02"
+    },
+    {
+      "claim_id": "claim-N03",
+      "engagement": "eng-N03",
+      "proceeding": "proc-N03",
+      "claimant": "opponent-N03",
+      "respondent": "broker-N03",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N03"
+    },
+    {
+      "claim_id": "claim-N04",
+      "engagement": "eng-N04",
+      "proceeding": "proc-N04",
+      "claimant": "opponent-N04",
+      "respondent": "broker-N04",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2024-03-01",
+        "until": "2025-01-01"
+      },
+      "evidence": "pleading-N04"
+    },
+    {
+      "claim_id": "claim-N05",
+      "engagement": "eng-N05",
+      "proceeding": "proc-N05",
+      "claimant": "opponent-N05",
+      "respondent": "broker-N05",
+      "firm": "firm-b",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N05"
+    },
+    {
+      "claim_id": "claim-N06",
+      "engagement": "eng-N06",
+      "proceeding": "proc-N06",
+      "claimant": "opponent-N06",
+      "respondent": "broker-N06",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N06"
+    },
+    {
+      "claim_id": "claim-N07",
+      "engagement": "eng-N07",
+      "proceeding": "proc-N07",
+      "claimant": "opponent-N07",
+      "respondent": "broker-N07",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N07"
+    },
+    {
+      "claim_id": "claim-N08",
+      "engagement": "eng-N08",
+      "proceeding": "proc-N08",
+      "claimant": "opponent-N08",
+      "respondent": "broker-N08",
+      "firm": "firm-a",
+      "issue": "issue-negligent-driver-hiring",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N08"
+    },
+    {
+      "claim_id": "claim-N09",
+      "engagement": "eng-N09",
+      "proceeding": "proc-N09",
+      "claimant": "opponent-N09",
+      "respondent": "broker-N09",
+      "firm": "firm-a",
+      "issue": "issue-premises-security",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "pleading-N09"
+    }
+  ],
+  "claim_proof": [
+    {
+      "claim_id": "claim-N01",
+      "engagement": "eng-N01",
+      "proceeding": "proc-N01",
+      "claimant": "opponent-N01",
+      "respondent": "broker-N01",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N01",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N02",
+      "engagement": "eng-N02",
+      "proceeding": "proc-N02",
+      "claimant": "broker-N02",
+      "respondent": "opponent-N02",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "direction": "asserted",
+      "evidence": "pleading-N02",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N03",
+      "engagement": "eng-N03",
+      "proceeding": "proc-N03",
+      "claimant": "opponent-N03",
+      "respondent": "broker-N03",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "direction": "defended",
+      "evidence": "pleading-N03",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N04",
+      "engagement": "eng-N04",
+      "proceeding": "proc-N04",
+      "claimant": "opponent-N04",
+      "respondent": "broker-N04",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N04",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2024-03-01",
+      "effective_from": "2024-03-01",
+      "authenticity": "verified",
+      "status": "current",
+      "effective_until": "2025-01-01"
+    },
+    {
+      "claim_id": "claim-N05",
+      "engagement": "eng-N05",
+      "proceeding": "proc-N05",
+      "claimant": "opponent-N05",
+      "respondent": "broker-N05",
+      "firm": "firm-b",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N05",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N06",
+      "engagement": "eng-N06",
+      "proceeding": "proc-N06",
+      "claimant": "opponent-N06",
+      "respondent": "broker-N06",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N06",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-08-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N07",
+      "engagement": "eng-N07",
+      "proceeding": "proc-N07",
+      "claimant": "opponent-N07",
+      "respondent": "broker-N07",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N07",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N08",
+      "engagement": "eng-N08",
+      "proceeding": "proc-N08",
+      "claimant": "opponent-N08",
+      "respondent": "broker-N08",
+      "firm": "firm-a",
+      "issue": "issue-negligent-driver-hiring",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N08",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "claim-N09",
+      "engagement": "eng-N09",
+      "proceeding": "proc-N09",
+      "claimant": "opponent-N09",
+      "respondent": "broker-N09",
+      "firm": "firm-a",
+      "issue": "issue-premises-security",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "pleading-N09",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    }
+  ],
+  "experience_queries": [
+    {
+      "id": "X1",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "X2",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "asserted",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any",
+      "claim_kind": "counterclaim"
+    },
+    {
+      "id": "X3",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-driver-hiring",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "X4",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-premises-security",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "X5",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-01-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "X6",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "defended",
+      "from": "2025-01-01",
+      "until": "2025-09-01",
+      "known_by": "2025-08-01",
+      "engagement_status": "any"
+    }
+  ]
+}

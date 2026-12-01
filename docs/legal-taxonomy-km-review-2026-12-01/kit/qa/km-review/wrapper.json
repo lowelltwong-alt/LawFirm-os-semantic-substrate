@@ -1,0 +1,112 @@
+{
+  "started_utc": "2026-12-01T21:26:05.162905+00:00",
+  "finished_utc": "2026-12-01T21:27:16.137383+00:00",
+  "cwd": "repository-qa/candidate",
+  "command": [
+    "python",
+    "-B",
+    "scripts/run_full_pytest.py"
+  ],
+  "child_environment": {
+    "LAWFIRM_TAXONOMY_SALI_OWL": "<absolute path to sali-v2.0.0-LMSS.owl>",
+    "release": "v2.0.0",
+    "artifact_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+  },
+  "exit_code": 1,
+  "raw_log": "qa/km-review/wrapper-pinned.log",
+  "result": {
+    "sha256": "68ab2da59861a2b0018dea9f7c6d7f8819fb2ad43b76dc5bf87a219ded342187",
+    "summary": "24 failed, 247 passed, 11 skipped, 3 warnings",
+    "counts": {
+      "failed": 24,
+      "passed": 247,
+      "skipped": 11
+    },
+    "failures": [
+      "tests/test_ai_front_door_integrity.py::test_ai_front_door_integrity_gate_passes",
+      "tests/test_architecture_object_coverage.py::test_validator_script_cli_passes",
+      "tests/test_ci_test_routing.py::test_agents_change_routes_to_front_door_and_preservation",
+      "tests/test_ci_test_routing.py::test_architecture_surface_in_changed_area_selects_tests_covering_surface",
+      "tests/test_ci_test_routing.py::test_ci_router_source_change_forces_full_workspace_validation",
+      "tests/test_ci_test_routing.py::test_contract_lock_routes_to_contract_drift",
+      "tests/test_ci_test_routing.py::test_downstream_affected_includes_declared_upstream_repo_tests",
+      "tests/test_ci_test_routing.py::test_downstream_dependencies_pull_dependent_repo_tests",
+      "tests/test_ci_test_routing.py::test_final_verifier_fails_when_required_validator_not_run",
+      "tests/test_ci_test_routing.py::test_full_workspace_tests_requires_all_active_repos_in_required_pytest_repos",
+      "tests/test_ci_test_routing.py::test_planning_mode_allows_missing_run_evidence",
+      "tests/test_ci_test_routing.py::test_router_policy_change_requires_full_validation",
+      "tests/test_ci_test_routing.py::test_strict_fails_when_required_pytest_repo_evidence_missing",
+      "tests/test_ci_test_routing.py::test_strict_passes_only_when_every_required_repo_pytest_proven",
+      "tests/test_ci_test_routing.py::test_strict_rejects_unknown_pytest_repo_run_evidence",
+      "tests/test_ci_test_routing.py::test_strict_rejects_unknown_test_artifact_run_evidence",
+      "tests/test_ci_test_routing.py::test_strict_verifier_rejects_unknown_run_evidence",
+      "tests/test_ci_test_routing.py::test_unknown_change_escalates_to_protected_full_workspace_codex_human",
+      "tests/test_contract_surface_locking.py::test_contract_surface_hash_cli_default_mode_is_committed_tree",
+      "tests/test_managed_patch_preservation.py::test_committed_decision_records_do_not_change_include_last_commit_digest",
+      "tests/test_managed_patch_preservation.py::test_managed_patch_decision_records_are_protected_but_not_blast_radius_counted",
+      "tests/test_managed_patch_preservation.py::test_registry_json_outside_managed_patch_decisions_remains_protected_and_counted",
+      "tests/test_skill_agent_control_plane.py::test_skill_agent_control_plane_workspace_validator",
+      "tests/test_test_artifact_registration.py::test_new_repo_onboarding_passes_current_workspace"
+    ],
+    "errors": []
+  },
+  "comparison": {
+    "qa/discovery-repository-current-pinned.log": {
+      "recorded_input_sha256_matched": true,
+      "sha256": "89bcf030017b6d4f49113346a31133635c2e8d9d7faed802e162d6a6040d7bb6",
+      "summary": "24 failed, 247 passed, 11 skipped, 3 warnings",
+      "new_failures": [],
+      "missing_failures": [],
+      "new_errors": [],
+      "missing_errors": []
+    },
+    "qa/discovery-repository-clean-pinned.log": {
+      "recorded_input_sha256_matched": true,
+      "sha256": "41f305cbb37c49c2a1853603ae1323da6a0b6f9ad858d2bf5f04d638e9942ff2",
+      "summary": "24 failed, 182 passed, 11 skipped",
+      "new_failures": [],
+      "missing_failures": [],
+      "new_errors": [],
+      "missing_errors": []
+    }
+  },
+  "typed_scope": "Only the repository's disposable snapshot was exercised; standalone QA scripts run in their own portable suites.",
+  "reference_python": {
+    "candidate_count": 28,
+    "snapshot_count": 28,
+    "matching_by_sha256": {
+      "ai_handoff.py": "7be5ccc02c7aee6b117acd6ff6c3cb26b14e6c14a8196a2779753bed12f2a4ef",
+      "case_graph.py": "6d3cacf9b00288f57bacf199e05a563ae2614c2be227001ab5984e20e97bab7d",
+      "demo_discovery.py": "182832a7dbbfa7913e573425159bcf155aafe750b7b1161015b0256115abcbff",
+      "discovery_search.py": "3fa5aec76fa2a15d56a64dae0d84fa0f5be44859b9111359132b7aa6a254daf4",
+      "engagement.py": "376d7dfa5c867538abaa9b93db396e5634f74253776e39035e8cbe0bc615f0bd",
+      "evidence_anchors.py": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+      "evidence_search.py": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8",
+      "interop.py": "885cfca7d171be3006da2da5feb9d133d6aecb337de9deec6e146a36cff6123f",
+      "matter_discovery.py": "12020695abc937c616944a035536e89d5130ad32c5c9ca892996a53191740968",
+      "matter_proof.py": "00db7f1c7103c6a212b1db92699196500fe80bb1a6751833ab1ece444422537a",
+      "proof_graph.py": "c36fe592e0c52104b0144d69e72cf6aad6cb591ff9ed6646ee896a34982e2f87",
+      "release.py": "412bf758426df93346565ce618911661f055c08dcd6e2b901e2ae9ade54367eb",
+      "sali_default.py": "de8098ac85ac170bb77144118d98f9ee7e6dfa088937cd66c2f58e3467e5149d",
+      "sali_first.py": "3db5cac71722767b6d26bfef89c5c89a4eb8e3f4390f5f3b245a910e6e5c7860",
+      "search_graph.py": "720919cd087097769653b21c817c0190bca43f17fd33be06ccd5f54156d8cc08",
+      "test_ai_handoff.py": "2efc027f54b6fc53fcaed39e2d9d6f4c74da73e7a8d474e1aa87f951e5697295",
+      "test_discovery_search.py": "00430ca4442b7f1d02ca231e6c0ed812fa12c7520e19d96228aec5181e1ef84e",
+      "test_engagement.py": "862c38f86a2b8a1076bf8b307f50f3cb7c65fcad47db4697f45e8f9045cb0210",
+      "test_evidence_anchors.py": "92adbb03887d6b6f736337943b3f88cd7f954695878c66a7eac81e005bc33d2c",
+      "test_evidence_search.py": "1a575dadb770ce80f3d4f5489e9bbd3d57f5e49e6e3648ac0f467f01f4d7ee2e",
+      "test_interop.py": "1c957129d8c8ba37740bdbb8f57aa1c397c18e953f9b727a031f2fbab0217d79",
+      "test_matter_discovery.py": "e3684bc39c05450b6377888c16f24a12745cf82fc7bb624a344a609fc3e044f4",
+      "test_matter_proof.py": "3574aec9dfc80f04b0a5dcc93bd2c04b1408a2d24e43696a9a2efbb8a5d48e41",
+      "test_proof_graph.py": "e5455ae340eb1f7ae600b687612ca055ae6364ab76840a31e02511e0b8cad6dd",
+      "test_release.py": "2dde52b747ea355eb36a07661d50cc39c27b45863c93d86f558705679425ddc4",
+      "test_sali_default.py": "8a12e60a053f7adf79309da162075e1e8ee64625d2446e3cdaba2e7816e932e4",
+      "test_sali_first.py": "a18df298676834461b47fec729c90ac7172fc133fec95d190c5a683cc2469eb0",
+      "verify_review.py": "fac0beff54a17e3344f5f35013f121f42ea3bb39183ae326b4f72935e6b94ee6"
+    },
+    "different_sha256": [],
+    "missing_in_snapshot": [],
+    "extra_in_snapshot": [],
+    "unchanged_through_run": true
+  }
+}

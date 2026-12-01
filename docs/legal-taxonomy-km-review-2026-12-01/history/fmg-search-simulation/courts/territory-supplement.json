@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-11-25",
+  "records": [
+    {
+      "state": "AS",
+      "field": "wc_body",
+      "value": "Office of the Workmen's Compensation Commission",
+      "scope": "American Samoa territorial agency; office existence, not full current claims process.",
+      "source": "https://www.americansamoa.gov/generalmemorandums",
+      "pinpoint": "General Memorandum 047-26, March 19, 2026, delegation of authority; Memorandum 143-25, appointment of commission."
+    },
+    {
+      "state": "AS",
+      "field": "wc_step",
+      "value": "Historical High Court decision describes commissioner hearing on application and judicial review under A.S.C.A. 32.0636 and 32.0652; confirm current enactment before treating as current procedure.",
+      "scope": "American Samoa compensation only. A court-authored decision is reproduced by the American Samoa Bar Association, which identifies itself as the official licensing bar; this is not a current government code compilation.",
+      "source": "https://asbar.org/case-law/commr-of-the-american-samoa-govt-workmens-comp-commn-harris-v-d33/",
+      "pinpoint": "High Court, Trial Division, CA No. 5-93, September 20, 1993; compare https://asbar.org/code-annotated/32-0636-hearing-claim-notice-investigation-time-limits/ and https://asbar.org/workers-compensation/."
+    },
+    {
+      "state": "AS",
+      "field": "doc",
+      "value": "Trial Court Rules of Civil Procedure",
+      "scope": "Rules published by official licensing bar; court-operated government publication and currency not independently verified.",
+      "source": "https://asbar.org/court-rule/rules-of-civil-procedure/",
+      "pinpoint": "Trial Court Rules, Rules of Civil Procedure; Rule 1 scope and title; association identifies its official role at https://asbar.org/court-rules/."
+    },
+    {
+      "state": "AS",
+      "field": "adr_program",
+      "value": "Office of Samoan Affairs traditional dispute resolution for communal land and matai title controversies",
+      "scope": "Court-authored historical decision identifies a land-and-title-specific statutory pre-court process, not general civil mediation; current text not independently established.",
+      "source": "https://asbar.org/case-law/heirs-of-hunkin-v-galeai/",
+      "pinpoint": "High Court Land and Titles Division, LT No. 12-03, May 6, 2004, discussing A.S.C.A. 43.0302; court decision reproduced by official licensing bar."
+    },
+    {
+      "state": "MP",
+      "field": "apex",
+      "value": "Supreme Court of the Commonwealth of the Northern Mariana Islands",
+      "scope": "Local apex court; not the federal District Court for the Northern Mariana Islands.",
+      "source": "https://guides.loc.gov/law-us-northern-mariana-islands/judicial",
+      "pinpoint": "Library of Congress judicial guide identifies local Supreme Court as highest and Superior Court as trial court; judiciary explains appeal record at https://www.nmijudiciary.gov/superior-court and its Supreme Court opinion at https://cnmilaw.org/pdf/supreme/2025-MP-02.pdf demonstrates an appeal from Superior Court."
+    },
+    {
+      "state": "MP",
+      "field": "adr_program",
+      "value": "CNMI Judiciary Family Court Division Alternative Dispute Resolution (Mediation) Program",
+      "scope": "Local family-court service; no claim of universal civil mediation or broader coverage.",
+      "source": "https://www.nmijudiciary.gov/family-court-division",
+      "pinpoint": "Family Court Division services list explicitly names Alternative Dispute Resolution (Mediation) Program."
+    },
+    {
+      "state": "GU",
+      "field": "adr_program",
+      "value": "Guam court-referred mediation, 7 GCA section 43B601",
+      "scope": "Local Superior Court actions; civil, probate, and domestic matters within the statutory terms, with separate custody provisions. The text authorizes rules and stipulation; do not infer a present mandatory program or universal coverage.",
+      "source": "https://col.guamcourts.gov/sites/default/files/7gc043B.pdf",
+      "pinpoint": "Chapter 43B, section 43B601(a)-(b), page 1; source note cites Promulgation Order 06-005-01 establishing an interim civil mediation pilot."
+    },
+    {
+      "state": "GU",
+      "field": "other_federal_adr",
+      "value": "District Court of Guam Civil Local Rule 16-2 Alternative Dispute Resolution",
+      "scope": "Federal District Court only; separate from local Guam courts. Linked historical rules show July 22, 2019 effective date; current status not independently verified.",
+      "source": "https://www.gud.uscourts.gov/sites/gud/files/civil_rules_effective_20190722_0.pdf",
+      "pinpoint": "CVLR 1 scope and CVLR 16-2."
+    },
+    {
+      "state": "PR",
+      "field": "wc_step",
+      "value": "Comisión Industrial de Puerto Rico is a separate administrative appellate body that reviews decisions of the Corporación del Fondo del Seguro del Estado and may confirm, modify, or reverse them.",
+      "scope": "Agency identifies the relationship and appeals; no generalization to every labor matter.",
+      "source": "https://www.cipr.pr.gov/sobre-nosotros",
+      "pinpoint": "Sobre Nosotros; Act 45 of 1935; see historical official text section 11 at https://presupuestosanteriores.pr.gov/af2001/BASLEGAL/070/070.htm."
+    },
+    {
+      "state": "VI",
+      "field": "doc",
+      "value": "Virgin Islands Rules of Civil Procedure Rule 90, Civil Mediation",
+      "scope": "The Judiciary's compiled civil rules label Rule 40 reserved and Rule 90 civil mediation. A separate court webpage retains older Rule 40 language; its historical provenance and current force were not independently established.",
+      "source": "https://www.vicourts.org/common/pages/DisplayFile.aspx?itemId=15453824",
+      "pinpoint": "Rule 40 reserved; Rule 90 and reporter's note. The Superior Court FAQ separately cites Rule 90: https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs."
+    }
+  ],
+  "open_items": [
+    "AS: no separately retrieved current government-operated compilation of Title 32, current compensation procedure, current official court rule text, or present-day scope of land dispute resolution. Court-authored historical decisions and official licensing-bar reproduction are explicitly labeled and do not prove current text.",
+    "MP: judiciary confirms family mediation but its detailed operative rules and general civil coverage remain unverified.",
+    "GU: 7 GCA source is dated COL412014 and identifies a 2006 interim pilot; current implementing rules and scope of any active local program remain unverified. Federal CVLR source is separately labeled and historical.",
+    "VI: compiled Rule 90 and FAQ align; provenance or continuing force of the distinct legacy Rule 40 webpage was not established."
+  ]
+}

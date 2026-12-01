@@ -1,0 +1,161 @@
+"""Lossless integer index of the finite practice, agency, item, place and role product."""
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from engine.generate import load_interpretations
+COURTS = HERE.parent / "courts"
+ROLES = ("hearing", "site", "residence", "business", "filing")
+MODES = ("listed", "all")
+LEVELS = ("jurisdiction", "county_equivalent", "incorporated_municipality", "other_local_unit")
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def load():
+    profile_file = COURTS / "practice-noncourt.json"
+    geo_file = HERE / "geography" / "locations.csv.gz"
+    profiles = read(COURTS / "jurisdictions.json")
+    data = read(profile_file)
+    families = {f["id"]:f for f in data["families"]}
+    for (fid, item), meaning in load_interpretations(families).items():
+        families[fid].setdefault("interpretations", {})[item] = meaning
+    groups = {g["name"]:g for g in data["groups"]}
+    assert len(groups) == 49 and len(families) == 22
+    with gzip.open(geo_file, "rt", encoding="utf-8-sig", newline="") as stream:
+        locations = sorted((r for r in csv.DictReader(stream) if r["jurisdiction"] in profiles),
+                           key=lambda r: r["location_id"])
+    assert len({loc["location_id"] for loc in locations}) == len(locations)
+    assert {loc["jurisdiction"] for loc in locations} == set(profiles)
+    edges = {}
+    for mode in MODES:
+        edges[mode] = [(group, fid, item) for group in sorted(groups)
+                       for fid in sorted(groups[group]["family_ids"] if mode == "listed" else families)
+                       for item in sorted(families[fid]["documents"])]
+        assert len(edges[mode]) == len(set(edges[mode]))
+    assert set(edges["listed"]) <= set(edges["all"])
+    hashed = (geo_file, profile_file, COURTS / "jurisdictions.json", Path(__file__),
+              HERE / "geography" / "place_county.csv.gz", HERE / "engine" / "item-interpretations.json",
+              HERE / "engine" / "generate.py")
+    return profiles, locations, edges, families, {p.name:digest(p) for p in hashed}
+
+
+def place_parts(locations):
+    by_id = {g["location_id"]:g for g in locations}
+    parts = []
+    seen = set()
+    with gzip.open(HERE / "geography" / "place_county.csv.gz", "rt", encoding="utf-8-sig", newline="") as f:
+        for edge in csv.DictReader(f):
+            place = by_id[edge["place_id"]]
+            county = by_id[edge["county_id"]]
+            key = county["location_id"], place["location_id"]
+            assert key not in seen and place["jurisdiction"] == county["jurisdiction"]
+            assert county["level"] == "county_equivalent" and ":place:" in place["location_id"]
+            assert edge["source_url"]
+            seen.add(key)
+            parts.append(dict(place, county_id=county["location_id"], county_name=county["name"],
+                              relationship="place intersects county in Census 2020",
+                              relationship_source=edge["source_url"]))
+    return sorted(parts, key=lambda r:(r["county_id"], r["location_id"]))
+
+
+def decode(rank, edges, locations):
+    total = len(edges) * len(locations) * len(ROLES)
+    if rank < 0 or rank >= total:
+        raise ValueError(f"Rank must be between 0 and {total - 1}")
+    pair, role = divmod(rank, len(ROLES))
+    edge, location = divmod(pair, len(locations))
+    return edge, location, role
+
+
+def encode(edge, location, role, locations):
+    return (edge * len(locations) + location) * len(ROLES) + role
+
+
+def show(rank, mode, locations, edges, families):
+    e, g, r = decode(rank, edges[mode], locations)
+    group, fid, item = edges[mode][e]
+    meaning = families[fid]["interpretations"][item]
+    return dict(mode=mode, rank=rank, group=group, family=families[fid]["name"], item=item,
+                item_kind=meaning["item_kind"], evidence_needed=meaning["evidence_needed"],
+                location=locations[g], location_role=ROLES[r], candidate=True,
+                legal_applicability="unknown", observed_proceeding="unknown")
+
+
+def report(profiles, locations, edges, families, hashes):
+    counts = Counter((r["jurisdiction"], r["level"]) for r in locations)
+    with (HERE / "coverage-by-jurisdiction.csv").open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["code","geography","fmg_office_observed"] + list(LEVELS) +
+                        ["location_records","listed_questions_one_role","all_questions_one_role"])
+        for code, profile in sorted(profiles.items()):
+            levels = [counts[code,level] for level in LEVELS]
+            writer.writerow([code,profile["geography"],profile["physical_fmg_office_in_directory"]] +
+                            levels + [sum(levels),sum(levels)*len(edges["listed"]),sum(levels)*len(edges["all"])])
+    with (HERE / "coverage-by-practice.csv").open("w",encoding="utf-8",newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["group","listed_families","listed_family_items","places","listed_questions_one_role"])
+        for group in sorted({e[0] for e in edges["listed"]}):
+            group_edges = [e for e in edges["listed"] if e[0] == group]
+            writer.writerow([group,len({e[1] for e in group_edges}),len(group_edges),len(locations),
+                             len(group_edges)*len(locations)])
+    results = {}
+    parts = place_parts(locations)
+    for mode in MODES:
+        n = len(edges[mode]) * len(locations) * len(ROLES)
+        # Check every physical row and every semantic edge against the inverse, including boundaries.
+        ranks = {0,n-1}
+        ranks.update(encode(0,g,g % len(ROLES),locations) for g in range(len(locations)))
+        ranks.update(encode(e,len(locations)-1,len(ROLES)-1,locations) for e in range(len(edges[mode])))
+        ranks.update(encode(e,0,0,locations) for e in range(len(edges[mode])))
+        for rank in ranks:
+            assert encode(*decode(rank,edges[mode],locations),locations) == rank
+        results[mode] = dict(edge_count=len(edges[mode]),numbered_candidates=n,
+                             candidates_per_role=n//len(ROLES),rank_roundtrips=len(ranks))
+        # This second index preserves the particular county of a multi-county place.
+        pair_n = len(edges[mode]) * len(parts) * len(ROLES)
+        for index in range(len(parts)):
+            rank = encode(len(edges[mode])-1,index,index % len(ROLES),parts)
+            assert decode(rank,edges[mode],parts) == (len(edges[mode])-1,index,index % len(ROLES))
+        results[mode]["explicit_place_county_basis"] = {
+            "relationships":len(parts), "numbered_candidates":pair_n,
+            "candidates_per_role":pair_n//len(ROLES), "relationships_checked":len(parts)}
+    output = dict(as_of="2026-11-25", geography_vintage=2020, input_sha256=hashes,
+                  profiles=len(profiles),locations=len(locations),families=len(families),roles=list(ROLES),
+                  order="lexicographic (group, family id, item); location_id; location role in displayed order",
+                  place_county_order="same edge and role order; locations sorted by (county_id,place_id)",
+                  count_unit="unique dimension tuple per mode; the listed subset is contained in all",
+                  results=results,interpretation="candidate search design, with no observed matter or venue assignment")
+    (HERE / "query-index.json").write_text(json.dumps(output,indent=2)+"\n",encoding="utf-8")
+    return output
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mode",choices=MODES,default="listed")
+    parser.add_argument("--geography-basis",choices=("location","place-county"),default="location")
+    parser.add_argument("--show",type=int,help="Decode a zero-based rank in the pinned product")
+    parser.add_argument("--report",action="store_true",help="Regenerate coverage tables and run invertibility checks")
+    args = parser.parse_args()
+    profiles,locs,edges,families,hashes = load()
+    if args.show is not None:
+        units = place_parts(locs) if args.geography_basis == "place-county" else locs
+        value = dict(show(args.show,args.mode,units,edges,families),geography_basis=args.geography_basis)
+    elif args.report:
+        value = report(profiles,locs,edges,families,hashes)
+    else:
+        parser.error("select --show RANK or --report")
+    print(json.dumps(value,ensure_ascii=True,indent=2))

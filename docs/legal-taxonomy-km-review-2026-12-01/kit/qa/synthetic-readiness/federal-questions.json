@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fed-01",
+    "query": "Find a retail slip-and-fall case where the store won summary judgment because the shopper could not show the store had notice of the spill.",
+    "usable": ["liability"],
+    "near_miss": []
+  },
+  {
+    "id": "fed-02",
+    "query": "Find an order ruling that a subcontractor's insurance carrier owed the general contractor a defense and had to reimburse another insurer's defense costs.",
+    "usable": ["coverage"],
+    "near_miss": []
+  },
+  {
+    "id": "fed-03",
+    "query": "Find a defense jury verdict for the retailer after trial on a shopper's fall at the checkout.",
+    "usable": [],
+    "near_miss": ["liability"]
+  },
+  {
+    "id": "fed-04",
+    "query": "Find the decision fixing the dollar amount one insurer must reimburse another for defending the contractor against the mall owner's claim.",
+    "usable": [],
+    "near_miss": ["coverage"]
+  }
+]

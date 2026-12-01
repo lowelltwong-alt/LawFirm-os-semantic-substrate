@@ -1,0 +1,13 @@
+{
+  "release": "v2.0.0",
+  "upstream": "https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LMSS.owl",
+  "commit": "3f14749f5f24b207d6e8314443f02f6409ae8547",
+  "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "bytes": 5985457,
+  "unique_rdf_triples": 68596,
+  "explicitly_typed_named_owl_classes": 10489,
+  "named_classes_in_lmss_namespace": 10487,
+  "lmss_classes_with_skos_definition": 3699,
+  "method": "rdflib RDF/XML parse; distinct URI subjects explicitly typed owl:Class. Excludes anonymous restrictions. Definition count checks for at least one skos:definition value, without inference.",
+  "license": "https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LICENSE"
+}

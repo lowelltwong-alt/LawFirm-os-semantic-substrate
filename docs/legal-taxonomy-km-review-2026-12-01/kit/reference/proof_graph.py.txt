@@ -1,0 +1,217 @@
+"""Portable scoped proof projection; integrity checks do not establish legal truth.
+
+All caller strings are hashed in the graph, including identifiers and values. Hashes
+are pseudonyms, not encryption: low-entropy inputs can be guessed. Source text,
+quotes, surfaces and restricted rows are never exported. Use only synthetic input.
+"""
+import argparse
+from datetime import date
+from hashlib import sha256
+import json
+from pathlib import Path
+
+from rdflib import Graph, Literal, Namespace, URIRef
+from rdflib.namespace import RDF, PROV, XSD
+from evidence_anchors import anchor_text
+from matter_proof import MatterProof, FIELDS, TYPES, STATUSES
+
+EX = Namespace('urn:lawfirm-os:example:legal-search:v1:')
+
+
+def _hash(value):
+    return sha256(json.dumps(value, ensure_ascii=True, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+
+
+def _node(kind, value):
+    return EX[f'proof/{kind}/{_hash(value)}']
+
+
+def _day(value):
+    return isinstance(value, str) and date.fromisoformat(value).isoformat() == value
+
+
+def independent_check(cases, request, result):
+    """Independently recalculate accepted row/span identities and statuses.
+
+    This checks consistency with caller-reviewed assertions, not whether those
+    assertions correctly interpret their quotation or establish legal facts.
+    """
+    eng, proceeding = request['engagement'], request['proceeding']
+    as_of, known = request['as_of'], request['known_by']
+    requirements = request['requirements']
+    expected = []
+    identity_counts = {}
+    for row in cases:
+        if isinstance(row, dict) and isinstance(row.get('id'), str) and isinstance(row.get('version'), str):
+            identity = (row['id'], row['version'])
+            identity_counts[identity] = identity_counts.get(identity, 0) + 1
+    if any(count > 1 for count in identity_counts.values()):
+        return False
+    for req in requirements['requirements']:
+        hits = []
+        statuses = []
+        opposing = False
+        valid = (isinstance(req, dict) and req.get('type') in TYPES and
+                 all(isinstance(req.get(k), str) and req[k].strip() for k in FIELDS) and
+                 req['subject'] == requirements['subject'] and
+                 req.get('cardinality', 'multi') in ('single', 'multi'))
+        if valid:
+            for row in cases:
+                if not isinstance(row, dict) or (row.get('engagement'), row.get('proceeding')) != (eng, proceeding):
+                    continue
+                if not isinstance(row.get('id'), str) or not isinstance(row.get('version'), str):
+                    continue
+                if identity_counts.get((row['id'], row['version']), 0) != 1:
+                    continue
+                try:
+                    effective, observed, until = row.get('effective'), row.get('observed'), row.get('until')
+                    if not (_day(effective) and _day(observed) and (until is None or _day(until))):
+                        continue
+                except (TypeError, ValueError):
+                    continue
+                if (effective > as_of or observed > known or (until is not None and (until <= effective or as_of >= until)) or
+                    row.get('access') != 'public-synthetic' or row.get('review') != 'reviewed' or row.get('synthetic') is not True or
+                    not isinstance(row.get('id'), str) or not row['id'] or not isinstance(row.get('version'), str) or not row['version'] or
+                    not isinstance(row.get('text'), str)):
+                    continue
+                facts = row.get('assertions', [])
+                if not isinstance(facts, list):
+                    continue
+                for fact in facts:
+                    if (not isinstance(fact, dict) or fact.get('type') not in TYPES or
+                        not all(isinstance(fact.get(k), str) and fact[k].strip() for k in FIELDS) or
+                        any(fact[k] != req[k] for k in FIELDS[:-1]) or
+                        (fact['value'] != req['value'] and req['type'] != 'motion_outcome' and req.get('cardinality') != 'single') or
+                        fact.get('status') not in STATUSES or fact.get('review') != 'reviewed' or fact.get('source_version') != row['version']):
+                        continue
+                    quote, surfaces = fact.get('quote'), fact.get('surfaces')
+                    if not isinstance(quote, str) or not isinstance(surfaces, dict) or not all(
+                        isinstance(surfaces.get(k), str) and surfaces[k].strip() and surfaces[k].casefold() in quote.casefold() for k in FIELDS[1:]):
+                        continue
+                    try:
+                        anchor = anchor_text(source_id=row['id'], text=row['text'], quote=quote, start=fact.get('start'))
+                    except (TypeError, ValueError):
+                        continue
+                    hits.append(_hash({'source_id': row['id'], 'source_version': row['version'],
+                        'engagement': eng, 'proceeding': proceeding, 'effective': effective, 'until': until,
+                        'observed': observed, 'access': row['access'], 'source_review': row['review'],
+                        'synthetic': True, 'assertion_review': fact['review'],
+                        'assertion': {k: fact[k] for k in FIELDS}, 'assertion_status': fact['status'],
+                        'surfaces': dict(surfaces), 'anchor': anchor,
+                        'identity_basis': 'caller-reviewed local assertion'}))
+                    if fact['value'] == req['value']:
+                        statuses.append(fact['status'])
+                    elif fact['status'] == 'affirmed':
+                        opposing = True
+        states = set(statuses)
+        status = ('conflict' if 'disputed' in states or ('affirmed' in states and ('denied' in states or opposing)) else
+                  'evidenced' if 'affirmed' in states and not states.intersection({'alleged', 'superseded'}) else 'unknown')
+        expected.append((status, sorted(hits)))
+    actual = []
+    for detail in result['requirements']:
+        actual.append((detail['status'], sorted(_hash(e) for e in detail['evidence'])))
+    states = [s for s, _ in expected]
+    overall = (('conflict' if 'conflict' in states else 'verified' if all(s == 'evidenced' for s in states) else 'unverified')
+               if requirements['op'] == 'AND' else ('verified' if 'evidenced' in states else 'conflict' if 'conflict' in states else 'unverified'))
+    return (actual == expected and result['status'] == overall and
+            [d['requirement'] for d in result['requirements']] == requirements['requirements'] and
+            all(result[k] == request[k] for k in ('engagement', 'proceeding', 'as_of', 'known_by')) and
+            result['op'] == requirements['op'] and result['subject'] == requirements['subject'])
+
+
+def project(result):
+    """Project a verifier result to a content-free RDF graph."""
+    g = Graph()
+    g.bind('legal', EX)
+    g.bind('prov', PROV)
+    proof = _node('result', [result['engagement'], result['proceeding'], result['as_of'], result['known_by'], result['op'], result['subject']])
+    g.add((proof, RDF.type, EX.ProofResult))
+    for key in ('engagement', 'proceeding', 'subject'):
+        g.add((proof, EX[key], _node(key, result[key])))
+    for key in ('as_of', 'known_by'):
+        g.add((proof, EX[key], Literal(result[key], datatype=XSD.date)))
+    for key in ('status', 'op'):
+        g.add((proof, EX[key], Literal(result[key])))
+    for i, detail in enumerate(result['requirements']):
+        req = detail['requirement']
+        r = _node('requirement', [str(proof), i])
+        g.add((proof, EX.requirement, r))
+        g.add((r, RDF.type, EX.ProofRequirement))
+        g.add((r, EX.position, Literal(i)))
+        g.add((r, EX.status, Literal(detail['status'])))
+        for field in FIELDS:
+            g.add((r, EX[field], _node(field, req.get(field) if isinstance(req, dict) else None)))
+        if isinstance(req, dict) and 'cardinality' in req:
+            g.add((r, EX.cardinality, _node('cardinality', req['cardinality'])))
+        for e in detail['evidence']:
+            anchor = e['anchor']
+            span = _node('span', [e['source_id'], e['source_version'], anchor['span_id'], e['assertion_status'], e['assertion']])
+            g.add((r, PROV.wasDerivedFrom, span))
+            g.add((span, RDF.type, PROV.Entity))
+            g.add((span, RDF.type, EX.EvidenceSpan))
+            for field in FIELDS:
+                g.add((span, EX['assertion_' + field], _node(field, e['assertion'][field])))
+            for field, value in [('source', e['source_id']), ('sourceVersion', e['source_version']),
+                                 ('spanId', anchor['span_id']), ('assertionStatus', e['assertion_status'])]:
+                g.add((span, EX[field], _node(field, value)))
+    return g
+
+
+def validate_graph(graph, cases, request, result=None):
+    """Reject any triple mutation and independently cross-check source parity."""
+    try:
+        if result is None:
+            result = MatterProof(cases).verify(request['engagement'], request['proceeding'], request['requirements'], as_of=request['as_of'], known_by=request['known_by'])
+        return independent_check(cases, request, result) and set(graph) == set(project(result))
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def serialize(graph, fmt):
+    # N-Triples is a valid Turtle subset. Sorting makes output byte-stable.
+    if fmt == 'turtle':
+        return ''.join(sorted(f'{s.n3()} {p.n3()} {o.n3()} .\n' for s, p, o in graph))
+    if fmt == 'json-ld':
+        nodes = {}
+        for s, p, o in graph:
+            props = nodes.setdefault(str(s), {'@id': str(s)})
+            if isinstance(o, URIRef):
+                v = {'@id': str(o)}
+            else:
+                v = {'@value': str(o)}
+                if o.datatype:
+                    v['@type'] = str(o.datatype)
+                if o.language:
+                    v['@language'] = o.language
+            props.setdefault(str(p), []).append(v)
+        for props in nodes.values():
+            for key in props:
+                if key != '@id':
+                    props[key].sort(key=lambda v: json.dumps(v, sort_keys=True))
+        return json.dumps([nodes[k] for k in sorted(nodes)], ensure_ascii=True, sort_keys=True, indent=2) + '\n'
+    raise ValueError('format must be turtle or json-ld')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--cases', required=True, type=Path, help='JSON array of synthetic source rows')
+    parser.add_argument('--request', type=Path, help='JSON scoped request; defaults to query in cases bundle')
+    parser.add_argument('--format', choices=('turtle', 'json-ld'), default='turtle')
+    args = parser.parse_args()
+    bundle = json.loads(args.cases.read_text(encoding='utf-8-sig'))
+    if args.request:
+        request = json.loads(args.request.read_text(encoding='utf-8-sig'))
+    elif isinstance(bundle, dict) and 'query' in bundle:
+        request = bundle['query']
+    else:
+        parser.error('--request is required unless the cases bundle contains query')
+    cases = bundle['cases'] if isinstance(bundle, dict) else bundle
+    result = MatterProof(cases).verify(request['engagement'], request['proceeding'], request['requirements'], as_of=request['as_of'], known_by=request['known_by'])
+    graph = project(result)
+    if not validate_graph(graph, cases, request, result):
+        raise ValueError('proof/source parity check failed')
+    print(serialize(graph, args.format), end='')
+
+
+if __name__ == '__main__':
+    main()

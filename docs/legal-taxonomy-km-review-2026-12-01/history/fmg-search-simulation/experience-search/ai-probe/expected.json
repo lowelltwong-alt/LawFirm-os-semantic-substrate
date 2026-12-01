@@ -1,0 +1,67 @@
+{
+  "A": [
+    "defend",
+    [
+      "A1",
+      "A2"
+    ],
+    "ended",
+    [
+      "A4"
+    ]
+  ],
+  "B": [
+    "defend",
+    [
+      "B2"
+    ],
+    "active",
+    [
+      "B3"
+    ]
+  ],
+  "C": [
+    "unknown",
+    [],
+    "unknown",
+    []
+  ],
+  "D": [
+    "unknown",
+    [],
+    "unknown",
+    []
+  ],
+  "E": [
+    "defend",
+    [
+      "E1"
+    ],
+    "unknown",
+    []
+  ],
+  "F": [
+    "assert",
+    [
+      "F1"
+    ],
+    "ended",
+    [
+      "F2"
+    ]
+  ],
+  "G": [
+    "unknown",
+    [],
+    "unknown",
+    []
+  ],
+  "H": [
+    "defend",
+    [
+      "H1"
+    ],
+    "unknown",
+    []
+  ]
+}

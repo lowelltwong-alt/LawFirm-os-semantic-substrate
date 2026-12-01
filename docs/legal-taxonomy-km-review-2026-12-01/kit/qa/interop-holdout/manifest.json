@@ -1,0 +1,11 @@
+{
+  "inputs_sha256": "7b1749622f6a6c9c043d0bbe2bc0f98664de74a7a251dd90ee45ecfcc29beea7",
+  "judgments_sha256": "19eb7492d7c089da23d75a8e22dee5b0371db5c6e638b2424f8866b3d0b7830d",
+  "cases": 90,
+  "queries": 120,
+  "families": 30,
+  "limitations": [
+    "Family-scoped judgments only; cross-family pairs are not adjudicated.",
+    "Synthetic, templated records and queries; narrow descriptors assert no SALI equivalence."
+  ]
+}

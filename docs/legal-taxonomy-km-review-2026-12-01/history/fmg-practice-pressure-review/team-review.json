@@ -1,0 +1,342 @@
+{
+  "Accountants Professional Liability": {
+    "reason": "Challenge profession within professional liability.",
+    "hard": {
+      "text": "An architect is sued for errors in signed engineering plans.",
+      "terms": [
+        "practice-professional",
+        "issue-design-defect"
+      ]
+    }
+  },
+  "ADA & Accessibility": {
+    "reason": "The payroll decoy is also an employment matter; query is only a workplace proxy.",
+    "near_miss_tags": [
+      "practice-employment",
+      "issue-wage-hour"
+    ],
+    "missing": "Disability accommodation; employment is too narrow for accessibility in public facilities."
+  },
+  "Aging Services & Long-Term Care": {
+    "reason": "Compare two expressly alleged care failures in healthcare.",
+    "target": "A resident's family alleges the nursing facility negligently failed to prevent pressure injuries.",
+    "near_miss": "An outpatient alleges a physician negligently failed to diagnose an injury. No residential care is at issue.",
+    "near_miss_tags": [
+      "practice-healthcare",
+      "issue-med-mal",
+      "issue-negligence"
+    ]
+  },
+  "Aviation": {
+    "reason": "A road transport injury also matches the proxy.",
+    "hard": {
+      "text": "A bus passenger alleges an operator negligently injured them during transit.",
+      "terms": [
+        "practice-transport",
+        "issue-negligence"
+      ]
+    }
+  },
+  "Class Action": {
+    "reason": "Class and collective procedures must be distinguished.",
+    "target": "Employees allege unpaid overtime and expressly bring a proposed class action. No certification order has been issued."
+  },
+  "Compliance & Cyber Risk Management": {
+    "reason": "Use the dedicated work concept; recurrence is extra.",
+    "target": "Counsel provides ongoing program-level advice, revising personal-data security policies and staff training before any incident.",
+    "target_tags": [
+      "practice-cyber",
+      "practice-privacy",
+      "work-compliance-program"
+    ],
+    "query_terms": [
+      "work-compliance-program"
+    ],
+    "missing": "The work type is supported. Recurring rather than one-off advice is not recorded.",
+    "hard": {
+      "text": "Counsel was retained once to draft a new privacy compliance policy; the engagement ended on delivery.",
+      "terms": [
+        "practice-privacy",
+        "work-compliance-program"
+      ]
+    }
+  },
+  "Cyber Risk Insurance Coverage": {
+    "reason": "Remove business interruption as a required query condition; query asks about any ransomware loss.",
+    "query_terms": [
+      "practice-coverage",
+      "practice-cyber"
+    ],
+    "missing": "Cyber insurance product, specific peril and link to covered loss.",
+    "hard": {
+      "text": "Coverage counsel advises whether a general commercial liability policy responds to a data breach caused by an intrusion.",
+      "terms": [
+        "practice-coverage",
+        "practice-cyber"
+      ]
+    }
+  },
+  "Data Breach & Incident Response": {
+    "reason": "Test the two work types; distinguish actual breach from investigation of an incident.",
+    "mode": "proxy",
+    "query_terms": [
+      "work-incident-investigation",
+      "work-breach-notification"
+    ],
+    "near_miss_tags": [
+      "practice-cyber",
+      "practice-privacy",
+      "work-compliance-program"
+    ],
+    "missing": "Specific incident work is supported. A confirmed breach is stronger than a suspected incident.",
+    "hard": {
+      "text": "Counsel coordinates forensic investigation and assesses possible notices after an alert. The examination establishes no unauthorized access.",
+      "terms": [
+        "work-incident-investigation",
+        "work-breach-notification",
+        "practice-cyber"
+      ]
+    }
+  },
+  "Data Breach & Privacy": {
+    "reason": "The response decoy also involves personal information.",
+    "near_miss": "Counsel investigates unauthorized access to personal data and prepares notices. No privacy claim has been asserted.",
+    "near_miss_tags": [
+      "practice-cyber",
+      "practice-privacy",
+      "work-incident-investigation",
+      "work-breach-notification"
+    ]
+  },
+  "eDiscovery & Records Management": {
+    "reason": "A generic lawsuit and electronic production establish neither a commercial dispute nor a deposition.",
+    "target_tags": [],
+    "query_terms": [],
+    "mode": "unavailable",
+    "missing": "Litigation discovery and electronic records-production work."
+  },
+  "Education": {
+    "reason": "Only the individual expressly raises immunity. School context and civil-rights claim are additional facets.",
+    "question": "Which civil-rights matter involves a public school and an official raising qualified immunity?",
+    "mode": "proxy",
+    "missing": "Education setting and civil-rights claim.",
+    "hard": {
+      "text": "A municipal police officer expressly raises qualified immunity in a civil-rights suit over an arrest.",
+      "terms": [
+        "practice-government",
+        "issue-qualified-immunity"
+      ]
+    }
+  },
+  "Employer Restrictive Covenants": {
+    "reason": "Term covers advisory work as well as enforcement.",
+    "mode": "proxy",
+    "missing": "Post-employment enforcement proceeding.",
+    "hard": {
+      "text": "Counsel reviews the scope of an employment covenant before hiring. No enforcement proceeding is contemplated.",
+      "terms": [
+        "practice-employment",
+        "issue-employment-restriction"
+      ]
+    }
+  },
+  "Environment": {
+    "reason": "A harmful release does not establish a negligence theory.",
+    "target_tags": [
+      "practice-tort"
+    ],
+    "query_terms": [
+      "practice-tort"
+    ],
+    "hard": {
+      "text": "A patron sues a retailer for a premises injury unrelated to any release or exposure.",
+      "terms": [
+        "practice-tort",
+        "practice-premises",
+        "issue-premises-condition"
+      ]
+    }
+  },
+  "Fair Housing": {
+    "reason": "Tenancy alone does not establish commercial disputes.",
+    "target_tags": []
+  },
+  "Financial Services": {
+    "reason": "A securities arbitration can concern a commercial relationship with no securities misconduct; flood coverage alone does not establish disputed causation.",
+    "mode": "proxy",
+    "missing": "Alleged securities misconduct, financial-services firm, and arbitrated versus court-filed claims.",
+    "near_miss_tags": [
+      "practice-property"
+    ],
+    "hard": {
+      "text": "Two securities firms arbitrate an office-expense allocation under their securities business agreement. Neither alleges securities misconduct.",
+      "terms": [
+        "practice-securities-arbitration",
+        "practice-commercial"
+      ]
+    }
+  },
+  "Healthcare Management Liability": {
+    "reason": "The clinical credentialing issue is available; exact organizational decision-maker is unbound.",
+    "mode": "proxy",
+    "missing": "Link from the provider organization to the particular credentialing decision."
+  },
+  "Homeowners Associations (HOA)": {
+    "reason": "A coverage dispute alone does not establish disputed physical causation.",
+    "near_miss_tags": [
+      "practice-property"
+    ]
+  },
+  "Insurance Premium & Deductible Collection": {
+    "reason": "Make alleged contract breach explicit in synthetic facts.",
+    "target": "An insurer sues a policyholder for breach of its payment promise to collect overdue premiums and deductibles; coverage is undisputed."
+  },
+  "Life Sciences": {
+    "reason": "Injury alone does not establish negligence.",
+    "query_terms": [
+      "practice-products"
+    ],
+    "target_tags": [
+      "practice-products"
+    ],
+    "hard": {
+      "text": "A consumer brings a product liability claim over a defective bicycle made by a sports manufacturer.",
+      "terms": [
+        "practice-products"
+      ]
+    }
+  },
+  "Mass Tort Litigation": {
+    "reason": "Exposure does not establish a negligence theory.",
+    "target_tags": [
+      "practice-tort"
+    ],
+    "query_terms": [
+      "practice-tort"
+    ],
+    "hard": {
+      "text": "One homeowner pursues an individual tort action for fumes from a spill, without any coordinated claims.",
+      "terms": [
+        "practice-tort"
+      ]
+    }
+  },
+  "Media": {
+    "reason": "An alleged reputational tort can provide a broad route.",
+    "mode": "proxy",
+    "target_tags": [
+      "practice-tort"
+    ],
+    "query_terms": [
+      "practice-tort"
+    ],
+    "missing": "Defamation, publication and news media.",
+    "hard": {
+      "text": "A reader sues a publisher over a trip injury in its lobby. The suit asserts premises liability only.",
+      "terms": [
+        "practice-tort",
+        "practice-premises",
+        "issue-premises-condition"
+      ]
+    }
+  },
+  "Products Liability": {
+    "reason": "Defect and injury alone do not establish negligence.",
+    "target_tags": [
+      "practice-products"
+    ],
+    "query_terms": [
+      "practice-products"
+    ],
+    "hard": {
+      "text": "A manufacturer sues for product-related damage to commercial equipment. No consumer was injured.",
+      "terms": [
+        "practice-products"
+      ]
+    }
+  },
+  "Property Insurance Coverage": {
+    "reason": "Both tags are present, but the query requires that physical damage caused interruption.",
+    "mode": "proxy",
+    "missing": "Physical damage trigger and its relationship to the interruption.",
+    "hard": {
+      "text": "The insured seeks business interruption coverage under a property policy after a closure order. No physical damage is alleged.",
+      "terms": [
+        "practice-property",
+        "issue-business-interruption"
+      ]
+    }
+  },
+  "Retail, Hospitality & Beverage": {
+    "reason": "Premises tags carry neither guest role nor hotel industry.",
+    "mode": "proxy",
+    "missing": "Hotel setting and customer role.",
+    "hard": {
+      "text": "A warehouse worker alleges bodily injury caused by a loose floor panel at an industrial site.",
+      "terms": [
+        "practice-premises",
+        "issue-premises-condition"
+      ]
+    }
+  },
+  "Sexual Misconduct & Human Trafficking": {
+    "reason": "Make the tort theory explicit on both sides.",
+    "target": "A survivor alleges a lodging operator negligently ignored trafficking warning signs and failed to protect guests.",
+    "near_miss": "A hotel guest alleges negligent maintenance of a broken stair caused bodily injury. No trafficking or misconduct is alleged.",
+    "near_miss_tags": [
+      "practice-tort",
+      "issue-negligence",
+      "issue-premises-condition",
+      "practice-premises"
+    ]
+  },
+  "Tech E&O Litigation": {
+    "reason": "Access to a system alone does not establish personal-data privacy work.",
+    "near_miss_tags": [
+      "practice-cyber"
+    ]
+  },
+  "Transactional Risks / Representations & Warranties": {
+    "reason": "A tender alone would not establish a disputed seller obligation or a coverage question.",
+    "target": "A buyer alleges the seller breached a contractual representation after closing. Coverage counsel is asked whether a representations-and-warranties policy responds.",
+    "query_terms": [
+      "practice-coverage"
+    ],
+    "missing": "Representations-and-warranties policy, acquisition context, and source of the insured claim."
+  },
+  "Workplace Health & Safety": {
+    "reason": "Employment is a broad entry point for this specific employer compliance question.",
+    "mode": "proxy",
+    "query_terms": [
+      "practice-employment"
+    ],
+    "missing": "Employer safety program, inspection and applicable regulatory issue.",
+    "hard": {
+      "text": "An employer seeks advice about payroll recordkeeping for overtime compliance. No safety issue is raised.",
+      "terms": [
+        "practice-employment",
+        "issue-wage-hour"
+      ]
+    }
+  },
+  "Intellectual Property": {
+    "reason": "Commercial disputes can provide a broad route in the business-v-business example; cannot express IP infringement in general.",
+    "mode": "proxy",
+    "query_terms": [
+      "practice-commercial"
+    ],
+    "missing": "IP right and infringement; even a commercial-disputes filter misses noncommercial matters."
+  },
+  "Architects & Engineers Design Liability": {
+    "reason": "Built-project design issue alone does not separate a building from infrastructure.",
+    "mode": "proxy",
+    "missing": "Building type versus other built projects.",
+    "hard": {
+      "text": "A city alleges that a designer's road drainage plans were defective. No building is involved.",
+      "terms": [
+        "practice-construction",
+        "issue-design-defect"
+      ]
+    }
+  }
+}

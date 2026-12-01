@@ -1,0 +1,282 @@
+{
+  "proof_mode": "scoped-v1",
+  "provenance": "human-attested-not-independently-authenticated",
+  "vocabulary": {
+    "id": "lawfirm-reference-demo",
+    "version": "0.1.1+depth.3"
+  },
+  "results": {
+    "zid-5831": [
+      {
+        "claim_id": "zid-636c61696d2d4e3034",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "claimant": "zid-6f70706f6e656e742d4e3034",
+        "respondent": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2024-03-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3034"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3034"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3034"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3034"
+        ],
+        "status_filter": "any"
+      },
+      {
+        "claim_id": "zid-636c61696d2d4e3031",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "claimant": "zid-6f70706f6e656e742d4e3031",
+        "respondent": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3031"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3031"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3031"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3031"
+        ],
+        "status_filter": "any"
+      },
+      {
+        "claim_id": "zid-636c61696d2d4e3033",
+        "claim_kind": "counterclaim",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "claimant": "zid-6f70706f6e656e742d4e3033",
+        "respondent": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3033"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3033"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3033"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3033"
+        ],
+        "status_filter": "any"
+      }
+    ],
+    "zid-5832": [
+      {
+        "claim_id": "zid-636c61696d2d4e3032",
+        "claim_kind": "counterclaim",
+        "direction": "asserted",
+        "client": "zid-62726f6b65722d4e3032",
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "claimant": "zid-62726f6b65722d4e3032",
+        "respondent": "zid-6f70706f6e656e742d4e3032",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3032"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3032"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3032"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3032"
+        ],
+        "status_filter": "any"
+      }
+    ],
+    "zid-5833": [
+      {
+        "claim_id": "zid-636c61696d2d4e3038",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3038",
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "claimant": "zid-6f70706f6e656e742d4e3038",
+        "respondent": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "issue": "issue-negligent-driver-hiring",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3038"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3038"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3038"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3038"
+        ],
+        "status_filter": "any"
+      }
+    ],
+    "zid-5834": [
+      {
+        "claim_id": "zid-636c61696d2d4e3039",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3039",
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "claimant": "zid-6f70706f6e656e742d4e3039",
+        "respondent": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "issue": "issue-premises-security",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3039"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3039"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3039"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3039"
+        ],
+        "status_filter": "any"
+      }
+    ],
+    "zid-5835": [
+      {
+        "claim_id": "zid-636c61696d2d4e3034",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "claimant": "zid-6f70706f6e656e742d4e3034",
+        "respondent": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2024-03-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3034"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3034"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3034"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3034"
+        ],
+        "status_filter": "any"
+      }
+    ],
+    "zid-5836": [
+      {
+        "claim_id": "zid-636c61696d2d4e3031",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "claimant": "zid-6f70706f6e656e742d4e3031",
+        "respondent": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3031"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3031"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3031"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3031"
+        ],
+        "status_filter": "any"
+      },
+      {
+        "claim_id": "zid-636c61696d2d4e3033",
+        "claim_kind": "counterclaim",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "claimant": "zid-6f70706f6e656e742d4e3033",
+        "respondent": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3033"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3033"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3033"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3033"
+        ],
+        "status_filter": "any"
+      },
+      {
+        "claim_id": "zid-636c61696d2d4e3036",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "zid-62726f6b65722d4e3036",
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "claimant": "zid-6f70706f6e656e742d4e3036",
+        "respondent": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2025-02-01",
+        "claim_evidence": [
+          "zid-706c656164696e672d4e3036"
+        ],
+        "representation_evidence": [
+          "zid-6c65747465722d4e3036"
+        ],
+        "client_evidence": [
+          "zid-6c65747465722d4e3036"
+        ],
+        "counsel_evidence": [
+          "zid-6c65747465722d4e3036"
+        ],
+        "status_filter": "any"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1174 @@
+{
+  "queries": {
+    "patent-q1": {
+      "relevant": [
+        "patent-a"
+      ],
+      "nonrelevant": [
+        "patent-b",
+        "patent-c"
+      ],
+      "uncertain": []
+    },
+    "patent-q2": {
+      "relevant": [
+        "patent-a",
+        "patent-b",
+        "patent-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "patent-q3": {
+      "relevant": [
+        "patent-a",
+        "patent-b"
+      ],
+      "nonrelevant": [
+        "patent-c"
+      ],
+      "uncertain": []
+    },
+    "patent-q4": {
+      "relevant": [
+        "patent-c"
+      ],
+      "nonrelevant": [
+        "patent-a",
+        "patent-b"
+      ],
+      "uncertain": []
+    },
+    "employment-q1": {
+      "relevant": [
+        "employment-a"
+      ],
+      "nonrelevant": [
+        "employment-b",
+        "employment-c"
+      ],
+      "uncertain": []
+    },
+    "employment-q2": {
+      "relevant": [
+        "employment-a",
+        "employment-b",
+        "employment-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "employment-q3": {
+      "relevant": [
+        "employment-a",
+        "employment-b"
+      ],
+      "nonrelevant": [
+        "employment-c"
+      ],
+      "uncertain": []
+    },
+    "employment-q4": {
+      "relevant": [
+        "employment-c"
+      ],
+      "nonrelevant": [
+        "employment-a",
+        "employment-b"
+      ],
+      "uncertain": []
+    },
+    "merger-q1": {
+      "relevant": [
+        "merger-a"
+      ],
+      "nonrelevant": [
+        "merger-b",
+        "merger-c"
+      ],
+      "uncertain": []
+    },
+    "merger-q2": {
+      "relevant": [
+        "merger-a",
+        "merger-b",
+        "merger-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "merger-q3": {
+      "relevant": [
+        "merger-a",
+        "merger-b"
+      ],
+      "nonrelevant": [
+        "merger-c"
+      ],
+      "uncertain": []
+    },
+    "merger-q4": {
+      "relevant": [
+        "merger-c"
+      ],
+      "nonrelevant": [
+        "merger-a",
+        "merger-b"
+      ],
+      "uncertain": []
+    },
+    "environment-q1": {
+      "relevant": [
+        "environment-a"
+      ],
+      "nonrelevant": [
+        "environment-b",
+        "environment-c"
+      ],
+      "uncertain": []
+    },
+    "environment-q2": {
+      "relevant": [
+        "environment-a",
+        "environment-b",
+        "environment-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "environment-q3": {
+      "relevant": [
+        "environment-a",
+        "environment-b"
+      ],
+      "nonrelevant": [
+        "environment-c"
+      ],
+      "uncertain": []
+    },
+    "environment-q4": {
+      "relevant": [
+        "environment-c"
+      ],
+      "nonrelevant": [
+        "environment-a",
+        "environment-b"
+      ],
+      "uncertain": []
+    },
+    "privacy-q1": {
+      "relevant": [
+        "privacy-a"
+      ],
+      "nonrelevant": [
+        "privacy-b",
+        "privacy-c"
+      ],
+      "uncertain": []
+    },
+    "privacy-q2": {
+      "relevant": [
+        "privacy-a",
+        "privacy-b",
+        "privacy-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "privacy-q3": {
+      "relevant": [
+        "privacy-a",
+        "privacy-b"
+      ],
+      "nonrelevant": [
+        "privacy-c"
+      ],
+      "uncertain": []
+    },
+    "privacy-q4": {
+      "relevant": [
+        "privacy-c"
+      ],
+      "nonrelevant": [
+        "privacy-a",
+        "privacy-b"
+      ],
+      "uncertain": []
+    },
+    "securities-q1": {
+      "relevant": [
+        "securities-a"
+      ],
+      "nonrelevant": [
+        "securities-b",
+        "securities-c"
+      ],
+      "uncertain": []
+    },
+    "securities-q2": {
+      "relevant": [
+        "securities-a",
+        "securities-b",
+        "securities-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "securities-q3": {
+      "relevant": [
+        "securities-a",
+        "securities-b"
+      ],
+      "nonrelevant": [
+        "securities-c"
+      ],
+      "uncertain": []
+    },
+    "securities-q4": {
+      "relevant": [
+        "securities-c"
+      ],
+      "nonrelevant": [
+        "securities-a",
+        "securities-b"
+      ],
+      "uncertain": []
+    },
+    "tax-q1": {
+      "relevant": [
+        "tax-a"
+      ],
+      "nonrelevant": [
+        "tax-b",
+        "tax-c"
+      ],
+      "uncertain": []
+    },
+    "tax-q2": {
+      "relevant": [
+        "tax-a",
+        "tax-b",
+        "tax-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "tax-q3": {
+      "relevant": [
+        "tax-a",
+        "tax-b"
+      ],
+      "nonrelevant": [
+        "tax-c"
+      ],
+      "uncertain": []
+    },
+    "tax-q4": {
+      "relevant": [
+        "tax-c"
+      ],
+      "nonrelevant": [
+        "tax-a",
+        "tax-b"
+      ],
+      "uncertain": []
+    },
+    "bankruptcy-q1": {
+      "relevant": [
+        "bankruptcy-a"
+      ],
+      "nonrelevant": [
+        "bankruptcy-b",
+        "bankruptcy-c"
+      ],
+      "uncertain": []
+    },
+    "bankruptcy-q2": {
+      "relevant": [
+        "bankruptcy-a",
+        "bankruptcy-b",
+        "bankruptcy-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "bankruptcy-q3": {
+      "relevant": [
+        "bankruptcy-a",
+        "bankruptcy-b"
+      ],
+      "nonrelevant": [
+        "bankruptcy-c"
+      ],
+      "uncertain": []
+    },
+    "bankruptcy-q4": {
+      "relevant": [
+        "bankruptcy-c"
+      ],
+      "nonrelevant": [
+        "bankruptcy-a",
+        "bankruptcy-b"
+      ],
+      "uncertain": []
+    },
+    "insurance-q1": {
+      "relevant": [
+        "insurance-a"
+      ],
+      "nonrelevant": [
+        "insurance-b",
+        "insurance-c"
+      ],
+      "uncertain": []
+    },
+    "insurance-q2": {
+      "relevant": [
+        "insurance-a",
+        "insurance-b",
+        "insurance-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "insurance-q3": {
+      "relevant": [
+        "insurance-a",
+        "insurance-b"
+      ],
+      "nonrelevant": [
+        "insurance-c"
+      ],
+      "uncertain": []
+    },
+    "insurance-q4": {
+      "relevant": [
+        "insurance-c"
+      ],
+      "nonrelevant": [
+        "insurance-a",
+        "insurance-b"
+      ],
+      "uncertain": []
+    },
+    "realestate-q1": {
+      "relevant": [
+        "realestate-a"
+      ],
+      "nonrelevant": [
+        "realestate-b",
+        "realestate-c"
+      ],
+      "uncertain": []
+    },
+    "realestate-q2": {
+      "relevant": [
+        "realestate-a",
+        "realestate-b",
+        "realestate-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "realestate-q3": {
+      "relevant": [
+        "realestate-a",
+        "realestate-b"
+      ],
+      "nonrelevant": [
+        "realestate-c"
+      ],
+      "uncertain": []
+    },
+    "realestate-q4": {
+      "relevant": [
+        "realestate-c"
+      ],
+      "nonrelevant": [
+        "realestate-a",
+        "realestate-b"
+      ],
+      "uncertain": []
+    },
+    "trade-q1": {
+      "relevant": [
+        "trade-a"
+      ],
+      "nonrelevant": [
+        "trade-b",
+        "trade-c"
+      ],
+      "uncertain": []
+    },
+    "trade-q2": {
+      "relevant": [
+        "trade-a",
+        "trade-b",
+        "trade-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "trade-q3": {
+      "relevant": [
+        "trade-a",
+        "trade-b"
+      ],
+      "nonrelevant": [
+        "trade-c"
+      ],
+      "uncertain": []
+    },
+    "trade-q4": {
+      "relevant": [
+        "trade-c"
+      ],
+      "nonrelevant": [
+        "trade-a",
+        "trade-b"
+      ],
+      "uncertain": []
+    },
+    "construction-q1": {
+      "relevant": [
+        "construction-a"
+      ],
+      "nonrelevant": [
+        "construction-b",
+        "construction-c"
+      ],
+      "uncertain": []
+    },
+    "construction-q2": {
+      "relevant": [
+        "construction-a",
+        "construction-b",
+        "construction-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "construction-q3": {
+      "relevant": [
+        "construction-a",
+        "construction-b"
+      ],
+      "nonrelevant": [
+        "construction-c"
+      ],
+      "uncertain": []
+    },
+    "construction-q4": {
+      "relevant": [
+        "construction-c"
+      ],
+      "nonrelevant": [
+        "construction-a",
+        "construction-b"
+      ],
+      "uncertain": []
+    },
+    "telecom-q1": {
+      "relevant": [
+        "telecom-a"
+      ],
+      "nonrelevant": [
+        "telecom-b",
+        "telecom-c"
+      ],
+      "uncertain": []
+    },
+    "telecom-q2": {
+      "relevant": [
+        "telecom-a",
+        "telecom-b",
+        "telecom-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "telecom-q3": {
+      "relevant": [
+        "telecom-a",
+        "telecom-b"
+      ],
+      "nonrelevant": [
+        "telecom-c"
+      ],
+      "uncertain": []
+    },
+    "telecom-q4": {
+      "relevant": [
+        "telecom-c"
+      ],
+      "nonrelevant": [
+        "telecom-a",
+        "telecom-b"
+      ],
+      "uncertain": []
+    },
+    "health-q1": {
+      "relevant": [
+        "health-a"
+      ],
+      "nonrelevant": [
+        "health-b",
+        "health-c"
+      ],
+      "uncertain": []
+    },
+    "health-q2": {
+      "relevant": [
+        "health-a",
+        "health-b",
+        "health-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "health-q3": {
+      "relevant": [
+        "health-a",
+        "health-b"
+      ],
+      "nonrelevant": [
+        "health-c"
+      ],
+      "uncertain": []
+    },
+    "health-q4": {
+      "relevant": [
+        "health-c"
+      ],
+      "nonrelevant": [
+        "health-a",
+        "health-b"
+      ],
+      "uncertain": []
+    },
+    "copyright-q1": {
+      "relevant": [
+        "copyright-a"
+      ],
+      "nonrelevant": [
+        "copyright-b",
+        "copyright-c"
+      ],
+      "uncertain": []
+    },
+    "copyright-q2": {
+      "relevant": [
+        "copyright-a",
+        "copyright-b",
+        "copyright-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "copyright-q3": {
+      "relevant": [
+        "copyright-a",
+        "copyright-b"
+      ],
+      "nonrelevant": [
+        "copyright-c"
+      ],
+      "uncertain": []
+    },
+    "copyright-q4": {
+      "relevant": [
+        "copyright-c"
+      ],
+      "nonrelevant": [
+        "copyright-a",
+        "copyright-b"
+      ],
+      "uncertain": []
+    },
+    "trademark-q1": {
+      "relevant": [
+        "trademark-a"
+      ],
+      "nonrelevant": [
+        "trademark-b",
+        "trademark-c"
+      ],
+      "uncertain": []
+    },
+    "trademark-q2": {
+      "relevant": [
+        "trademark-a",
+        "trademark-b",
+        "trademark-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "trademark-q3": {
+      "relevant": [
+        "trademark-a",
+        "trademark-b"
+      ],
+      "nonrelevant": [
+        "trademark-c"
+      ],
+      "uncertain": []
+    },
+    "trademark-q4": {
+      "relevant": [
+        "trademark-c"
+      ],
+      "nonrelevant": [
+        "trademark-a",
+        "trademark-b"
+      ],
+      "uncertain": []
+    },
+    "labor-q1": {
+      "relevant": [
+        "labor-a"
+      ],
+      "nonrelevant": [
+        "labor-b",
+        "labor-c"
+      ],
+      "uncertain": []
+    },
+    "labor-q2": {
+      "relevant": [
+        "labor-a",
+        "labor-b",
+        "labor-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "labor-q3": {
+      "relevant": [
+        "labor-a",
+        "labor-b"
+      ],
+      "nonrelevant": [
+        "labor-c"
+      ],
+      "uncertain": []
+    },
+    "labor-q4": {
+      "relevant": [
+        "labor-c"
+      ],
+      "nonrelevant": [
+        "labor-a",
+        "labor-b"
+      ],
+      "uncertain": []
+    },
+    "product-q1": {
+      "relevant": [
+        "product-a"
+      ],
+      "nonrelevant": [
+        "product-b",
+        "product-c"
+      ],
+      "uncertain": []
+    },
+    "product-q2": {
+      "relevant": [
+        "product-a",
+        "product-b",
+        "product-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "product-q3": {
+      "relevant": [
+        "product-a",
+        "product-b"
+      ],
+      "nonrelevant": [
+        "product-c"
+      ],
+      "uncertain": []
+    },
+    "product-q4": {
+      "relevant": [
+        "product-c"
+      ],
+      "nonrelevant": [
+        "product-a",
+        "product-b"
+      ],
+      "uncertain": []
+    },
+    "energy-q1": {
+      "relevant": [
+        "energy-a"
+      ],
+      "nonrelevant": [
+        "energy-b",
+        "energy-c"
+      ],
+      "uncertain": []
+    },
+    "energy-q2": {
+      "relevant": [
+        "energy-a",
+        "energy-b",
+        "energy-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "energy-q3": {
+      "relevant": [
+        "energy-a",
+        "energy-b"
+      ],
+      "nonrelevant": [
+        "energy-c"
+      ],
+      "uncertain": []
+    },
+    "energy-q4": {
+      "relevant": [
+        "energy-c"
+      ],
+      "nonrelevant": [
+        "energy-a",
+        "energy-b"
+      ],
+      "uncertain": []
+    },
+    "finance-q1": {
+      "relevant": [
+        "finance-a"
+      ],
+      "nonrelevant": [
+        "finance-b",
+        "finance-c"
+      ],
+      "uncertain": []
+    },
+    "finance-q2": {
+      "relevant": [
+        "finance-a",
+        "finance-b",
+        "finance-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "finance-q3": {
+      "relevant": [
+        "finance-a",
+        "finance-b"
+      ],
+      "nonrelevant": [
+        "finance-c"
+      ],
+      "uncertain": []
+    },
+    "finance-q4": {
+      "relevant": [
+        "finance-c"
+      ],
+      "nonrelevant": [
+        "finance-a",
+        "finance-b"
+      ],
+      "uncertain": []
+    },
+    "venture-q1": {
+      "relevant": [
+        "venture-a"
+      ],
+      "nonrelevant": [
+        "venture-b",
+        "venture-c"
+      ],
+      "uncertain": []
+    },
+    "venture-q2": {
+      "relevant": [
+        "venture-a",
+        "venture-b",
+        "venture-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "venture-q3": {
+      "relevant": [
+        "venture-a",
+        "venture-b"
+      ],
+      "nonrelevant": [
+        "venture-c"
+      ],
+      "uncertain": []
+    },
+    "venture-q4": {
+      "relevant": [
+        "venture-c"
+      ],
+      "nonrelevant": [
+        "venture-a",
+        "venture-b"
+      ],
+      "uncertain": []
+    },
+    "trust-q1": {
+      "relevant": [
+        "trust-a"
+      ],
+      "nonrelevant": [
+        "trust-b",
+        "trust-c"
+      ],
+      "uncertain": []
+    },
+    "trust-q2": {
+      "relevant": [
+        "trust-a",
+        "trust-b",
+        "trust-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "trust-q3": {
+      "relevant": [
+        "trust-a",
+        "trust-b"
+      ],
+      "nonrelevant": [
+        "trust-c"
+      ],
+      "uncertain": []
+    },
+    "trust-q4": {
+      "relevant": [
+        "trust-c"
+      ],
+      "nonrelevant": [
+        "trust-a",
+        "trust-b"
+      ],
+      "uncertain": []
+    },
+    "immigration-q1": {
+      "relevant": [
+        "immigration-a"
+      ],
+      "nonrelevant": [
+        "immigration-b",
+        "immigration-c"
+      ],
+      "uncertain": []
+    },
+    "immigration-q2": {
+      "relevant": [
+        "immigration-a",
+        "immigration-b",
+        "immigration-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "immigration-q3": {
+      "relevant": [
+        "immigration-a",
+        "immigration-b"
+      ],
+      "nonrelevant": [
+        "immigration-c"
+      ],
+      "uncertain": []
+    },
+    "immigration-q4": {
+      "relevant": [
+        "immigration-c"
+      ],
+      "nonrelevant": [
+        "immigration-a",
+        "immigration-b"
+      ],
+      "uncertain": []
+    },
+    "maritime-q1": {
+      "relevant": [
+        "maritime-a"
+      ],
+      "nonrelevant": [
+        "maritime-b",
+        "maritime-c"
+      ],
+      "uncertain": []
+    },
+    "maritime-q2": {
+      "relevant": [
+        "maritime-a",
+        "maritime-b",
+        "maritime-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "maritime-q3": {
+      "relevant": [
+        "maritime-a",
+        "maritime-b"
+      ],
+      "nonrelevant": [
+        "maritime-c"
+      ],
+      "uncertain": []
+    },
+    "maritime-q4": {
+      "relevant": [
+        "maritime-c"
+      ],
+      "nonrelevant": [
+        "maritime-a",
+        "maritime-b"
+      ],
+      "uncertain": []
+    },
+    "antitrust-q1": {
+      "relevant": [
+        "antitrust-a"
+      ],
+      "nonrelevant": [
+        "antitrust-b",
+        "antitrust-c"
+      ],
+      "uncertain": []
+    },
+    "antitrust-q2": {
+      "relevant": [
+        "antitrust-a",
+        "antitrust-b",
+        "antitrust-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "antitrust-q3": {
+      "relevant": [
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "nonrelevant": [
+        "antitrust-c"
+      ],
+      "uncertain": []
+    },
+    "antitrust-q4": {
+      "relevant": [
+        "antitrust-c"
+      ],
+      "nonrelevant": [
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "uncertain": []
+    },
+    "education-q1": {
+      "relevant": [
+        "education-a"
+      ],
+      "nonrelevant": [
+        "education-b",
+        "education-c"
+      ],
+      "uncertain": []
+    },
+    "education-q2": {
+      "relevant": [
+        "education-a",
+        "education-b",
+        "education-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "education-q3": {
+      "relevant": [
+        "education-a",
+        "education-b"
+      ],
+      "nonrelevant": [
+        "education-c"
+      ],
+      "uncertain": []
+    },
+    "education-q4": {
+      "relevant": [
+        "education-c"
+      ],
+      "nonrelevant": [
+        "education-a",
+        "education-b"
+      ],
+      "uncertain": []
+    },
+    "family-q1": {
+      "relevant": [
+        "family-a"
+      ],
+      "nonrelevant": [
+        "family-b",
+        "family-c"
+      ],
+      "uncertain": []
+    },
+    "family-q2": {
+      "relevant": [
+        "family-a",
+        "family-b",
+        "family-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "family-q3": {
+      "relevant": [
+        "family-a",
+        "family-b"
+      ],
+      "nonrelevant": [
+        "family-c"
+      ],
+      "uncertain": []
+    },
+    "family-q4": {
+      "relevant": [
+        "family-c"
+      ],
+      "nonrelevant": [
+        "family-a",
+        "family-b"
+      ],
+      "uncertain": []
+    },
+    "defamation-q1": {
+      "relevant": [
+        "defamation-a"
+      ],
+      "nonrelevant": [
+        "defamation-b",
+        "defamation-c"
+      ],
+      "uncertain": []
+    },
+    "defamation-q2": {
+      "relevant": [
+        "defamation-a",
+        "defamation-b",
+        "defamation-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "defamation-q3": {
+      "relevant": [
+        "defamation-a",
+        "defamation-b"
+      ],
+      "nonrelevant": [
+        "defamation-c"
+      ],
+      "uncertain": []
+    },
+    "defamation-q4": {
+      "relevant": [
+        "defamation-c"
+      ],
+      "nonrelevant": [
+        "defamation-a",
+        "defamation-b"
+      ],
+      "uncertain": []
+    },
+    "sanctions-q1": {
+      "relevant": [
+        "sanctions-a"
+      ],
+      "nonrelevant": [
+        "sanctions-b",
+        "sanctions-c"
+      ],
+      "uncertain": []
+    },
+    "sanctions-q2": {
+      "relevant": [
+        "sanctions-a",
+        "sanctions-b",
+        "sanctions-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "sanctions-q3": {
+      "relevant": [
+        "sanctions-a",
+        "sanctions-b"
+      ],
+      "nonrelevant": [
+        "sanctions-c"
+      ],
+      "uncertain": []
+    },
+    "sanctions-q4": {
+      "relevant": [
+        "sanctions-c"
+      ],
+      "nonrelevant": [
+        "sanctions-a",
+        "sanctions-b"
+      ],
+      "uncertain": []
+    },
+    "franchise-q1": {
+      "relevant": [
+        "franchise-a"
+      ],
+      "nonrelevant": [
+        "franchise-b",
+        "franchise-c"
+      ],
+      "uncertain": []
+    },
+    "franchise-q2": {
+      "relevant": [
+        "franchise-a",
+        "franchise-b",
+        "franchise-c"
+      ],
+      "nonrelevant": [],
+      "uncertain": []
+    },
+    "franchise-q3": {
+      "relevant": [
+        "franchise-a",
+        "franchise-b"
+      ],
+      "nonrelevant": [
+        "franchise-c"
+      ],
+      "uncertain": []
+    },
+    "franchise-q4": {
+      "relevant": [
+        "franchise-c"
+      ],
+      "nonrelevant": [
+        "franchise-a",
+        "franchise-b"
+      ],
+      "uncertain": []
+    }
+  }
+}

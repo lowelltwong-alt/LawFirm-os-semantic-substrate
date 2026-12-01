@@ -1,0 +1,70 @@
+{
+  "proof_mode": "scoped-v1",
+  "provenance": "human-attested-not-independently-authenticated",
+  "vocabulary": {
+    "id": "lawfirm-reference-demo",
+    "version": "0.1.1+depth.3"
+  },
+  "results": {
+    "example": [
+      {
+        "claim_id": "claim-1",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "broker",
+        "engagement": "actual-broker",
+        "proceeding": "actual-trial",
+        "claimant": "carrier",
+        "respondent": "broker",
+        "firm": "our-firm",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2026-01-10",
+        "claim_evidence": [
+          "actual-pleading"
+        ],
+        "representation_evidence": [
+          "actual-letter"
+        ],
+        "client_evidence": [
+          "actual-letter"
+        ],
+        "counsel_evidence": [
+          "actual-letter"
+        ],
+        "status_filter": "any"
+      }
+    ],
+    "completed-example": [
+      {
+        "claim_id": "claim-1",
+        "claim_kind": "original",
+        "direction": "defended",
+        "client": "broker",
+        "engagement": "actual-broker",
+        "proceeding": "actual-trial",
+        "claimant": "carrier",
+        "respondent": "broker",
+        "firm": "our-firm",
+        "issue": "issue-negligent-carrier-selection",
+        "witness_date": "2026-01-10",
+        "claim_evidence": [
+          "actual-pleading"
+        ],
+        "representation_evidence": [
+          "actual-letter"
+        ],
+        "client_evidence": [
+          "actual-letter"
+        ],
+        "counsel_evidence": [
+          "actual-letter"
+        ],
+        "status_filter": "completed",
+        "status_as_of": "2026-04-01",
+        "status_evidence": [
+          "closing-example"
+        ]
+      }
+    ]
+  }
+}

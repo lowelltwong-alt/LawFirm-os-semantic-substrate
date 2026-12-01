@@ -1,0 +1,1095 @@
+{
+  "workload": "fresh",
+  "method": "Synthetic document-level evaluation. R=usable; H=material near miss; U=unresolved or unjudged. Fresh other means omitted by both panels, not an exhaustive negative or near-miss judgment; precision bounds treat explicit disagreements as unresolved and assume omitted items not usable. Each control has three reviewed targets. Checking a result shape or returning zero verified claims is not evidence of useful verification.",
+  "hashes": {
+    "judgments.json": "f4f81856fe80001d26f6b906fa05509ac2878cd1e0d78dfb96fdda4b9939bdd6",
+    "independent.json": "234cd762b229e6eb8a1e94d742f746e2f18e66b10208c6d5ff2d7f71735bd48e",
+    "discovery-fresh-predictions-current.json": "244dec36af9a301e169dfcf441a41b56b15c1dcb623050e9bdd39121cf8aa324",
+    "evaluate_discovery.py": "2e02301f33e11610836e92ad4c12964ea167cbeb380aa00ff7fe181d74f2d033"
+  },
+  "by_arm": {
+    "lexical": {
+      "queries": 20,
+      "answerable": 16,
+      "with_usable_top3": 16,
+      "known_usable": 16,
+      "known_usable_top5": 16,
+      "empty_rankings": 0,
+      "empty_on_answerable": 0,
+      "displayed": 85,
+      "answerable_slots": 80,
+      "answerable_R": 16,
+      "answerable_U": 2,
+      "displayed_H": 29,
+      "displayed_R": 16,
+      "displayed_other": 37,
+      "displayed_U": 3,
+      "recall_at_5_known": 1.0,
+      "precision_at_5_agreed_answerable_lower": 0.2,
+      "precision_at_5_agreed_answerable_upper": 0.225
+    },
+    "sali_with_context": {
+      "queries": 20,
+      "answerable": 16,
+      "with_usable_top3": 0,
+      "known_usable": 16,
+      "known_usable_top5": 0,
+      "empty_rankings": 20,
+      "empty_on_answerable": 16,
+      "displayed": 0,
+      "answerable_slots": 80,
+      "answerable_R": 0,
+      "answerable_U": 0,
+      "recall_at_5_known": 0.0,
+      "precision_at_5_agreed_answerable_lower": 0.0,
+      "precision_at_5_agreed_answerable_upper": 0.0
+    },
+    "discovery": {
+      "queries": 20,
+      "answerable": 16,
+      "with_usable_top3": 16,
+      "known_usable": 16,
+      "known_usable_top5": 16,
+      "empty_rankings": 1,
+      "empty_on_answerable": 0,
+      "displayed": 63,
+      "answerable_slots": 80,
+      "answerable_R": 16,
+      "answerable_U": 2,
+      "displayed_H": 21,
+      "displayed_R": 16,
+      "displayed_other": 23,
+      "displayed_U": 3,
+      "recall_at_5_known": 1.0,
+      "precision_at_5_agreed_answerable_lower": 0.2,
+      "precision_at_5_agreed_answerable_upper": 0.225
+    }
+  },
+  "comparisons_to_lexical": {
+    "sali_with_context": {
+      "precision_gap_observed": -0.2,
+      "precision_gap_conservative_lower": -0.225,
+      "agreed_H_reduction": 1.0,
+      "recall_gap_known": -1.0,
+      "rule_observed": false,
+      "rule_precision_robust_to_unresolved": false
+    },
+    "discovery": {
+      "precision_gap_observed": 0.0,
+      "precision_gap_conservative_lower": -0.024999999999999994,
+      "agreed_H_reduction": 0.27586206896551724,
+      "recall_gap_known": 0.0,
+      "rule_observed": true,
+      "rule_precision_robust_to_unresolved": false
+    }
+  },
+  "tasks": {
+    "T01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H26",
+            "H"
+          ],
+          [
+            "H03",
+            "H"
+          ],
+          [
+            "H01",
+            "R"
+          ],
+          [
+            "H14",
+            "other"
+          ],
+          [
+            "H05",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H01"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H01"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H03",
+            "H"
+          ],
+          [
+            "H01",
+            "R"
+          ],
+          [
+            "H26",
+            "H"
+          ],
+          [
+            "H14",
+            "other"
+          ],
+          [
+            "H25",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H01"
+        ]
+      }
+    },
+    "T02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H02",
+            "R"
+          ],
+          [
+            "H14",
+            "other"
+          ],
+          [
+            "H22",
+            "H"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H04",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H02"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H02"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H02",
+            "R"
+          ],
+          [
+            "H14",
+            "other"
+          ],
+          [
+            "H22",
+            "H"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H04",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H02"
+        ]
+      }
+    },
+    "T03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H03",
+            "R"
+          ],
+          [
+            "H26",
+            "H"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H25",
+            "other"
+          ],
+          [
+            "H14",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H03"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H03"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H03",
+            "R"
+          ],
+          [
+            "H26",
+            "H"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H25",
+            "other"
+          ],
+          [
+            "H14",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H03"
+        ]
+      }
+    },
+    "T04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H06",
+            "H"
+          ],
+          [
+            "H23",
+            "H"
+          ],
+          [
+            "H05",
+            "R"
+          ],
+          [
+            "H17",
+            "H"
+          ],
+          [
+            "H04",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H05"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H05"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H17",
+            "H"
+          ],
+          [
+            "H05",
+            "R"
+          ],
+          [
+            "H04",
+            "other"
+          ],
+          [
+            "H13",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H05"
+        ]
+      }
+    },
+    "T05": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H17",
+            "R"
+          ],
+          [
+            "H06",
+            "other"
+          ],
+          [
+            "H23",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H17"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H17"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H17",
+            "R"
+          ],
+          [
+            "H06",
+            "other"
+          ],
+          [
+            "H23",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H17"
+        ]
+      }
+    },
+    "T06": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H08",
+            "R"
+          ],
+          [
+            "H25",
+            "H"
+          ],
+          [
+            "H10",
+            "H"
+          ],
+          [
+            "H11",
+            "other"
+          ],
+          [
+            "H22",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H08"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H08"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H08",
+            "R"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H08"
+        ]
+      }
+    },
+    "T07": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H11",
+            "R"
+          ],
+          [
+            "H12",
+            "H"
+          ],
+          [
+            "H24",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H11"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H11"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H11",
+            "R"
+          ],
+          [
+            "H12",
+            "H"
+          ],
+          [
+            "H24",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H11"
+        ]
+      }
+    },
+    "T08": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H12",
+            "R"
+          ],
+          [
+            "H24",
+            "H"
+          ],
+          [
+            "H11",
+            "H"
+          ],
+          [
+            "H15",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H12"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H12"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H12",
+            "R"
+          ],
+          [
+            "H24",
+            "H"
+          ],
+          [
+            "H11",
+            "H"
+          ],
+          [
+            "H15",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H12"
+        ]
+      }
+    },
+    "T09": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H14",
+            "R"
+          ],
+          [
+            "H01",
+            "other"
+          ],
+          [
+            "H23",
+            "other"
+          ],
+          [
+            "H26",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H14"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H14"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H14",
+            "R"
+          ],
+          [
+            "H01",
+            "other"
+          ],
+          [
+            "H23",
+            "other"
+          ],
+          [
+            "H26",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H14"
+        ]
+      }
+    },
+    "T10": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H15",
+            "R"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H15"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H15"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H15",
+            "R"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H15"
+        ]
+      }
+    },
+    "T11": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H18",
+            "R"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H18"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H18"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H18",
+            "R"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H18"
+        ]
+      }
+    },
+    "T12": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H20",
+            "R"
+          ],
+          [
+            "H28",
+            "H"
+          ],
+          [
+            "H26",
+            "other"
+          ],
+          [
+            "H13",
+            "other"
+          ],
+          [
+            "H16",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H20"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H20"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H20",
+            "R"
+          ],
+          [
+            "H28",
+            "H"
+          ],
+          [
+            "H13",
+            "other"
+          ],
+          [
+            "H16",
+            "other"
+          ],
+          [
+            "H07",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H20"
+        ]
+      }
+    },
+    "T13": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H21",
+            "R"
+          ],
+          [
+            "H26",
+            "other"
+          ],
+          [
+            "H16",
+            "other"
+          ],
+          [
+            "H08",
+            "other"
+          ],
+          [
+            "H10",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H21"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H21"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H21",
+            "R"
+          ],
+          [
+            "H10",
+            "H"
+          ],
+          [
+            "H23",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H21"
+        ]
+      }
+    },
+    "T14": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H13",
+            "R"
+          ],
+          [
+            "H11",
+            "H"
+          ],
+          [
+            "H12",
+            "U"
+          ],
+          [
+            "H06",
+            "other"
+          ],
+          [
+            "H04",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H13"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H13"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H13",
+            "R"
+          ],
+          [
+            "H11",
+            "H"
+          ],
+          [
+            "H12",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H13"
+        ]
+      }
+    },
+    "T15": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H27",
+            "R"
+          ],
+          [
+            "H15",
+            "other"
+          ],
+          [
+            "H04",
+            "other"
+          ],
+          [
+            "H17",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H27"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H27"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H27",
+            "R"
+          ],
+          [
+            "H15",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H27"
+        ]
+      }
+    },
+    "T16": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H22",
+            "H"
+          ],
+          [
+            "H26",
+            "H"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H14",
+            "other"
+          ],
+          [
+            "H13",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T17": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H11",
+            "H"
+          ],
+          [
+            "H12",
+            "H"
+          ],
+          [
+            "H24",
+            "H"
+          ],
+          [
+            "H26",
+            "other"
+          ],
+          [
+            "H05",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H11",
+            "H"
+          ],
+          [
+            "H12",
+            "H"
+          ],
+          [
+            "H24",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T18": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H25",
+            "R"
+          ],
+          [
+            "H09",
+            "other"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H26",
+            "other"
+          ],
+          [
+            "H14",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H25"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "H25"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H25",
+            "R"
+          ],
+          [
+            "H09",
+            "other"
+          ],
+          [
+            "H01",
+            "H"
+          ],
+          [
+            "H26",
+            "other"
+          ],
+          [
+            "H14",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "H25"
+        ]
+      }
+    },
+    "T19": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H01",
+            "other"
+          ],
+          [
+            "H14",
+            "H"
+          ],
+          [
+            "H10",
+            "other"
+          ],
+          [
+            "H21",
+            "H"
+          ],
+          [
+            "H23",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H01",
+            "other"
+          ],
+          [
+            "H14",
+            "H"
+          ],
+          [
+            "H10",
+            "other"
+          ],
+          [
+            "H21",
+            "H"
+          ],
+          [
+            "H23",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T20": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "H15",
+            "U"
+          ],
+          [
+            "H26",
+            "other"
+          ],
+          [
+            "H05",
+            "other"
+          ],
+          [
+            "H20",
+            "H"
+          ],
+          [
+            "H03",
+            "other"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "H15",
+            "U"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    }
+  }
+}

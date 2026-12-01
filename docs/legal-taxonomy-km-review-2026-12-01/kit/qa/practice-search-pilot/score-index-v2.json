@@ -1,0 +1,1600 @@
+{
+  "schema_version": 1,
+  "evidence_level": "synthetic, independent model judgments; disagreement retained",
+  "purpose": "Descriptive audit only. A zero exit checks completeness and says nothing about quality thresholds.",
+  "limits": "Verified counts describe the search engine's claim; verified_H means both judges deemed that claimed hit materially misleading. Counts of agreed usable records are relative to agreement. An unresolved pair is never a confirmed negative. A related lead may help exploration. A verified hit must meet every required fact. No attorney or tenant evaluation.",
+  "hashes": {
+    "compare_judgments.py": "72b05481065f381d26e790aeb58204ada69c0047f471aa31c61dd4c1579aa788",
+    "judge-a.json": "71c8b9655d6acf17bb4d29fe075f47ef9d545372277efc8104520982d40add33",
+    "judge-b.json": "22d18b68142a23540ee9150a18f7be1f36546f1838b785ca9adc834bf0c6b10f",
+    "rankings-index-v2.json": "e9acef3ae5a59428fdeb0b2ca7d66bcd68514586ca8a3bb74cc4180636209351",
+    "tasks.json": "800782fda82f935daa93271d51227d5aeb2c0ca538a30f28e2c263edba0a8397",
+    "tort-health.json": "b5346c85e712ba76f4b32d5911c7cc208b325bdb4f7716fc9d93d57e4582930d",
+    "coverage-employment-other.json": "98bca8f3755466487171e7ad5ef79c9629ef5448a0ddf4f930b337432bd3c369"
+  },
+  "pair_count": 1080,
+  "vote_table": {
+    "H/H": 8,
+    "H/L": 2,
+    "H/N": 2,
+    "L/H": 2,
+    "L/L": 40,
+    "L/N": 16,
+    "N/L": 4,
+    "N/N": 1000,
+    "R/L": 1,
+    "R/R": 5
+  },
+  "exact_agreement_count": 1053,
+  "disputes": [
+    [
+      "T01",
+      "th-011",
+      "L",
+      "N"
+    ],
+    [
+      "T02",
+      "th-006",
+      "L",
+      "N"
+    ],
+    [
+      "T02",
+      "th-011",
+      "L",
+      "N"
+    ],
+    [
+      "T03",
+      "th-009",
+      "L",
+      "N"
+    ],
+    [
+      "T04",
+      "th-002",
+      "L",
+      "N"
+    ],
+    [
+      "T04",
+      "th-006",
+      "N",
+      "L"
+    ],
+    [
+      "T04",
+      "th-007",
+      "N",
+      "L"
+    ],
+    [
+      "T04",
+      "th-009",
+      "L",
+      "N"
+    ],
+    [
+      "T04",
+      "th-011",
+      "L",
+      "N"
+    ],
+    [
+      "T06",
+      "th-015",
+      "L",
+      "N"
+    ],
+    [
+      "T07",
+      "th-012",
+      "H",
+      "N"
+    ],
+    [
+      "T07",
+      "th-014",
+      "L",
+      "H"
+    ],
+    [
+      "L01",
+      "ce-012",
+      "L",
+      "N"
+    ],
+    [
+      "L01",
+      "ce-014",
+      "L",
+      "H"
+    ],
+    [
+      "L03",
+      "ce-013",
+      "L",
+      "N"
+    ],
+    [
+      "L04",
+      "ce-014",
+      "H",
+      "L"
+    ],
+    [
+      "C01",
+      "ce-002",
+      "R",
+      "L"
+    ],
+    [
+      "C01",
+      "ce-003",
+      "H",
+      "N"
+    ],
+    [
+      "C01",
+      "ce-004",
+      "L",
+      "N"
+    ],
+    [
+      "C02",
+      "ce-001",
+      "L",
+      "N"
+    ],
+    [
+      "C02",
+      "ce-007",
+      "L",
+      "N"
+    ],
+    [
+      "C02",
+      "th-003",
+      "N",
+      "L"
+    ],
+    [
+      "C03",
+      "ce-020",
+      "L",
+      "N"
+    ],
+    [
+      "C03",
+      "th-003",
+      "L",
+      "N"
+    ],
+    [
+      "C04",
+      "ce-002",
+      "L",
+      "N"
+    ],
+    [
+      "O03",
+      "ce-022",
+      "H",
+      "L"
+    ],
+    [
+      "O04",
+      "ce-021",
+      "N",
+      "L"
+    ]
+  ],
+  "missing_required_rationales": {
+    "a": [],
+    "b": []
+  },
+  "by_arm": {
+    "lexical": {
+      "tasks": 24,
+      "empty_returns": 0,
+      "tasks_with_agreed_usable": 5,
+      "hit_at_3_on_answerable": 5,
+      "agreed_usable_pairs": 5,
+      "agreed_usable_found_at_5": 5,
+      "verified_hits": 0,
+      "displayed_L": 18,
+      "displayed_N": 82,
+      "displayed_disputed": 9,
+      "displayed_H": 6,
+      "displayed_R": 5
+    },
+    "sali_only": {
+      "tasks": 24,
+      "empty_returns": 23,
+      "tasks_with_agreed_usable": 5,
+      "hit_at_3_on_answerable": 0,
+      "agreed_usable_pairs": 5,
+      "agreed_usable_found_at_5": 0,
+      "verified_hits": 0,
+      "displayed_disputed": 1
+    },
+    "sali_with_context": {
+      "tasks": 24,
+      "empty_returns": 23,
+      "tasks_with_agreed_usable": 5,
+      "hit_at_3_on_answerable": 0,
+      "agreed_usable_pairs": 5,
+      "agreed_usable_found_at_5": 0,
+      "verified_hits": 1,
+      "displayed_disputed": 1,
+      "verified_disputed": 1
+    }
+  },
+  "task_results": [
+    {
+      "task_id": "T01",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-004",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "th-005",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 3,
+          "id": "ce-022",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-011",
+          "judge_a": "L",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-007",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T01",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T01",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T02",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-005",
+          "judge_a": "H",
+          "judge_b": "H"
+        },
+        {
+          "rank": 2,
+          "id": "th-001",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 3,
+          "id": "ce-011",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-011",
+          "judge_a": "L",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-005",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T02",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T03",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "ce-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-001",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-010",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-022",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T03",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T04",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-008",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "th-014",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-007",
+          "judge_a": "N",
+          "judge_b": "L"
+        },
+        {
+          "rank": 4,
+          "id": "th-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-013",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T04",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T05",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [
+        "th-012"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-012",
+          "judge_a": "R",
+          "judge_b": "R"
+        },
+        {
+          "rank": 2,
+          "id": "th-016",
+          "judge_a": "H",
+          "judge_b": "H"
+        },
+        {
+          "rank": 3,
+          "id": "th-004",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-008",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "th-012"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "T05",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "th-012"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "T06",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-010",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "ce-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-014",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 4,
+          "id": "th-003",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-018",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T06",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T07",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-014",
+          "judge_a": "L",
+          "judge_b": "H"
+        },
+        {
+          "rank": 2,
+          "id": "th-015",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 3,
+          "id": "th-017",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-004",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-020",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-014",
+          "judge_a": "L",
+          "judge_b": "H"
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "evidence-backed-fixture-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-014",
+          "judge_a": "L",
+          "judge_b": "H"
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "practice": "tort",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-023",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "th-014",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 3,
+          "id": "ce-017",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-014",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-015",
+          "judge_a": "L",
+          "judge_b": "L"
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "practice": "tort",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "T08",
+      "practice": "tort",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "L01",
+      "practice": "labor and employment",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-014",
+          "judge_a": "L",
+          "judge_b": "H"
+        },
+        {
+          "rank": 2,
+          "id": "ce-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "ce-022",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-011",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 5,
+          "id": "ce-006",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "L01",
+      "practice": "labor and employment",
+      "arm": "sali_only",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "L01",
+      "practice": "labor and employment",
+      "arm": "sali_with_context",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "L02",
+      "practice": "labor and employment",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [
+        "ce-015"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-015",
+          "judge_a": "R",
+          "judge_b": "R"
+        },
+        {
+          "rank": 2,
+          "id": "th-005",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "ce-014",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-010",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-012",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "L02",
+      "practice": "labor and employment",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "ce-015"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "L02",
+      "practice": "labor and employment",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "ce-015"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "L03",
+      "practice": "labor and employment",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "th-014",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "ce-015",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 4,
+          "id": "ce-016",
+          "judge_a": "H",
+          "judge_b": "H"
+        },
+        {
+          "rank": 5,
+          "id": "ce-013",
+          "judge_a": "L",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "L03",
+      "practice": "labor and employment",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "L03",
+      "practice": "labor and employment",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "L04",
+      "practice": "labor and employment",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-011",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "ce-012",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 3,
+          "id": "ce-014",
+          "judge_a": "H",
+          "judge_b": "L"
+        },
+        {
+          "rank": 4,
+          "id": "th-004",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-015",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "L04",
+      "practice": "labor and employment",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "L04",
+      "practice": "labor and employment",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C01",
+      "practice": "insurance coverage",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-005",
+          "judge_a": "H",
+          "judge_b": "H"
+        },
+        {
+          "rank": 2,
+          "id": "th-018",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-020",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-017",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-013",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "C01",
+      "practice": "insurance coverage",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C01",
+      "practice": "insurance coverage",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C02",
+      "practice": "insurance coverage",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-001",
+          "judge_a": "L",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "th-006",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-007",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-017",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "C02",
+      "practice": "insurance coverage",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C02",
+      "practice": "insurance coverage",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C03",
+      "practice": "insurance coverage",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-024",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "th-003",
+          "judge_a": "L",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-014",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-011",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "C03",
+      "practice": "insurance coverage",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C03",
+      "practice": "insurance coverage",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C04",
+      "practice": "insurance coverage",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-007",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "ce-004",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-003",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-023",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-006",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "C04",
+      "practice": "insurance coverage",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "C04",
+      "practice": "insurance coverage",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "M01",
+      "practice": "medical malpractice",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [
+        "th-017"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-017",
+          "judge_a": "R",
+          "judge_b": "R"
+        },
+        {
+          "rank": 2,
+          "id": "ce-013",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-019",
+          "judge_a": "H",
+          "judge_b": "H"
+        },
+        {
+          "rank": 4,
+          "id": "ce-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "M01",
+      "practice": "medical malpractice",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "th-017"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "M01",
+      "practice": "medical malpractice",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "th-017"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "M02",
+      "practice": "aging services",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-020",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "th-021",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 3,
+          "id": "th-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-019",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-024",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "M02",
+      "practice": "aging services",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "M02",
+      "practice": "aging services",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "M03",
+      "practice": "aging services",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-020",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "ce-021",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-003",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-010",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-002",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "M03",
+      "practice": "aging services",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "M03",
+      "practice": "aging services",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "O01",
+      "practice": "construction and design",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [
+        "ce-017"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-017",
+          "judge_a": "R",
+          "judge_b": "R"
+        },
+        {
+          "rank": 2,
+          "id": "th-006",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "ce-004",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-018",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-017",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "O01",
+      "practice": "construction and design",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "ce-017"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "O01",
+      "practice": "construction and design",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "ce-017"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "O02",
+      "practice": "cyber",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "th-002",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 2,
+          "id": "th-020",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-002",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-015",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "O02",
+      "practice": "cyber",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "O02",
+      "practice": "cyber",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "O03",
+      "practice": "lawyers professional liability",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [
+        "ce-021"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-021",
+          "judge_a": "R",
+          "judge_b": "R"
+        },
+        {
+          "rank": 2,
+          "id": "th-006",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "ce-024",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-019",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "ce-001",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "O03",
+      "practice": "lawyers professional liability",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "ce-021"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "O03",
+      "practice": "lawyers professional liability",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [
+        "ce-021"
+      ],
+      "ranking": []
+    },
+    {
+      "task_id": "O04",
+      "practice": "appellate",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-022",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "ce-011",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 3,
+          "id": "th-001",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "th-020",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-016",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "O04",
+      "practice": "appellate",
+      "arm": "sali_only",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "O04",
+      "practice": "appellate",
+      "arm": "sali_with_context",
+      "status": "no-supported-match",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "O05",
+      "practice": "public entity",
+      "arm": "lexical",
+      "status": "candidates",
+      "agreed_usable_in_corpus": [],
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "ce-023",
+          "judge_a": "L",
+          "judge_b": "L"
+        },
+        {
+          "rank": 2,
+          "id": "ce-024",
+          "judge_a": "H",
+          "judge_b": "H"
+        },
+        {
+          "rank": 3,
+          "id": "ce-017",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 4,
+          "id": "ce-004",
+          "judge_a": "N",
+          "judge_b": "N"
+        },
+        {
+          "rank": 5,
+          "id": "th-018",
+          "judge_a": "N",
+          "judge_b": "N"
+        }
+      ]
+    },
+    {
+      "task_id": "O05",
+      "practice": "public entity",
+      "arm": "sali_only",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    },
+    {
+      "task_id": "O05",
+      "practice": "public entity",
+      "arm": "sali_with_context",
+      "status": "unavailable",
+      "agreed_usable_in_corpus": [],
+      "ranking": []
+    }
+  ]
+}

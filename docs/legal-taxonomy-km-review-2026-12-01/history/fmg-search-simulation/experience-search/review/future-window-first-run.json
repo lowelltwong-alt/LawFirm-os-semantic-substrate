@@ -1,0 +1,11 @@
+{
+  "observed_on": "2026-11-25",
+  "executor": "parent QA",
+  "source": "Intermediate local experience search, before future-window fix",
+  "input": "candidate/optional_depth/experience.example.json",
+  "mutation": {"query": "example", "from": "2030-06-01", "until": "2030-07-01", "known_by": "2026-02-01"},
+  "entry_point": "optional_depth.experience_search.experience_search(Vocabulary(load_vocabulary(True)), packet)",
+  "observed": {"claim_id": "claim-1", "engagement": "actual-broker", "proceeding": "actual-trial", "witness_date": "2030-06-01", "claim_evidence": ["actual-pleading"], "representation_evidence": ["actual-letter"]},
+  "expected": "A search for actual prior experience must not report a witness date after its knowledge cutoff.",
+  "record_limit": "Selected fields transcribed from the first direct Python invocation. The intermediate implementation was under active development; no immutable code hash was captured for that first invocation."
+}

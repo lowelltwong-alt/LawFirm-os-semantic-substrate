@@ -1,0 +1,90 @@
+[
+  {
+    "id": "051318ba30d5",
+    "fields": {
+      "practice": "tort",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "The retailer's summary-judgment motion failed",
+    "note": "Premises injury claim decided on summary judgment."
+  },
+  {
+    "id": "261b535c8de8",
+    "fields": {
+      "practice": "medical-malpractice",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "This ruling determined the cap's availability by count; it did not award damages or resolve whether malpractice occurred.",
+    "note": "The court resolved a damages-cap motion in a medical care case."
+  },
+  {
+    "id": "a5751c70dd59",
+    "fields": {
+      "practice": "employment",
+      "operative_stage": "appellate-review",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "The Court vacated the appellate judgment and returned the case for further proceedings",
+    "note": "The Supreme Court reviewed an employment discrimination judgment."
+  },
+  {
+    "id": "aaa660a19a8f",
+    "fields": {
+      "practice": "medical-malpractice",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "The court declined equitable tolling, granted summary judgment to the United States and dismissed the complaint.",
+    "note": "The court dismissed a treatment-negligence claim on timeliness grounds."
+  },
+  {
+    "id": "c9d4753dfe73",
+    "fields": {
+      "practice": "employment",
+      "operative_stage": "appellate-review",
+      "jury_award": "current-document-enters-or-upholds-jury-award",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "A jury found for the employee on the retaliation claims. The Supreme Court affirmed the judgment",
+    "note": "The Supreme Court upheld the jury judgment in an employment retaliation case."
+  },
+  {
+    "id": "cd69d45832c0",
+    "fields": {
+      "practice": "coverage",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "The court denied both motions and stayed the case pending that determination.",
+    "note": "The trial judge decided renewed motions in an insurance coverage dispute."
+  },
+  {
+    "id": "f06a94fef938",
+    "fields": {
+      "practice": "coverage",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "In a homeowners' hail-loss dispute the judge declined to vacate the appraisal.",
+    "note": "The court ruled on appraisal-related motions in a coverage dispute."
+  },
+  {
+    "id": "f6f6df399b6b",
+    "fields": {
+      "practice": "tort",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "It granted the retailer summary judgment.",
+    "note": "The court resolved a premises injury claim on summary judgment."
+  }
+]

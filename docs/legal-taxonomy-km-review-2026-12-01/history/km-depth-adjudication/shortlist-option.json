@@ -1,0 +1,328 @@
+{
+  "option_id": "practice-depth-shortlist-draft",
+  "base_commit": "d425ccee91c386e1fb9c6b6140b72fd82c7de6b2",
+  "base_vocabulary_git_blob": "737116c36033a800e4cce77dc80da564e9a6b4b3",
+  "base_scheme": "lawfirm-reference-demo",
+  "base_version": "0.1.1",
+  "preview_version": "0.1.1+depth.3.draft",
+  "review_status": "proposed",
+  "concepts": [
+    {
+      "id": "issue-negligent-carrier-selection",
+      "facet": "issue",
+      "label": "Negligent selection of a freight motor carrier",
+      "definition": "An allegation or disputed theory about the care exercised in selecting a motor carrier to haul freight.",
+      "inclusion": "Complaint challenges the broker's choice of hauler.",
+      "exclusion": "A hauler hires a driver, or a passenger shuttle operator is selected to transport people.",
+      "source": "depth-selection",
+      "status": "active",
+      "broader": "issue-negligence"
+    },
+    {
+      "id": "issue-negligent-driver-hiring",
+      "facet": "issue",
+      "label": "Negligent hiring of a driver",
+      "definition": "An issue about the care exercised in hiring a driver for driving work.",
+      "inclusion": "Pleading alleges an employer ignored a driver's history when hiring.",
+      "exclusion": "Broker chose a trucking business without hiring its driver.",
+      "source": "depth-driver",
+      "status": "active",
+      "broader": "issue-negligence"
+    },
+    {
+      "id": "issue-premises-security",
+      "facet": "issue",
+      "label": "Negligent security of premises",
+      "definition": "An allegation that security precautions on premises were deficient in light of a risk of harm.",
+      "inclusion": "Guest alleges deficient access controls following an assault.",
+      "exclusion": "Guest alleges a fall caused solely by a loose tile.",
+      "source": "depth-premises",
+      "status": "active",
+      "broader": "issue-negligence"
+    },
+    {
+      "id": "issue-business-interruption",
+      "facet": "issue",
+      "label": "Business interruption coverage",
+      "definition": "A question about policy coverage for interrupted operations or resulting financial loss.",
+      "inclusion": "Client requests an opinion on the policy's business income waiting period.",
+      "exclusion": "Claimant seeks tort damages for lost sales without raising policy coverage.",
+      "source": "depth-property",
+      "status": "active"
+    },
+    {
+      "id": "issue-property-causation",
+      "facet": "issue",
+      "label": "Cause of loss under property coverage",
+      "definition": "A coverage question about which cause produced the claimed property loss.",
+      "inclusion": "Coverage advice addresses competing explanations of wind and flood.",
+      "exclusion": "Engineer attributes a defect to poor design without addressing a policy.",
+      "source": "depth-property",
+      "status": "active"
+    },
+    {
+      "id": "issue-policy-exclusion",
+      "facet": "issue",
+      "label": "Applicability of a policy exclusion",
+      "definition": "An issue about whether an identified policy exclusion limits the coverage claimed.",
+      "inclusion": "Counsel analyzes an exclusion cited in a reservation letter.",
+      "exclusion": "File records a denial without identifying any exclusion.",
+      "source": "depth-property",
+      "status": "active"
+    },
+    {
+      "id": "issue-claims-handling-bad-faith",
+      "facet": "issue",
+      "label": "Alleged insurer bad faith",
+      "definition": "A dispute about alleged insurer bad faith in handling a claim.",
+      "inclusion": "Complaint alleges bad-faith delay in evaluating a tender.",
+      "exclusion": "Insurer and insured disagree about policy language alone.",
+      "source": "depth-coverage",
+      "status": "active"
+    },
+    {
+      "id": "issue-design-defect",
+      "facet": "issue",
+      "label": "Defect in construction design",
+      "definition": "An issue about alleged deficiencies in plans, specifications or design decisions for a built project.",
+      "inclusion": "Claim attributes a drainage failure to specified grading.",
+      "exclusion": "Contractor installed a sound design incorrectly.",
+      "source": "depth-build",
+      "status": "active"
+    },
+    {
+      "id": "issue-construction-workmanship",
+      "facet": "issue",
+      "label": "Defective construction workmanship",
+      "definition": "An issue about alleged deficiencies in execution of construction work.",
+      "inclusion": "Claim alleges waterproofing did not conform to valid specifications.",
+      "exclusion": "Loss allegedly arises solely from an error in the specifications.",
+      "source": "depth-build",
+      "status": "active"
+    },
+    {
+      "id": "work-construction-contract-drafting",
+      "facet": "work-event",
+      "label": "Construction contract drafting",
+      "definition": "Drafting or revising an agreement for construction or design work.",
+      "inclusion": "Counsel revises payment terms in a design-build agreement.",
+      "exclusion": "Counsel litigates unpaid invoices under an existing agreement.",
+      "source": "depth-build",
+      "status": "active"
+    },
+    {
+      "id": "issue-legal-malpractice",
+      "facet": "issue",
+      "label": "Alleged legal malpractice",
+      "definition": "A claim or issue alleging deficient professional legal services.",
+      "inclusion": "Former client alleges counsel missed a filing deadline.",
+      "exclusion": "Attorney is a witness to an ordinary commercial transaction.",
+      "source": "depth-eo",
+      "status": "active"
+    },
+    {
+      "id": "issue-clinical-credentialing",
+      "facet": "issue",
+      "label": "Clinical credentialing or privileges",
+      "definition": "A question concerning evaluation, award, restriction or renewal of clinical privileges or credentials by a provider organization.",
+      "inclusion": "Hospital requests advice about disputed staff privileges.",
+      "exclusion": "Licensing board investigates a physician's state license only.",
+      "source": "depth-health",
+      "status": "active"
+    },
+    {
+      "id": "issue-professional-licensure",
+      "facet": "issue",
+      "label": "Professional license status",
+      "definition": "A matter-specific issue about issuance, retention, restriction or discipline of a professional license.",
+      "inclusion": "Board seeks suspension of a clinician's license.",
+      "exclusion": "Hospital limits privileges without any license question.",
+      "source": "depth-health",
+      "status": "active"
+    },
+    {
+      "id": "issue-qualified-immunity",
+      "facet": "issue",
+      "label": "Qualified immunity",
+      "definition": "A matter raises the qualified-immunity defense for a government official.",
+      "inclusion": "Appellate briefing addresses the officer's qualified-immunity argument.",
+      "exclusion": "Municipality invokes sovereign immunity alone.",
+      "source": "depth-appeal",
+      "status": "active"
+    },
+    {
+      "id": "issue-wage-hour",
+      "facet": "issue",
+      "label": "Wage and hour compliance or liability",
+      "definition": "An issue involving legal requirements governing wages or working time.",
+      "inclusion": "Workers contest the employer's overtime treatment.",
+      "exclusion": "Worker alleges retaliation with no pay or hours issue identified.",
+      "source": "depth-wage",
+      "status": "active"
+    },
+    {
+      "id": "issue-employment-restriction",
+      "facet": "issue",
+      "label": "Employment restrictive covenant",
+      "definition": "An issue about the scope, enforceability or effect of a restriction attached to employment.",
+      "inclusion": "Counsel reviews a non-solicitation clause for an incoming employee.",
+      "exclusion": "Land-use covenant restricts a parcel.",
+      "source": "depth-covenant",
+      "status": "active"
+    },
+    {
+      "id": "issue-breach-contract",
+      "facet": "issue",
+      "label": "Alleged breach of contract",
+      "definition": "A dispute over whether a party failed to perform an obligation under an agreement.",
+      "inclusion": "Vendor alleges a customer failed to pay for contracted work.",
+      "exclusion": "Counsel drafts payment terms before any performance dispute.",
+      "source": "depth-commercial",
+      "status": "active"
+    },
+    {
+      "id": "practice-securities-arbitration",
+      "facet": "practice",
+      "label": "Securities arbitration practice",
+      "definition": "Representation in arbitration arising from securities business or securities industry relationships.",
+      "inclusion": "Broker-dealer engages counsel for an arbitration over reported termination information.",
+      "exclusion": "Bank asks for advice on a data breach without an arbitration.",
+      "source": "depth-bank",
+      "status": "active"
+    },
+    {
+      "id": "work-breach-notification",
+      "facet": "work-event",
+      "label": "Data breach notification work",
+      "definition": "Assessing, preparing or coordinating notices arising from a data incident.",
+      "inclusion": "Counsel assesses whether to notify affected customers after exposure.",
+      "exclusion": "Counsel reviews a privacy notice for a new product without an incident.",
+      "source": "depth-notice",
+      "status": "active"
+    },
+    {
+      "id": "work-incident-investigation",
+      "facet": "work-event",
+      "label": "Data incident investigation coordination",
+      "definition": "Coordinating legal and forensic fact-finding about a specific data incident.",
+      "inclusion": "Counsel coordinates forensic scoping after an intrusion.",
+      "exclusion": "Annual incident response tabletop with no observed incident.",
+      "source": "depth-notice",
+      "status": "active"
+    },
+    {
+      "id": "work-policy-monitoring",
+      "facet": "work-event",
+      "label": "Public policy monitoring and analysis",
+      "definition": "Tracking proposed or changing public measures to assess implications for an organization.",
+      "inclusion": "Counsel tracks a pending state bill and briefs a trade group on implications.",
+      "exclusion": "Counsel interprets an insurance policy after a loss.",
+      "source": "depth-policy",
+      "status": "active"
+    },
+    {
+      "id": "work-economic-development",
+      "facet": "work-event",
+      "label": "Economic development strategy advice",
+      "definition": "Advising on an economic development strategy for a locality or project.",
+      "inclusion": "Team advises a county on attracting investment to a redevelopment area.",
+      "exclusion": "Lender seeks recovery in a private credit dispute.",
+      "source": "depth-policy",
+      "status": "active"
+    },
+    {
+      "id": "work-trial-takeover",
+      "facet": "work-event",
+      "label": "Trial counsel takeover",
+      "definition": "Assuming responsibility for trial from prior counsel in an existing proceeding.",
+      "inclusion": "New counsel takes over preparation and trial after discovery closes.",
+      "exclusion": "Original trial counsel consults a specialist and retains responsibility.",
+      "source": "depth-trial",
+      "status": "active"
+    },
+    {
+      "id": "document-appellate-brief",
+      "facet": "document",
+      "label": "Appellate brief",
+      "definition": "A written submission addressing a matter before an appellate tribunal.",
+      "inclusion": "Brief addresses an appeal from a civil judgment.",
+      "exclusion": "Trial-level summary judgment brief is later in the appellate record.",
+      "source": "depth-appeal",
+      "status": "active"
+    },
+    {
+      "id": "work-appellate-argument",
+      "facet": "work-event",
+      "label": "Appellate oral argument",
+      "definition": "Presentation of oral argument in an appellate proceeding.",
+      "inclusion": "Counsel argues an appeal before a panel.",
+      "exclusion": "Counsel drafts an appellate brief; oral argument is waived.",
+      "source": "depth-appeal",
+      "status": "active"
+    },
+    {
+      "broader": "issue-negligence",
+      "definition": "An issue alleging a failure to use reasonable care in retaining, training or supervising a driver after hiring or engagement.",
+      "exclusion": "The allegation concerns only initial hiring or supervision of a worker whose job does not involve driving.",
+      "facet": "issue",
+      "id": "issue-negligent-retention-supervision",
+      "inclusion": "A claimant alleges a carrier retained a driver after repeated documented safety violations.",
+      "label": "Negligent retention or supervision of a driver",
+      "source": "depth-driver",
+      "status": "active"
+    },
+    {
+      "broader": "issue-negligence",
+      "definition": "An allegation that a party negligently allowed another person to use a vehicle or other dangerous instrumentality.",
+      "exclusion": "Employer is sued only as the driver's employer for acts within the course of employment.",
+      "facet": "issue",
+      "id": "issue-negligent-entrustment",
+      "inclusion": "Owner lent a tractor-trailer to a driver without a commercial license.",
+      "label": "Negligent entrustment",
+      "source": "depth-driver",
+      "status": "active"
+    },
+    {
+      "broader": "issue-negligence",
+      "definition": "A negligence issue alleging that a physical condition of premises caused bodily injury.",
+      "exclusion": "The record alleges only property damage or inadequate security, or does not identify a physical condition.",
+      "facet": "issue",
+      "id": "issue-premises-condition",
+      "inclusion": "Customer alleges a fall on spilled liquid in a store aisle.",
+      "label": "Bodily injury from a physical premises condition",
+      "source": "depth-tort",
+      "status": "active"
+    },
+    {
+      "broader": "issue-claims-handling-bad-faith",
+      "definition": "An allegation of insurer bad faith based on failure to accept or pursue a settlement within policy limits.",
+      "exclusion": "The only allegation is slow adjustment or ordinary nonperformance under the policy, with no bad-faith failure-to-settle theory stated.",
+      "facet": "issue",
+      "id": "issue-failure-to-settle",
+      "inclusion": "Insured alleges the carrier refused a limits demand before an excess verdict.",
+      "label": "Alleged bad-faith failure to settle within policy limits",
+      "source": "depth-coverage",
+      "status": "active"
+    },
+    {
+      "definition": "A claim that an insurance agent or broker breached a duty in procuring, placing or servicing insurance.",
+      "exclusion": "Freight broker is sued over its selection of a motor carrier.",
+      "facet": "issue",
+      "id": "issue-insurance-producer-liability",
+      "inclusion": "Business owner alleges the agent failed to obtain requested flood coverage.",
+      "label": "Insurance agent or broker liability",
+      "source": "depth-coverage",
+      "status": "active"
+    },
+    {
+      "definition": "Designing or revising an organization's privacy or data-security policies, procedures, training or incident response plans outside a specific incident.",
+      "exclusion": "Counsel coordinates forensic investigation of an actual intrusion.",
+      "facet": "work-event",
+      "id": "work-compliance-program",
+      "inclusion": "Counsel builds an incident response plan and runs a tabletop exercise.",
+      "label": "Privacy and security compliance program work",
+      "source": "kmr-compliance",
+      "status": "active"
+    }
+  ]
+}

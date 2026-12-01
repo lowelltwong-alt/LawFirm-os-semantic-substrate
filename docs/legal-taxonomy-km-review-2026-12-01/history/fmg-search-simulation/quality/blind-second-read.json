@@ -1,0 +1,15 @@
+{
+  "qd97a087": {"yes": ["m5184dcb"], "uncertain": ["m989d6fe", "mc42a53e"], "why": "The bench-trial team has a defined trial role while other counsel handles other work. Replacement and local trial counsel may have trial-only engagements, but their complete scope is not stated."},
+  "q8bf7017": {"yes": ["m41ca140"], "uncertain": [], "why": "Review of financing documents before closing fits; restructuring after default is a different stage."},
+  "qbaadb8b": {"yes": [], "uncertain": ["m59a7824"], "why": "The buyer alleges the specified post-acquisition earn-out manipulation, but the narrative does not establish that a suit was filed."},
+  "q3018bd8": {"yes": ["m5666aaf", "m84a1d4e"], "uncertain": ["m883ddaf"], "why": "Agent errors and disclosure claims concern real estate professional services. The management-company repair dispute may be professional negligence, but neither the theory nor the relevant professional capacity is explicit."},
+  "qc9b6ecf": {"yes": ["m15b2612"], "uncertain": [], "why": "The cloud-provider investigation explicitly concerns safeguards and reports no breach; private claims and preventive advice are not regulator investigations."},
+  "qa39b684": {"yes": ["m7ee6326"], "uncertain": [], "why": "The county sought counsel about a public benefit program before any recipient sued."},
+  "q1c42bda": {"yes": [], "uncertain": ["m466d429"], "why": "The stated CERCLA arranger dispute concerns waste sent to a recycler rather than a dump; whether that particular off-site recycler is the disposal facility contemplated by the question is not established."},
+  "q343465d": {"yes": ["m881033f"], "uncertain": ["m7269bee", "m98322db"], "why": "The delayed-treatment suit expressly names the hospital and patient injury. The hospital credentialing allegations do not state whether a patient was injured, even though such injury is plausible."},
+  "q9720101": {"yes": ["m0a99e54"], "uncertain": [], "why": "This insurer retained counsel to revise the requested policy wording for both named risks; coverage and response disputes are different tasks."},
+  "q41208e9": {"yes": ["m788d2d7"], "uncertain": [], "why": "Counsel advised the manufacturer following a workplace safety inspection citation."},
+  "qfcd354e": {"yes": ["m302be7a", "m37d24b1", "m73b9d0d"], "uncertain": ["m0a2757a", "m976aa09"], "why": "Claims alleging accounting errors are clear matches. The regulator inquiry does not establish a liability claim, and the tax preparation firm is not explicitly identified as an accountant or accounting firm."},
+  "q18cd9cd": {"yes": ["m34013e2"], "uncertain": ["m3e47238"], "why": "The PFAS matter explicitly involves coordinated proceedings. Multiple pharmaceutical plaintiffs might be coordinated, but the narrative does not establish coordination."},
+  "q6984304": {"yes": ["me9adb11"], "uncertain": [], "why": "The shipper is alleged to have ignored the carrier's previous safety violations when selecting it; a broker-selection claim is not the same defendant role."}
+}

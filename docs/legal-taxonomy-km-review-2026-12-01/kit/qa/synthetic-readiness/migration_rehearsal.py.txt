@@ -1,0 +1,175 @@
+"""Run a synthetic source-preservation and crosswalk rollback rehearsal locally."""
+from collections import Counter
+from copy import deepcopy
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+
+HERE = Path(__file__).resolve().parent
+REF = HERE.parents[1] / "reference"
+sys.path.insert(0, str(REF))
+from interop import Crosswalk, Vocabulary, inputs
+
+OLD = "2026-11-demo"
+NEW = "2027-01-demo"
+
+# Fictional records. The 11 additions supplement the nine existing demo codes.
+# Each row defines a component, proposed local destination and any intentionally lost dimension.
+ADDITIONS = [
+    ("FLEET-TORT", "Injury suit arising from a commercial fleet collision.", "practice-kind", "practice-transport", "broader-target", []),
+    ("GL-WALK", "Premises slip claim reserved under commercial general liability.", "practice-kind", "practice-premises", "broader-target", ["policy-product"]),
+    ("EMP-WAGE", "Employer-side wage-and-hour defense.", "practice-kind", "practice-employment", "broader-target", ["litigation-side"]),
+    ("DUTY-OP", "Evaluation of an insurer's duty to defend.", "issue-kind", "issue-duty-defend", "exact", []),
+    ("DELAY-DX", "Claim of injury due to delayed diagnosis by a medical professional.", "issue-kind", None, None, []),
+    ("CITY-TORT", "Civil tort suit involving a municipality; role unspecified.", "practice-kind", "practice-tort", "broader-target", ["party-context"]),
+    ("GC-DES", "Construction dispute about defective professional design.", "practice-kind", "practice-construction", "broader-target", ["allegation"]),
+    ("DP-LOG", "A written transcript of sworn deposition testimony.", "document-kind", "document-deposition", "exact", []),
+    ("EEOC-POS", "Employer position statement submitted to an employment agency.", "document-kind", None, None, ["admin-forum"]),
+    ("ADR-MED", "Mediation session, outcome unknown.", "event-kind", None, None, []),
+    ("RESERVE", "Carrier's internal reserve estimate for budget tracking.", "reserve-category", None, None, []),
+]
+
+
+def define(book, record):
+    code, definition, part, target, relation, others = record
+    book["codes"].append({"code": code, "definition": definition, "components": [part, *others]})
+    mapped = [{"part": part, "target": target, "relation": relation}] if target else []
+    book["maps"].append({"id": "map-" + code.lower(), "code": code, "components": mapped,
+                         "unmapped": list(others) if target else [part, *others],
+                         "review_status": "synthetic-verified",
+                         "rationale": "Synthetic exercise. Map only the explicitly described component; retain every residual."})
+
+
+def assign(book, code, suffix, date):
+    book["assignments"].append({"id": "a-" + suffix, "code": code, "source_revision": book["version"],
+                                "engagement": "matter-" + suffix, "effective": date, "observed": date})
+
+
+def dictionaries():
+    _, vocabulary, first, _ = inputs()
+    first["mapping_version"] = "rehearsal-reviewed-1"
+    for entry in ADDITIONS:
+        define(first, entry)
+    for code in ["APPEAL-X", "DOC-ALT", *[entry[0] for entry in ADDITIONS]]:
+        assign(first, code, code.lower(), "2026-11-01")
+    assign(first, "FLEET-TORT", "second-fleet", "2026-11-10")
+    second = deepcopy(first)
+    second["version"] = NEW
+    second["assignments"] = []
+    # The fictional firm repurposes DP-LOG and replaces its retired fleet code.
+    for key in ["codes", "maps"]:
+        second[key] = [r for r in second[key] if r["code"] not in {"DP-LOG", "FLEET-TORT"}]
+    define(second, ("DP-LOG", "A deposition examination took place; the entry does not establish a transcript.",
+                    "event-kind", None, None, []))
+    define(second, ("FLEET-LIT", "Litigation over a fleet vehicle collision.", "practice-kind",
+                    "practice-transport", "broader-target", []))
+    for suffix, code in [("new-exam", "DP-LOG"), ("new-transcript", "DOC-17"), ("new-fleet", "FLEET-LIT"),
+                         ("new-carrier", "CARR-COV"), ("new-mediation", "ADR-MED")]:
+        assign(second, code, suffix, "2027-01-15")
+    return Vocabulary(vocabulary), first, second
+
+
+def check(actual, expected, label):
+    if actual != expected:
+        raise ValueError(f"{label}: expected {expected!r}, got {actual!r}")
+
+
+def checksum(data):
+    return sha256(json.dumps(data, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+def project(books, vocabulary):
+    rows, engines = {}, {}
+    for book in books:
+        engine = Crosswalk(book, vocabulary, {a["engagement"] for a in book["assignments"]})
+        engines[book["version"]] = engine
+        for a in book["assignments"]:
+            if a["id"] in rows:
+                raise ValueError("duplicate assignment identity across dictionaries")
+            rows[a["id"]] = engine.derive(a)
+    return rows, engines
+
+
+def practice_report(projection):
+    return Counter((r["assignment"]["source_revision"], r["assignment"]["code"]) for r in projection.values())
+
+
+def run():
+    vocab, first, second = dictionaries()
+    source_rows = first["assignments"] + second["assignments"]
+    original_hash = checksum(sorted(source_rows, key=lambda r: r["id"]))
+    original, engines = project([first, second], vocab)
+    # Independently enumerated expected report, including codes with identical targets.
+    expected_old = "DOC-17 WORK-DEP PREM-NSEC PROP-COV CARR-COV PRIV-AD APPEAL-X GEN-DD DOC-ALT FLEET-TORT FLEET-TORT GL-WALK EMP-WAGE DUTY-OP DELAY-DX CITY-TORT GC-DES DP-LOG EEOC-POS ADR-MED RESERVE".split()
+    expected_new = "DP-LOG DOC-17 FLEET-LIT CARR-COV ADR-MED".split()
+    expected_report = Counter([(OLD, c) for c in expected_old] + [(NEW, c) for c in expected_new])
+    check(practice_report(original), expected_report, "source-revision report")
+    check([r["target"] for r in original["a-dp-log"]["targets"]], ["document-deposition"],
+          "earlier reviewed transcript definition remains searchable")
+    for assignment, residual in [("a-new-exam","event-kind"), ("a-delay-dx","issue-kind")]:
+        result = original[assignment]
+        check(result["status"], "needs-review", "unresolved source meaning remains reviewable")
+        check(result["targets"], [], "insufficient meaning must not create search targets")
+        check(result["unmapped_components"], [residual], "record unproved component")
+    check(original["a-new-exam"]["assignment"]["source_revision"], NEW, "preserve revised code version")
+    check(original["a-new-exam"]["assignment"]["code"], "DP-LOG", "preserve unresolved source code")
+    for book in (first, second):
+        delay = engines[book["version"]].derive(dict(original["a-delay-dx"]["assignment"], source_revision=book["version"]))
+        check((delay["status"], delay["targets"]), ("needs-review", []), "both dictionary revisions hold the delayed-diagnosis code")
+    check(engines[NEW].derive(original["a-dp-log"]["assignment"])["status"],
+          "source-version-unavailable", "wrong-version use")
+    inadmissible = dict(original["a-new-fleet"]["assignment"], code="FLEET-TORT")
+    check(engines[NEW].derive(inadmissible)["status"], "unknown-code", "retired code on a new assignment")
+    check(original["a-new-carrier"]["unmapped_components"], ["billing-party"], "billing party remains residual")
+    check([t["target"] for t in original["a-new-carrier"]["targets"]], ["practice-coverage"], "no representation inferred")
+    for identity in ["a-adr-med", "a-eeoc-pos", "a-reserve"]:
+        check(original[identity]["targets"], [], "no guessed official target")
+    check(engines[OLD].reverse(["document-deposition"]), {"status": "needs-review",
+          "candidates": ["DOC-17", "DOC-ALT", "DP-LOG"]}, "lossy inverse")
+    check(engines[OLD].reverse(["work-deposition"]),
+          {"status": "exact-round-trip", "candidates": ["WORK-DEP"]}, "unique exact inverse")
+
+    repaired = deepcopy(first)
+    repaired["mapping_version"] = "rehearsal-withdraw-fleet"
+    next(r for r in repaired["maps"] if r["code"] == "FLEET-TORT")["review_status"] = "withdrawn"
+    revised, _ = project([repaired, second], vocab)
+    changed_search = sorted(k for k in original if original[k]["targets"] != revised[k]["targets"])
+    check(changed_search, ["a-fleet-tort", "a-second-fleet"], "impact radius")
+    check(practice_report(revised), expected_report, "historical totals under withdrawn mapping")
+    # Actually serialize both revisions and restore the old projection by version.
+    with TemporaryDirectory() as tmp:
+        temp = Path(tmp)
+        for name, rows in [("release-a", original), ("release-b", revised)]:
+            (temp / (name + ".json")).write_text(json.dumps(rows), encoding="utf-8")
+        checks = []
+        for version in ["release-a", "release-b", "release-a"]:
+            (temp / "active").write_text(version, encoding="utf-8")
+            name = (temp / "active").read_text(encoding="utf-8")
+            active = json.loads((temp / (name + ".json")).read_text(encoding="utf-8"))
+            check(practice_report(active), expected_report, "report from active projection")
+            check(checksum(sorted([r["assignment"] for r in active.values()], key=lambda r:r["id"])),
+                  original_hash, "retained complete source assignments")
+            checks.append(checksum(active))
+        if checks[0] == checks[1] or checks[0] != checks[2]:
+            raise ValueError("withdrawal or rollback failed")
+    return {"scope": "synthetic rehearsal; target scheme is the local reference vocabulary",
+            "semantic_review": {
+                "DELAY-DX": "Retain diagnosis delay and injury. The unchanged source definition does not assert breach of the professional standard of care required by the local malpractice target.",
+                "DP-LOG": "Old definition supports a written transcript. The new definition lacks the local deposition target's express recorded, sworn testimony outside trial. Retain the new code as unresolved.",
+                "DUTY-OP": "Maps only the named duty-to-defend issue. The assignment establishes neither the result nor representation."},
+            "distinct_code_strings": len(set(expected_old+expected_new)), "dictionary_sizes": [len(first["codes"]),len(second["codes"])],
+            "dictionary_versions": [OLD,NEW], "assignments": len(source_rows),
+            "derived_statuses_original": dict(Counter(v["status"] for v in original.values())),
+            "lossy_inverse": engines[OLD].reverse(["document-deposition"]),
+            "withdrawal_changed_target_sets": changed_search, "original_assignment_digest": original_hash,
+            "projection_digests_before_withdrawn_restored": checks,
+            "historical_report": {v:dict(sorted(Counter(expected_old if v==OLD else expected_new).items())) for v in (OLD,NEW)},
+            "checks_passed": True, "limitations": ["No FMG codebook, billing system or document access.",
+            "Tests fixture-level mapping mechanics and manually specified examples. SALI equivalence, FMG code usage and real migration quality require separate evidence.",
+            "Rollback uses local serialized fixture snapshots; source system and production deployment were not exercised."]}
+
+
+if __name__ == "__main__":
+    print(json.dumps(run(), indent=2))

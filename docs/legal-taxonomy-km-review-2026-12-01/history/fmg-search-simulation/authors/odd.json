@@ -1,0 +1,678 @@
+[
+  {
+    "group": 29,
+    "source": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+    "basis": "Public FMG service description covers financial services.",
+    "questions": [
+      "Who has defended banks against borrower claims over lending terms or charges?",
+      "Has anyone handled bank financing advice before closing?",
+      "Who advised a lender on a workout after a borrower defaulted?"
+    ],
+    "matters": [
+      "A bank appeared only as loss payee on a warehouse property claim; no lending dispute or financing advice arose.",
+      "Counsel reviewed financing documents for a bank before closing.",
+      "Bank defended a borrower’s suit over fees under a commercial loan.",
+      "After a borrower missed payments, counsel advised a bank on restructuring the outstanding commercial loan."
+    ],
+    "expected": [
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "Pre-closing financing advice tests transactional work alongside lender disputes."
+  },
+  {
+    "group": 31,
+    "source": "https://www.fmglaw.com/practices/construction-and-design-law/",
+    "basis": "Public FMG service description covers construction and design.",
+    "questions": [
+      "Has anyone handled design professional claims?",
+      "Has anyone handled construction contract advice before work starts?",
+      "Who defended a contractor accused of deficient construction work?"
+    ],
+    "matters": [
+      "Counsel advised an engineering firm on negotiating a maintenance agreement for a completed building; design liability was not disputed.",
+      "Engineer defended a claim that structural plans caused building defects.",
+      "Contractor negotiated project terms before construction commenced.",
+      "A general contractor defended allegations that improper installation caused water intrusion at an apartment building."
+    ],
+    "expected": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "Negotiating project terms tests construction counsel work before physical work begins."
+  },
+  {
+    "group": 33,
+    "source": "https://www.fmglaw.com/practices/government-law/",
+    "basis": "Public FMG service description covers government and education.",
+    "questions": [
+      "Has anyone handled local government civil disputes?",
+      "Has anyone handled public school disputes?",
+      "Who advised a county on a public program before a lawsuit was filed?"
+    ],
+    "matters": [
+      "Counsel represented a city employee individually in a disciplinary hearing; the city retained separate counsel.",
+      "County officials sought counsel on changes to a public benefit program before any recipient brought a lawsuit.",
+      "City defended a civil claim concerning a public recreational facility.",
+      "School district handled a student dispute with administrators."
+    ],
+    "expected": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "A student dispute tests the education work of counsel to public entities."
+  },
+  {
+    "group": 35,
+    "source": "https://www.fmglaw.com/practices/healthcare/",
+    "basis": "Public FMG service description covers healthcare and aging services.",
+    "questions": [
+      "Who has defended a hospital against a patient injury claim?",
+      "Has anyone handled long-term care claims?",
+      "Who advised a healthcare operator about its management responsibilities?"
+    ],
+    "matters": [
+      "Hospital defended a patient injury suit alleging delayed treatment.",
+      "Counsel advised a healthcare organization on management responsibilities before a patient brought any claim.",
+      "A physician sought contract advice about joining a hospital; there was no patient injury or management engagement.",
+      "Nursing home defended allegations concerning a resident’s care."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "A nursing home resident claim tests the aging-services side of healthcare work."
+  },
+  {
+    "group": 37,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+    "basis": "Public FMG service description covers labor and employment.",
+    "questions": [
+      "Has anyone handled unpaid overtime defense?",
+      "Has anyone handled workplace disability accommodation advice?",
+      "Who advised an employer facing a workplace safety inspection?"
+    ],
+    "matters": [
+      "Retailer defended an employee’s unpaid overtime allegations.",
+      "Counsel advised a manufacturer after a workplace safety inspector cited conditions at its plant.",
+      "Employer sought advice on accommodating a worker’s disability.",
+      "A worker sought individual advice on a severance agreement; counsel did not represent the employer."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "Disability accommodation advice tests counseling within employment practice."
+  },
+  {
+    "group": 39,
+    "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+    "basis": "Public FMG service description covers professional liability.",
+    "questions": [
+      "Has anyone handled claims against lawyers for professional mistakes?",
+      "Has anyone handled accountant liability claims?",
+      "Who advised a real estate professional on reducing liability risk?"
+    ],
+    "matters": [
+      "A property broker sought counsel on reducing exposure arising from its professional services before a client complained.",
+      "Accountant defended a customer’s claim of professional errors.",
+      "An architect requested a lease review for its office; counsel gave no professional risk advice and no negligence claim arose.",
+      "Law firm defended a former client’s missed-deadline claim."
+    ],
+    "expected": [
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "An accountant’s defense tests a distinct professional-client population."
+  },
+  {
+    "group": 41,
+    "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+    "basis": "Public FMG service description covers accountants professional liability.",
+    "questions": [
+      "Who defended an accounting firm against a claim arising from an audit?",
+      "Who advised an accounting firm responding to a regulator’s inquiry?",
+      "Who defended a tax preparer against an allegation of a defective return?"
+    ],
+    "matters": [
+      "A tax preparation firm defended a client’s suit alleging an incorrectly prepared return resulted in penalties.",
+      "An accounting firm defended allegations that an inaccurate audit caused a lender to suffer financial losses.",
+      "An accounting practice retained counsel to respond to a regulator’s inquiry concerning its audit procedures.",
+      "An accountant’s client disputed an invoice for office rent; the accountant’s professional services were not challenged."
+    ],
+    "expected": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "A regulator inquiry tests advice to accountants outside a private damages suit."
+  },
+  {
+    "group": 43,
+    "source": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+    "basis": "Public FMG service description covers aging services and long-term care.",
+    "questions": [
+      "Has anyone handled resident care claims against nursing facilities?",
+      "Has anyone handled advice for senior living operators before a claim?",
+      "Who advised a long-term care facility after a resident care complaint?"
+    ],
+    "matters": [
+      "A senior living facility negotiated a building lease; no resident care issue or facility operations advice was involved.",
+      "Counsel advised a nursing facility after a resident’s family complained about the resident’s care, before suit was filed.",
+      "Nursing facility defended a claim that inadequate care injured a resident.",
+      "Assisted living operator requested advice before any resident suit."
+    ],
+    "expected": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "Pre-suit operator advice tests counseling for long-term care organizations."
+  },
+  {
+    "group": 45,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+    "basis": "Public FMG service description covers aviation.",
+    "questions": [
+      "Has anyone handled aircraft accident injury defense?",
+      "Who defended an aviation operator against a hangar damage claim?",
+      "Who pursued recovery for damage to a hangar following an aircraft ground incident?"
+    ],
+    "matters": [
+      "An aviation operator defended a hangar owner’s property claim after its aircraft struck the building on the ground.",
+      "An airline negotiated a hangar lease before any accident or property damage claim.",
+      "An aviation insurer pursued a property recovery claim after an aircraft struck and damaged a hangar during ground movement.",
+      "Aircraft operator defended passenger injury claims following a landing incident."
+    ],
+    "expected": [
+      [
+        3
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "A hangar claim tests ground damage involving aviation operations."
+  },
+  {
+    "group": 47,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+    "basis": "Public FMG service description covers cyber risk management.",
+    "questions": [
+      "Has anyone handled privacy compliance work before a breach?",
+      "Has anyone handled cyber incident preparedness advice?",
+      "Who advised on cyber compliance before any security incident?"
+    ],
+    "matters": [
+      "Business requested privacy compliance review before any security compromise.",
+      "A company purchased cyber insurance after a broker presentation; no compliance review or security incident was reported.",
+      "Counsel assessed a company’s personal information safeguards against its compliance obligations before any known intrusion.",
+      "Organization assessed readiness for future security incidents with counsel."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "Incident readiness tests preventive cyber risk work before a known breach."
+  },
+  {
+    "group": 49,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+    "basis": "Public FMG service description covers data breach response.",
+    "questions": [
+      "Has anyone handled actual data breach response?",
+      "Has anyone handled employee records exposed by unauthorized access?",
+      "Who coordinated investigation of unauthorized access to employee records?"
+    ],
+    "matters": [
+      "After an intruder accessed personnel files, counsel coordinated an employer’s investigation and response.",
+      "Counsel coordinated response after intruders accessed customer records.",
+      "A company received an extortion email but confirmed no unauthorized access or exposure; counsel reviewed its insurance policy.",
+      "Employer sought help after unauthorized access exposed personnel files."
+    ],
+    "expected": [
+      [
+        1,
+        3
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "Exposure of personnel records tests incident response beyond customer information."
+  },
+  {
+    "group": 51,
+    "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+    "basis": "Public FMG service description covers electronic discovery and records management.",
+    "questions": [
+      "Has anyone handled electronic discovery assistance?",
+      "Has anyone handled records management before litigation?",
+      "Who advised on preserving electronic evidence when litigation was anticipated?"
+    ],
+    "matters": [
+      "A company negotiated a document storage vendor contract; it sought neither litigation discovery assistance nor records management advice.",
+      "Organization sought electronic records management advice before any lawsuit.",
+      "Counsel helped collect and review electronic documents in pending litigation.",
+      "Counsel instructed a business to preserve relevant employee emails after a credible lawsuit threat, before a complaint was filed."
+    ],
+    "expected": [
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "Pre-suit records management tests work outside active discovery."
+  },
+  {
+    "group": 53,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+    "basis": "Public FMG service description covers employment restrictive covenants.",
+    "questions": [
+      "Has anyone handled enforcement of former employee restrictions?",
+      "Has anyone handled drafting advice on a noncompetition agreement?",
+      "Who defended a former employee against an employer’s noncompete enforcement claim?"
+    ],
+    "matters": [
+      "An employer sued over a former employee’s unpaid personal loan; no employment restriction or wage issue was asserted.",
+      "A departing sales manager retained counsel to defend the former employer’s lawsuit seeking enforcement of a noncompetition agreement.",
+      "Company reviewed a proposed noncompetition agreement before hiring.",
+      "Employer sought enforcement of a former employee’s post-employment restriction."
+    ],
+    "expected": [
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "Review before hiring tests restrictive covenant counseling before enforcement."
+  },
+  {
+    "group": 55,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+    "basis": "Public FMG service description covers employee benefits.",
+    "questions": [
+      "Has anyone handled employee benefit plan disputes?",
+      "Has anyone handled benefit administration advice?",
+      "Who represented a participant seeking benefits under an employer plan?"
+    ],
+    "matters": [
+      "Plan administrator defended a participant’s claim for plan benefits.",
+      "A participant retained counsel to challenge a plan administrator’s denial of a claim for employer-sponsored benefits.",
+      "Employer requested benefit plan administration guidance before any claim.",
+      "A plan participant asked personal counsel to review a divorce settlement; no plan benefits were disputed or administered."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "Administration advice tests benefit-plan counseling without a participant dispute."
+  },
+  {
+    "group": 57,
+    "source": "https://www.fmglaw.com/practices/financial-services-and-banking/financial-services/",
+    "basis": "Public FMG service description covers financial services.",
+    "questions": [
+      "Who defended a financial services company against a customer fee claim?",
+      "Who advised a financial services company responding to a nonparty subpoena?",
+      "Who represented a securities broker facing a customer arbitration?"
+    ],
+    "matters": [
+      "A payment company sought counsel to respond to a subpoena for records in another business’s lawsuit.",
+      "A payment processor defended a customer lawsuit alleging improper transaction charges under its service agreement.",
+      "A bank was named only as a loss payee in a building insurance claim; it faced no financing dispute or transaction.",
+      "A brokerage firm defended a customer’s FINRA arbitration alleging unsuitable investment recommendations."
+    ],
+    "expected": [
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "A nonparty subpoena tests counsel’s assistance to financial services companies outside merits defense."
+  },
+  {
+    "group": 59,
+    "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+    "basis": "Public FMG service description covers homeowners associations.",
+    "questions": [
+      "Has anyone handled claims against homeowners associations?",
+      "Has anyone handled association advice before litigation?",
+      "Who defended an association manager against an owner’s claim about maintenance decisions?"
+    ],
+    "matters": [
+      "Homeowners association defended residents’ claims about board decisions.",
+      "Association requested governance advice before any owner sued.",
+      "An individual homeowner disputed a renovation invoice with a contractor; the association was not involved.",
+      "An association’s management company defended an owner’s claim that it mishandled requests for common-area repairs."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "Pre-suit governance advice tests association counseling beyond owner litigation."
+  },
+  {
+    "group": 61,
+    "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/intellectual-property-2/",
+    "basis": "Public FMG service description covers intellectual property.",
+    "questions": [
+      "Who has litigated a dispute over intellectual property rights?",
+      "Has anyone handled claims brought by software companies against competitors?",
+      "Who negotiated permission to use another company’s intellectual property?"
+    ],
+    "matters": [
+      "A company licensed intellectual property to a supplier without any dispute; counsel negotiated the agreement.",
+      "Software business sued a rival for misuse of its intellectual property.",
+      "Counsel negotiated a license allowing a manufacturer to use another company’s protected technology in its products.",
+      "Company defended a competitor’s claim over use of protected intellectual property."
+    ],
+    "expected": [
+      [
+        1,
+        3
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "A software company as claimant tests intellectual property litigation on the asserting side."
+  },
+  {
+    "group": 63,
+    "source": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+    "basis": "Public FMG service description covers life sciences.",
+    "questions": [
+      "Who defended a device maker against a product injury claim?",
+      "Who advised a life sciences company responding to a regulator?",
+      "Who advised a medical device sponsor about clinical trial consent?"
+    ],
+    "matters": [
+      "A life sciences employee sought personal advice about a home purchase, unrelated to the employer’s operations or products.",
+      "A pharmaceutical company retained counsel to respond to a regulator’s inquiry about its product operations.",
+      "Counsel advised a device maker on participant consent documents for a proposed clinical investigation before enrollment began.",
+      "A medical device manufacturer defended a patient’s claim that an allegedly defective implant caused injury."
+    ],
+    "expected": [
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "edge_basis": "A regulator inquiry tests life sciences advice outside product injury litigation."
+  },
+  {
+    "group": 65,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+    "basis": "Public FMG service description covers media.",
+    "questions": [
+      "Has anyone handled claims arising from published content?",
+      "Has anyone handled prepublication legal review?",
+      "Who represented a newsroom responding to a subpoena for reporting materials?"
+    ],
+    "matters": [
+      "A news organization retained counsel to respond to a subpoena demanding a reporter’s unpublished interview notes.",
+      "A publisher negotiated office space for its newsroom; the matter involved no content review or publication claim.",
+      "Publisher defended a civil claim arising from content about a local business.",
+      "Media company requested legal review of proposed content before publication."
+    ],
+    "expected": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "Prepublication review tests media counseling before content is released."
+  },
+  {
+    "group": 67,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+    "basis": "Public FMG service description covers products liability.",
+    "questions": [
+      "Has anyone handled defective product injury defense?",
+      "Has anyone handled product defect property damage without injury?",
+      "Who defended a distributor in a defective equipment property damage claim?"
+    ],
+    "matters": [
+      "A manufacturer negotiated an equipment purchase before any defect, damage, or injury was reported.",
+      "A distributor defended allegations that defective industrial equipment damaged a customer’s warehouse; no personal injury was alleged.",
+      "Manufacturer defended a consumer’s claim that an appliance caused burns.",
+      "Supplier defended a defective equipment property damage claim without personal injury."
+    ],
+    "expected": [
+      [
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "Property damage without injury tests a different products liability loss."
+  },
+  {
+    "group": 69,
+    "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+    "basis": "Public FMG service description covers real estate professional liability.",
+    "questions": [
+      "Has anyone handled real estate professional negligence claims?",
+      "Has anyone handled preventive advice for real estate brokers?",
+      "Who defended a real estate agent against a buyer’s disclosure claim?"
+    ],
+    "matters": [
+      "An agent defended a purchaser’s claim that the agent failed to disclose known property conditions during a sale.",
+      "Real estate agent defended a buyer’s claim of professional errors.",
+      "A broker negotiated its own office lease; no client alleged deficient real estate services and no risk review was requested.",
+      "Broker sought professional risk advice before any complaint."
+    ],
+    "expected": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "Preventive broker advice tests professional liability counseling before a claim."
+  },
+  {
+    "group": 71,
+    "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+    "basis": "Public FMG service description covers sexual misconduct and human trafficking.",
+    "questions": [
+      "Has anyone handled hospitality trafficking civil claims?",
+      "Has anyone handled organizational defense of sexual misconduct claims?",
+      "Who represented a hospitality business facing a civil trafficking allegation?"
+    ],
+    "matters": [
+      "A motel retained counsel to defend a civil complaint alleging it overlooked trafficking activity on the property.",
+      "Hotel defended a civil claim alleging trafficking on its premises.",
+      "Organization defended a civil claim alleging sexual misconduct by a staff member.",
+      "A hotel sought counsel to review its premises safety policies before any guest injury or misconduct allegation."
+    ],
+    "expected": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "edge_basis": "A claim against an organization tests sexual misconduct defense alongside trafficking allegations."
+  },
+  {
+    "group": 73,
+    "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+    "basis": "Public FMG service description covers transactional risks insurance.",
+    "questions": [
+      "Has anyone handled representations and warranties insurance coverage advice?",
+      "Who advised an insurer assessing a post-closing warranty claim?",
+      "Who advised an insured buyer on giving notice under a warranty policy after closing?"
+    ],
+    "matters": [
+      "An insurer reviewed a proposed policy wording for an acquisition; no buyer claim or representation dispute had arisen.",
+      "After an acquisition closed, counsel advised the insured buyer on notifying its warranty insurer of a possible breach.",
+      "An insurer sought counsel’s assessment of an acquisition buyer’s claim that a seller’s financial representation was inaccurate.",
+      "Insurer requested advice on a representations and warranties policy after a buyer claim."
+    ],
+    "expected": [
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "edge_basis": "Insurer assessment after closing tests warranty coverage work after a transaction."
+  },
+  {
+    "group": 75,
+    "source": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+    "basis": "Public FMG service description covers wage and hour.",
+    "questions": [
+      "Has anyone handled unpaid overtime claims?",
+      "Has anyone handled group claims for unpaid work?",
+      "Who advised an employer on classifying workers for overtime purposes?"
+    ],
+    "matters": [
+      "Company defended a former employee’s claim for unpaid overtime.",
+      "Several workers sued an employer over unpaid time worked.",
+      "An employer sought advice on payroll procedures before any worker alleged unpaid compensation or brought a claim.",
+      "A company sought counsel’s advice on whether its salaried supervisors qualified for an overtime exemption before a claim arose."
+    ],
+    "expected": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "edge_basis": "A group wage claim tests multiple employees rather than a single claimant."
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-11-25",
+  "geography_vintage": 2020,
+  "input_sha256": {
+    "locations.csv.gz": "38a0c71f215629d4dcc693e121ed7c9b8b950dc831ea0b78dcb8f3a169ae8b7b",
+    "practice-noncourt.json": "0e2f934107416fdce6585ef89708e8f0f12c4b5912160c238c32ad908c3bdea0",
+    "jurisdictions.json": "7354dead64ac84cd42e5e062d5335ef1a083bd32450cb55e3fbb55ec9af1f9ea",
+    "query_index.py": "56f2f304de4223460ab5307061c70f9b50236ff3740c7fd24bc0d2f4f979bc7e",
+    "place_county.csv.gz": "795e653ac66a570bf974d4620b53f616f15d611973083f9b4c128130c38d7409",
+    "item-interpretations.json": "e18c605ae562ac8ddb2341c966a76e1efa5c3dd07854561d13aaa9a2bd9af833",
+    "generate.py": "901fd0b9b701d70094aeeff09882d48e88d5c0da7967e5a32d2cb292abe8ef88"
+  },
+  "profiles": 56,
+  "locations": 72117,
+  "families": 22,
+  "roles": [
+    "hearing",
+    "site",
+    "residence",
+    "business",
+    "filing"
+  ],
+  "order": "lexicographic (group, family id, item); location_id; location role in displayed order",
+  "place_county_order": "same edge and role order; locations sorted by (county_id,place_id)",
+  "count_unit": "unique dimension tuple per mode; the listed subset is contained in all",
+  "results": {
+    "listed": {
+      "edge_count": 270,
+      "numbered_candidates": 97357950,
+      "candidates_per_role": 19471590,
+      "rank_roundtrips": 72656,
+      "explicit_place_county_basis": {
+        "relationships": 33618,
+        "numbered_candidates": 45384300,
+        "candidates_per_role": 9076860,
+        "relationships_checked": 33618
+      }
+    },
+    "all": {
+      "edge_count": 2597,
+      "numbered_candidates": 936439245,
+      "candidates_per_role": 187287849,
+      "rank_roundtrips": 77310,
+      "explicit_place_county_basis": {
+        "relationships": 33618,
+        "numbered_candidates": 436529730,
+        "candidates_per_role": 87305946,
+        "relationships_checked": 33618
+      }
+    }
+  },
+  "interpretation": "candidate search design, with no observed matter or venue assignment"
+}

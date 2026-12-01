@@ -1,0 +1,131 @@
+from copy import deepcopy
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import unittest
+
+from sali_default import EngagementView, HERE, SaliDefault, read_bundle
+
+
+PREFIX = "http://lmss.sali.org/"
+TRANSCRIPT = PREFIX + "R9lGDb8R7BEFaHDwz4Qe1vB"
+DEPOSITION = PREFIX + "RCnTNVCQ1VndGxskbMoaLr8"
+NEGLIGENT_SECURITY = PREFIX + "RYXueB4WkoL1GFxKIrWyQ5"
+DUTY_TO_DEFEND = PREFIX + "RBluMnjS1pikwQisQrzYrOn"
+PRIVACY = PREFIX + "R8hJCf4Ih6iuFXsxeK7e6zU"
+APPEAL = PREFIX + "RBKT1I6J8ce2Gs6xwwFcUTr"
+
+
+class DefaultSearchTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.owl = Path(os.environ["LAWFIRM_TAXONOMY_SALI_OWL"])
+        cls.records = read_bundle(HERE / "sali-default.assignments.json")
+        cls.model = SaliDefault(cls.owl, records=cls.records)
+        cls.view = EngagementView(cls.model.bundle, "2026-06-20")
+
+    def with_edit(self, mutate):
+        records = deepcopy(self.records)
+        mutate(records)
+        return SaliDefault(self.owl, records=records, catalog=self.model.catalog)
+
+    def hits(self, iri, **kwargs):
+        return self.model.search(iri, self.view, **kwargs)["matches"]
+
+    def test_default_uses_official_ids_and_legacy_is_explicit(self):
+        for profile in ([], ["--profile", "legacy"]):
+            command = [sys.executable, "-B", str(HERE / "sali_default.py"),
+                       "--sali-owl", str(self.owl), *profile]
+            out = json.loads(subprocess.check_output(command, cwd=HERE, text=True, encoding="utf-8"))
+            if profile:
+                self.assertEqual(["underlying-defense"], out["search"]["deposition_document"])
+            else:
+                self.assertEqual("sali", out["profile"])
+                self.assertEqual(6, len(out["searches"]))
+                self.assertTrue(all(row["term"]["id"].startswith(PREFIX) for row in out["searches"]))
+
+    def test_transcript_and_event_remain_distinct_and_unscoped(self):
+        self.assertEqual("underlying-defense", self.hits(TRANSCRIPT)[0]["engagement"])
+        self.assertEqual("coverage-declaration", self.hits(DEPOSITION)[0]["engagement"])
+        self.assertEqual([], self.hits(TRANSCRIPT, proceeding="tort-trial"))
+        match, = self.hits(TRANSCRIPT, firm="our-firm", client="hotel")
+        self.assertEqual(["a-transcript"], match["evidence"])
+        self.assertEqual(["defense-letter"], match["representation_evidence"])
+
+    def test_claim_and_duty_are_evidence_scoped(self):
+        match, = self.hits(NEGLIGENT_SECURITY, firm="our-firm", client="hotel",
+                           proceeding="tort-trial")
+        self.assertEqual(["defense-letter", "trial-pleading"], match["evidence"])
+        self.assertEqual([], self.hits(NEGLIGENT_SECURITY, firm="our-firm", client="carrier"))
+        self.assertEqual([], self.hits(NEGLIGENT_SECURITY, proceeding="coverage-trial"))
+        self.assertEqual([], self.hits(DUTY_TO_DEFEND, firm="our-firm", client="carrier"))
+        self.assertEqual("coverage-trial",
+                         self.hits(DUTY_TO_DEFEND, firm="outside-firm", client="carrier")[0]["proceeding"])
+
+    def test_appeal_and_advice_do_not_become_tort_trial_results(self):
+        self.assertEqual("tort-appeal", self.hits(APPEAL)[0]["proceeding"])
+        self.assertEqual([], self.hits(APPEAL, proceeding="tort-trial"))
+        self.assertEqual("notice-advice", self.hits(PRIVACY)[0]["engagement"])
+        self.assertEqual([], self.hits(PRIVACY, proceeding="tort-trial"))
+
+    def test_evidence_cutoff_and_counsel_transfer(self):
+        prior = EngagementView(self.model.bundle, "2026-06-20", known_by="2026-06-04")
+        self.assertEqual([], self.model.search(TRANSCRIPT, prior)["matches"])
+        current = EngagementView(self.model.bundle, "2026-08-01")
+        self.assertEqual([], self.model.search(NEGLIGENT_SECURITY, current,
+                                               firm="our-firm", client="hotel")["matches"])
+        after = EngagementView(self.model.bundle, "2026-08-01", known_by="2026-06-20")
+        self.assertNotEqual([], self.model.search(NEGLIGENT_SECURITY, after,
+                                                  firm="our-firm", client="hotel")["matches"])
+
+    def test_proposal_and_restricted_records_do_not_leak_between_scopes(self):
+        def revise(records):
+            row = records["assignments"][0]
+            row["basis"] = "inferred"
+            row["review"] = "proposed"
+        pending = self.with_edit(revise)
+        result = pending.search(NEGLIGENT_SECURITY, self.view, proceeding="tort-trial")
+        self.assertEqual([], result["matches"])
+        self.assertEqual(["hotel-negligent-security"], result["pending_review"])
+        other = pending.search(NEGLIGENT_SECURITY, self.view, proceeding="coverage-trial")
+        self.assertEqual([], other["pending_review"])
+        def restrict(records):
+            revise(records)
+            records["assignments"][0]["access"] = "restricted"
+        withheld = self.with_edit(restrict)
+        self.assertEqual([], withheld.search(NEGLIGENT_SECURITY, self.view)["pending_review"])
+
+    def test_valid_but_unreviewed_claim_iri_does_not_inherit_review(self):
+        replaced = self.with_edit(lambda r: r["assignments"][0].update(iri=DUTY_TO_DEFEND))
+        out = replaced.search(DUTY_TO_DEFEND, self.view, firm="our-firm", client="hotel", proceeding="tort-trial")
+        self.assertEqual([], out["matches"])
+        self.assertEqual(["hotel-negligent-security"], out["pending_review"])
+
+    def test_disputed_representation_withholds_the_match(self):
+        def dispute(records):
+            row = deepcopy(records["representation"][1])
+            row["status"] = "disputed"
+            records["representation"].append(row)
+        disputed = self.with_edit(dispute)
+        out = disputed.search(NEGLIGENT_SECURITY, self.view, firm="our-firm", client="hotel")
+        self.assertEqual([], out["matches"])
+
+    def test_claim_and_role_assignments_fail_on_invalid_evidence(self):
+        with self.assertRaisesRegex(ValueError, "outside its engagement"):
+            self.with_edit(lambda r: r["assignments"][0].update(proceeding="coverage-trial"))
+        with self.assertRaisesRegex(ValueError, "outside its declared facet"):
+            self.with_edit(lambda r: r["assignments"][0].update(iri=TRANSCRIPT))
+        with self.assertRaisesRegex(ValueError, "requires a pleading or court docket"):
+            self.with_edit(lambda r: r["assignments"][1].update(evidence=["coverage-letter"]))
+        with self.assertRaisesRegex(ValueError, "unknown engagement or evidence"):
+            self.with_edit(lambda r: r["representation"][0].update(evidence=["foreign-engagement"]))
+        for source in ["declaratory-docket", "appeal-docket"]:
+            with self.subTest(source=source):
+                with self.assertRaisesRegex(ValueError, "evidence outside its engagement or proceeding"):
+                    self.with_edit(lambda r: r["assignments"][0].update(evidence=[source]))
+        with self.assertRaisesRegex(ValueError, "lacks shared evidence"):
+            self.with_edit(lambda r: r["representation"][1].update(firm="outside-firm"))
+        with self.assertRaisesRegex(ValueError, "both the firm and the client"):
+            self.hits(TRANSCRIPT, firm="our-firm")

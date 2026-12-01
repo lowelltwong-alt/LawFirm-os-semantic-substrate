@@ -1,0 +1,193 @@
+import copy
+import json
+from pathlib import Path
+import unittest
+from rdflib import Graph, URIRef
+from rdflib.namespace import PROV
+from matter_proof import MatterProof
+from proof_graph import EX, project, serialize, independent_check, validate_graph
+
+FIXTURE = json.loads(Path(__file__).with_name('matter-proof-example.json').read_text(encoding='utf-8'))
+
+class PortableProofTests(unittest.TestCase):
+    def setUp(self):
+        self.cases = copy.deepcopy(FIXTURE['cases'])
+        self.request = copy.deepcopy(FIXTURE['query'])
+        self.result = MatterProof(self.cases).verify(**self.request)
+        self.graph = project(self.result)
+
+    def test_parity_and_roundtrip(self):
+        self.assertTrue(independent_check(self.cases, self.request, self.result))
+        for fmt in ('turtle', 'json-ld'):
+            text = serialize(self.graph, fmt)
+            self.assertEqual(text, serialize(self.graph, fmt))
+            parsed = Graph().parse(data=text, format=fmt)
+            self.assertTrue(validate_graph(parsed, self.cases, self.request, self.result))
+            self.assertNotIn('Shore Hotel', text)
+            self.assertNotIn('client-shore', text)
+            self.assertNotIn('negligent security', text)
+
+    def test_semantic_mutations_rejected(self):
+        for pred in (EX.subject, EX.value, EX.resource, EX.proceeding, EX.key, PROV.wasDerivedFrom):
+            with self.subTest(predicate=pred):
+                g = copy.deepcopy(self.graph)
+                triple = next(g.triples((None, pred, None)))
+                g.remove(triple)
+                g.add((triple[0], triple[1], URIRef('urn:forged:swapped')))
+                self.assertFalse(validate_graph(g, self.cases, self.request, self.result))
+
+    def test_source_and_result_tampering_rejected(self):
+        for field in ('subject', 'value', 'resource', 'key'):
+            with self.subTest(field=field):
+                altered = copy.deepcopy(self.cases)
+                altered[1]['assertions'][0][field] = 'wrong'
+                self.assertFalse(validate_graph(self.graph, altered, self.request, self.result))
+        altered = copy.deepcopy(self.cases)
+        altered[1]['proceeding'] = 'other'
+        self.assertFalse(validate_graph(self.graph, altered, self.request, self.result))
+        altered = copy.deepcopy(self.result)
+        altered['requirements'][1]['evidence'][0]['anchor']['start'] += 1
+        self.assertFalse(independent_check(self.cases, self.request, altered))
+        altered = copy.deepcopy(self.result)
+        altered['requirements'][1]['evidence'][0]['assertion']['value'] = 'denied'
+        self.assertFalse(independent_check(self.cases, self.request, altered))
+
+    def test_opposing_outcomes_preserve_parity_and_assertion_values(self):
+        opponent = copy.deepcopy(self.cases[1])
+        opponent['id'] = 'opposing-source'
+        opponent['text'] = opponent['text'].replace('granted', 'denied')
+        fact = opponent['assertions'][0]
+        fact['value'] = 'denied'
+        fact['quote'] = fact['quote'].replace('granted', 'denied')
+        fact['surfaces']['value'] = fact['surfaces']['value'].replace('granted', 'denied')
+        for both, status in ((False, 'unknown'), (True, 'conflict')):
+            with self.subTest(both=both):
+                cases = copy.deepcopy(self.cases)
+                cases[2]['assertions'] = [a for a in cases[2]['assertions'] if a['type'] != 'motion_outcome']
+                if not both:
+                    cases.pop(1)
+                cases.append(copy.deepcopy(opponent))
+                result = MatterProof(cases).verify(**self.request)
+                detail = result['requirements'][1]
+                self.assertEqual(detail['status'], status)
+                self.assertEqual(len(detail['evidence']), 2 if both else 1)
+                graph = project(result)
+                self.assertTrue(validate_graph(graph, cases, self.request, result))
+                for fmt in ('turtle', 'json-ld'):
+                    parsed = Graph().parse(data=serialize(graph, fmt), format=fmt)
+                    self.assertTrue(validate_graph(parsed, cases, self.request, result))
+                forged = copy.deepcopy(graph)
+                triple = next(forged.triples((None, EX.assertion_value, None)))
+                forged.remove(triple)
+                forged.add((triple[0], triple[1], URIRef('urn:forged:outcome')))
+                self.assertFalse(validate_graph(forged, cases, self.request, result))
+
+    def test_other_motion_does_not_inherit_order_link(self):
+        # Same engagement, proceeding and client, with a separately supported M2 outcome.
+        other = copy.deepcopy(self.cases[1])
+        other['id'] = 'motion-m2-source'
+        other['text'] = other['text'].replace('M1', 'M2')
+        fact = other['assertions'][0]
+        fact['resource'] = 'motion-m2'
+        fact['quote'] = fact['quote'].replace('M1', 'M2')
+        fact['surfaces']['resource'] = 'motion M2'
+        cases = self.cases + [other]
+        request = copy.deepcopy(self.request)
+        request['requirements']['requirements'][1]['resource'] = 'motion-m2'
+        request['requirements']['requirements'][-1]['value'] = 'motion-m2'
+        result = MatterProof(cases).verify(**request)
+        self.assertEqual(result['requirements'][1]['status'], 'evidenced')
+        self.assertEqual(result['requirements'][-1]['status'], 'unknown')
+        self.assertEqual(result['status'], 'unverified')
+        self.assertTrue(validate_graph(project(result), cases, request, result))
+
+    def test_order_citation_requires_same_span_outcome_and_rejects_conflict(self):
+        from demo_discovery import select_order_evidence
+        relationship = self.request['requirements']['requirements'][-1]
+        outcome = self.request['requirements']['requirements'][1]
+        chosen = select_order_evidence(self.result, relationship, outcome)
+        self.assertEqual(chosen['source_id'], 'order-source')
+        anchor = chosen['anchor']
+        quote = self.cases[2]['text'][anchor['start']:anchor['end']]
+        self.assertIn('motion M1', quote)
+        self.assertIn('grants motion M1', quote)
+        for mutation in ('missing', 'changed_quote', 'denied'):
+            with self.subTest(mutation=mutation):
+                cases = copy.deepcopy(self.cases)
+                order = cases[2]
+                if mutation == 'missing':
+                    order['assertions'] = [a for a in order['assertions'] if a['type'] != 'motion_outcome']
+                else:
+                    order['text'] = order['text'].replace('grants motion M1', 'denies motion M1')
+                    for assertion in order['assertions']:
+                        assertion['quote'] = order['text']
+                        if mutation == 'denied' and assertion['type'] == 'motion_outcome':
+                            assertion['value'] = 'denied'
+                            assertion['surfaces']['value'] = 'denies'
+                result = MatterProof(cases).verify(**self.request)
+                self.assertTrue(validate_graph(project(result), cases, self.request, result))
+                with self.assertRaises(ValueError): select_order_evidence(result, relationship, outcome)
+
+    def test_malformed_assertions_are_ignored(self):
+        self.cases[1]['assertions'] = None
+        result = MatterProof(self.cases).verify(**self.request)
+        self.assertTrue(validate_graph(project(result), self.cases, self.request, result))
+
+    def test_restricted_rows_excluded(self):
+        restricted = copy.deepcopy(self.cases[0])
+        restricted['access'] = 'restricted'
+        restricted['id'] = 'secret-source'
+        restricted['text'] = 'confidential raw text'
+        self.cases.append(restricted)
+        result = MatterProof(self.cases).verify(**self.request)
+        self.assertTrue(independent_check(self.cases, self.request, result))
+        text = serialize(project(result), 'json-ld')
+        self.assertNotIn('secret-source', text)
+        self.assertNotIn('confidential raw text', text)
+
+    def test_duplicate_cardinality_and_bound_discovery(self):
+        duplicate = self.cases + [copy.deepcopy(self.cases[0])]
+        self.assertFalse(validate_graph(self.graph, duplicate, self.request))
+        self.assertFalse(independent_check(duplicate, self.request, self.result))
+        for cardinality in ('single', 'invalid'):
+            request = copy.deepcopy(self.request)
+            request['requirements']['requirements'][0]['cardinality'] = cardinality
+            result = MatterProof(self.cases).verify(**request)
+            self.assertTrue(validate_graph(project(result), self.cases, request, result))
+            if cardinality == 'invalid':
+                self.assertEqual(result['requirements'][0]['status'], 'unknown')
+        from matter_discovery import discover
+        fixture = json.loads(Path(__file__).with_name('matter-discovery-example.json').read_text(encoding='utf-8'))
+        match = discover(fixture['cases'], fixture['request'])['matches'][0]
+        result = match['proof']
+        request = {k: result[k] for k in ('engagement', 'proceeding', 'as_of', 'known_by')}
+        request['requirements'] = {'op': result['op'], 'subject': result['subject'],
+                                   'requirements': [d['requirement'] for d in result['requirements']]}
+        self.assertTrue(validate_graph(project(result), fixture['cases'], request, result))
+
+class ProofGraphCliTests(unittest.TestCase):
+    def test_bundled_and_explicit_requests_with_bom(self):
+        import subprocess
+        import sys
+        import tempfile
+        here = Path(__file__).resolve().parent
+        bundle = json.loads((here / 'matter-proof-example.json').read_text(encoding='utf-8-sig'))
+        bundle['query']['requirements']['op'] = 'OR'
+        bundle['query']['requirements']['subject'] = 'other-subject'
+        with tempfile.TemporaryDirectory() as tmp:
+            cases = Path(tmp) / 'cases.json'
+            request = Path(tmp) / 'request.json'
+            cases.write_text(json.dumps(bundle), encoding='utf-8-sig')
+            request.write_text(json.dumps(bundle['query']), encoding='utf-8-sig')
+            cmd = [sys.executable, str(here / 'proof_graph.py'), '--cases', str(cases), '--format', 'json-ld']
+            bundled = subprocess.run(cmd, capture_output=True, text=True, check=True)
+            explicit = subprocess.run(cmd + ['--request', str(request)], capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(bundled.stdout), json.loads(explicit.stdout))
+            expected = MatterProof(bundle['cases']).verify(**bundle['query'])
+            self.assertEqual(bundled.stdout, serialize(project(expected), 'json-ld'))
+            self.assertEqual(expected['op'], 'OR')
+            self.assertEqual(expected['subject'], 'other-subject')
+
+
+if __name__ == '__main__':
+    unittest.main()

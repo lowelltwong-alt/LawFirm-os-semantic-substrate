@@ -1,0 +1,54 @@
+"""Bind exact quotations to a specific version of caller-supplied source text.
+
+Offsets count Python Unicode code points, with an inclusive start and exclusive
+end. Text is neither normalized nor line-ending converted. Hashes cover exact
+UTF-8 bytes; strings containing unpaired surrogates cannot be encoded and are
+rejected. The caller is responsible for assigning and authenticating source
+identities and obtaining the text. An anchor proves neither authenticity nor
+legal truth.
+"""
+
+import hashlib
+import json
+
+
+def _digest(value: str) -> str:
+    try:
+        return hashlib.sha256(value.encode("utf-8")).hexdigest()
+    except UnicodeEncodeError as exc:
+        raise ValueError("text must be valid UTF-8 encodable Unicode") from exc
+
+
+def anchor_text(*, source_id: str, text: str, quote: str, start: int | None = None) -> dict:
+    """Return a deterministic, content-free anchor for an exact text span.
+
+    If start is omitted the quotation must occur exactly once, including
+    overlapping occurrences. If supplied, start must point to an exact match.
+    """
+    if not isinstance(source_id, str) or not source_id:
+        raise ValueError("source_id must be a nonempty string")
+    if not isinstance(text, str):
+        raise ValueError("text must be a string")
+    if not isinstance(quote, str) or not quote:
+        raise ValueError("quote must be a nonempty string")
+
+    source_hash = _digest(text)
+    quote_hash = _digest(quote)
+    # Validate source identity too, since the stable id is UTF-8 encoded.
+    _digest(source_id)
+    if start is None:
+        start = text.find(quote)
+        if start < 0:
+            raise ValueError("quote not found")
+        if text.find(quote, start + 1) >= 0:
+            raise ValueError("quote occurs more than once; provide start")
+    elif isinstance(start, bool) or not isinstance(start, int) or start < 0:
+        raise ValueError("start must be a nonnegative integer")
+    if start > len(text) or not text.startswith(quote, start):
+        raise ValueError("quote does not match at start")
+    end = start + len(quote)
+    # JSON array serialization prevents ambiguity between identity fields.
+    identity = json.dumps(["evidence-span-v1", source_id, source_hash, start, end, quote_hash],
+                          ensure_ascii=True, separators=(",", ":"))
+    return {"source_id": source_id, "source_sha256": source_hash, "start": start,
+            "end": end, "quote_sha256": quote_hash, "span_id": _digest(identity)}

@@ -1,0 +1,6 @@
+import subprocess,json,sys,hashlib
+from pathlib import Path
+root=Path.cwd();p=root/'fmg-search-simulation/permutations/public-qa/fix-review';cand=root/'fmg-search-simulation/permutations/public-qa/fix-candidate';r={}
+for name in ['F01-no-proof','F01-attested','F08-attested','F09-attested','F11-attested','contested','superseded','conflict','future-review','F12b-attested','F06past-later-known','F06past-before-end-known','ended-and-known','future-dispute-before-known','future-assertion-correction','past-later-known-superseded']:
+ f=p/('candidate-'+name+'.json');z=subprocess.run([sys.executable,'-B','-m','optional_depth.option','--depth','--role-search',str(f)],cwd=cand,text=True,capture_output=True);o=json.loads(z.stdout) if z.returncode==0 else None;r[name]={'exit':z.returncode,'output':o,'stderr':z.stderr[-1000:]};print(name,z.returncode,'accepted' if o and o['our-broker-defense'] else 'withheld')
+(p/'candidate-after-results.json').write_text(json.dumps(r,indent=2)+'\n',encoding='utf-8')

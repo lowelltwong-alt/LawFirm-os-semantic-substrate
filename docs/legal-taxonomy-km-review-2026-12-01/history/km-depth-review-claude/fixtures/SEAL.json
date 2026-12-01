@@ -1,0 +1,23 @@
+{
+ "sealed_at_utc": "2026-11-25T16:15:53+00:00",
+ "statement": "Records, gold tags, queries, relevance labels, fallback rules and the proposal vocabulary were fixed before any comparison or labeling run. Later files are not covered.",
+ "concept_counts": {
+  "base": 22,
+  "preview": 47,
+  "proposal": 63
+ },
+ "sha256": {
+  "fixtures/holdout-v1.json": "d203ec5749f38516601dde83aac21dbe70c8a035e438118f67eedbad26da21d1",
+  "fixtures/label-key.json": "3c92051ce5d62edbee6ed4dbab0b82bcfa740dfd8c2b3759847fed7e3c9ecee7",
+  "proposal/kmr-composed-vocabulary.json": "7bfc06e06b5721985b486be8630f1f01aafdc0567e22e0e24e2280c45bb7c7c0",
+  "proposal/kmr-option.json": "731620d25264960c965575389e377a4e0ddc70e49a04edbe6091912283c529b4",
+  "proposal/kmr-research.json": "372089ff8f3b569670a7ed7c6ac34453e09d6175e9f7f99c263e765a5abad883",
+  "labeling/inputs/INSTRUCTIONS.md": "2a2ac28034fc346ce1ec8addfd3cc150132419aadd3358ed49fc23ed34dced64",
+  "labeling/inputs/summaries.json": "9da2c66ca750d529913845ea575ba2c464910693f092e89cac38bc17cbc33da8",
+  "labeling/inputs/vocab-base.json": "29dd2212c24ee86cb1c77072eae67881ab128f0a88982a7e75fcf86927d8a3ec",
+  "labeling/inputs/vocab-preview.json": "eb96cd35b0ff14abe88a73fcfd7546ddaea809d4b5c40f62585189b94f566bdd",
+  "labeling/inputs/vocab-proposal.json": "8192b495fa8c7cc9d8378d134c9aeebcfaa20eef1db641ec9c1b331222895552",
+  "scripts/build_proposal.py": "1e385ef2527380703853fc7926bcf856e883f273aef066a7539c45f09b9def77",
+  "scripts/prepare.py": "8e1357347c92e53f8d91c91560081f973a4e21ee71827ff00557aebe39c22de1"
+ }
+}

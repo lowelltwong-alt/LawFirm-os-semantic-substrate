@@ -1,0 +1,6 @@
+{
+  "before_search_error": "KeyError: 'quote'; input used supporting_substring and rationale as aliases. Scoring stopped before retrieval.",
+  "reader": "c",
+  "canonical_values_sha256": "a3da767c3c9a332c113db33324dcc5d2493094f0463326f4bbc4a1b7ff6147e5",
+  "normalization": "Rename supporting_substring to quote and rationale to note, preserve all decisions, quotations and reasons."
+}

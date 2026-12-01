@@ -1,0 +1,72 @@
+"""Freeze predictions. This process never opens relevance judgments."""
+from argparse import ArgumentParser
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "reference"))
+from evidence_search import EvidenceSearch
+from interop import read_bundle
+
+MODES = ("lexical", "sali_only", "sali_with_context")
+
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def run(owl, path, expected):
+    input_hash = digest(path)
+    if input_hash != expected:
+        raise ValueError("holdout inputs differ from the independent seal")
+    source = read_bundle(path)
+    engine = EvidenceSearch(owl, source["cases"])
+    if len({row["id"] for row in source["queries"]}) != len(source["queries"]):
+        raise ValueError("duplicate query ID in holdout")
+    methods = {mode: {} for mode in MODES}
+    reasons = {mode: Counter() for mode in MODES}
+    for query in source["queries"]:
+        for mode in MODES:
+            result = engine.search(query["question"], as_of=query["as_of"],
+                                   known_by=query["known_by"], mode=mode)
+            ids = [row["id"] for row in result["matches"]]
+            methods[mode][query["id"]] = ids
+            reasons[mode][result["reason"] or result["status"]] += 1
+    return {
+        "inputs_sha256": input_hash,
+        "lexicon_sha256": digest(ROOT / "reference/sali-search-lexicon.json"),
+        "code_sha256": digest(ROOT / "reference/evidence_search.py"),
+        "evidence_code_sha256": digest(ROOT / "reference/evidence_anchors.py"),
+        "runner_sha256": digest(Path(__file__)),
+        "sali_sha256": engine.source_sha256, "methods": methods,
+        "scope": "independent synthetic corpus; judgments are supplied to a different process",
+        "diagnostic": {
+            "queries": len(source["queries"]), "cases": len(source["cases"]),
+            "mapped_cases": sum(bool(row["terms"]) for row in engine.cases.values()),
+            "unresolved_tag_count": sum(len(row["unresolved"]) for row in engine.cases.values()),
+            "nonempty": {mode: sum(bool(ids) for ids in items.values()) for mode, items in methods.items()},
+            "query_decisions": {mode: dict(counts) for mode, counts in reasons.items()},
+        },
+    }
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", type=Path, required=True)
+    parser.add_argument("--input", type=Path, required=True)
+    parser.add_argument("--expected-input-sha256", required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    report = run(args.sali_owl, args.input, args.expected_input_sha256)
+    with args.output.open("x", encoding="utf-8", newline="\n") as out:
+        json.dump(report, out, indent=2, sort_keys=True)
+        out.write("\n")
+    print(json.dumps({"predictions_sha256": digest(args.output), **report["diagnostic"]}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

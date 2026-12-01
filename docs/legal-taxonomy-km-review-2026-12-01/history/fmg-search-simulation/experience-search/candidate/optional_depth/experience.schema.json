@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object", "additionalProperties": false,
+  "required": ["packet", "claims", "claim_proof", "experience_queries"],
+  "properties": {
+    "packet": {"type":"object"},
+    "vocabulary": {"type":"object"},
+    "generic_representations": {"type":"array","items":{"$ref":"#/$defs/generic_rep"}},
+    "status_records": {"type":"array","items":{"$ref":"#/$defs/status_record"}},
+    "status_proof": {"type":"array","items":{"$ref":"#/$defs/status_proof"}},
+    "claims": {"type":"array", "items":{"$ref":"#/$defs/claim"}},
+    "claim_proof": {"type":"array", "items":{"$ref":"#/$defs/proof"}},
+    "experience_queries": {"type":"array", "items":{"$ref":"#/$defs/query"}}
+  },
+  "$defs": {
+    "id":{"type":"string","minLength":1}, "date":{"type":"string","format":"date"},
+    "period":{"type":"object","additionalProperties":false,"required":["from"],"properties":{"from":{"$ref":"#/$defs/date"},"until":{"$ref":"#/$defs/date"}}},
+    "generic_rep":{"type":"object","additionalProperties":false,"required":["engagement","proceeding","party","firm","state","period","evidence"],"properties":{"engagement":{"$ref":"#/$defs/id"},"proceeding":{"$ref":"#/$defs/id"},"party":{"$ref":"#/$defs/id"},"firm":{"$ref":"#/$defs/id"},"state":{"enum":["affirmed","disputed"]},"period":{"$ref":"#/$defs/period"},"evidence":{"$ref":"#/$defs/id"},"end_evidence":{"$ref":"#/$defs/id"}}},
+    "status_record":{"type":"object","additionalProperties":false,"required":["engagement","firm","status","state","period","evidence"],"properties":{"engagement":{"$ref":"#/$defs/id"},"firm":{"$ref":"#/$defs/id"},"status":{"enum":["active","completed"]},"state":{"enum":["affirmed","disputed"]},"period":{"$ref":"#/$defs/period"},"evidence":{"$ref":"#/$defs/id"},"end_evidence":{"$ref":"#/$defs/id"}}},
+    "status_proof":{"type":"object","additionalProperties":false,"required":["engagement","firm","status","evidence","purpose","reviewer","reviewed_on","effective_from","authenticity","record_status"],"properties":{"engagement":{"$ref":"#/$defs/id"},"firm":{"$ref":"#/$defs/id"},"status":{"enum":["active","completed"]},"evidence":{"$ref":"#/$defs/id"},"purpose":{"enum":["status","end-status"]},"reviewer":{"$ref":"#/$defs/id"},"reviewed_on":{"$ref":"#/$defs/date"},"effective_from":{"$ref":"#/$defs/date"},"effective_until":{"$ref":"#/$defs/date"},"authenticity":{"enum":["verified","unknown","contested"]},"record_status":{"enum":["current","contested","superseded"]}}},
+    "claim":{"type":"object","additionalProperties":false,"required":["claim_id","engagement","proceeding","claimant","respondent","firm","issue","claim_kind","state","period","evidence"],
+      "properties":{"claim_id":{"$ref":"#/$defs/id"},"engagement":{"$ref":"#/$defs/id"},"proceeding":{"$ref":"#/$defs/id"},"claimant":{"$ref":"#/$defs/id"},"respondent":{"$ref":"#/$defs/id"},"firm":{"$ref":"#/$defs/id"},"issue":{"$ref":"#/$defs/id"},"claim_kind":{"enum":["original","counterclaim"]},"state":{"enum":["affirmed","disputed"]},"period":{"$ref":"#/$defs/period"},"evidence":{"$ref":"#/$defs/id"},"end_evidence":{"$ref":"#/$defs/id"}}},
+    "proof":{"type":"object","additionalProperties":false,"required":["claim_id","engagement","proceeding","claimant","respondent","firm","issue","claim_kind","direction","evidence","purpose","reviewer","reviewed_on","effective_from","authenticity","status"],
+      "properties":{"claim_id":{"$ref":"#/$defs/id"},"engagement":{"$ref":"#/$defs/id"},"proceeding":{"$ref":"#/$defs/id"},"claimant":{"$ref":"#/$defs/id"},"respondent":{"$ref":"#/$defs/id"},"firm":{"$ref":"#/$defs/id"},"issue":{"$ref":"#/$defs/id"},"claim_kind":{"enum":["original","counterclaim"]},"direction":{"enum":["asserted","defended"]},"evidence":{"$ref":"#/$defs/id"},"purpose":{"enum":["claim","end-claim"]},"reviewer":{"$ref":"#/$defs/id"},"reviewed_on":{"$ref":"#/$defs/date"},"effective_from":{"$ref":"#/$defs/date"},"effective_until":{"$ref":"#/$defs/date"},"authenticity":{"enum":["verified","unknown","contested"]},"status":{"enum":["current","contested","superseded"]}}},
+    "query":{"type":"object","additionalProperties":false,"required":["id","firm","issue","direction","from","until","known_by"],"properties":{"id":{"$ref":"#/$defs/id"},"firm":{"$ref":"#/$defs/id"},"client_subtype":{"enum":["freight-broker","motor-carrier","shipper"]},"issue":{"$ref":"#/$defs/id"},"direction":{"enum":["asserted","defended"]},"claim_kind":{"enum":["original","counterclaim"]},"engagement_status":{"enum":["any","active","completed"]},"status_as_of":{"$ref":"#/$defs/date"},"from":{"$ref":"#/$defs/date"},"until":{"$ref":"#/$defs/date"},"known_by":{"$ref":"#/$defs/date"},"proceeding":{"$ref":"#/$defs/id"},"claim_id":{"$ref":"#/$defs/id"}}}
+  }
+}

@@ -1,0 +1,15 @@
+# AI review prompt 3 · December 1 local edition
+
+**The practice filter shortened the list and preserved the same first-result error.** I matched each saved ranked document ID to the predeclared usable and near-miss IDs, checking the panel file hashes against the source lock. This recount uses the 12 queries and eight public opinions in the federal-medical edition. The earlier state-medical questions in panel B were outside this run. I helped author the A panel before seeing rankings. The arithmetic was recalculated separately from the harness; these relevance judgments remain model judgments. [Reading guide](../../AI_REVIEW.md) · [Search receipt](federal-medical/fresh-search-results.json) · [A panel](practice-a.json) · [B panel](practice-b.json) · [Replacement medical panel](practice-med-federal.json)
+
+| Recount | Keyword | Practice filter + same keyword ranking |
+| --- | ---: | ---: |
+| Agreed with the designated usable record at rank one, among eight answerable questions | 7/8 | 7/8 |
+| Designated usable record in first three | 8/8 | 8/8 |
+| Returned a lead on a question with no usable record in this corpus | 4/4 | 4/4 |
+| Total leads displayed across 12 queries | 60 | 24 |
+| Listed near misses displayed | 15 | 15 |
+
+**A misleading result.** QA6 asks for a court order actually vacating a property appraisal award because of bias. Both methods put *Viera v. Amica*, D. Colo., 1:20-cv-00495, ECF 80, first. On page 16 the court denied that ground without prejudice and permitted further discovery. The homeowners could renew the challenge. A lawyer looking for a successful vacatur must reject it. The next result, *Cincinnati v. Rymer*, D. Minn., 0:19-cv-01025, ECF 114, directed the panel to clarify an ambiguous award and stayed the case. The correct usable set was empty. Conversely, QA5 explicitly sought clarification after both sides were denied summary judgment. Both methods put *Viera* first and the usable *Rymer* second. That was the sole wrong first result among the eight answerable queries. [Viera, p. 16](https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf#page=16) · [Rymer, p. 9](https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-1.pdf#page=9)
+
+**Fair next comparison.** Freeze new questions and unseen case families before adjusting the search. Include same-practice cases where the requested relief was sought, granted, denied, or reserved. Give each method the same documents, visibility rules, requested filters and maximum result count. Compare keyword alone, keyword with the practice filter, and the same filtered method with an issue-and-disposition check. Have independent readers judge the pooled displayed decisions against the operative orders without seeing the method. Measure time or documents opened to find usable work, first-result success, missed known positives and erroneous confident answers. The present run measured displayed leads; actual time saved and FMG lawyers’ judgments remain unknown. [Frozen rules for this trial](federal-medical/scoring-protocol.json)

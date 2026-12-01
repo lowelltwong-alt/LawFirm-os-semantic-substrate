@@ -1,0 +1,40 @@
+import json
+from pathlib import Path
+p=Path('fmg-search-simulation/experience-search/blind-native')
+# Synthetic matter facts: name, issue, kind, party represented, firm, timing, knowledge, scope
+cases=[('N01','issue-negligent-carrier-selection','original','defended','firm-a','current','normal','affirmed'),('N02','issue-negligent-carrier-selection','counterclaim','asserted','firm-a','current','normal','affirmed'),('N03','issue-negligent-carrier-selection','counterclaim','defended','firm-a','current','normal','affirmed'),('N04','issue-negligent-carrier-selection','original','defended','firm-a','past','normal','affirmed'),('N05','issue-negligent-carrier-selection','original','defended','firm-b','current','normal','affirmed'),('N06','issue-negligent-carrier-selection','original','defended','firm-a','current','future','affirmed'),('N07','issue-negligent-carrier-selection','original','defended','firm-a','current','normal','disputed'),('N08','issue-negligent-driver-hiring','original','defended','firm-a','current','normal','affirmed'),('N09','issue-premises-security','original','defended','firm-a','current','normal','affirmed')]
+b={'version':'draft-1','synthetic':True,'matters':[],'parties':[{'id':'firm-a','kind':'law-firm'},{'id':'firm-b','kind':'law-firm'}],'evidence':[],'engagements':[],'proceedings':[],'policies':[],'roles':[],'coverage':[],'filing':[]}
+packet={'bundle':b,'proof_mode':'scoped-v1','proof':[],'representations':[],'assertions':[],'queries':[]};claims=[];cp=[]
+for i,issue,kind,direction,firm,timing,knowledge,state in cases:
+ matter='matter-'+i;eng='eng-'+i;proc='proc-'+i;client='broker-'+i;other='opponent-'+i;letter='letter-'+i;pleading='pleading-'+i;cid='claim-'+i
+ start='2024-01-01' if timing=='past' else '2025-01-01';end='2025-01-01' if timing=='past' else None;period={'from':start};
+ if end:period['until']=end
+ date='2024-03-01' if timing=='past' else '2025-02-01';docdate='2025-08-01' if knowledge=='future' else date;claimperiod={'from':date};
+ if end:claimperiod['until']=end
+ b['matters'].append({'id':matter,'incident':'incident-'+i,'label':'Synthetic freight or premises dispute '+i});b['parties'] += [{'id':client,'kind':'organization'},{'id':other,'kind':'organization'}]
+ b['engagements'].append({'id':eng,'matter':matter,'service':'underlying-defense','period':period});b['proceedings'].append({'id':proc,'matter':matter,'engagements':[eng],'forum':'state-trial','stage':'trial'})
+ b['evidence'] += [{'id':letter,'kind':'engagement-letter','date':start,'description':f'Signed synthetic engagement: {firm} represents freight broker {client} in {proc} under {eng}.'},{'id':pleading,'kind':'pleading','date':docdate,'description':f'Synthetic {kind} in {proc}: {client} {direction} {issue}; opposing party is {other}.'}]
+ def row(role,party,evidence,proceeding=False):
+  r={'engagement':eng,'party':party,'evidence':evidence,'period':period,'state':'affirmed','role':role}
+  if proceeding:r['proceeding']=proc
+  b['roles'].append(r)
+ row('counsel',firm,letter);row('client',client,letter);row('defendant',client,pleading,True)
+ packet['representations'].append({'engagement':eng,'proceeding':proc,'party':client,'firm':firm,'client_subtype':'freight-broker','state':state,'period':period,'evidence':letter})
+ packet['assertions'].append({'engagement':eng,'proceeding':proc,'party':client,'issue':issue,'state':'affirmed','period':claimperiod,'evidence':pleading})
+ claimant,respondent=(other,client) if direction=='defended' else (client,other)
+ claims.append({'claim_id':cid,'engagement':eng,'proceeding':proc,'claimant':claimant,'respondent':respondent,'firm':firm,'issue':issue,'claim_kind':kind,'state':'affirmed','period':claimperiod,'evidence':pleading})
+ for purpose,e in [('representation',letter),('client',letter),('counsel',letter),('assertion',pleading),('litigation-role',pleading)]:
+  r={'evidence':e,'engagement':eng,'proceeding':proc,'party':client,'firm':firm,'purpose':purpose,'authenticity':'verified','status':'current','reviewed_on':docdate if e==pleading else start,'effective_from':start,'reviewer':'synthetic-reviewer'}
+  if end:r['effective_until']=end
+  if purpose=='assertion':r['issue']=issue
+  packet['proof'].append(r)
+ cp.append({'claim_id':cid,'engagement':eng,'proceeding':proc,'claimant':claimant,'respondent':respondent,'firm':firm,'issue':issue,'claim_kind':kind,'direction':direction,'evidence':pleading,'purpose':'claim','reviewer':'synthetic-reviewer','reviewed_on':docdate,'effective_from':date,'authenticity':'verified','status':'current',**({'effective_until':end} if end else {})})
+for qid,issue,day in [('O1','issue-negligent-carrier-selection','2025-06-30'),('O2','issue-negligent-carrier-selection','2024-06-30'),('O3','issue-negligent-driver-hiring','2025-06-30'),('O4','issue-premises-security','2025-06-30')]:
+ packet['queries'].append({'id':qid,'firm':'firm-a','client_subtype':'freight-broker','issue':issue,'as_of':day,'known_by':day})
+def query(qid,issue,direction,frm,until,known,kind=None):
+ x={'id':qid,'firm':'firm-a','client_subtype':'freight-broker','issue':issue,'direction':direction,'from':frm,'until':until,'known_by':known,'engagement_status':'any'}
+ if kind:x['claim_kind']=kind
+ return x
+qs=[query('X1','issue-negligent-carrier-selection','defended','2024-01-01','2025-07-01','2025-06-30'),query('X2','issue-negligent-carrier-selection','asserted','2024-01-01','2025-07-01','2025-06-30','counterclaim'),query('X3','issue-negligent-driver-hiring','defended','2024-01-01','2025-07-01','2025-06-30'),query('X4','issue-premises-security','defended','2024-01-01','2025-07-01','2025-06-30'),query('X5','issue-negligent-carrier-selection','defended','2024-01-01','2025-01-01','2025-06-30'),query('X6','issue-negligent-carrier-selection','defended','2025-01-01','2025-09-01','2025-08-01')]
+wrapper={'packet':packet,'claims':claims,'claim_proof':cp,'experience_queries':qs}
+(p/'native-input.json').write_text(json.dumps(wrapper,indent=2)+'\n',encoding='utf-8')

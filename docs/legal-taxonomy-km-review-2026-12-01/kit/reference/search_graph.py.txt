@@ -1,0 +1,103 @@
+"""Portable RDF view of one evidence-backed SALI search, without source text."""
+from argparse import ArgumentParser
+from hashlib import sha256
+import json
+from pathlib import Path
+from urllib.parse import quote
+
+from rdflib import Graph, Literal, Namespace, URIRef
+from rdflib.namespace import PROV, RDF, XSD
+
+from evidence_search import EvidenceSearch
+from interop import read_bundle
+
+EX = Namespace("urn:lawfirm-os:example:anchored-search:v1:")
+
+
+def ref(kind, *keys):
+    return EX[kind + "/" + "/".join(quote(str(key), safe="") for key in keys)]
+
+
+def project(report):
+    if report["mode"] != "sali_with_context":
+        raise ValueError("projection requires evidence-scoped SALI search")
+    graph = Graph()
+    graph.bind("legal", EX)
+    graph.bind("prov", PROV)
+    identity = sha256(json.dumps(report, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    snapshot = ref("snapshot", identity)
+    graph.add((snapshot, RDF.type, EX.SearchSnapshot))
+    graph.add((snapshot, EX.asOf, Literal(report["as_of"], datatype=XSD.date)))
+    graph.add((snapshot, EX.knownBy, Literal(report["known_by"], datatype=XSD.date)))
+    graph.add((snapshot, EX.saliRelease, Literal(report["release"])))
+    graph.add((snapshot, EX.saliSHA256, Literal(report["source_sha256"])))
+
+    def bind_evidence(node, spans):
+        for span in spans:
+            entity = ref("span", span["span_id"])
+            source = ref("source-revision", span["source_id"], span["source_sha256"])
+            graph.add((node, PROV.wasDerivedFrom, entity))
+            graph.add((entity, RDF.type, EX.SourceSpan))
+            graph.add((entity, PROV.wasDerivedFrom, source))
+            graph.add((entity, EX.quoteSHA256, Literal(span["quote_sha256"])))
+            graph.add((entity, EX.start, Literal(span["start"], datatype=XSD.integer)))
+            graph.add((entity, EX.end, Literal(span["end"], datatype=XSD.integer)))
+            graph.add((source, RDF.type, EX.SourceRevision))
+            graph.add((source, EX.sourceSHA256, Literal(span["source_sha256"])))
+
+    for hit in report["matches"]:
+        match = ref("result", identity, hit["id"])
+        scope = ref("engagement", hit["engagement"])
+        graph.add((snapshot, EX.result, match))
+        graph.add((match, RDF.type, EX.ScopedResult))
+        graph.add((match, EX.engagement, scope))
+        graph.add((match, EX.effective, Literal(hit["effective"], datatype=XSD.date)))
+        graph.add((match, EX.observed, Literal(hit["observed"], datatype=XSD.date)))
+        if hit["proceeding"] is not None:
+            graph.add((match, EX.proceeding, ref("proceeding", hit["engagement"], hit["proceeding"])))
+        for term in hit["terms"]:
+            assignment = ref("assignment", identity, hit["id"], term["iri"])
+            graph.add((match, EX.assignment, assignment))
+            graph.add((assignment, RDF.type, EX.TermAssignment))
+            graph.add((assignment, EX["term"], URIRef(term["iri"])))
+            graph.add((assignment, EX.facet, Literal(term["facet"])))
+            bind_evidence(assignment, term["evidence"])
+        for fact in hit.get("source_facts", []):
+            label_digest = sha256(fact["label"].encode()).hexdigest()
+            subject = ref("source-fact", identity, hit["id"], fact["facet"], label_digest)
+            graph.add((match, EX.sourceFact, subject))
+            graph.add((subject, RDF.type, EX.SourceFact))
+            graph.add((subject, EX.facet, Literal(fact["facet"])))
+            graph.add((subject, EX.labelSHA256, Literal(label_digest)))
+            bind_evidence(subject, fact["evidence"])
+        if hit["representation_evidence"]:
+            pair = report["requested_representation"]
+            role = ref("representation", identity, hit["id"], pair["firm"], pair["client"])
+            graph.add((match, EX.representation, role))
+            graph.add((role, RDF.type, EX.Representation))
+            graph.add((role, EX.firm, ref("party", pair["firm"])))
+            graph.add((role, EX.client, ref("party", pair["client"])))
+            bind_evidence(role, hit["representation_evidence"])
+    return graph
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", type=Path, required=True)
+    parser.add_argument("--input", type=Path, required=True)
+    parser.add_argument("--question", required=True)
+    parser.add_argument("--as-of", required=True)
+    parser.add_argument("--known-by", required=True)
+    parser.add_argument("--firm")
+    parser.add_argument("--client")
+    parser.add_argument("--proceeding")
+    parser.add_argument("--format", choices=("turtle", "json-ld"), default="turtle")
+    args = parser.parse_args()
+    engine = EvidenceSearch(args.sali_owl, read_bundle(args.input)["cases"])
+    result = engine.search(args.question, as_of=args.as_of, known_by=args.known_by,
+                           firm=args.firm, client=args.client, proceeding=args.proceeding)
+    print(project(result).serialize(format=args.format))
+
+
+if __name__ == "__main__":
+    main()

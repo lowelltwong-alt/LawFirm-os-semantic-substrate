@@ -1,0 +1,12 @@
+# Who produced and checked this packet
+
+| Worker | Assigned work | Independent check or evidence |
+| --- | --- | --- |
+| geography_inventory | Census entity and relationship tables, 2026 comparison, SALI screening, aggregate sector file tests | blind_geography_review checked the ordinal index. geography_inventory separately checked the added place–county index against original Census rows. |
+| combination_engine | Candidate generator, geographic court filtering, typed family items, two public opinion replays | blind_geography_review reproduced a duplicate-ID failure, then reran it after repair. The parent replayed the generator suite. |
+| local_forum_evidence | Official state/local routes, EEOC test, Florida closed claims, 24 group source scopes | The parent checked source-fit input IDs and reran the Florida and EEOC checks. This worker also transcribed a separate synthetic geography challenge without its key. |
+| jurisdiction_closeout | Court source consolidation, remaining 25 group scopes, public holdout and scoring | geography_inventory read only the public holdout challenge and returned answers. The author graded after the independent response. The small corpus and source distribution are disclosed. |
+| sali_geographies | Pinned SALI role/court alignment, opt-in role-proof candidate and original/candidate suite | blind_geography_review froze new controls before inspecting the candidate and exposed two errors in handling future evidence. |
+| blind_geography_review | Higher-reasoning adversarial reviewer of geographic joins, source scope, dates, query completeness and candidate assurances | Locked challenge/key, original failures, qualified key corrections, reruns, and script hashes are in the geographic review (external input omitted; original reference: `independent/`) and proof review (external input omitted; original reference: `public-qa/fix-review/`). |
+
+The six worker dispatches in this packet requested GPT-6.1 Terra at medium reasoning, with high reasoning for the independent reviewer. The parent request specified GPT-6.1 Sol high and Standard/default service. Runtime billing, actual token usage, and an independently attested model identity were unavailable. The earlier search-ranking exercise used separate authors and judges, documented in its quality directory (external input omitted; original reference: `../quality/`). Independent model review is distinct from review by an attorney.

@@ -1,0 +1,88 @@
+{
+  "test": "synthetic exact named-court same-proceeding postfilter over native issue retrieval",
+  "records": 16,
+  "queries": 9,
+  "native_candidate_counts": {
+    "district": 16,
+    "bankruptcy": 16,
+    "appeals": 16,
+    "bap": 16,
+    "arkansas": 16,
+    "guam": 16,
+    "tax": 16,
+    "claims": 16,
+    "veterans": 16
+  },
+  "expected": {
+    "district": [
+      "al-district"
+    ],
+    "bankruptcy": [
+      "al-bankruptcy",
+      "candidate-only",
+      "split-proceedings"
+    ],
+    "appeals": [
+      "first-appeals"
+    ],
+    "bap": [
+      "first-bap"
+    ],
+    "arkansas": [
+      "ark-joint"
+    ],
+    "guam": [
+      "guam-federal"
+    ],
+    "tax": [
+      "tax-court"
+    ],
+    "claims": [
+      "claims-court"
+    ],
+    "veterans": [
+      "veterans-court"
+    ]
+  },
+  "actual": {
+    "district": [
+      "al-district"
+    ],
+    "bankruptcy": [
+      "al-bankruptcy",
+      "candidate-only",
+      "split-proceedings"
+    ],
+    "appeals": [
+      "first-appeals"
+    ],
+    "bap": [
+      "first-bap"
+    ],
+    "arkansas": [
+      "ark-joint"
+    ],
+    "guam": [
+      "guam-federal"
+    ],
+    "tax": [
+      "tax-court"
+    ],
+    "claims": [
+      "claims-court"
+    ],
+    "veterans": [
+      "veterans-court"
+    ]
+  },
+  "failed_queries": 0,
+  "errors": {},
+  "reverse_order_invariant": true,
+  "limitations": [
+    "Synthetic court and proceeding facts are supplied, not extracted or verified from real cases.",
+    "The named-court exact-match postfilter is a test fixture, not a feature demonstrated in the native retriever.",
+    "Candidate generation tests only a generic issue tag; it does not resolve court names, legal jurisdiction, case status, or aliases.",
+    "All fixtures share a generic issue to test filtering; apparent subject and tribunal combinations are synthetic, not jurisdiction assertions.",
+    "Roster membership is not a comprehensive current-status audit; non-roster agency and local-court labels are explicit false friends."
+  ]
+}

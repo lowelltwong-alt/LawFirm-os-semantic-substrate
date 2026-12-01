@@ -1,0 +1,76 @@
+import os
+import tempfile
+import unittest
+from copy import deepcopy
+from pathlib import Path
+
+from interop import EngagementView
+from sali_first import SALI, SaliFirst
+
+
+TRANSCRIPT = SALI + "R9lGDb8R7BEFaHDwz4Qe1vB"
+EVENT = SALI + "RCnTNVCQ1VndGxskbMoaLr8"
+NEGLIGENT_SECURITY = SALI + "RYXueB4WkoL1GFxKIrWyQ5"
+DUTY_TO_DEFEND = SALI + "RBluMnjS1pikwQisQrzYrOn"
+
+
+class SaliFirstTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.owl = Path(os.environ["LAWFIRM_TAXONOMY_SALI_OWL"])
+        cls.model = SaliFirst(cls.owl)
+        cls.view = EngagementView(cls.model.bundle, "2026-06-20")
+
+    def test_sali_ids_separate_transcript_from_deposition_event(self):
+        self.assertEqual(["underlying-defense"], self.model.search(TRANSCRIPT, self.view)["matches"])
+        self.assertEqual(["coverage-declaration"], self.model.search(EVENT, self.view)["matches"])
+
+    def test_original_transcript_identifier_is_an_alias_with_evidence_cutoff(self):
+        result = self.model.legacy_search("document-deposition", self.view)
+        self.assertEqual(TRANSCRIPT, result["term"]["id"])
+        before = EngagementView(self.model.bundle, "2026-06-20", known_by="2026-06-04")
+        on_date = EngagementView(self.model.bundle, "2026-06-20", known_by="2026-06-05")
+        self.assertEqual([], self.model.search(TRANSCRIPT, before)["matches"])
+        self.assertEqual(["underlying-defense"], self.model.search(TRANSCRIPT, on_date)["matches"])
+
+    def test_broad_premises_is_not_promoted_to_specific_claim(self):
+        self.assertEqual("Negligent Security on Property", self.model.lookup(NEGLIGENT_SECURITY)["label"])
+        result = self.model.search(NEGLIGENT_SECURITY, self.view)
+        self.assertEqual("no-mapping-in-preview", result["status"])
+        self.assertEqual([], result["matches"])
+        self.assertEqual(["underlying-defense"], self.model.legacy_search("practice-premises", self.view)["matches"])
+
+    def test_insurance_rollup_and_role_evidence_remain_distinct(self):
+        result = self.model.legacy_search("practice-property", self.view)
+        self.assertEqual("local-extension", result["status"])
+        self.assertEqual(["first-party-advice"], result["matches"])
+        self.assertEqual(["first-party-advice"], self.view.represented("our-firm", "carrier"))
+        self.assertEqual(["coverage-declaration"],
+                         self.model.legacy_search("practice-coverage", self.view)["matches"])
+        self.assertEqual(["coverage-declaration", "first-party-advice"],
+                         self.model.legacy_search("practice-coverage", self.view, narrower=True)["matches"])
+        self.assertEqual("no-mapping-in-preview", self.model.search(DUTY_TO_DEFEND, self.view)["status"])
+
+    def test_rejects_missing_decision_and_wrong_direct_mapping(self):
+        profile = deepcopy(self.model.profile)
+        profile["decisions"].pop()
+        with self.assertRaisesRegex(ValueError, "every legacy"):
+            SaliFirst(self.owl, profile=profile)
+        profile = deepcopy(self.model.profile)
+        row = next(row for row in profile["decisions"] if row["legacy_id"] == "document-deposition")
+        row["sali_candidates"] = [EVENT]
+        with self.assertRaisesRegex(ValueError, "exact baseline proposal"):
+            SaliFirst(self.owl, profile=profile)
+
+    def test_rejects_invalid_source_pin_and_unknown_iri(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            wrong = Path(tmp) / "LMSS.owl"
+            wrong.write_text("<wrong/>", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "checksum"):
+                SaliFirst(wrong)
+        with self.assertRaisesRegex(ValueError, "unknown SALI class"):
+            self.model.search(SALI + "missing", self.view)
+
+
+if __name__ == "__main__":
+    unittest.main()

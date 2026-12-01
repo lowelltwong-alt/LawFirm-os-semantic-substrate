@@ -1,0 +1,90 @@
+[
+  {
+    "id": "051318ba30d5",
+    "fields": {
+      "practice": "tort",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "A shopper fell on a discarded wipe. Considering its observed condition and other evidence, the judge found a factual dispute over how long the hazard had been present. The retailer's summary-judgment motion failed and the case was reopened for scheduling.",
+    "note": "Summary judgment was denied; no counsel retention is stated."
+  },
+  {
+    "id": "7310b5ee4e0a",
+    "fields": {
+      "practice": "medical-malpractice",
+      "operative_stage": "appellate-review",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "Plaintiffs alleged that a radiologist and practice missed breast cancer on a screening mammogram, delaying diagnosis by seven months. The Fourth Department affirmed summary judgment dismissing the complaint. The plaintiffs' expert relied on an abnormality he said the radiologist had documented, contrary to the record. His other assertions also failed to raise a factual dispute. The panel did not reach the plaintiffs' remaining causation arguments.",
+    "note": "The appellate court affirmed dismissal on summary judgment."
+  },
+  {
+    "id": "a5751c70dd59",
+    "fields": {
+      "practice": "employment",
+      "operative_stage": "appellate-review",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "A city police sergeant challenged her reassignment from an intelligence unit to patrol supervision as sex discrimination. Her compensation and rank stayed the same, although the new post involved different duties and working hours. The district court granted the city summary judgment and the Eighth Circuit affirmed. The Supreme Court rejected the requirement that a discriminatory transfer cause a significant disadvantage. Some harm to a term or condition of employment is required. The Court vacated the appellate judgment and returned the case for further proceedings, leaving preservation and proof for the lower courts.",
+    "note": "The Supreme Court vacated and remanded an employment discrimination ruling."
+  },
+  {
+    "id": "aa027cf0aff4",
+    "fields": {
+      "practice": "medical-malpractice",
+      "operative_stage": "appellate-review",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "An estate continued a patient's malpractice claim against an oncologist over failure to diagnose cancer in her lung. The patient had been monitored for recurrence after breast cancer. The doctor obtained summary judgment on limitations grounds. The appellate court reinstated the claim because the monitoring records raised a factual question about continuous treatment. The decision did not adjudicate malpractice liability or damages.",
+    "note": "The appellate court reinstated the malpractice claim on a limitations issue."
+  },
+  {
+    "id": "c9d4753dfe73",
+    "fields": {
+      "practice": "employment",
+      "operative_stage": "appellate-review",
+      "jury_award": "unknown",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "A railroad worker alleged retaliation after complaining about harassment. She was moved from forklift duties to other track work and later suspended without pay. She was reinstated with back pay after 37 days. A jury found for the employee on the retaliation claims. The Supreme Court affirmed the judgment and explained why the jury could find both actions sufficiently adverse to discourage a reasonable worker from raising a discrimination complaint.",
+    "note": "The Court affirmed a jury judgment, but the synopsis does not identify a jury award."
+  },
+  {
+    "id": "cd69d45832c0",
+    "fields": {
+      "practice": "coverage",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "After the earlier insurer judgment was reversed, the district judge considered renewed motions in a mall roof coverage dispute. Uncertainty about the scope of the appraised repairs required panel clarification. The court denied both motions and stayed the case pending that determination.",
+    "note": "The trial judge denied renewed motions and stayed the coverage case."
+  },
+  {
+    "id": "f06a94fef938",
+    "fields": {
+      "practice": "coverage",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "In a homeowners' hail-loss dispute the judge declined to vacate the appraisal. The coverage-determination theory failed with prejudice, whereas the bias or incompetence challenge could be renewed following limited discovery. The court declined sanctions without prejudice.",
+    "note": "The judge ruled on appraisal challenges and sanctions."
+  },
+  {
+    "id": "f6f6df399b6b",
+    "fields": {
+      "practice": "tort",
+      "operative_stage": "pretrial-ruling",
+      "jury_award": "other-disposition",
+      "carrier_retained_defense_counsel": "unknown"
+    },
+    "quote": "A shopper alleged she fell on water in a warehouse club's coffee aisle. The court found insufficient evidence that the club had notice and declined an adverse inference based on the absence of scene photographs. It granted the retailer summary judgment.",
+    "note": "The court granted the retailer summary judgment."
+  }
+]

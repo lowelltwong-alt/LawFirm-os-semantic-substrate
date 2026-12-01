@@ -1,0 +1,128 @@
+{
+  "scope": "Explicit public-synthetic/restricted flag and two fixture dates; no live user, tenant ACL or ethical wall exercised.",
+  "sha256": {
+    "check_visibility.py": "0b84f9387a00e11d9ce3bc4fdf20b07f66895635a509cf381f1b1bd5644ae9cb",
+    "search-example.json": "b38ebe1564fb268968bea495f7bbe4057d0632fd0daeb36ff2551d2237a055b2",
+    "sali-v2.0.0-LMSS.owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+    "evidence_search.py": "cbd7ef2511705c28898016059501fe0cc7cc0ca9e3bef51a03506b8356c2c7e8"
+  },
+  "checks": [
+    {
+      "mode": "lexical",
+      "day": "2026-06-08",
+      "expected": [
+        "expired",
+        "visible"
+      ],
+      "actual": [
+        "expired",
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "lexical",
+      "day": "2026-06-20",
+      "expected": [
+        "visible"
+      ],
+      "actual": [
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "lexical",
+      "day": "2026-08-01",
+      "expected": [
+        "future-effective",
+        "later-observation",
+        "visible"
+      ],
+      "actual": [
+        "future-effective",
+        "later-observation",
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "sali_only",
+      "day": "2026-06-08",
+      "expected": [
+        "expired",
+        "visible"
+      ],
+      "actual": [
+        "expired",
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "sali_only",
+      "day": "2026-06-20",
+      "expected": [
+        "visible"
+      ],
+      "actual": [
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "sali_only",
+      "day": "2026-08-01",
+      "expected": [
+        "future-effective",
+        "later-observation",
+        "visible"
+      ],
+      "actual": [
+        "future-effective",
+        "later-observation",
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "sali_with_context",
+      "day": "2026-06-08",
+      "expected": [
+        "expired",
+        "visible"
+      ],
+      "actual": [
+        "expired",
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "sali_with_context",
+      "day": "2026-06-20",
+      "expected": [
+        "visible"
+      ],
+      "actual": [
+        "visible"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "sali_with_context",
+      "day": "2026-08-01",
+      "expected": [
+        "future-effective",
+        "later-observation",
+        "visible"
+      ],
+      "actual": [
+        "future-effective",
+        "later-observation",
+        "visible"
+      ],
+      "passed": true
+    }
+  ]
+}

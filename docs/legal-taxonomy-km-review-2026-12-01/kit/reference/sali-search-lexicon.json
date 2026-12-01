@@ -1,0 +1,343 @@
+{
+  "release": "v2.0.0",
+  "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "entries": [
+    {
+      "iri": "http://lmss.sali.org/R8uaHVA5sLFEVE1yOEiABIM",
+      "label": "Trucking Negligence",
+      "facet": "issue",
+      "aliases": [
+        "truck driver negligence"
+      ],
+      "rationale": "Common Carrier Liability; negligence involving trucking, not every truck accident."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDhZWHoYtGaz11YejcsN0CS",
+      "label": "Motor Vehicle Negligence",
+      "facet": "issue",
+      "aliases": [
+        "auto accident negligence"
+      ],
+      "rationale": "Negligence Claims; requires negligence, not merely a vehicle incident."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDSBerlLWg1ntpLqDQn1eVn",
+      "label": "Property & Premises Liability Claims",
+      "facet": "issue",
+      "aliases": [
+        "premises liability claim"
+      ],
+      "rationale": "Civil Claims; broader than a slip-and-fall allegation."
+    },
+    {
+      "iri": "http://lmss.sali.org/R6BgoOCiXfPfFeBgDhUcP3",
+      "label": "Slip-and-Fall Negligence",
+      "facet": "issue",
+      "aliases": [
+        "slip and fall negligence"
+      ],
+      "rationale": "Negligence Claims; not every dangerous property condition."
+    },
+    {
+      "iri": "http://lmss.sali.org/RhNl96zoCgI6solrSRV55Z",
+      "label": "Dangerous Condition of Premises",
+      "facet": "issue",
+      "aliases": [
+        "hazardous premises condition"
+      ],
+      "rationale": "Property & Premises Liability Claims; property condition rather than an injury event alone."
+    },
+    {
+      "iri": "http://lmss.sali.org/R9q0hyYnNxQC475BKXOxjbm",
+      "label": "Insurance Claims",
+      "facet": "issue",
+      "aliases": [
+        "insurance claim dispute"
+      ],
+      "rationale": "Civil Claims; distinct from insurer identity or payment role."
+    },
+    {
+      "iri": "http://lmss.sali.org/RBNcZAhWaY8PqtnQMRuVyc2",
+      "label": "Insurance Policy Claim",
+      "facet": "issue",
+      "aliases": [
+        "claim under insurance policy"
+      ],
+      "rationale": "Insurance Claims; a claim under a policy rather than a coverage conclusion."
+    },
+    {
+      "iri": "http://lmss.sali.org/RHkmZvJbjGoqHTMCUIREOX",
+      "label": "Insurance Carrier Bad Faith",
+      "facet": "issue",
+      "aliases": [
+        "insurer bad faith claim"
+      ],
+      "rationale": "Insurance Claims; requires alleged insurer bad faith."
+    },
+    {
+      "iri": "http://lmss.sali.org/RwJIQy6QbfofSLqbRRp1pw",
+      "label": "Insurance Claim Wrongfully Delayed or Denied",
+      "facet": "issue",
+      "aliases": [
+        "wrongful denial of insurance claim"
+      ],
+      "rationale": "Insurance Claims; delay or denial alleged wrongful, not every claim decision."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDOHs1daxOerAWAOd0WNYpN",
+      "label": "Breach of Insurance Contract",
+      "facet": "issue",
+      "aliases": [
+        "breach of insurance policy"
+      ],
+      "rationale": "Insurance Claims and Breach of Contract Claims; requires alleged contract breach."
+    },
+    {
+      "iri": "http://lmss.sali.org/RBRNVPrymiaUPOuY1n3RDZ3",
+      "label": "Lack of Insurance Coverage",
+      "facet": "issue",
+      "aliases": [
+        "no insurance coverage defense"
+      ],
+      "rationale": "Litigation Civil Defenses; a coverage defense, not a confirmed absence of insurance."
+    },
+    {
+      "iri": "http://lmss.sali.org/RCU7t1b9rWuUjGuFf81VQOE",
+      "label": "Insurance Broker Malpractice",
+      "facet": "issue",
+      "aliases": [
+        "insurance broker negligence claim"
+      ],
+      "rationale": "Insurance Claims and Malpractice Claims; broker malpractice, not carrier claim handling."
+    },
+    {
+      "iri": "http://lmss.sali.org/R7Zbqfhemxs6PR7r2Fk6NeY",
+      "label": "Medical Negligence Claims",
+      "facet": "issue",
+      "aliases": [
+        "medical negligence claim"
+      ],
+      "rationale": "Personal Injury Claims and Negligence Claims; not all medical treatment records."
+    },
+    {
+      "iri": "http://lmss.sali.org/R7MsH9WtTPf14W1GB1m8zrB",
+      "label": "Product Liability Claims",
+      "facet": "issue",
+      "aliases": [
+        "product liability claim"
+      ],
+      "rationale": "Tort Claims; broader than strict liability alone."
+    },
+    {
+      "iri": "http://lmss.sali.org/R8p15egW5el3Go9V1L4obop",
+      "label": "Strict Product Liability",
+      "facet": "issue",
+      "aliases": [
+        "strict liability for defective product"
+      ],
+      "rationale": "Product Liability Claims; theory requires strict liability."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDdGnNOWg4a966477kSTb42",
+      "label": "Cybersecurity Negligence",
+      "facet": "issue",
+      "aliases": [
+        "negligent cybersecurity claim"
+      ],
+      "rationale": "Negligence Claims; not every cyber incident."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDQKIyqoXbr8tQZdgClywRf",
+      "label": "Employment Discrimination Claims",
+      "facet": "issue",
+      "aliases": [
+        "employment discrimination claim"
+      ],
+      "rationale": "Discrimination Claims and Employment Claims; a claim rather than general employment law."
+    },
+    {
+      "iri": "http://lmss.sali.org/RwadSStLIBnmEe8euTpNYP",
+      "label": "Employment Harassment Claims",
+      "facet": "issue",
+      "aliases": [
+        "workplace harassment claim"
+      ],
+      "rationale": "Employment Claims; not every employment dispute."
+    },
+    {
+      "iri": "http://lmss.sali.org/Rt4T1FlyWPLKcpZDSAspuG",
+      "label": "Comparative Negligence",
+      "facet": "issue",
+      "aliases": [
+        "comparative fault defense"
+      ],
+      "rationale": "Litigation Civil Defenses and Legal Theories; not contributory negligence."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDwYaUfGBr5UZFb2zWldOBw",
+      "label": "Contributory Negligence",
+      "facet": "issue",
+      "aliases": [
+        "contributory negligence defense"
+      ],
+      "rationale": "Affirmative Defenses; distinct from comparative negligence."
+    },
+    {
+      "iri": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+      "label": "Deposition Transcript",
+      "facet": "document",
+      "aliases": [
+        "transcript of deposition",
+        "deposition transcripts",
+        "depo transcript",
+        "depo transcripts"
+      ],
+      "rationale": "Transcripts and Recordings; written record, not the deposition event or attendance."
+    },
+    {
+      "iri": "http://lmss.sali.org/ReKYkT7MFwNkasOmJgmGkZ",
+      "label": "Trial Transcript",
+      "facet": "document",
+      "aliases": [
+        "transcript of trial"
+      ],
+      "rationale": "Transcripts and Recordings; trial record, not a deposition transcript."
+    },
+    {
+      "iri": "http://lmss.sali.org/RCVdRCEbHmTOMoJpqz6DXOG",
+      "label": "Complaint",
+      "facet": "document",
+      "aliases": [
+        "civil complaint pleading"
+      ],
+      "rationale": "Pleadings; initiating pleading, not a complaint in ordinary speech."
+    },
+    {
+      "iri": "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+      "label": "Motion for Summary Judgment",
+      "facet": "document",
+      "aliases": [
+        "summary judgment motion"
+      ],
+      "rationale": "Dispositive Motions; motion seeking summary judgment, not the hearing."
+    },
+    {
+      "iri": "http://lmss.sali.org/Rlkdw4J9BQDzBNl3DjAHFI",
+      "label": "Motion in Limine",
+      "facet": "document",
+      "aliases": [
+        "motion to exclude evidence before trial"
+      ],
+      "rationale": "Evidentiary Motions and Trial Motions; not any evidence dispute."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDnLf26coWNR0YMpax0qj13",
+      "label": "Notice of Appeal",
+      "facet": "document",
+      "aliases": [
+        "appellate notice of appeal"
+      ],
+      "rationale": "Notice; filing distinct from the appeal event."
+    },
+    {
+      "iri": "http://lmss.sali.org/RBVGGEdVgHfVPEPq5dLPjrS",
+      "label": "Settlement Agreement",
+      "facet": "document",
+      "aliases": [
+        "signed settlement agreement"
+      ],
+      "rationale": "Settlement Documents; agreement, not negotiations or settlement authority."
+    },
+    {
+      "iri": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+      "label": "Deposition",
+      "facet": "work-event",
+      "aliases": [
+        "deposition proceeding"
+      ],
+      "rationale": "Discovery Events; proceeding, not a transcript or an attendance posture."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDv8hBbEMrPuIgEyXvljAYY",
+      "label": "Appeal",
+      "facet": "work-event",
+      "aliases": [
+        "appellate proceeding"
+      ],
+      "rationale": "Litigation Events; proceeding distinct from the notice of appeal."
+    },
+    {
+      "iri": "http://lmss.sali.org/RBvXYVuffq7XXEmGpCJ0vCx",
+      "label": "Truck Transportation Industry",
+      "facet": "industry",
+      "aliases": [
+        "trucking industry"
+      ],
+      "rationale": "Transportation and Logistics Industry; industry, not a negligence claim."
+    },
+    {
+      "iri": "http://lmss.sali.org/RD56727CABa3aB066e948fc1",
+      "label": "Insurance Industry",
+      "facet": "industry",
+      "aliases": [
+        "insurance industry"
+      ],
+      "rationale": "Finance and Insurance Services Industry; industry rather than a carrier payment role."
+    },
+    {
+      "iri": "http://lmss.sali.org/R7853Mll9OjFtCT4tq2VxvV",
+      "label": "Cybersecurity Law",
+      "facet": "practice",
+      "aliases": [
+        "cybersecurity legal practice"
+      ],
+      "rationale": "Information Security Law; area of law rather than an alleged cyber incident."
+    },
+    {
+      "iri": "http://lmss.sali.org/RBId9f3jW4zEqooPvShqi6Q",
+      "label": "Product Liability Law",
+      "facet": "practice",
+      "aliases": [
+        "product liability legal practice"
+      ],
+      "rationale": "Personal Injury and Tort Law; area of law, not an individual claim."
+    },
+    {
+      "iri": "http://lmss.sali.org/R8f088bmlfkWDbXdJj9nQD9",
+      "label": "Employment Discrimination Law",
+      "facet": "practice",
+      "aliases": [
+        "employment discrimination legal practice"
+      ],
+      "rationale": "Labor and Employment Law; area of law, not an individual claim."
+    },
+    {
+      "iri": "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC",
+      "label": "Insurance Law",
+      "facet": "practice",
+      "aliases": [
+        "insurance legal practice"
+      ],
+      "rationale": "Area of Law; broader than a particular policy or claim."
+    },
+    {
+      "iri": "http://lmss.sali.org/R01F61d0769caA6De645E47a",
+      "label": "U.S. Courts of Appeal",
+      "facet": "forum",
+      "aliases": [
+        "United States federal courts of appeals"
+      ],
+      "rationale": "U.S. Federal Courts; federal appellate courts, not state appellate courts."
+    },
+    {
+      "iri": "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5",
+      "label": "Negligent Security on Property",
+      "facet": "issue",
+      "aliases": [
+        "negligent security",
+        "negligent security on premises"
+      ],
+      "rationale": "Official child of Negligence Claims and Property & Premises Liability Claims. Requires a specific allegation; broad premises liability does not establish this tag."
+    }
+  ]
+}

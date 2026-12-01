@@ -1,0 +1,102 @@
+"""Check scoped legal evidence graph exchange and a missing-provenance negative."""
+import argparse
+import json
+from pathlib import Path
+import sys
+
+from pyshacl import validate
+from rdflib import Graph, RDF, URIRef
+from rdflib.compare import isomorphic
+from rdflib.namespace import PROV
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "reference"))
+from case_graph import EX, EngagementView, SaliDefault, node, project
+
+TRANSCRIPT = URIRef("http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB")
+SHAPES = """
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ex: <urn:lawfirm-os:example:legal-search:v1:> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+ex:EvidenceShape a sh:NodeShape ;
+  sh:targetClass ex:ScopedAssignment, ex:Representation ;
+  sh:property [ sh:path ex:engagement ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:class prov:Entity ] .
+
+ex:TermShape a sh:NodeShape ;
+  sh:targetClass ex:ScopedAssignment ;
+  sh:property [ sh:path ex:term ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+    sh:pattern "^http://lmss[.]sali[.]org/" ] .
+
+ex:FrozenEvidenceShape a sh:NodeShape ;
+  sh:targetClass ex:EvidenceRecord ;
+  sh:property [ sh:path ex:sourceRecordSHA256 ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:pattern "^[0-9a-f]{64}$" ] .
+
+ex:RoleShape a sh:NodeShape ;
+  sh:targetClass ex:Representation ;
+  sh:property [ sh:path ex:firm ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ex:client ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
+"""
+QUERY = """
+SELECT DISTINCT ?engagement WHERE {
+  ?tag a ex:ScopedAssignment ; ex:engagement ?engagement ; ex:term ?term ; prov:wasDerivedFrom ?tagEvidence .
+  ?role a ex:Representation ; ex:engagement ?engagement ; ex:firm ?firm ; ex:client ?client ;
+    prov:wasDerivedFrom ?roleEvidence .
+  FILTER NOT EXISTS { ?tag ex:proceeding ?tagProceeding }
+  FILTER NOT EXISTS { ?role ex:proceeding ?roleProceeding }
+}
+"""
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", type=Path, required=True)
+    parser.add_argument("--write-receipt", action="store_true")
+    args = parser.parse_args()
+    model = SaliDefault(args.sali_owl)
+    graph = project(model, EngagementView(model.bundle, "2026-06-20"))
+    for fmt in ("turtle", "json-ld"):
+        parsed = Graph().parse(data=graph.serialize(format=fmt), format=fmt)
+        assert isomorphic(graph, parsed), f"round-trip lost triples in {fmt}"
+    shapes = Graph().parse(data=SHAPES, format="turtle")
+    conforms, _, _ = validate(graph, shacl_graph=shapes, inference="none")
+    assert conforms, "clean graph failed SHACL"
+    bad = Graph()
+    bad += graph
+    bad.remove((node("assignment", "a-transcript"), PROV.wasDerivedFrom, None))
+    conforms, _, _ = validate(bad, shacl_graph=shapes, inference="none")
+    assert not conforms, "omitted provenance passed SHACL"
+
+    bad = Graph()
+    bad += graph
+    bad.remove((node("evidence", "a-transcript"), EX.sourceRecordSHA256, None))
+    conforms, _, _ = validate(bad, shacl_graph=shapes, inference="none")
+    assert not conforms, "omitted frozen source record hash passed SHACL"
+
+    vars = {"term": TRANSCRIPT, "firm": node("party", "our-firm"), "client": node("party", "hotel")}
+    namespaces = {"ex": EX, "prov": PROV}
+    assert [row.engagement for row in graph.query(QUERY, initNs=namespaces, initBindings=vars)] == [
+        node("engagement", "underlying-defense")
+    ]
+    vars["client"] = node("party", "carrier")
+    assert not list(graph.query(QUERY, initNs=namespaces, initBindings=vars)), "payer returned as client"
+    historical = project(model, EngagementView(model.bundle, "2026-06-20", known_by="2026-06-04"))
+    assert not list(historical.subjects(EX["term"], TRANSCRIPT)), "future transcript appeared in earlier view"
+    earlier = project(model, EngagementView(model.bundle, "2026-06-20", known_by="2026-02-12"))
+    assert not list(earlier.predicate_objects(node("proceeding", "tort-appeal"))), "unobserved appeal leaked"
+    before_all = project(model, EngagementView(model.bundle, "2026-06-20", known_by="2026-02-01"))
+    assert not list(before_all.subjects(RDF.type, EX.Engagement)), "unobserved engagement leaked"
+    assert len(list(graph.subjects(RDF.type, EX.ScopedAssignment))) == 6
+    receipt = {"triples":len(graph), "assignments":6,"turtle_roundtrip":True,"json_ld_roundtrip":True,
+               "shacl_clean":True,"shacl_missing_provenance_rejected":True,"missing_source_fingerprint_rejected":True,
+               "sparql_hotel_transcript_match":True,"sparql_payer_excluded":True,
+               "known_by_cutoff_preserved":True,"unobserved_graph_memberships_withheld":True,"scope":"synthetic graph projection only"}
+    if args.write_receipt:
+        (ROOT / "qa/graph-receipt.json").write_text(json.dumps(receipt, indent=2)+"\n", encoding="utf-8")
+    print(json.dumps(receipt, indent=2))
+
+
+if __name__ == "__main__":
+    main()

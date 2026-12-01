@@ -1,0 +1,536 @@
+{
+  "x5ecf884": {
+    "lane": "east.json",
+    "input": "Supreme Court, New York County",
+    "context": "New York state civil action; current period.",
+    "expected": "New York Supreme Court is a state trial court here; the phrase does not identify the state’s highest court.",
+    "wrong": "The highest appellate court in New York.",
+    "source": "https://www.nycourts.gov/courts/AD2/aboutthecourt_ada.shtml",
+    "rule": "New York Supreme Court is the principal trial court; the Court of Appeals is the highest state court."
+  },
+  "x7975f37": {
+    "lane": "east.json",
+    "input": "Note of issue filed",
+    "context": "New York state civil action governed by Uniform Rule 202.21; no further disposition stated.",
+    "expected": "A trial-readiness filing with a certificate of readiness under that rule; filing alone does not establish that trial occurred.",
+    "wrong": "An appellate notice proving an appeal was decided.",
+    "source": "https://www.nycourts.gov/rules/rule/section-20221-note-issue-and-certificate-readiness",
+    "rule": "Rule 202.21 generally requires a note of issue and certificate of readiness before a matter is deemed ready for trial or inquest, subject to stated exceptions."
+  },
+  "x1c3ab6e": {
+    "lane": "east.json",
+    "input": "Appellate Division, Second Department",
+    "context": "New York state civil appeal; current period.",
+    "expected": "The Second Department of New York’s intermediate appellate court; not the Court of Appeals.",
+    "wrong": "The state’s highest court.",
+    "source": "https://www.nycourts.gov/courts/AD2/aboutthecourt_ada.shtml",
+    "rule": "The Appellate Division is the intermediate appellate court and the Court of Appeals is the highest state court."
+  },
+  "x0eb783e": {
+    "lane": "east.json",
+    "input": "Superior Court",
+    "context": "Massachusetts state civil matter; current period.",
+    "expected": "A Massachusetts trial court department; specific county and case posture are not provided.",
+    "wrong": "The Massachusetts intermediate appellate court.",
+    "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+    "rule": "The Superior Court is a department of the Massachusetts Trial Court; the Appeals Court reviews trial court decisions."
+  },
+  "x3ff161d": {
+    "lane": "east.json",
+    "input": "Appeals Court reviewed the order",
+    "context": "Massachusetts state civil matter; current period.",
+    "expected": "The Massachusetts Appeals Court is an appellate court; the phrase alone does not establish the outcome.",
+    "wrong": "A trial in the Superior Court necessarily resulted in a verdict for the appellant.",
+    "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+    "rule": "The Appeals Court reviews decisions made by trial judges."
+  },
+  "xcf43650": {
+    "lane": "east.json",
+    "input": "Court of Appeals opinion",
+    "context": "Maryland state court opinion dated 2021.",
+    "expected": "The historical name of Maryland’s highest court at that date; preserve the original name while noting its later rename.",
+    "wrong": "The current intermediate Appellate Court of Maryland.",
+    "source": "https://www.mdcourts.gov/opinions/opinions",
+    "rule": "On December 14, 2022, the former Court of Appeals was renamed the Supreme Court of Maryland."
+  },
+  "x5e34e5f": {
+    "lane": "east.json",
+    "input": "Court of Special Appeals",
+    "context": "Maryland state appeal in 2021.",
+    "expected": "The historical name of the court now called the Appellate Court of Maryland; retain the historical name for the dated record.",
+    "wrong": "The historical name of Maryland’s highest court.",
+    "source": "https://www.mdcourts.gov/opinions/opinions",
+    "rule": "On December 14, 2022, the Court of Special Appeals was renamed the Appellate Court of Maryland."
+  },
+  "xdf7335d": {
+    "lane": "east.json",
+    "input": "Circuit Court appeal",
+    "context": "Maryland state matter; current period; source does not identify the lower tribunal.",
+    "expected": "The state circuit court can hear certain appeals as well as civil trials; the source is insufficient to identify the tribunal appealed from.",
+    "wrong": "A federal circuit court of appeals necessarily reviewed a federal district court.",
+    "source": "https://www.mdcourts.gov/circuit/howard",
+    "rule": "Maryland circuit courts hear complex civil matters and appeals from specified lower courts and agencies."
+  },
+  "xcf3a09a": {
+    "lane": "east.json",
+    "input": "Appellate Division",
+    "context": "New Jersey state civil matter; current period.",
+    "expected": "The Appellate Division of the New Jersey Superior Court is an appellate forum; the origin and outcome are unspecified.",
+    "wrong": "The civil trial division simply because its name contains Superior Court.",
+    "source": "https://www.njcourts.gov/self-help/appeals/guide",
+    "rule": "The Appellate Division of Superior Court reviews cases from trial courts, the Tax Court and state agencies."
+  },
+  "xc92c1aa": {
+    "lane": "east.json",
+    "input": "Superior Court",
+    "context": "Pennsylvania state civil matter; current period.",
+    "expected": "The Pennsylvania Superior Court is an intermediate appellate court; do not assume it is the county trial court.",
+    "wrong": "A Pennsylvania Court of Common Pleas trial court.",
+    "source": "https://www.pacourts.us/courts/superior-court",
+    "rule": "Pennsylvania Superior Court is one of two statewide intermediate appellate courts."
+  },
+  "x942e57c": {
+    "lane": "east.json",
+    "input": "Superior Court",
+    "context": "State and federal system unspecified; no date or case posture supplied.",
+    "expected": "Ambiguous: the name alone is insufficient to choose a state or a trial versus appellate role.",
+    "wrong": "It must be Pennsylvania’s intermediate appellate court.",
+    "source": "https://www.pacourts.us/courts",
+    "rule": "Pennsylvania has intermediate appellate courts called Superior and Commonwealth Courts, and trial courts called Courts of Common Pleas."
+  },
+  "xa21d2cd": {
+    "lane": "federal-west.json",
+    "input": "Complaint alleges a federal statute violation; the clerk opens a civil action for fact finding and trial.",
+    "context": "Synthetic; Colorado, 2025. Filed in the U.S. District Court, District of Colorado; no prior judgment.",
+    "expected": "Federal district-court original trial proceeding.",
+    "wrong": "Tenth Circuit appeal, because the case raises federal law.",
+    "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts",
+    "rule": "U.S. district courts are federal trial courts; they hear nearly all categories of federal civil and criminal cases within jurisdictional limits."
+  },
+  "xe093ee6": {
+    "lane": "federal-west.json",
+    "input": "Appellant asks a three-judge panel to set aside a final judgment entered by a U.S. district court.",
+    "context": "Synthetic; Colorado, 2025. The appealed judgment is from the District of Colorado; no new evidence is offered.",
+    "expected": "U.S. Court of Appeals for the Tenth Circuit, appellate review.",
+    "wrong": "A second federal district-court trial.",
+    "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-courts-appeals",
+    "rule": "Courts of appeals review district-court decisions; they do not retry cases or hear new evidence."
+  },
+  "xec3d827": {
+    "lane": "federal-west.json",
+    "input": "A debtor's Chapter 11 case is filed and the court will hear a motion concerning the debtor's plan.",
+    "context": "Synthetic; Nevada, 2025. First-instance proceeding in the U.S. Bankruptcy Court for the District of Nevada.",
+    "expected": "Federal bankruptcy court proceeding, a unit of the district court.",
+    "wrong": "A U.S. district-court trial in the ordinary district docket, or a bankruptcy appeal.",
+    "source": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-district-courts",
+    "rule": "Each federal judicial district includes a U.S. bankruptcy court as a unit of the district court."
+  },
+  "x56e4051": {
+    "lane": "federal-west.json",
+    "input": "Debtor files a notice of appeal and elects the Ninth Circuit Bankruptcy Appellate Panel to review a bankruptcy court order.",
+    "context": "Synthetic; California, 2025. Appeal is assigned to the Ninth Circuit BAP; no direct-appeal certification is stated.",
+    "expected": "Bankruptcy Appellate Panel appellate proceeding.",
+    "wrong": "Bankruptcy-court trial proceeding or automatic regional circuit-court appeal.",
+    "source": "https://www.bap9.uscourts.gov/appeal-process",
+    "rule": "A BAP appeal is review by three bankruptcy judges of a bankruptcy-court decision."
+  },
+  "x77f2966": {
+    "lane": "federal-west.json",
+    "input": "A party appeals a bankruptcy order and elects the U.S. District Court to hear the appeal.",
+    "context": "Synthetic; Utah, 2025. The Notice of Appeal and Statement of Election specifies District Court review under the District of Utah procedure.",
+    "expected": "U.S. District Court for the District of Utah acting as the bankruptcy appellate forum.",
+    "wrong": "Tenth Circuit review as the immediate next court, or BAP review despite the election.",
+    "source": "https://www.utb.uscourts.gov/appeal-information",
+    "rule": "In Utah, bankruptcy appeals generally go to the BAP unless an eligible party elects district-court review; later appeals go to the Tenth Circuit."
+  },
+  "xfcad17f": {
+    "lane": "federal-west.json",
+    "input": "A contractor seeks monetary relief for the United States' alleged breach of a federal procurement contract.",
+    "context": "Synthetic; nationwide federal matter, 2025. Claim is against the United States under a contract; no district-court filing is specified.",
+    "expected": "Potential U.S. Court of Federal Claims matter; confirm statutory jurisdiction and claim details.",
+    "wrong": "Assume any suit involving the federal government belongs in a U.S. District Court.",
+    "source": "https://www.uscfc.uscourts.gov/node/153",
+    "rule": "The Court of Federal Claims hears primarily money claims against the United States founded on statutes, regulations, or contracts; this does not establish jurisdiction for every government-related dispute."
+  },
+  "x6ad1a67": {
+    "lane": "federal-west.json",
+    "input": "Importer challenges a federal customs classification decision under U.S. customs law.",
+    "context": "Synthetic; nationwide federal civil matter, 2025. The dispute arises from a customs classification; no appeal history stated.",
+    "expected": "Potential U.S. Court of International Trade proceeding; verify the specific statutory route.",
+    "wrong": "Ordinary federal district-court case merely because a federal agency is involved.",
+    "source": "https://www.cit.uscourts.gov/",
+    "rule": "The Court of International Trade has nationwide jurisdiction over civil actions arising out of U.S. customs and international-trade laws."
+  },
+  "x10d0557": {
+    "lane": "federal-west.json",
+    "input": "Petition seeks review of a Texas court of appeals' civil judgment; the Texas Supreme Court grants review.",
+    "context": "Synthetic; Texas, 2025. Civil matter; intermediate state appellate judgment under review.",
+    "expected": "Supreme Court of Texas, final state appellate court for civil matters.",
+    "wrong": "Texas Court of Criminal Appeals, because it is a statewide court of last resort.",
+    "source": "https://txcourts.gov/supreme/",
+    "rule": "The Supreme Court of Texas is the court of last resort for civil matters."
+  },
+  "x9b777b3": {
+    "lane": "federal-west.json",
+    "input": "After a Texas intermediate appellate court affirms a felony conviction, the defendant seeks discretionary review in the Court of Criminal Appeals.",
+    "context": "Synthetic; Texas, 2025. State criminal appeal; no federal habeas proceeding is described.",
+    "expected": "Texas Court of Criminal Appeals, highest Texas court for criminal cases.",
+    "wrong": "Supreme Court of Texas, based only on the word 'Supreme' or 'highest court.'",
+    "source": "https://www.txcourts.gov/cca/",
+    "rule": "The Texas Court of Criminal Appeals is the state's highest court for criminal cases."
+  },
+  "x303e218": {
+    "lane": "federal-west.json",
+    "input": "A party asks the Oklahoma Supreme Court to review a civil judgment from an Oklahoma district court.",
+    "context": "Synthetic; Oklahoma, 2025. Civil state appeal; no criminal charge or federal claim is stated.",
+    "expected": "Oklahoma Supreme Court civil appellate route; do not assume the intermediate court is last resort.",
+    "wrong": "Oklahoma Court of Criminal Appeals, or a federal circuit court because this is an appeal.",
+    "source": "https://oklahoma.gov/top/agency/219.html",
+    "rule": "Oklahoma district-court civil appeals are considered by the Oklahoma Supreme Court; criminal appeals go to the Court of Criminal Appeals."
+  },
+  "x9fd4799": {
+    "lane": "federal-west.json",
+    "input": "A defendant appeals an Oklahoma criminal conviction from a district court to the Oklahoma Court of Criminal Appeals.",
+    "context": "Synthetic; Oklahoma, 2025. State criminal appeal; no civil claims are included in the excerpt.",
+    "expected": "Oklahoma Court of Criminal Appeals, state court of last resort in criminal matters.",
+    "wrong": "Oklahoma Supreme Court, assuming the state has one undivided highest court for all appeals.",
+    "source": "https://www.okcca.net/",
+    "rule": "The Oklahoma Court of Criminal Appeals is the highest Oklahoma court with appellate jurisdiction in criminal cases."
+  },
+  "xbc24e82": {
+    "lane": "federal-west.json",
+    "input": "The Supreme Court docket marks a state-versus-state complaint as an original-jurisdiction matter, filed there in the first instance.",
+    "context": "Synthetic; federal, 2025. Two states are named parties; the docket identifies original jurisdiction, not review of a lower-court judgment.",
+    "expected": "U.S. Supreme Court original-jurisdiction proceeding.",
+    "wrong": "Ordinary appellate review, because all Supreme Court matters must arrive from a lower court.",
+    "source": "https://www.supremecourt.gov/about/courtatwork.aspx",
+    "rule": "The Constitution gives the Supreme Court original jurisdiction in cases affecting ambassadors and cases in which a state is a party; its other listed jurisdiction is appellate."
+  },
+  "x8459601": {
+    "lane": "priority-five.json",
+    "state": "DE",
+    "level": "specialized",
+    "input": "Court of Chancery injunction",
+    "context": "Delaware state corporate dispute, current period.",
+    "expected": "A Delaware equity court matter; the source does not establish that an injunction was granted.",
+    "wrong": "A Superior Court damages verdict.",
+    "source": "https://courts.delaware.gov/overview",
+    "rule": "Chancery hears equity matters including corporate disputes; Superior Court is the general jurisdiction court."
+  },
+  "x846da35": {
+    "lane": "priority-five.json",
+    "state": "DE",
+    "level": "local-limited",
+    "input": "Justice of the Peace summary possession",
+    "context": "Delaware residential tenancy, current period.",
+    "expected": "A Justice of the Peace Court landlord-tenant proceeding; it does not by itself establish an eviction outcome.",
+    "wrong": "A Chancery corporate governance action.",
+    "source": "https://courts.delaware.gov/jpcourt/jurisdiction.aspx",
+    "rule": "Justice of the Peace Court has jurisdiction over landlord-tenant summary possession proceedings."
+  },
+  "x40d061b": {
+    "lane": "priority-five.json",
+    "state": "DE",
+    "level": "appellate",
+    "input": "Appeal from Superior Court",
+    "context": "Delaware state matter, current period; the record identifies Superior Court as the court appealed from.",
+    "expected": "The Delaware Supreme Court hears appeals from Superior Court; the disposition remains unknown.",
+    "wrong": "Superior Court necessarily sits as the final appellate court.",
+    "source": "https://www.courts.delaware.gov/help/appeals/superior.aspx",
+    "rule": "Appeals from Superior Court are argued on the record before the Supreme Court."
+  },
+  "x48e3900": {
+    "lane": "priority-five.json",
+    "state": "CA",
+    "level": "trial",
+    "input": "Del Norte Superior Court civil division",
+    "context": "California state civil matter, current period.",
+    "expected": "A countywide Superior Court trial-court civil division; do not classify it as a separate municipal court.",
+    "wrong": "A federal district court civil division.",
+    "source": "https://www.delnorte.courts.ca.gov/divisions/civil-division",
+    "rule": "The unified Del Norte Superior Court has jurisdiction over civil and small claims cases."
+  },
+  "xbe34679": {
+    "lane": "priority-five.json",
+    "state": "CA",
+    "level": "historical",
+    "input": "Municipal Court civil file",
+    "context": "California county court file dated 1997; original tribunal explicitly named.",
+    "expected": "Preserve the historical Municipal Court designation; do not assume the name is the present trial-court structure.",
+    "wrong": "A current separate municipal court in every California county.",
+    "source": "https://courts.ca.gov/policy-administration/judicial-council/celebrating-100-years-judicial-council/judicial-council-california-first-100-years-1926-2026",
+    "rule": "The 1998 unification proposition preceded unification in all 58 counties by 2001."
+  },
+  "x8bf65ea": {
+    "lane": "priority-five.json",
+    "state": "CA",
+    "level": "appellate",
+    "input": "Appellate Division limited civil appeal",
+    "context": "California state limited civil judgment; current period.",
+    "expected": "An appeal to the Superior Court appellate division, not automatically the regional Court of Appeal.",
+    "wrong": "An ordinary direct appeal to the California Supreme Court.",
+    "source": "https://appellate.courts.ca.gov/district-courts/1dca/rules-forms-filing/practices-procedures",
+    "rule": "Appeals from limited civil judgments are filed with the Superior Court appellate division, subject to specified transfer procedures."
+  },
+  "x04a3e30": {
+    "lane": "priority-five.json",
+    "state": "GA",
+    "level": "trial",
+    "input": "State Court of Fulton County",
+    "context": "Georgia state civil case; current period.",
+    "expected": "A county-level Georgia State Court, distinct from Superior Court; the name alone does not settle the particular claim’s jurisdiction.",
+    "wrong": "Georgia Supreme Court merely because the word State appears.",
+    "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+    "rule": "State courts exercise limited jurisdiction within one county; superior courts exercise broad civil and criminal jurisdiction."
+  },
+  "x9780e9b": {
+    "lane": "priority-five.json",
+    "state": "GA",
+    "level": "municipal",
+    "input": "Municipal ordinance citation",
+    "context": "Georgia city municipal court; current period.",
+    "expected": "A local ordinance case in a municipal trial court; the specific ordinance and result are unknown.",
+    "wrong": "An appeal already decided by Georgia Court of Appeals.",
+    "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+    "rule": "Georgia cities establish municipal courts for local ordinance cases and traffic offenses, among other matters."
+  },
+  "x37fa0ff": {
+    "lane": "priority-five.json",
+    "state": "GA",
+    "level": "appellate",
+    "input": "Court of Appeals review",
+    "context": "Georgia state civil judgment from a trial court; current period.",
+    "expected": "Georgia Court of Appeals is an appellate court and commonly a first reviewing court; the actual procedural route and outcome require the record.",
+    "wrong": "A municipal trial court.",
+    "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+    "rule": "The Court of Appeals is the court of first review for many civil and criminal trial-court cases."
+  },
+  "xabbfcd1": {
+    "lane": "priority-five.json",
+    "state": "LA",
+    "level": "trial",
+    "input": "19th Judicial District Court",
+    "context": "Louisiana civil proceeding identified as district court; current period.",
+    "expected": "A Louisiana judicial district trial court; the stated parish alone does not make it a parish court.",
+    "wrong": "A separate parish court based only on the word parish in the address.",
+    "source": "https://www.lasc.org/rules/dist.ct/finalrules.pdf",
+    "rule": "Louisiana Supreme Court district-court rules identify proceedings in the 19th Judicial District Court."
+  },
+  "x6f5b3f9": {
+    "lane": "priority-five.json",
+    "state": "LA",
+    "level": "city-local",
+    "input": "Lafayette City Court civil case",
+    "context": "Louisiana; stated city court and civil matter, with location outside city limits unspecified.",
+    "expected": "A city court; territorial reach cannot be inferred from the city name or assumed to cover the entire parish.",
+    "wrong": "A parishwide court merely because it sits in Lafayette Parish.",
+    "source": "https://www.legis.la.gov/legis/Law.aspx?d=77045",
+    "rule": "The statute describes Lafayette City Court territorial jurisdiction as the city and specified parish wards."
+  },
+  "xa0ba7d5": {
+    "lane": "priority-five.json",
+    "state": "LA",
+    "level": "appellate",
+    "input": "Appeal from parish court civil judgment",
+    "context": "Louisiana civil judgment from a parish court; current period.",
+    "expected": "The state rule directs an appeal from a parish court judgment to the court of appeal; no disposition is given.",
+    "wrong": "An automatic appeal to the Louisiana Supreme Court.",
+    "source": "https://www.legis.la.gov/legis/Law.aspx?d=112134",
+    "rule": "Louisiana Code of Civil Procedure provides for appeals from city and parish court judgments to the court of appeal."
+  },
+  "x519cbd9": {
+    "lane": "priority-five.json",
+    "state": "FL",
+    "level": "trial",
+    "input": "Circuit Court civil action",
+    "context": "Florida state civil action expressly filed in circuit court; current period.",
+    "expected": "A general-jurisdiction state trial court, not necessarily a federal appellate court.",
+    "wrong": "A United States circuit court of appeals.",
+    "source": "https://www.flcourts.gov/Florida-Courts/Trial-Courts-Circuit",
+    "rule": "Florida circuit courts are general-jurisdiction trial courts and serve one or more counties."
+  },
+  "x95799c7": {
+    "lane": "priority-five.json",
+    "state": "FL",
+    "level": "county-local",
+    "input": "County Court landlord-tenant case",
+    "context": "Florida state case, current period; a county court is identified.",
+    "expected": "A limited-jurisdiction trial court proceeding; no judgment or appellate outcome is stated.",
+    "wrong": "A circuit court felony trial.",
+    "source": "https://www.flcourts.gov/Courts-System/court-structure/trial-courts-county",
+    "rule": "County courts are limited-jurisdiction trial courts and hear types of case including landlord-tenant disputes."
+  },
+  "xa42a65e": {
+    "lane": "priority-five.json",
+    "state": "FL",
+    "level": "appellate",
+    "input": "District Court of Appeal decision",
+    "context": "Florida state civil appeal, current period.",
+    "expected": "A Florida district court of appeal decision; it is neither a federal district trial court nor automatically a Supreme Court decision.",
+    "wrong": "A federal district court trial verdict.",
+    "source": "https://www.flcourts.gov/Courts-System/court-structure",
+    "rule": "Florida has a Supreme Court, district courts of appeal, circuit courts and county courts."
+  },
+  "x700b036": {
+    "lane": "noncourt.json",
+    "input": "A private employer responds to an EEOC charge alleging disability discrimination; the EEOC requests a position statement.",
+    "context": "Private-sector charge investigation",
+    "expected": "EEOC administrative charge; investigation",
+    "wrong": "A federal lawsuit already filed",
+    "source": "https://www.eeoc.gov/employers/what-you-can-expect-after-charge-filed",
+    "rule": "Record only the agency proceeding; a charge and investigation do not establish a court case."
+  },
+  "x51cc120": {
+    "lane": "noncourt.json",
+    "input": "EEOC asks a private employer to provide documents while investigating a worker’s retaliation charge.",
+    "context": "Private-sector investigation",
+    "expected": "EEOC charge under investigation",
+    "wrong": "A finding of liability or issued judicial judgment",
+    "source": "https://www.eeoc.gov/what-you-can-expect-after-you-file-charge",
+    "rule": "Information requests establish investigation, not an adjudicated violation."
+  },
+  "x5da9fb0": {
+    "lane": "noncourt.json",
+    "input": "A worker and private employer both agree to EEOC mediation of a charge.",
+    "context": "Voluntary agency mediation",
+    "expected": "EEOC mediation linked to charge",
+    "wrong": "A judge-directed trial or binding decision on fault",
+    "source": "https://www.eeoc.gov/what-you-can-expect-after-you-file-charge",
+    "rule": "A mediator helps parties seek voluntary settlement and does not decide who is right."
+  },
+  "x82da43e": {
+    "lane": "noncourt.json",
+    "input": "The EEOC determines there is reasonable cause on an employee charge and invites the employer to conciliate.",
+    "context": "Cause determination and conciliation",
+    "expected": "EEOC determination and conciliation",
+    "wrong": "A court finding or already-filed suit",
+    "source": "https://www.eeoc.gov/employers/what-you-can-expect-after-charge-filed",
+    "rule": "Agency cause determination and conciliation are distinct procedural events from a lawsuit."
+  },
+  "xa23211e": {
+    "lane": "noncourt.json",
+    "input": "The EEOC closes a charge and sends a notice of right to sue; no complaint in court is identified.",
+    "context": "Administrative closure",
+    "expected": "Right-to-sue notice; no named court case established",
+    "wrong": "Federal district court lawsuit",
+    "source": "https://www.eeoc.gov/what-you-can-expect-after-you-file-charge",
+    "rule": "A notice permits a possible court action in applicable circumstances; it does not itself establish filing."
+  },
+  "xd21ed77": {
+    "lane": "noncourt.json",
+    "input": "After an EEOC notice, the worker files a complaint in the United States District Court for the District of Colorado; the court caption identifies the case.",
+    "context": "Linked subsequent civil suit",
+    "expected": "EEOC matter linked to separately evidenced federal district court case",
+    "wrong": "Treat the agency charge as the court or infer a court without the caption",
+    "source": "https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases",
+    "rule": "Use the identified parent court only when separate court-filing evidence exists."
+  },
+  "xa518fa2": {
+    "lane": "noncourt.json",
+    "input": "A Colorado Civil Rights Division charge is expressly dual-filed with EEOC under a worksharing arrangement and remains with the state agency for processing.",
+    "context": "FEPA dual filing",
+    "expected": "Linked state FEPA and EEOC charge, state processing",
+    "wrong": "Two lawsuits or two unrelated charges merely because two agencies are named",
+    "source": "https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing",
+    "rule": "Record the stated linkage and processing agency; do not assume every FEPA charge is dual-filed."
+  },
+  "xdd2aa59": {
+    "lane": "noncourt.json",
+    "input": "EEOC receives a private-sector charge and explicitly dual-files a copy with a state FEPA while retaining processing.",
+    "context": "FEPA dual filing",
+    "expected": "Linked EEOC and state FEPA charge, EEOC processing",
+    "wrong": "A state court complaint",
+    "source": "https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing",
+    "rule": "Dual filing sends a charge copy to the participating agency; it is not a court case."
+  },
+  "xd08d1df": {
+    "lane": "noncourt.json",
+    "input": "A federal employee requests an EEOC administrative judge hearing after the employing agency investigates a formal EEO complaint.",
+    "context": "Federal-sector administrative hearing",
+    "expected": "EEOC federal-sector administrative hearing",
+    "wrong": "Private-sector EEOC mediation or Article III judicial hearing",
+    "source": "https://www.eeoc.gov/federal-sector/hearings",
+    "rule": "The hearing is before an EEOC administrative judge, distinct from an agency charge against a private employer."
+  },
+  "x7616e83": {
+    "lane": "noncourt.json",
+    "input": "A worker files an unfair labor practice charge at an NLRB regional office; investigators request employer records.",
+    "context": "NLRB charge",
+    "expected": "NLRB administrative charge and investigation",
+    "wrong": "A complaint already issued by the Regional Director",
+    "source": "https://www.nlrb.gov/reports/nlrb-case-activity-reports/unfair-labor-practice-cases/intake/unfair-labor-practice-charges",
+    "rule": "A charge prompts investigation and does not itself establish an agency complaint."
+  },
+  "x06fe19a": {
+    "lane": "noncourt.json",
+    "input": "The NLRB Regional Director issues an unfair labor practice complaint after finding probable merit and an unsuccessful settlement effort.",
+    "context": "NLRB complaint",
+    "expected": "NLRB agency-issued complaint",
+    "wrong": "An employee-filed federal court complaint",
+    "source": "https://www.nlrb.gov/reports/nlrb-case-activity-reports/unfair-labor-practice-cases/intake/unfair-labor-practice-charges",
+    "rule": "Separate the investigated charge from the later agency complaint."
+  },
+  "xbff971b": {
+    "lane": "noncourt.json",
+    "input": "OSHA issues an employer a machine-guarding citation and proposed penalty; no contest or hearing is mentioned.",
+    "context": "OSHA inspection and citation",
+    "expected": "OSHA citation",
+    "wrong": "A Review Commission adjudication or court judgment",
+    "source": "https://www.osha.gov/abatement",
+    "rule": "Citation issuance alone is not proof of a contested hearing or final finding."
+  },
+  "x84b00a7": {
+    "lane": "noncourt.json",
+    "input": "An employer contests an OSHA citation and the independent Occupational Safety and Health Review Commission assigns it to an administrative law judge.",
+    "context": "Contested safety citation",
+    "expected": "OSHRC administrative adjudication linked to OSHA citation",
+    "wrong": "An OSHA investigator acting as the adjudicating court",
+    "source": "https://www.osha.gov/fom/chapter-7",
+    "rule": "Record the Commission separately from the enforcement agency and link the citation."
+  },
+  "xe0bf518": {
+    "lane": "noncourt.json",
+    "input": "An injured worker and carrier dispute benefits before a New York Workers’ Compensation Board law judge.",
+    "context": "State workers compensation",
+    "expected": "New York Workers’ Compensation Board administrative proceeding",
+    "wrong": "A New York Supreme Court personal-injury lawsuit",
+    "source": "https://www.wcb.ny.gov/content/main/Workers/IssueResolution.jsp",
+    "rule": "The Board and its law judges resolve compensation issues; no separate court case is established."
+  },
+  "xc0e8af4": {
+    "lane": "noncourt.json",
+    "input": "The Georgia Composite Medical Board investigates a complaint about a physician’s professional conduct.",
+    "context": "Professional licensing",
+    "expected": "Georgia Composite Medical Board licensing investigation",
+    "wrong": "A patient’s malpractice damages lawsuit",
+    "source": "https://medicalboard.georgia.gov/consumers/frequently-asked-questions-about-complaints",
+    "rule": "A board complaint concerns the practitioner’s license; the board does not award monetary damages."
+  },
+  "x15c0154": {
+    "lane": "noncourt.json",
+    "input": "A brokerage customer files a statement of claim in FINRA arbitration about investment recommendations.",
+    "context": "Private securities arbitration",
+    "expected": "FINRA arbitration",
+    "wrong": "A FINRA court or an NLRB labor charge",
+    "source": "https://syndication.finra.org/content/securities-arbitration-should-you-hire-attorney",
+    "rule": "FINRA arbitration is a dispute-resolution forum with arbitrators, not a court."
+  },
+  "x947d9f4": {
+    "lane": "noncourt.json",
+    "input": "A California policyholder asks the California Department of Insurance to investigate an insurer’s claim handling.",
+    "context": "Insurance regulatory complaint",
+    "expected": "California Department of Insurance consumer complaint",
+    "wrong": "A filed lawsuit or an already-established regulatory violation",
+    "source": "https://www.insurance.ca.gov/0250-insurers/0500-legal-info/0200-regulations/justified-complaint-regulations.cfm",
+    "rule": "A regulator complaint may be investigated; its filing does not establish a judicial action or outcome."
+  },
+  "xd37e04c": {
+    "lane": "noncourt.json",
+    "input": "Counsel sends a pre-suit settlement demand and the insured tenders the demand to its carrier; no tribunal or court filing is identified.",
+    "context": "Pre-suit demand and insurance tender",
+    "expected": "No identified tribunal; pre-suit claim and coverage handling",
+    "wrong": "A court case or agency proceeding",
+    "source": "https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases",
+    "rule": "Do not infer a forum from a demand or tender; a subsequent federal lawsuit requires evidence of a court complaint."
+  }
+}

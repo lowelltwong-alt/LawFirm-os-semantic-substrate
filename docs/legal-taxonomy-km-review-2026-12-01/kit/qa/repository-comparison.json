@@ -1,0 +1,51 @@
+{
+  "baseline_failures": 24,
+  "candidate_failures": 24,
+  "added_failures": [],
+  "removed_failures": [],
+  "baseline_front_door_findings": 13,
+  "candidate_front_door_findings": 13,
+  "front_door_equal": true,
+  "runs": [
+    {
+      "check": "focused",
+      "exit": 0,
+      "log": "focused.log",
+      "summaries": [
+        "Ran 74 tests in 29.060s"
+      ]
+    },
+    {
+      "check": "anchored-graph",
+      "exit": 0,
+      "log": "anchored-graph.log",
+      "summaries": []
+    },
+    {
+      "check": "original-graph",
+      "exit": 0,
+      "log": "original-graph.log",
+      "summaries": []
+    },
+    {
+      "check": "matrix-final",
+      "exit": 0,
+      "log": "matrix-final.log",
+      "summaries": []
+    },
+    {
+      "check": "candidate-full",
+      "exit": 1,
+      "log": "candidate-full.log",
+      "summaries": [
+        "================= 24 failed, 211 passed, 11 skipped in 57.12s ================="
+      ]
+    },
+    {
+      "check": "candidate-front-door",
+      "exit": 1,
+      "log": "candidate-front-door.log",
+      "summaries": []
+    }
+  ]
+}
