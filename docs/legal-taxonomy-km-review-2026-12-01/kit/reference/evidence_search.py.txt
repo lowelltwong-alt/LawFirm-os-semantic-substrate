@@ -1,0 +1,417 @@
+"""Offline SALI-default search for an evidence-reviewed synthetic corpus."""
+from argparse import ArgumentParser
+from collections import Counter, defaultdict
+from datetime import date
+import json
+from math import log
+from pathlib import Path
+import re
+
+from evidence_anchors import anchor_text
+from interop import read_bundle
+from sali_first import HERE, SaliFirst
+
+OBSERVED_YEAR = re.compile(r"\bobserved\s+by\s+(?:the\s+)?end\s+of\s+(\d{4})\b", re.IGNORECASE)
+WORDS = re.compile(r"[^\W_]+", re.UNICODE)
+REPRESENTATION = re.compile(r"\b(?:represent(?:s|ed|ing)?|representation|defend(?:s|ed|ing)?|counsel\s+for|on\s+behalf\s+of)\b")
+UNSUPPORTED = re.compile(r"\b(?:without|except|excluding|exclude|unless|neither|never|not|won|wins?|successful|paid|payer|funded|indemnified|indemnity)\b")
+EXPLICIT_SCOPE = re.compile(r"\bin\s+(?:the\s+)?(?:[\w-]+\s+){1,8}(?:proceeding|arbitration|trial|appeal|court|litigation|dispute)\b", re.IGNORECASE)
+
+
+def words(text):
+    return tuple(WORDS.findall(text.casefold()))
+
+
+def mentions(tokens, phrase):
+    return any(tokens[i:i + len(phrase)] == phrase for i in range(len(tokens) - len(phrase) + 1))
+
+
+def day(value):
+    if date.fromisoformat(value).isoformat() != value:
+        raise ValueError("dates must use YYYY-MM-DD")
+    return value
+
+
+class EvidenceSearch:
+    def __init__(self, owl, cases, lexicon=None, root=HERE):
+        catalog = SaliFirst(owl, root=root)
+        lexicon = lexicon if lexicon is not None else read_bundle(root / "sali-search-lexicon.json")
+        self.release = catalog.profile["release"]
+        self.source_sha256 = catalog.profile["sha256"]
+        if (lexicon["release"], lexicon["sha256"]) != (self.release, self.source_sha256):
+            raise ValueError("search lexicon does not match the pinned SALI release")
+        self.entries = {}
+        self.phrases = defaultdict(set)
+        self.phrase_lengths = set()
+        for entry in lexicon["entries"]:
+            iri = entry["iri"]
+            if iri in self.entries or catalog.lookup(iri)["label"] != entry["label"]:
+                raise ValueError(f"duplicate or mismatched SALI lexicon entry: {iri}")
+            self.entries[iri] = entry
+            for alias in [entry["label"], *entry["aliases"]]:
+                phrase = words(alias)
+                if not phrase:
+                    raise ValueError("empty query alias")
+                self.phrases[phrase].add(iri)
+                self.phrase_lengths.add(len(phrase))
+        # Explicit event wording distinguishes the proceeding event from its transcript.
+        for iri, entry in self.entries.items():
+            if entry['label'].casefold() == 'deposition' and entry['facet'] == 'work-event':
+                self.phrases[('deposition', 'event')].add(iri)
+                self.phrase_lengths.add(2)
+        self.phrase_lengths = sorted(self.phrase_lengths, reverse=True)
+        self.source_cases = list(cases)
+        self.cases = {}
+        for row in self.source_cases:
+            record = self._index(row)
+            if row["id"] in self.cases:
+                raise ValueError(f"duplicate record ID: {row['id']}")
+            self.cases[row["id"]] = record
+
+    def _anchor(self, row, fact):
+        return anchor_text(source_id=row["id"], text=row["text"], quote=fact["quote"],
+                           start=fact.get("start"))
+
+    def _index(self, row):
+        observed, effective = day(row["observed"]), day(row["effective"])
+        until = day(row["until"]) if row.get("until") is not None else None
+        if until is not None and until <= effective:
+            raise ValueError(f"invalid effective interval: {row['id']}")
+        access = row.get("access", "public-synthetic")
+        if access not in {"public-synthetic", "restricted"}:
+            raise ValueError(f"unrecognized evidence access: {row['id']}")
+        terms = defaultdict(list)
+        facts = defaultdict(list)
+        roles = defaultdict(list)
+        unresolved = []
+        for tag in row["tags"]:
+            proof = self._anchor(row, tag)
+            label = words(tag["label"])
+            facet = "work-event" if tag["facet"] == "event" else tag["facet"]
+            exact = {iri for iri in self.phrases.get(label, ()) if self.entries[iri]["facet"] == facet}
+            if len(exact) == 1 and not set(words(tag["quote"])) & {"no", "not", "never", "without", "alleged", "allegedly"} and any(mentions(words(tag["quote"]), words(alias))
+                                       for alias in [tag["label"], *self.entries[next(iter(exact))]["aliases"]]):
+                terms[next(iter(exact))].append(proof)
+            elif tag["facet"] in {"subject", "event"} and label and mentions(words(tag["quote"]), label):
+                # A recorded fact remains a literal with a source anchor. It is not a local concept ID.
+                facts[(tag["facet"], label)].append(proof)
+            else:
+                unresolved.append({"facet": tag["facet"], "label": tag["label"], "evidence": proof})
+        for role in row["representation"]:
+            pair = (words(role["firm"]), words(role["client"]))
+            if not all(pair) or pair[0] == pair[1] or role["status"] not in {"affirmed", "denied", "disputed"}:
+                raise ValueError(f"invalid scoped representation row: {row['id']}")
+            if (role["status"] != "affirmed" or not set(words(role["quote"])) & {"no", "not", "never", "without", "alleged", "allegedly"}) and all(mentions(words(role["quote"]), name) for name in pair):
+                roles[pair].append((role["status"], self._anchor(row, role)))
+        return {"id": row["id"], "engagement": row["engagement"], "proceeding": row["proceeding"],
+                "text": row["text"], "observed": observed, "effective": effective, "until": until,
+                "access": access, "terms": terms, "facts": facts, "roles": roles, "unresolved": unresolved}
+
+    def resolve(self, question):
+        tokens = words(question)
+        matched, ambiguous = set(), set()
+        start = 0
+        while start < len(tokens):
+            for length in self.phrase_lengths:
+                phrase = tokens[start:start + length]
+                if len(phrase) == length and phrase in self.phrases:
+                    targets = self.phrases[phrase]
+                    if len(targets) == 1:
+                        matched.update(targets)
+                    else:
+                        ambiguous.add(" ".join(phrase))
+                    start += length
+                    break
+            else:
+                start += 1
+        return matched, sorted(ambiguous)
+
+    def suggest(self, text):
+        terms, ambiguous = self.resolve(text)
+        return {"status": "pending-review", "release": self.release, "ambiguous": ambiguous,
+                "suggestions": [self.entries[iri] for iri in sorted(terms)]}
+
+    def _facts_for_question(self, question, visible_rows):
+        tokens = words(question)
+        left_boundaries = {"find", "show", "about", "concerning", "regarding", "involving",
+                           "describing", "with", "plus", "and", "for"}
+        right_boundaries = {"where", "that", "in", "with", "and", "plus", "observed",
+                            "as", "by", "for", "before", "after", "matters", "cases", "records",
+                            "concerning", "regarding", "about", "involving"}
+        def exact_slot(label):
+            for start in range(len(tokens) - len(label) + 1):
+                end = start + len(label)
+                if tokens[start:end] != label:
+                    continue
+                prefix = start
+                if prefix and tokens[prefix-1] in {"a", "an", "the"}:
+                    prefix -= 1
+                if prefix and tokens[prefix-1] not in left_boundaries:
+                    continue
+                if end == len(tokens) or tokens[end] in right_boundaries:
+                    return True
+            return False
+        return {fact for row in visible_rows for fact in row["facts"] if exact_slot(fact[1])}
+
+    def _visible(self, as_of, known_by):
+        return [row for row in self.cases.values()
+                if row["access"] == "public-synthetic"
+                and row["effective"] <= as_of and row["observed"] <= known_by
+                and (row["until"] is None or as_of < row["until"])]
+
+    def _requested_pair(self, question, rows, firm, client):
+        if (firm is None) != (client is None):
+            return None, "supply both the firm and the client"
+        specified = None
+        if firm is not None:
+            specified = (words(firm), words(client))
+            if not all(specified) or specified[0] == specified[1]:
+                return None, "distinct firm and client names are required"
+        role_cues = REPRESENTATION.findall(question.casefold())
+        if not role_cues:
+            return specified, None
+        if len(role_cues) > 1:
+            return None, "more than one representation clause is outside the verified scope"
+        # A textual role request needs a known pair and an unambiguous direction.
+        tokens = words(question)
+        candidates = {
+            pair for row in rows for pair in row["roles"]
+            if any(mentions(tokens, phrase) for phrase in (
+                pair[0] + ("represented",) + pair[1],
+                pair[0] + ("represents",) + pair[1],
+                pair[0] + ("representing",) + pair[1],
+                pair[0] + ("defended",) + pair[1],
+                pair[0] + ("defend",) + pair[1],
+                pair[0] + ("represent",) + pair[1],
+                pair[0] + ("on", "behalf", "of") + pair[1],
+                pair[0] + ("counsel", "for") + pair[1],
+                pair[1] + ("represented", "by") + pair[0],
+            ))
+        }
+        if len(candidates) != 1:
+            return None, "representation phrasing needs one explicit firm/client pair"
+        named = next(iter(candidates))
+        if specified is not None and named != specified:
+            return None, "text and explicit representation scopes conflict"
+        return named, None
+
+    @staticmethod
+    def _scope_rows(rows, pair, proceeding):
+        if proceeding is not None:
+            scope = words(proceeding)
+            rows = [row for row in rows if row["proceeding"] and words(row["proceeding"]) == scope]
+        if not pair:
+            return rows
+        role_states = defaultdict(set)
+        for row in rows:
+            key = (row["engagement"], row["proceeding"])
+            role_states[key].update(status for status, _ in row["roles"].get(pair, ()))
+        return [row for row in rows if role_states[(row["engagement"], row["proceeding"])] == {"affirmed"}]
+
+    @staticmethod
+    def _lexical(question, rows):
+        query = set(words(question))
+        tokens = [Counter(words(row["text"])) for row in rows]
+        if not tokens:
+            return []
+        df = Counter(word for doc in tokens for word in doc)
+        average = max(1, sum(doc.total() for doc in tokens) / len(tokens))
+        scored = []
+        for row, doc in zip(rows, tokens):
+            norm = 1.2 * (0.25 + 0.75 * doc.total() / average)
+            score = sum(log(1 + (len(rows) - df[word] + 0.5) / (df[word] + 0.5))
+                        * doc[word] * 2.2 / (doc[word] + norm) for word in sorted(query) if doc[word])
+            if score:
+                scored.append((-score, row["id"], row))
+        return [row for _, _, row in sorted(scored)]
+
+    def _unaccounted_words(self, question, iris, facts, pair, proceeding):
+        """Return words left outside the supported positive grammar."""
+        phrases = [phrase for phrase, targets in self.phrases.items()
+                   if len(targets) == 1 and next(iter(targets)) in iris]
+        phrases += [label for _, label in facts]
+        if proceeding:
+            phrases.append(words(proceeding))
+        if pair:
+            phrases.extend([pair[0] + (verb,) + pair[1] for verb in
+                            ("represented", "represents", "representing", "represent", "defended", "defend")])
+            phrases.extend([pair[0] + ("on", "behalf", "of") + pair[1],
+                            pair[0] + ("counsel", "for") + pair[1],
+                            pair[1] + ("represented", "by") + pair[0]])
+        # Dates have already been validated and applied to the visibility cutoff.
+        question_without_date = OBSERVED_YEAR.sub("", question)
+        tokens = list(words(question_without_date))
+        glue = {"find", "show", "me", "a", "an", "the", "with", "plus", "and", "in", "where",
+                "about", "concerning", "regarding", "involving", "describing", "for"}
+        phrases.sort(key=len, reverse=True)
+        pos = 0
+        remaining = []
+        while pos < len(tokens):
+            phrase = next((p for p in phrases if tuple(tokens[pos:pos+len(p)]) == p), None)
+            if phrase:
+                pos += len(phrase)
+            else:
+                if tokens[pos] not in glue:
+                    remaining.append(tokens[pos])
+                pos += 1
+        return remaining
+
+    @staticmethod
+    def _explain_deferral(question, remaining):
+        """Explain recognized missing constraints without granting a free-text proof."""
+        unresolved = set(remaining)
+        issues = {}
+        if "or" in unresolved or "either" in unresolved:
+            issues["unsupported_disjunction"] = (
+                "The free-text verifier cannot verify alternatives. Supply separate requests or a structured OR."
+            )
+        if unresolved.intersection({"filed", "filing"}):
+            phrasing = " ".join(words(OBSERVED_YEAR.sub("", question)))
+            if re.search(r"\bfiled (?:in|at|with) (?!\d|the year\b)\w+", phrasing):
+                issues["unsupported_filing_forum"] = (
+                    "Cannot verify the filing forum without a filing record identifying the tribunal or jurisdiction."
+                )
+            if (re.search(r"\bfiled (?:before|after|by|between|since)\b|\bfiled (?:on|in) (?:the year )?\d", phrasing)
+                    or re.search(r"\bfiled in (?:\w+ ){1,6}(?:before|after|by|since) \d", phrasing)
+                    or "date" in unresolved):
+                issues["unsupported_filing_date"] = (
+                    "Cannot verify the filing date from a source's effective or observation date."
+                )
+        if unresolved.intersection({"granted", "denied", "dismissed", "sustained", "overruled"}):
+            issues["unsupported_motion_outcome"] = (
+                "Cannot verify the requested disposition in free text. It needs a reviewed outcome linked to the specific request and issue."
+            )
+        if not issues:
+            issues["unsupported_qualifier"] = (
+                "The free-text verifier cannot account for every qualifier. Supply explicit reviewed requirements."
+            )
+        return {"reason_codes": list(issues), "reason": " ".join(issues.values()), "unaccounted_words": remaining}
+
+    def search(self, question, *, as_of, known_by, firm=None, client=None, proceeding=None,
+               mode="sali_with_context", limit=5, requirements=None, request_scope=None):
+        if mode == "discovery":
+            from discovery_search import discover
+            return discover(self, question, as_of=as_of, known_by=known_by, firm=firm, client=client,
+                            proceeding=proceeding, requirements=requirements, request_scope=request_scope, limit=limit)
+        if requirements is not None or request_scope is not None:
+            raise ValueError("typed requirements are available in discovery mode")
+        as_of, known_by = day(as_of), day(known_by)
+        if limit < 1:
+            raise ValueError("limit must be positive")
+        if mode not in {"lexical", "sali_only", "sali_with_context"}:
+            raise ValueError("unknown search method")
+        year_limits = OBSERVED_YEAR.findall(question)
+        if len(set(year_limits)) > 1:
+            return {"status": "unavailable", "mode": mode, "release": self.release, "matches": [],
+                    "reason": "conflicting observed-year constraints"}
+        if year_limits:
+            known_by = min(known_by, day(f"{year_limits[0]}-12-31"))
+        result = {"status": "unavailable", "mode": mode, "release": self.release,
+                  "source_sha256": self.source_sha256, "as_of": as_of, "known_by": known_by,
+                  "query_iris": [], "requested_facts": [], "matches": [], "reason": None}
+        visible_rows = self._visible(as_of, known_by)
+        rows = visible_rows
+        pair = None
+        context = mode == "sali_with_context"
+        if context or any(value is not None for value in (firm, client, proceeding)):
+            pair, error = self._requested_pair(question, rows, firm, client)
+            if error:
+                result["reason"] = error
+                return result
+            mentioned = {row["proceeding"] for row in rows
+                         if row["proceeding"] and mentions(words(question), words(row["proceeding"]))}
+            if proceeding is None and len(mentioned) == 1:
+                proceeding = next(iter(mentioned))
+            elif len(mentioned) > 1:
+                result["reason"] = "question names more than one proceeding"
+                return result
+            if proceeding and mentioned and {words(proceeding)} != {words(name) for name in mentioned}:
+                result["reason"] = "text and explicit proceeding scopes conflict"
+                return result
+            if not proceeding and EXPLICIT_SCOPE.search(question):
+                result["reason"] = "named proceeding is unavailable in this evidence view"
+                return result
+        if pair:
+            result["requested_representation"] = {"firm": " ".join(pair[0]), "client": " ".join(pair[1])}
+        proof_rows = rows
+        rows = self._scope_rows(rows, pair, proceeding)
+        rank = self._lexical(question, rows)
+        if mode == "lexical":
+            result["status"] = "candidates" if rank else "no-supported-match"
+            result["matches"] = [{"id": row["id"]} for row in rank[:limit]]
+            return result
+
+        iris, ambiguous = self.resolve(question)
+        facts = self._facts_for_question(question, visible_rows) if context else set()
+        result["query_iris"] = sorted(iris)
+        result["requested_facts"] = [{"facet": facet, "label": " ".join(label)} for facet, label in sorted(facts)]
+        if ambiguous or not (iris or facts):
+            result["reason"] = (f"ambiguous phrases: {', '.join(ambiguous)}" if ambiguous
+                                else "no supported SALI phrase or source fact")
+            return result
+        if context:
+            remaining = self._unaccounted_words(question, iris, facts, pair, proceeding)
+            if remaining:
+                result.update(self._explain_deferral(question, remaining))
+                return result
+        if context:
+            qualifiers = re.split(r"\b(?:with|plus)\b", question, flags=re.IGNORECASE)[1:]
+            for clause in qualifiers:
+                terms, conflicts = self.resolve(clause)
+                if not (terms or self._facts_for_question(clause, visible_rows)) or conflicts:
+                    result["reason"] = "a required qualifier has no supported SALI or source-fact mapping"
+                    return result
+
+        positions = {row["id"]: i for i, row in enumerate(rank)}
+        for row in sorted(rows, key=lambda row: (positions.get(row["id"], len(rank)), row["id"])):
+            if not iris <= row["terms"].keys() or not facts <= row["facts"].keys():
+                continue
+            proof = [item for source in proof_rows
+                     if (source["engagement"], source["proceeding"]) == (row["engagement"], row["proceeding"])
+                     for item in source["roles"].get(pair, ())]
+            result["matches"].append({
+                "id": row["id"], "engagement": row["engagement"], "proceeding": row["proceeding"],
+                "observed": row["observed"], "effective": row["effective"],
+                "terms": [{"iri": iri, "facet": self.entries[iri]["facet"], "evidence": row["terms"][iri]}
+                          for iri in sorted(iris)],
+                "source_facts": [{"facet": facet, "label": " ".join(label), "evidence": row["facts"][(facet, label)]}
+                                 for facet, label in sorted(facts)],
+                "representation_evidence": [anchor for _, anchor in proof],
+            })
+            if len(result["matches"]) >= limit:
+                break
+        result["status"] = ("evidence-backed-fixture-match" if context else "candidates") \
+            if result["matches"] else "no-supported-match"
+        return result
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", type=Path, required=True)
+    parser.add_argument("--input", type=Path, required=True, help="Synthetic corpus JSON")
+    parser.add_argument("--question", required=True)
+    parser.add_argument("--as-of", required=True)
+    parser.add_argument("--known-by", required=True)
+    parser.add_argument("--firm")
+    parser.add_argument("--client")
+    parser.add_argument("--proceeding")
+    parser.add_argument("--mode", choices=("discovery", "lexical", "sali_only", "sali_with_context"),
+                        default="discovery")
+    parser.add_argument("--requirements", type=Path, help="JSON typed requirements for a separate explicit proof request")
+    parser.add_argument("--request-scope", type=Path, help="JSON engagement and proceeding scope for typed proof")
+    parser.add_argument("--suggest", action="store_true", help="Return candidates for review without retrieving matters")
+    args = parser.parse_args()
+    try:
+        engine = EvidenceSearch(args.sali_owl, read_bundle(args.input)["cases"])
+        report = engine.suggest(args.question) if args.suggest else engine.search(
+            args.question, as_of=args.as_of, known_by=args.known_by, firm=args.firm,
+            client=args.client, proceeding=args.proceeding, mode=args.mode,
+            requirements=read_bundle(args.requirements) if args.requirements else None,
+            request_scope=read_bundle(args.request_scope) if args.request_scope else None)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        parser.exit(1, f"Invalid synthetic evidence search input: {exc}\n")
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

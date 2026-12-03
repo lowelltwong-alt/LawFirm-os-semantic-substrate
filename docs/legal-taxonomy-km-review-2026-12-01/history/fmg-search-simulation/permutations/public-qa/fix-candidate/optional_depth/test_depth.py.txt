@@ -1,0 +1,106 @@
+from copy import deepcopy
+import unittest
+
+from engagement import EngagementView, read_bundle
+from interop import Crosswalk, Vocabulary, inputs
+from .evaluate import compare
+from .option import HERE, compose, load_vocabulary, retrieve
+
+
+class DepthOptionTests(unittest.TestCase):
+    def setUp(self):
+        self.base = load_vocabulary(False)
+        self.option = read_bundle(HERE / "terms.json")
+        self.research = read_bundle(HERE / "research.json")
+        self.expanded = load_vocabulary(True)
+
+    def test_toggle_preserves_base_records_and_order(self):
+        self.assertEqual("0.1.1", self.base["version"])
+        self.assertEqual(self.base["concepts"], self.expanded["concepts"][:22])
+        self.assertEqual(53, len(self.expanded["concepts"]))
+        self.assertEqual(self.base, load_vocabulary(False))
+
+    def test_rejects_wrong_predecessor(self):
+        self.base["version"] = "other"
+        with self.assertRaisesRegex(ValueError, "specified base"):
+            compose(self.base, self.option, self.research)
+
+    def test_cannot_overwrite_existing_term(self):
+        self.option["concepts"][0]["id"] = self.base["concepts"][0]["id"]
+        with self.assertRaisesRegex(ValueError, "duplicate id"):
+            compose(self.base, self.option, self.research)
+
+    def test_cross_facet_broader_rejected(self):
+        self.option["concepts"][0]["broader"] = "practice-transport"
+        with self.assertRaisesRegex(ValueError, "invalid broader"):
+            compose(self.base, self.option, self.research)
+
+    def test_unknown_source_rejected(self):
+        self.option["concepts"][0]["source"] = "missing"
+        with self.assertRaisesRegex(ValueError, "unknown source"):
+            compose(self.base, self.option, self.research)
+
+    def test_all_sections_and_terms_accounted_for(self):
+        self.assertEqual(13, len({r["section_source"] for r in self.research["section_routes"]}))
+        self.research["section_routes"].pop(0)
+        with self.assertRaisesRegex(ValueError, "account for exactly"):
+            compose(self.base, self.option, self.research)
+
+    def test_crosswalk_targets_explicit_vocabulary_revision(self):
+        bundle, _, source, _ = inputs()
+        view = EngagementView(bundle, "2026-06-20")
+        before = Crosswalk(source, Vocabulary(self.base), set(view.engagements))
+        extended_source = deepcopy(source)
+        with self.assertRaisesRegex(ValueError, "different vocabulary revision"):
+            Crosswalk(extended_source, Vocabulary(self.expanded), set(view.engagements))
+        extended_source["target_version"] = self.expanded["version"]
+        extended_source["mapping_version"] = "synthetic-depth-check-1"
+        after = Crosswalk(extended_source, Vocabulary(self.expanded), set(view.engagements))
+        for term in before.vocabulary.concepts:
+            self.assertEqual(before.search(term, view, narrower=True), after.search(term, view, narrower=True))
+        self.assertEqual(source["assignments"], extended_source["assignments"])
+
+    def test_issue_mapping_and_role_query_compose(self):
+        # Fixture only: both engagements gain the same fictional explicit assignment.
+        bundle, _, source, _ = inputs()
+        view = EngagementView(bundle, "2026-06-20")
+        source["target_version"] = self.expanded["version"]
+        source["mapping_version"] = "synthetic-depth-check-2"
+        source["codes"].append({"code": "BI-TEST", "definition": "Business interruption coverage issue",
+                                "components": ["issue-kind"]})
+        source["maps"].append({"id": "bi-test", "code": "BI-TEST", "review_status": "synthetic-verified",
+                               "rationale": "Fixture with one explicit issue.", "unmapped": [],
+                               "components": [{"part": "issue-kind", "target": "issue-business-interruption",
+                                               "relation": "exact"}]})
+        for target in ["first-party-advice", "underlying-defense"]:
+            source["assignments"].append({"id": f"bi-{target}", "code": "BI-TEST", "engagement": target,
+                                          "source_revision": source["version"],
+                                          "effective": "2026-06-01", "observed": "2026-06-05"})
+        mapped = Crosswalk(source, Vocabulary(self.expanded), set(view.engagements))
+        issue_hits = mapped.search("issue-business-interruption", view)
+        self.assertEqual(["first-party-advice", "underlying-defense"], issue_hits)
+        self.assertEqual({"first-party-advice"}, set(issue_hits) & set(view.represented("our-firm", "carrier")))
+        self.assertEqual([], mapped.search("issue-business-interruption", view, known_by="2026-06-04"))
+
+    def test_empty_or_unknown_query_never_broadens_search(self):
+        model = Vocabulary(self.expanded)
+        for terms, message in [([], "empty query"), (["made-up"], "unknown query term")]:
+            with self.assertRaisesRegex(ValueError, message):
+                retrieve(model, [], [{"id": "q", "terms": terms}])
+
+    def test_unknown_source_retained_only_in_diagnostic(self):
+        records = [{"id": "one", "terms": ["legacy", "practice-cyber"]}, {"id": "two", "terms": ["legacy"]}]
+        result, diagnostics = retrieve(Vocabulary(self.expanded), records, [{"id": "q", "terms": ["practice-cyber"]}])
+        self.assertEqual({"q": ["one"]}, result)
+        self.assertEqual([{"record": r["id"], "source_term": "legacy"} for r in records], diagnostics)
+        self.assertEqual(["legacy", "practice-cyber"], records[0]["terms"])
+
+    def test_development_expectations_and_full_term_exercise(self):
+        annotated = set()
+        for name in ("examples.json", "depth3-examples.json"):
+            path = HERE / name
+            corpus = read_bundle(path)
+            annotated.update(tag for record in corpus["records"] for tag in record["terms"])
+            report = compare(path)
+            self.assertEqual([], [r["query"] for r in report["results"] if not r["passed"]], name)
+        self.assertTrue({row["id"] for row in self.option["concepts"]} <= annotated)

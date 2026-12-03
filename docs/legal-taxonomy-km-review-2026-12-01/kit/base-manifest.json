@@ -1,0 +1,33 @@
+{
+  "base": "sali-default-candidate",
+  "public_base": "b8e0f8fd16e85823bd786bbcbff4532d3943ee87",
+  "files": {
+    "reference/case_graph.py": "6d3cacf9b00288f57bacf199e05a563ae2614c2be227001ab5984e20e97bab7d",
+    "reference/engagement.py": "376d7dfa5c867538abaa9b93db396e5634f74253776e39035e8cbe0bc615f0bd",
+    "reference/engagement.schema.json": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+    "reference/fictional-firm-crosswalk.json": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+    "reference/interop.py": "885cfca7d171be3006da2da5feb9d133d6aecb337de9deec6e146a36cff6123f",
+    "reference/interop.schema.json": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+    "reference/OPEN_FIRST.md": "b74b130a851c59456cb7e312bad6da9baf18ca5ea51031be6f08f604235c0896",
+    "reference/practice-extension.example.json": "3d86c676d02a2d9fc61df0495aecec440f66442dbb863d87c0c7a5a23e5e9404",
+    "reference/practice-vocabulary.json": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+    "reference/README.md": "6dbabb7e9f8b94ba3e19e9a7d1881047fd3edef84d3703e777c59d088e5e7dee",
+    "reference/release.py": "412bf758426df93346565ce618911661f055c08dcd6e2b901e2ae9ade54367eb",
+    "reference/sali-alignment.proposed.json": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+    "reference/sali-default.assignments.json": "3963f03da6ac8a5265673628269e4b48790f3424594c6724a924896099487753",
+    "reference/sali-default.assignments.schema.json": "431d411356eb3402351221cc4643d76c4efd0288dbcb2ef2c3dbd47a101873e8",
+    "reference/sali-default.reviews.json": "0045acd22930bf523b2e700fb1fada34909c595a0079948da4e350219ed78e8a",
+    "reference/sali-first.profile.json": "60f66b501262600477195925b8e510a577e7d802c9f398daa18294f4b9bfbbf6",
+    "reference/sali_default.py": "de8098ac85ac170bb77144118d98f9ee7e6dfa088937cd66c2f58e3467e5149d",
+    "reference/SALI_FIRST.md": "ad1d96268011b47636761118690e649a8dd35b7fbc20e1e673d8802cdcb80453",
+    "reference/sali_first.py": "3db5cac71722767b6d26bfef89c5c89a4eb8e3f4390f5f3b245a910e6e5c7860",
+    "reference/SALI_FIRST_QA.json": "0772fe5b9118e50e790d0dda457202720052d37a6bdb81dfc32dc3722535e862",
+    "reference/test_engagement.py": "862c38f86a2b8a1076bf8b307f50f3cb7c65fcad47db4697f45e8f9045cb0210",
+    "reference/test_interop.py": "1c957129d8c8ba37740bdbb8f57aa1c397c18e953f9b727a031f2fbab0217d79",
+    "reference/test_release.py": "2dde52b747ea355eb36a07661d50cc39c27b45863c93d86f558705679425ddc4",
+    "reference/test_sali_default.py": "8a12e60a053f7adf79309da162075e1e8ee64625d2446e3cdaba2e7816e932e4",
+    "reference/test_sali_first.py": "a18df298676834461b47fec729c90ac7172fc133fec95d190c5a683cc2469eb0",
+    "reference/verify_review.py": "fac0beff54a17e3344f5f35013f121f42ea3bb39183ae326b4f72935e6b94ee6",
+    "reference/worked-matters.json": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227"
+  }
+}

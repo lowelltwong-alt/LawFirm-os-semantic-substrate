@@ -1,0 +1,28 @@
+"""Seal a blind interpretation test from separately authored public-source cases."""
+import hashlib
+import json
+from pathlib import Path
+
+HERE=Path(__file__).resolve().parent
+def load(name):
+    return json.loads((HERE/name).read_bytes())
+
+def save(name,obj):
+    (HERE/name).write_text(json.dumps(obj,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+
+def main():
+    prompts={}
+    key={}
+    for name in ["east.json","federal-west.json","priority-five.json","noncourt.json"]:
+        for row in load(name):
+            text=row["context"]+" | "+row["input"]
+            identity="x"+hashlib.sha256(text.encode()).hexdigest()[:7]
+            assert identity not in prompts and row["expected"] and row["wrong"] and row["source"]
+            prompts[identity]=text
+            key[identity]={"lane":name,**row}
+    save("blind-exam.json",dict(sorted(prompts.items())))
+    save("exam-key.json",key)
+    print(len(key),"distinct source-grounded held-out prompts")
+
+if __name__=="__main__":
+    main()

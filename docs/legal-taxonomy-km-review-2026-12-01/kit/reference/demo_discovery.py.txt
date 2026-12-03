@@ -1,0 +1,121 @@
+"""Run the local, synthetic discover → verify → select → cite workflow."""
+import argparse
+from copy import deepcopy
+import json
+from pathlib import Path
+
+from ai_handoff import HandoffSession, digest, from_jsonl, generated_text, to_jsonl
+from evidence_search import EvidenceSearch
+from matter_discovery import discover
+from matter_proof import MatterProof
+from proof_graph import project, validate_graph
+
+HERE = Path(__file__).resolve().parent
+
+
+def select_order_evidence(proof, relationship, outcome):
+    """Require both reviewed claims on the same source version and exact span.
+
+    This binds the cited span to caller-reviewed assertion semantics; it does not
+    independently determine meaning or legal truth.
+    """
+    candidates = []
+    for requirement in (relationship, outcome):
+        details = [d for d in proof['requirements'] if d['requirement'] == requirement]
+        if len(details) != 1 or details[0]['status'] != 'evidenced':
+            raise ValueError('required relationship or outcome is not evidenced')
+        candidates.append({(e['source_id'], e['source_version'], e['anchor']['span_id']): e
+                           for e in details[0]['evidence'] if e['assertion_status'] == 'affirmed'
+                           and e['assertion'] == requirement})
+    common = candidates[0].keys() & candidates[1].keys()
+    if len(common) != 1:
+        raise ValueError('order link and outcome must share one source version and span')
+    return candidates[0][next(iter(common))]
+
+
+def demo(owl):
+    jobs = json.loads((HERE / "matter-discovery-example.json").read_text(encoding="utf-8-sig"))
+    people = discover(jobs["cases"], jobs["request"])
+    bundle = json.loads((HERE / "matter-proof-example.json").read_text(encoding="utf-8-sig"))
+    rows, request = bundle["cases"], bundle["query"]
+    scope = {k: request[k] for k in ("engagement", "proceeding")}
+    dates = {k: request[k] for k in ("as_of", "known_by")}
+    question = "Find the order on motion M1"
+    retrieval = EvidenceSearch(owl, rows).search(question, mode="discovery", requirements=request["requirements"],
+                                                 request_scope=scope, **dates)
+    proof = MatterProof(rows).verify(**scope, requirements=request["requirements"], **dates)
+    graph_ok = validate_graph(project(proof), rows, request, proof)
+    if not graph_ok or proof["status"] != "verified":
+        raise RuntimeError("The example did not establish its structured requirements in both representations")
+
+    # Explicit fixture registry. In a deployment an authorized connector must supply this information.
+    namespace = "lawfirm-example"
+    registry = [
+        {"namespace": namespace, "id": row["id"], "version": row["version"], "text": row["text"],
+         "sha256": digest(row["text"]), "locator": "urn:example:source:" + row["id"],
+         "access": "authorized" if row["access"] == "public-synthetic" else "restricted",
+         "state": "active", "effective": row["effective"], "observed": row["observed"], "until": row.get("until")}
+        for row in rows
+    ]
+    today = dates["known_by"]
+    session = HandoffSession(question, retrieval, registry, namespace, now=today)
+    original = session.export(registry, now=today)
+    replay = from_jsonl(to_jsonl(original))
+    relationship = {"type": "document", "subject": "client-shore", "resource": "order-m1",
+                    "key": "decides-motion", "value": "motion-m1"}
+    outcome = {"type": "motion_outcome", "subject": "client-shore", "resource": "motion-m1",
+               "key": "issue-negligent-security", "value": "granted"}
+    evidence = select_order_evidence(proof, relationship, outcome)
+    anchor = evidence["anchor"]
+    chosen = next(hit for hit in replay["hits"] if hit["source"]["id"] == anchor["source_id"])
+    identity = chosen["source"]
+    if identity["id"] != "order-source":
+        raise RuntimeError("Fixture selected an unexpected order source")
+    if chosen["result"].get("typed_proof", {}).get("status") != "verified":
+        raise RuntimeError("Portable retrieval lost the separate scoped proof")
+    selected = session.select(replay, [identity], registry, now=today)
+    citation = session.cite(selected, identity, anchor["start"], anchor["end"], registry, now=today)
+    revoked = deepcopy(registry)
+    next(row for row in revoked if row["id"] == identity["id"])["state"] = "revoked"
+    try:
+        session.cite(selected, identity, anchor["start"], anchor["end"], revoked, now=today)
+    except ValueError:
+        revocation_checked = True
+    else:
+        raise RuntimeError("Citation remained available after revocation")
+    dependencies = {item["source"]["id"] for detail in chosen["result"]["typed_proof"]["requirements"]
+                    for item in detail["evidence"]}
+    secondary = "motion-source"
+    if secondary not in dependencies or identity["id"] != "order-source":
+        raise RuntimeError("Expected order citation and separate motion outcome dependency")
+    secondary_checked = False
+    if secondary:
+        revoked_secondary = deepcopy(registry)
+        next(row for row in revoked_secondary if row["id"] == secondary)["state"] = "revoked"
+        try:
+            session.cite(selected, identity, anchor["start"], anchor["end"], revoked_secondary, now=today)
+        except ValueError:
+            secondary_checked = True
+        else:
+            raise RuntimeError("Citation remained available after supporting source revocation")
+    return {
+        "secondary_source_revocation_checked": secondary_checked, "secondary_source": secondary,
+        "scope": "offline synthetic, no vendor tenant", "question": question,
+        "people": [{"name": h["display"], "id": h["subject"], "engagement": h["engagement"],
+                    "proceeding": h["proceeding"], "status": h["proof"]["status"]} for h in people["matches"]],
+        "ranked_leads": [hit["id"] for hit in retrieval["matches"]],
+        "explicit_proof": {"status": proof["status"], "op": proof["op"], "subject": proof["subject"],
+                           "requirements": [{"claim": row["requirement"], "status": row["status"],
+                                             "sources": [item["source_id"] for item in row["evidence"]]}
+                                            for row in proof["requirements"]]},
+        "graph_agrees_with_source": graph_ok, "jsonl_replay_identical": replay == original,
+        "citation": citation, "current_revocation_checked": revocation_checked,
+        "generated_statement_status": generated_text("Illustrative generated statement.", [citation])["status"],
+    }
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", type=Path, required=True)
+    args = parser.parse_args()
+    print(json.dumps(demo(args.sali_owl), indent=2))

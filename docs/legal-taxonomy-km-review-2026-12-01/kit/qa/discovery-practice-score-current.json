@@ -1,0 +1,1363 @@
+{
+  "workload": "practice",
+  "method": "Synthetic document-level evaluation. R=usable; H=material near miss; U=unresolved or unjudged. Fresh other means omitted by both panels, not an exhaustive negative or near-miss judgment; precision bounds treat explicit disagreements as unresolved and assume omitted items not usable. Each control has three reviewed targets. Checking a result shape or returning zero verified claims is not evidence of useful verification.",
+  "hashes": {
+    "adjudication.json": "85ce174d2ceca06e976b55a09c8d0fb5c27de99ab7e0180f2c4a5811f0f9d677",
+    "judge-a.json": "71c8b9655d6acf17bb4d29fe075f47ef9d545372277efc8104520982d40add33",
+    "judge-b.json": "22d18b68142a23540ee9150a18f7be1f36546f1838b785ca9adc834bf0c6b10f",
+    "discovery-practice-predictions-current.json": "b3366b870e426dc0ababcc12194187fa4e3cce597f6394b8fb2f3fd29776203a",
+    "evaluate_discovery.py": "2e02301f33e11610836e92ad4c12964ea167cbeb380aa00ff7fe181d74f2d033"
+  },
+  "by_arm": {
+    "lexical": {
+      "queries": 24,
+      "answerable": 4,
+      "with_usable_top3": 4,
+      "known_usable": 4,
+      "known_usable_top5": 4,
+      "empty_rankings": 0,
+      "empty_on_answerable": 0,
+      "displayed": 120,
+      "displayed_L": 25,
+      "displayed_N": 81,
+      "displayed_H": 9,
+      "answerable_slots": 20,
+      "answerable_R": 4,
+      "answerable_U": 0,
+      "displayed_R": 4,
+      "displayed_U": 1,
+      "recall_at_5_known": 1.0,
+      "precision_at_5_agreed_answerable_lower": 0.2,
+      "precision_at_5_agreed_answerable_upper": 0.2
+    },
+    "sali_with_context": {
+      "queries": 24,
+      "answerable": 4,
+      "with_usable_top3": 0,
+      "known_usable": 4,
+      "known_usable_top5": 0,
+      "empty_rankings": 24,
+      "empty_on_answerable": 4,
+      "displayed": 0,
+      "answerable_slots": 20,
+      "answerable_R": 0,
+      "answerable_U": 0,
+      "recall_at_5_known": 0.0,
+      "precision_at_5_agreed_answerable_lower": 0.0,
+      "precision_at_5_agreed_answerable_upper": 0.0
+    },
+    "discovery": {
+      "queries": 24,
+      "answerable": 4,
+      "with_usable_top3": 4,
+      "known_usable": 4,
+      "known_usable_top5": 4,
+      "empty_rankings": 0,
+      "empty_on_answerable": 0,
+      "displayed": 96,
+      "displayed_L": 25,
+      "displayed_N": 57,
+      "displayed_H": 9,
+      "answerable_slots": 20,
+      "answerable_R": 4,
+      "answerable_U": 0,
+      "displayed_R": 4,
+      "displayed_U": 1,
+      "recall_at_5_known": 1.0,
+      "precision_at_5_agreed_answerable_lower": 0.2,
+      "precision_at_5_agreed_answerable_upper": 0.2
+    }
+  },
+  "comparisons_to_lexical": {
+    "sali_with_context": {
+      "precision_gap_observed": -0.2,
+      "precision_gap_conservative_lower": -0.2,
+      "agreed_H_reduction": 1.0,
+      "recall_gap_known": -1.0,
+      "rule_observed": false,
+      "rule_precision_robust_to_unresolved": false
+    },
+    "discovery": {
+      "precision_gap_observed": 0.0,
+      "precision_gap_conservative_lower": 0.0,
+      "agreed_H_reduction": 0.0,
+      "recall_gap_known": 0.0,
+      "rule_observed": false,
+      "rule_precision_robust_to_unresolved": false
+    }
+  },
+  "tasks": {
+    "T01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-004",
+            "L"
+          ],
+          [
+            "th-005",
+            "L"
+          ],
+          [
+            "ce-022",
+            "N"
+          ],
+          [
+            "th-011",
+            "L"
+          ],
+          [
+            "th-007",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-004",
+            "L"
+          ],
+          [
+            "th-005",
+            "L"
+          ],
+          [
+            "th-007",
+            "N"
+          ],
+          [
+            "ce-022",
+            "N"
+          ],
+          [
+            "ce-013",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-005",
+            "H"
+          ],
+          [
+            "th-001",
+            "L"
+          ],
+          [
+            "ce-011",
+            "N"
+          ],
+          [
+            "th-011",
+            "L"
+          ],
+          [
+            "ce-005",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-005",
+            "H"
+          ],
+          [
+            "th-001",
+            "L"
+          ],
+          [
+            "ce-011",
+            "N"
+          ],
+          [
+            "th-011",
+            "L"
+          ],
+          [
+            "ce-005",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-016",
+            "N"
+          ],
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "th-001",
+            "N"
+          ],
+          [
+            "ce-010",
+            "N"
+          ],
+          [
+            "ce-022",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "th-001",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-008",
+            "L"
+          ],
+          [
+            "th-014",
+            "N"
+          ],
+          [
+            "th-007",
+            "L"
+          ],
+          [
+            "th-021",
+            "N"
+          ],
+          [
+            "ce-013",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-008",
+            "L"
+          ],
+          [
+            "th-021",
+            "N"
+          ],
+          [
+            "ce-009",
+            "N"
+          ],
+          [
+            "th-011",
+            "L"
+          ],
+          [
+            "th-003",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T05": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-012",
+            "R"
+          ],
+          [
+            "th-016",
+            "H"
+          ],
+          [
+            "th-004",
+            "N"
+          ],
+          [
+            "ce-008",
+            "N"
+          ],
+          [
+            "ce-016",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "th-012"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "th-012"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-012",
+            "R"
+          ],
+          [
+            "th-016",
+            "H"
+          ],
+          [
+            "th-004",
+            "N"
+          ],
+          [
+            "ce-008",
+            "N"
+          ],
+          [
+            "ce-016",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "th-012"
+        ]
+      }
+    },
+    "T06": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-010",
+            "N"
+          ],
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "th-014",
+            "L"
+          ],
+          [
+            "th-003",
+            "N"
+          ],
+          [
+            "th-018",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-016",
+            "N"
+          ],
+          [
+            "th-014",
+            "L"
+          ],
+          [
+            "ce-010",
+            "N"
+          ],
+          [
+            "th-010",
+            "N"
+          ],
+          [
+            "th-007",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T07": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-014",
+            "H"
+          ],
+          [
+            "th-015",
+            "L"
+          ],
+          [
+            "th-017",
+            "N"
+          ],
+          [
+            "th-004",
+            "N"
+          ],
+          [
+            "th-020",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-014",
+            "H"
+          ],
+          [
+            "th-015",
+            "L"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "T08": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-023",
+            "N"
+          ],
+          [
+            "th-014",
+            "L"
+          ],
+          [
+            "ce-017",
+            "N"
+          ],
+          [
+            "ce-014",
+            "N"
+          ],
+          [
+            "th-015",
+            "L"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-023",
+            "N"
+          ],
+          [
+            "th-014",
+            "L"
+          ],
+          [
+            "th-015",
+            "L"
+          ],
+          [
+            "ce-014",
+            "N"
+          ],
+          [
+            "th-010",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "L01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-014",
+            "L"
+          ],
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "ce-022",
+            "N"
+          ],
+          [
+            "ce-011",
+            "L"
+          ],
+          [
+            "ce-006",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-014",
+            "L"
+          ],
+          [
+            "ce-022",
+            "N"
+          ],
+          [
+            "th-005",
+            "N"
+          ],
+          [
+            "ce-013",
+            "L"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "L02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-015",
+            "R"
+          ],
+          [
+            "th-005",
+            "N"
+          ],
+          [
+            "ce-014",
+            "H"
+          ],
+          [
+            "th-010",
+            "N"
+          ],
+          [
+            "th-012",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "ce-015"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "ce-015"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-015",
+            "R"
+          ],
+          [
+            "ce-014",
+            "H"
+          ],
+          [
+            "th-010",
+            "N"
+          ],
+          [
+            "ce-023",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "ce-015"
+        ]
+      }
+    },
+    "L03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-016",
+            "N"
+          ],
+          [
+            "th-014",
+            "N"
+          ],
+          [
+            "ce-015",
+            "L"
+          ],
+          [
+            "ce-016",
+            "H"
+          ],
+          [
+            "ce-013",
+            "L"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-016",
+            "H"
+          ],
+          [
+            "ce-015",
+            "L"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "L04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-011",
+            "L"
+          ],
+          [
+            "ce-012",
+            "L"
+          ],
+          [
+            "ce-014",
+            "H"
+          ],
+          [
+            "th-004",
+            "N"
+          ],
+          [
+            "th-015",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-011",
+            "L"
+          ],
+          [
+            "ce-012",
+            "L"
+          ],
+          [
+            "ce-014",
+            "H"
+          ],
+          [
+            "th-015",
+            "N"
+          ],
+          [
+            "ce-016",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "C01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-005",
+            "H"
+          ],
+          [
+            "th-018",
+            "N"
+          ],
+          [
+            "th-020",
+            "N"
+          ],
+          [
+            "th-017",
+            "N"
+          ],
+          [
+            "ce-013",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-005",
+            "H"
+          ],
+          [
+            "th-018",
+            "N"
+          ],
+          [
+            "ce-020",
+            "L"
+          ],
+          [
+            "th-003",
+            "N"
+          ],
+          [
+            "th-017",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "C02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-001",
+            "L"
+          ],
+          [
+            "th-006",
+            "N"
+          ],
+          [
+            "th-007",
+            "N"
+          ],
+          [
+            "ce-016",
+            "N"
+          ],
+          [
+            "th-017",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-006",
+            "N"
+          ],
+          [
+            "ce-001",
+            "L"
+          ],
+          [
+            "th-007",
+            "N"
+          ],
+          [
+            "ce-016",
+            "N"
+          ],
+          [
+            "ce-008",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "C03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-024",
+            "N"
+          ],
+          [
+            "th-003",
+            "L"
+          ],
+          [
+            "th-016",
+            "N"
+          ],
+          [
+            "th-014",
+            "N"
+          ],
+          [
+            "ce-011",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-024",
+            "N"
+          ],
+          [
+            "th-003",
+            "L"
+          ],
+          [
+            "th-014",
+            "N"
+          ],
+          [
+            "ce-014",
+            "N"
+          ],
+          [
+            "th-002",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "C04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-007",
+            "L"
+          ],
+          [
+            "ce-004",
+            "N"
+          ],
+          [
+            "th-003",
+            "N"
+          ],
+          [
+            "ce-023",
+            "N"
+          ],
+          [
+            "th-006",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-023",
+            "N"
+          ],
+          [
+            "ce-007",
+            "L"
+          ],
+          [
+            "th-009",
+            "N"
+          ],
+          [
+            "th-004",
+            "N"
+          ],
+          [
+            "ce-020",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "M01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-017",
+            "R"
+          ],
+          [
+            "ce-013",
+            "N"
+          ],
+          [
+            "th-019",
+            "H"
+          ],
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "th-021",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "th-017"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "th-017"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-017",
+            "R"
+          ],
+          [
+            "ce-013",
+            "N"
+          ],
+          [
+            "th-019",
+            "H"
+          ],
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "th-021",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "th-017"
+        ]
+      }
+    },
+    "M02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-020",
+            "L"
+          ],
+          [
+            "th-021",
+            "L"
+          ],
+          [
+            "th-016",
+            "N"
+          ],
+          [
+            "th-019",
+            "N"
+          ],
+          [
+            "ce-024",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-020",
+            "L"
+          ],
+          [
+            "th-021",
+            "L"
+          ],
+          [
+            "th-013",
+            "N"
+          ],
+          [
+            "th-012",
+            "N"
+          ],
+          [
+            "ce-024",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "M03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-020",
+            "L"
+          ],
+          [
+            "ce-021",
+            "N"
+          ],
+          [
+            "th-003",
+            "N"
+          ],
+          [
+            "th-010",
+            "N"
+          ],
+          [
+            "th-002",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-020",
+            "L"
+          ],
+          [
+            "th-002",
+            "N"
+          ],
+          [
+            "th-021",
+            "L"
+          ],
+          [
+            "ce-004",
+            "N"
+          ],
+          [
+            "ce-010",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "O01": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-017",
+            "R"
+          ],
+          [
+            "th-006",
+            "N"
+          ],
+          [
+            "ce-004",
+            "N"
+          ],
+          [
+            "th-018",
+            "N"
+          ],
+          [
+            "th-017",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "ce-017"
+        ]
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": [
+          "ce-017"
+        ]
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-017",
+            "R"
+          ],
+          [
+            "th-006",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": [
+          "ce-017"
+        ]
+      }
+    },
+    "O02": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "th-002",
+            "N"
+          ],
+          [
+            "th-020",
+            "N"
+          ],
+          [
+            "th-016",
+            "N"
+          ],
+          [
+            "ce-002",
+            "N"
+          ],
+          [
+            "th-015",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "th-015",
+            "N"
+          ],
+          [
+            "ce-012",
+            "N"
+          ],
+          [
+            "ce-014",
+            "N"
+          ],
+          [
+            "th-002",
+            "N"
+          ],
+          [
+            "th-020",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "O03": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-021",
+            "U"
+          ],
+          [
+            "th-006",
+            "N"
+          ],
+          [
+            "ce-024",
+            "N"
+          ],
+          [
+            "th-019",
+            "N"
+          ],
+          [
+            "ce-001",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-021",
+            "U"
+          ],
+          [
+            "th-006",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "O04": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-022",
+            "L"
+          ],
+          [
+            "ce-011",
+            "N"
+          ],
+          [
+            "th-001",
+            "N"
+          ],
+          [
+            "th-020",
+            "N"
+          ],
+          [
+            "th-016",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-022",
+            "L"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    },
+    "O05": {
+      "lexical": {
+        "graded_ranking": [
+          [
+            "ce-023",
+            "L"
+          ],
+          [
+            "ce-024",
+            "H"
+          ],
+          [
+            "ce-017",
+            "N"
+          ],
+          [
+            "ce-004",
+            "N"
+          ],
+          [
+            "th-018",
+            "N"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      },
+      "sali_with_context": {
+        "graded_ranking": [],
+        "known_usable_in_corpus": []
+      },
+      "discovery": {
+        "graded_ranking": [
+          [
+            "ce-023",
+            "L"
+          ],
+          [
+            "ce-024",
+            "H"
+          ]
+        ],
+        "known_usable_in_corpus": []
+      }
+    }
+  }
+}

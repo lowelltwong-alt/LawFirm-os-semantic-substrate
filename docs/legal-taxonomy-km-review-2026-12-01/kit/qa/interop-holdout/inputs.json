@@ -1,0 +1,2586 @@
+{
+  "cases": [
+    {
+      "id": "C01A",
+      "family": "family-1",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Trucking Negligence as an asserted issue. The civil complaint pleading is included in the file. North 1 Counsel represents Harbor 1 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Trucking Negligence",
+          "quote": "Trucking Negligence"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 1 Counsel",
+          "client": "Harbor 1 Mutual",
+          "status": "affirmed",
+          "quote": "North 1 Counsel represents Harbor 1 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C01B",
+      "family": "family-1",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Trucking Negligence from the issues and scope. No civil complaint pleading exists in this file. North 1 Counsel does not represent Harbor 1 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 1 Counsel",
+          "client": "Harbor 1 Mutual",
+          "status": "denied",
+          "quote": "North 1 Counsel does not represent Harbor 1 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C01C",
+      "family": "family-1",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C02A",
+      "family": "family-2",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Motor Vehicle Negligence as an asserted issue. The civil complaint pleading is included in the file. North 2 Counsel represents Harbor 2 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Motor Vehicle Negligence",
+          "quote": "Motor Vehicle Negligence"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 2 Counsel",
+          "client": "Harbor 2 Mutual",
+          "status": "affirmed",
+          "quote": "North 2 Counsel represents Harbor 2 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C02B",
+      "family": "family-2",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Motor Vehicle Negligence from the issues and scope. No civil complaint pleading exists in this file. North 2 Counsel does not represent Harbor 2 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 2 Counsel",
+          "client": "Harbor 2 Mutual",
+          "status": "denied",
+          "quote": "North 2 Counsel does not represent Harbor 2 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C02C",
+      "family": "family-2",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C03A",
+      "family": "family-3",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Property & Premises Liability Claims as an asserted issue. The civil complaint pleading is included in the file. North 3 Counsel represents Harbor 3 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Property & Premises Liability Claims",
+          "quote": "Property & Premises Liability Claims"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 3 Counsel",
+          "client": "Harbor 3 Mutual",
+          "status": "affirmed",
+          "quote": "North 3 Counsel represents Harbor 3 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C03B",
+      "family": "family-3",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Property & Premises Liability Claims from the issues and scope. No civil complaint pleading exists in this file. North 3 Counsel does not represent Harbor 3 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 3 Counsel",
+          "client": "Harbor 3 Mutual",
+          "status": "denied",
+          "quote": "North 3 Counsel does not represent Harbor 3 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C03C",
+      "family": "family-3",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C04A",
+      "family": "family-4",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Slip-and-Fall Negligence as an asserted issue. The civil complaint pleading is included in the file. North 4 Counsel represents Harbor 4 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Slip-and-Fall Negligence",
+          "quote": "Slip-and-Fall Negligence"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 4 Counsel",
+          "client": "Harbor 4 Mutual",
+          "status": "affirmed",
+          "quote": "North 4 Counsel represents Harbor 4 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C04B",
+      "family": "family-4",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Slip-and-Fall Negligence from the issues and scope. No civil complaint pleading exists in this file. North 4 Counsel does not represent Harbor 4 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 4 Counsel",
+          "client": "Harbor 4 Mutual",
+          "status": "denied",
+          "quote": "North 4 Counsel does not represent Harbor 4 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C04C",
+      "family": "family-4",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C05A",
+      "family": "family-5",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Dangerous Condition of Premises as an asserted issue. The civil complaint pleading is included in the file. North 5 Counsel represents Harbor 5 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Dangerous Condition of Premises",
+          "quote": "Dangerous Condition of Premises"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 5 Counsel",
+          "client": "Harbor 5 Mutual",
+          "status": "affirmed",
+          "quote": "North 5 Counsel represents Harbor 5 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C05B",
+      "family": "family-5",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Dangerous Condition of Premises from the issues and scope. No civil complaint pleading exists in this file. North 5 Counsel does not represent Harbor 5 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 5 Counsel",
+          "client": "Harbor 5 Mutual",
+          "status": "denied",
+          "quote": "North 5 Counsel does not represent Harbor 5 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C05C",
+      "family": "family-5",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C06A",
+      "family": "family-6",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Insurance Claims as an asserted issue. The civil complaint pleading is included in the file. North 6 Counsel represents Harbor 6 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Claims",
+          "quote": "Insurance Claims"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 6 Counsel",
+          "client": "Harbor 6 Mutual",
+          "status": "affirmed",
+          "quote": "North 6 Counsel represents Harbor 6 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C06B",
+      "family": "family-6",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Insurance Claims from the issues and scope. No civil complaint pleading exists in this file. North 6 Counsel does not represent Harbor 6 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 6 Counsel",
+          "client": "Harbor 6 Mutual",
+          "status": "denied",
+          "quote": "North 6 Counsel does not represent Harbor 6 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C06C",
+      "family": "family-6",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C07A",
+      "family": "family-7",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Insurance Policy Claim as an asserted issue. The civil complaint pleading is included in the file. North 7 Counsel represents Harbor 7 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Policy Claim",
+          "quote": "Insurance Policy Claim"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 7 Counsel",
+          "client": "Harbor 7 Mutual",
+          "status": "affirmed",
+          "quote": "North 7 Counsel represents Harbor 7 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C07B",
+      "family": "family-7",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Insurance Policy Claim from the issues and scope. No civil complaint pleading exists in this file. North 7 Counsel does not represent Harbor 7 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 7 Counsel",
+          "client": "Harbor 7 Mutual",
+          "status": "denied",
+          "quote": "North 7 Counsel does not represent Harbor 7 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C07C",
+      "family": "family-7",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C08A",
+      "family": "family-8",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Insurance Carrier Bad Faith as an asserted issue. The civil complaint pleading is included in the file. North 8 Counsel represents Harbor 8 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Carrier Bad Faith",
+          "quote": "Insurance Carrier Bad Faith"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 8 Counsel",
+          "client": "Harbor 8 Mutual",
+          "status": "affirmed",
+          "quote": "North 8 Counsel represents Harbor 8 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C08B",
+      "family": "family-8",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Insurance Carrier Bad Faith from the issues and scope. No civil complaint pleading exists in this file. North 8 Counsel does not represent Harbor 8 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 8 Counsel",
+          "client": "Harbor 8 Mutual",
+          "status": "denied",
+          "quote": "North 8 Counsel does not represent Harbor 8 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C08C",
+      "family": "family-8",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C09A",
+      "family": "family-9",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Insurance Claim Wrongfully Delayed or Denied as an asserted issue. The civil complaint pleading is included in the file. North 9 Counsel represents Harbor 9 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Claim Wrongfully Delayed or Denied",
+          "quote": "Insurance Claim Wrongfully Delayed or Denied"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 9 Counsel",
+          "client": "Harbor 9 Mutual",
+          "status": "affirmed",
+          "quote": "North 9 Counsel represents Harbor 9 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C09B",
+      "family": "family-9",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Insurance Claim Wrongfully Delayed or Denied from the issues and scope. No civil complaint pleading exists in this file. North 9 Counsel does not represent Harbor 9 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 9 Counsel",
+          "client": "Harbor 9 Mutual",
+          "status": "denied",
+          "quote": "North 9 Counsel does not represent Harbor 9 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C09C",
+      "family": "family-9",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C10A",
+      "family": "family-10",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Breach of Insurance Contract as an asserted issue. The civil complaint pleading is included in the file. North 10 Counsel represents Harbor 10 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Breach of Insurance Contract",
+          "quote": "Breach of Insurance Contract"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 10 Counsel",
+          "client": "Harbor 10 Mutual",
+          "status": "affirmed",
+          "quote": "North 10 Counsel represents Harbor 10 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C10B",
+      "family": "family-10",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Breach of Insurance Contract from the issues and scope. No civil complaint pleading exists in this file. North 10 Counsel does not represent Harbor 10 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 10 Counsel",
+          "client": "Harbor 10 Mutual",
+          "status": "denied",
+          "quote": "North 10 Counsel does not represent Harbor 10 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C10C",
+      "family": "family-10",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C11A",
+      "family": "family-11",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Lack of Insurance Coverage as an asserted issue. The civil complaint pleading is included in the file. North 11 Counsel represents Harbor 11 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Lack of Insurance Coverage",
+          "quote": "Lack of Insurance Coverage"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 11 Counsel",
+          "client": "Harbor 11 Mutual",
+          "status": "affirmed",
+          "quote": "North 11 Counsel represents Harbor 11 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C11B",
+      "family": "family-11",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Lack of Insurance Coverage from the issues and scope. No civil complaint pleading exists in this file. North 11 Counsel does not represent Harbor 11 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 11 Counsel",
+          "client": "Harbor 11 Mutual",
+          "status": "denied",
+          "quote": "North 11 Counsel does not represent Harbor 11 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C11C",
+      "family": "family-11",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C12A",
+      "family": "family-12",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Insurance Broker Malpractice as an asserted issue. The civil complaint pleading is included in the file. North 12 Counsel represents Harbor 12 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Broker Malpractice",
+          "quote": "Insurance Broker Malpractice"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 12 Counsel",
+          "client": "Harbor 12 Mutual",
+          "status": "affirmed",
+          "quote": "North 12 Counsel represents Harbor 12 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C12B",
+      "family": "family-12",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Insurance Broker Malpractice from the issues and scope. No civil complaint pleading exists in this file. North 12 Counsel does not represent Harbor 12 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 12 Counsel",
+          "client": "Harbor 12 Mutual",
+          "status": "denied",
+          "quote": "North 12 Counsel does not represent Harbor 12 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C12C",
+      "family": "family-12",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C13A",
+      "family": "family-13",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Medical Negligence Claims as an asserted issue. The civil complaint pleading is included in the file. North 13 Counsel represents Harbor 13 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Medical Negligence Claims",
+          "quote": "Medical Negligence Claims"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 13 Counsel",
+          "client": "Harbor 13 Mutual",
+          "status": "affirmed",
+          "quote": "North 13 Counsel represents Harbor 13 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C13B",
+      "family": "family-13",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Medical Negligence Claims from the issues and scope. No civil complaint pleading exists in this file. North 13 Counsel does not represent Harbor 13 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 13 Counsel",
+          "client": "Harbor 13 Mutual",
+          "status": "denied",
+          "quote": "North 13 Counsel does not represent Harbor 13 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C13C",
+      "family": "family-13",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C14A",
+      "family": "family-14",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Product Liability Claims as an asserted issue. The civil complaint pleading is included in the file. North 14 Counsel represents Harbor 14 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Product Liability Claims",
+          "quote": "Product Liability Claims"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 14 Counsel",
+          "client": "Harbor 14 Mutual",
+          "status": "affirmed",
+          "quote": "North 14 Counsel represents Harbor 14 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C14B",
+      "family": "family-14",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Product Liability Claims from the issues and scope. No civil complaint pleading exists in this file. North 14 Counsel does not represent Harbor 14 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 14 Counsel",
+          "client": "Harbor 14 Mutual",
+          "status": "denied",
+          "quote": "North 14 Counsel does not represent Harbor 14 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C14C",
+      "family": "family-14",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C15A",
+      "family": "family-15",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Strict Product Liability as an asserted issue. The civil complaint pleading is included in the file. North 15 Counsel represents Harbor 15 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Strict Product Liability",
+          "quote": "Strict Product Liability"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 15 Counsel",
+          "client": "Harbor 15 Mutual",
+          "status": "affirmed",
+          "quote": "North 15 Counsel represents Harbor 15 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C15B",
+      "family": "family-15",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Strict Product Liability from the issues and scope. No civil complaint pleading exists in this file. North 15 Counsel does not represent Harbor 15 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 15 Counsel",
+          "client": "Harbor 15 Mutual",
+          "status": "denied",
+          "quote": "North 15 Counsel does not represent Harbor 15 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C15C",
+      "family": "family-15",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C16A",
+      "family": "family-16",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Cybersecurity Negligence as an asserted issue. The civil complaint pleading is included in the file. North 16 Counsel represents Harbor 16 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Cybersecurity Negligence",
+          "quote": "Cybersecurity Negligence"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 16 Counsel",
+          "client": "Harbor 16 Mutual",
+          "status": "affirmed",
+          "quote": "North 16 Counsel represents Harbor 16 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C16B",
+      "family": "family-16",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Cybersecurity Negligence from the issues and scope. No civil complaint pleading exists in this file. North 16 Counsel does not represent Harbor 16 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 16 Counsel",
+          "client": "Harbor 16 Mutual",
+          "status": "denied",
+          "quote": "North 16 Counsel does not represent Harbor 16 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C16C",
+      "family": "family-16",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C17A",
+      "family": "family-17",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Employment Discrimination Claims as an asserted issue. The civil complaint pleading is included in the file. North 17 Counsel represents Harbor 17 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Employment Discrimination Claims",
+          "quote": "Employment Discrimination Claims"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 17 Counsel",
+          "client": "Harbor 17 Mutual",
+          "status": "affirmed",
+          "quote": "North 17 Counsel represents Harbor 17 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C17B",
+      "family": "family-17",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Employment Discrimination Claims from the issues and scope. No civil complaint pleading exists in this file. North 17 Counsel does not represent Harbor 17 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 17 Counsel",
+          "client": "Harbor 17 Mutual",
+          "status": "denied",
+          "quote": "North 17 Counsel does not represent Harbor 17 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C17C",
+      "family": "family-17",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C18A",
+      "family": "family-18",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Employment Harassment Claims as an asserted issue. The civil complaint pleading is included in the file. North 18 Counsel represents Harbor 18 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Employment Harassment Claims",
+          "quote": "Employment Harassment Claims"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 18 Counsel",
+          "client": "Harbor 18 Mutual",
+          "status": "affirmed",
+          "quote": "North 18 Counsel represents Harbor 18 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C18B",
+      "family": "family-18",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Employment Harassment Claims from the issues and scope. No civil complaint pleading exists in this file. North 18 Counsel does not represent Harbor 18 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 18 Counsel",
+          "client": "Harbor 18 Mutual",
+          "status": "denied",
+          "quote": "North 18 Counsel does not represent Harbor 18 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C18C",
+      "family": "family-18",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C19A",
+      "family": "family-19",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Comparative Negligence as an asserted issue. The civil complaint pleading is included in the file. North 19 Counsel represents Harbor 19 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Comparative Negligence",
+          "quote": "Comparative Negligence"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 19 Counsel",
+          "client": "Harbor 19 Mutual",
+          "status": "affirmed",
+          "quote": "North 19 Counsel represents Harbor 19 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C19B",
+      "family": "family-19",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Comparative Negligence from the issues and scope. No civil complaint pleading exists in this file. North 19 Counsel does not represent Harbor 19 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 19 Counsel",
+          "client": "Harbor 19 Mutual",
+          "status": "denied",
+          "quote": "North 19 Counsel does not represent Harbor 19 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C19C",
+      "family": "family-19",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C20A",
+      "family": "family-20",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The defense file identifies Contributory Negligence as an asserted issue. The civil complaint pleading is included in the file. North 20 Counsel represents Harbor 20 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Contributory Negligence",
+          "quote": "Contributory Negligence"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 20 Counsel",
+          "client": "Harbor 20 Mutual",
+          "status": "affirmed",
+          "quote": "North 20 Counsel represents Harbor 20 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C20B",
+      "family": "family-20",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes Contributory Negligence from the issues and scope. No civil complaint pleading exists in this file. North 20 Counsel does not represent Harbor 20 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 20 Counsel",
+          "client": "Harbor 20 Mutual",
+          "status": "denied",
+          "quote": "North 20 Counsel does not represent Harbor 20 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C20C",
+      "family": "family-20",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C21A",
+      "family": "family-21",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as tower crane counterweight latch. The civil complaint pleading is included in the file. North 21 Counsel represents Harbor 21 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "tower crane counterweight latch",
+          "quote": "tower crane counterweight latch"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 21 Counsel",
+          "client": "Harbor 21 Mutual",
+          "status": "affirmed",
+          "quote": "North 21 Counsel represents Harbor 21 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C21B",
+      "family": "family-21",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes tower crane counterweight latch from the issues and scope. No civil complaint pleading exists in this file. North 21 Counsel does not represent Harbor 21 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 21 Counsel",
+          "client": "Harbor 21 Mutual",
+          "status": "denied",
+          "quote": "North 21 Counsel does not represent Harbor 21 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C21C",
+      "family": "family-21",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C22A",
+      "family": "family-22",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as warehouse freezer door gasket. The civil complaint pleading is included in the file. North 22 Counsel represents Harbor 22 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "warehouse freezer door gasket",
+          "quote": "warehouse freezer door gasket"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 22 Counsel",
+          "client": "Harbor 22 Mutual",
+          "status": "affirmed",
+          "quote": "North 22 Counsel represents Harbor 22 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C22B",
+      "family": "family-22",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes warehouse freezer door gasket from the issues and scope. No civil complaint pleading exists in this file. North 22 Counsel does not represent Harbor 22 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 22 Counsel",
+          "client": "Harbor 22 Mutual",
+          "status": "denied",
+          "quote": "North 22 Counsel does not represent Harbor 22 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C22C",
+      "family": "family-22",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C23A",
+      "family": "family-23",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as survey drone battery latch. The civil complaint pleading is included in the file. North 23 Counsel represents Harbor 23 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "survey drone battery latch",
+          "quote": "survey drone battery latch"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 23 Counsel",
+          "client": "Harbor 23 Mutual",
+          "status": "affirmed",
+          "quote": "North 23 Counsel represents Harbor 23 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C23B",
+      "family": "family-23",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes survey drone battery latch from the issues and scope. No civil complaint pleading exists in this file. North 23 Counsel does not represent Harbor 23 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 23 Counsel",
+          "client": "Harbor 23 Mutual",
+          "status": "denied",
+          "quote": "North 23 Counsel does not represent Harbor 23 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C23C",
+      "family": "family-23",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C24A",
+      "family": "family-24",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as municipal pump check valve. The civil complaint pleading is included in the file. North 24 Counsel represents Harbor 24 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "municipal pump check valve",
+          "quote": "municipal pump check valve"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 24 Counsel",
+          "client": "Harbor 24 Mutual",
+          "status": "affirmed",
+          "quote": "North 24 Counsel represents Harbor 24 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C24B",
+      "family": "family-24",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes municipal pump check valve from the issues and scope. No civil complaint pleading exists in this file. North 24 Counsel does not represent Harbor 24 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 24 Counsel",
+          "client": "Harbor 24 Mutual",
+          "status": "denied",
+          "quote": "North 24 Counsel does not represent Harbor 24 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C24C",
+      "family": "family-24",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C25A",
+      "family": "family-25",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as hotel awning anchor plate. The civil complaint pleading is included in the file. North 25 Counsel represents Harbor 25 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "hotel awning anchor plate",
+          "quote": "hotel awning anchor plate"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 25 Counsel",
+          "client": "Harbor 25 Mutual",
+          "status": "affirmed",
+          "quote": "North 25 Counsel represents Harbor 25 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C25B",
+      "family": "family-25",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes hotel awning anchor plate from the issues and scope. No civil complaint pleading exists in this file. North 25 Counsel does not represent Harbor 25 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 25 Counsel",
+          "client": "Harbor 25 Mutual",
+          "status": "denied",
+          "quote": "North 25 Counsel does not represent Harbor 25 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C25C",
+      "family": "family-25",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C26A",
+      "family": "family-26",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as rental kayak seat buckle. The civil complaint pleading is included in the file. North 26 Counsel represents Harbor 26 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "rental kayak seat buckle",
+          "quote": "rental kayak seat buckle"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 26 Counsel",
+          "client": "Harbor 26 Mutual",
+          "status": "affirmed",
+          "quote": "North 26 Counsel represents Harbor 26 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C26B",
+      "family": "family-26",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes rental kayak seat buckle from the issues and scope. No civil complaint pleading exists in this file. North 26 Counsel does not represent Harbor 26 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 26 Counsel",
+          "client": "Harbor 26 Mutual",
+          "status": "denied",
+          "quote": "North 26 Counsel does not represent Harbor 26 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C26C",
+      "family": "family-26",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C27A",
+      "family": "family-27",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific subject as freight elevator call button. The civil complaint pleading is included in the file. North 27 Counsel represents Harbor 27 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "freight elevator call button",
+          "quote": "freight elevator call button"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 27 Counsel",
+          "client": "Harbor 27 Mutual",
+          "status": "affirmed",
+          "quote": "North 27 Counsel represents Harbor 27 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C27B",
+      "family": "family-27",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes freight elevator call button from the issues and scope. No civil complaint pleading exists in this file. North 27 Counsel does not represent Harbor 27 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 27 Counsel",
+          "client": "Harbor 27 Mutual",
+          "status": "denied",
+          "quote": "North 27 Counsel does not represent Harbor 27 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C27C",
+      "family": "family-27",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C28A",
+      "family": "family-28",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific event as sprinkler head winter inspection. The civil complaint pleading is included in the file. North 28 Counsel represents Harbor 28 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "event",
+          "label": "sprinkler head winter inspection",
+          "quote": "sprinkler head winter inspection"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 28 Counsel",
+          "client": "Harbor 28 Mutual",
+          "status": "affirmed",
+          "quote": "North 28 Counsel represents Harbor 28 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C28B",
+      "family": "family-28",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes sprinkler head winter inspection from the issues and scope. No civil complaint pleading exists in this file. North 28 Counsel does not represent Harbor 28 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 28 Counsel",
+          "client": "Harbor 28 Mutual",
+          "status": "denied",
+          "quote": "North 28 Counsel does not represent Harbor 28 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C28C",
+      "family": "family-28",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C29A",
+      "family": "family-29",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific event as backup generator load test. The civil complaint pleading is included in the file. North 29 Counsel represents Harbor 29 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "event",
+          "label": "backup generator load test",
+          "quote": "backup generator load test"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 29 Counsel",
+          "client": "Harbor 29 Mutual",
+          "status": "affirmed",
+          "quote": "North 29 Counsel represents Harbor 29 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C29B",
+      "family": "family-29",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes backup generator load test from the issues and scope. No civil complaint pleading exists in this file. North 29 Counsel does not represent Harbor 29 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 29 Counsel",
+          "client": "Harbor 29 Mutual",
+          "status": "denied",
+          "quote": "North 29 Counsel does not represent Harbor 29 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C29C",
+      "family": "family-29",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "C30A",
+      "family": "family-30",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file identifies the specific event as loading dock gate inspection. The civil complaint pleading is included in the file. North 30 Counsel represents Harbor 30 Mutual in this matter.",
+      "tags": [
+        {
+          "facet": "event",
+          "label": "loading dock gate inspection",
+          "quote": "loading dock gate inspection"
+        },
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "civil complaint pleading"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 30 Counsel",
+          "client": "Harbor 30 Mutual",
+          "status": "affirmed",
+          "quote": "North 30 Counsel represents Harbor 30 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C30B",
+      "family": "family-30",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "The file expressly excludes loading dock gate inspection from the issues and scope. No civil complaint pleading exists in this file. North 30 Counsel does not represent Harbor 30 Mutual in this matter.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North 30 Counsel",
+          "client": "Harbor 30 Mutual",
+          "status": "denied",
+          "quote": "North 30 Counsel does not represent Harbor 30 Mutual in this matter."
+        }
+      ]
+    },
+    {
+      "id": "C30C",
+      "family": "family-30",
+      "engagement": "insurance defense",
+      "proceeding": "civil matter",
+      "effective": "2024-02-01",
+      "observed": "2024-03-01",
+      "text": "A carrier opened a defense file. The available intake note does not identify the disputed issue, counsel, client, or filed pleadings.",
+      "tags": [],
+      "representation": []
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q011",
+      "family": "family-1",
+      "question": "Find defense matters involving truck driver negligence.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q012",
+      "family": "family-1",
+      "question": "Which defense matters have North 1 Counsel representing Harbor 1 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q013",
+      "family": "family-1",
+      "question": "As known before March 2024, which matters concern truck driver negligence?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q014",
+      "family": "family-1",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q021",
+      "family": "family-2",
+      "question": "Find defense matters involving auto accident negligence.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q022",
+      "family": "family-2",
+      "question": "Which defense matters have North 2 Counsel representing Harbor 2 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q023",
+      "family": "family-2",
+      "question": "As known before March 2024, which matters concern auto accident negligence?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q024",
+      "family": "family-2",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q031",
+      "family": "family-3",
+      "question": "Find defense matters involving premises liability claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q032",
+      "family": "family-3",
+      "question": "Which defense matters have North 3 Counsel representing Harbor 3 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q033",
+      "family": "family-3",
+      "question": "As known before March 2024, which matters concern premises liability claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q034",
+      "family": "family-3",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q041",
+      "family": "family-4",
+      "question": "Find defense matters involving slip and fall negligence.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q042",
+      "family": "family-4",
+      "question": "Which defense matters have North 4 Counsel representing Harbor 4 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q043",
+      "family": "family-4",
+      "question": "As known before March 2024, which matters concern slip and fall negligence?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q044",
+      "family": "family-4",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q051",
+      "family": "family-5",
+      "question": "Find defense matters involving hazardous premises condition.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q052",
+      "family": "family-5",
+      "question": "Which defense matters have North 5 Counsel representing Harbor 5 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q053",
+      "family": "family-5",
+      "question": "As known before March 2024, which matters concern hazardous premises condition?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q054",
+      "family": "family-5",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q061",
+      "family": "family-6",
+      "question": "Find defense matters involving insurance claim dispute.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q062",
+      "family": "family-6",
+      "question": "Which defense matters have North 6 Counsel representing Harbor 6 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q063",
+      "family": "family-6",
+      "question": "As known before March 2024, which matters concern insurance claim dispute?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q064",
+      "family": "family-6",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q071",
+      "family": "family-7",
+      "question": "Find defense matters involving claim under insurance policy.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q072",
+      "family": "family-7",
+      "question": "Which defense matters have North 7 Counsel representing Harbor 7 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q073",
+      "family": "family-7",
+      "question": "As known before March 2024, which matters concern claim under insurance policy?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q074",
+      "family": "family-7",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q081",
+      "family": "family-8",
+      "question": "Find defense matters involving insurer bad faith claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q082",
+      "family": "family-8",
+      "question": "Which defense matters have North 8 Counsel representing Harbor 8 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q083",
+      "family": "family-8",
+      "question": "As known before March 2024, which matters concern insurer bad faith claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q084",
+      "family": "family-8",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q091",
+      "family": "family-9",
+      "question": "Find defense matters involving wrongful denial of insurance claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q092",
+      "family": "family-9",
+      "question": "Which defense matters have North 9 Counsel representing Harbor 9 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q093",
+      "family": "family-9",
+      "question": "As known before March 2024, which matters concern wrongful denial of insurance claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q094",
+      "family": "family-9",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q101",
+      "family": "family-10",
+      "question": "Find defense matters involving breach of insurance policy.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q102",
+      "family": "family-10",
+      "question": "Which defense matters have North 10 Counsel representing Harbor 10 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q103",
+      "family": "family-10",
+      "question": "As known before March 2024, which matters concern breach of insurance policy?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q104",
+      "family": "family-10",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q111",
+      "family": "family-11",
+      "question": "Find defense matters involving no insurance coverage defense.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q112",
+      "family": "family-11",
+      "question": "Which defense matters have North 11 Counsel representing Harbor 11 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q113",
+      "family": "family-11",
+      "question": "As known before March 2024, which matters concern no insurance coverage defense?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q114",
+      "family": "family-11",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q121",
+      "family": "family-12",
+      "question": "Find defense matters involving insurance broker negligence claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q122",
+      "family": "family-12",
+      "question": "Which defense matters have North 12 Counsel representing Harbor 12 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q123",
+      "family": "family-12",
+      "question": "As known before March 2024, which matters concern insurance broker negligence claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q124",
+      "family": "family-12",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q131",
+      "family": "family-13",
+      "question": "Find defense matters involving medical negligence claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q132",
+      "family": "family-13",
+      "question": "Which defense matters have North 13 Counsel representing Harbor 13 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q133",
+      "family": "family-13",
+      "question": "As known before March 2024, which matters concern medical negligence claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q134",
+      "family": "family-13",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q141",
+      "family": "family-14",
+      "question": "Find defense matters involving product liability claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q142",
+      "family": "family-14",
+      "question": "Which defense matters have North 14 Counsel representing Harbor 14 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q143",
+      "family": "family-14",
+      "question": "As known before March 2024, which matters concern product liability claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q144",
+      "family": "family-14",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q151",
+      "family": "family-15",
+      "question": "Find defense matters involving strict liability for defective product.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q152",
+      "family": "family-15",
+      "question": "Which defense matters have North 15 Counsel representing Harbor 15 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q153",
+      "family": "family-15",
+      "question": "As known before March 2024, which matters concern strict liability for defective product?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q154",
+      "family": "family-15",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q161",
+      "family": "family-16",
+      "question": "Find defense matters involving negligent cybersecurity claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q162",
+      "family": "family-16",
+      "question": "Which defense matters have North 16 Counsel representing Harbor 16 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q163",
+      "family": "family-16",
+      "question": "As known before March 2024, which matters concern negligent cybersecurity claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q164",
+      "family": "family-16",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q171",
+      "family": "family-17",
+      "question": "Find defense matters involving employment discrimination claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q172",
+      "family": "family-17",
+      "question": "Which defense matters have North 17 Counsel representing Harbor 17 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q173",
+      "family": "family-17",
+      "question": "As known before March 2024, which matters concern employment discrimination claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q174",
+      "family": "family-17",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q181",
+      "family": "family-18",
+      "question": "Find defense matters involving workplace harassment claim.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q182",
+      "family": "family-18",
+      "question": "Which defense matters have North 18 Counsel representing Harbor 18 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q183",
+      "family": "family-18",
+      "question": "As known before March 2024, which matters concern workplace harassment claim?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q184",
+      "family": "family-18",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q191",
+      "family": "family-19",
+      "question": "Find defense matters involving comparative fault defense.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q192",
+      "family": "family-19",
+      "question": "Which defense matters have North 19 Counsel representing Harbor 19 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q193",
+      "family": "family-19",
+      "question": "As known before March 2024, which matters concern comparative fault defense?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q194",
+      "family": "family-19",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q201",
+      "family": "family-20",
+      "question": "Find defense matters involving contributory negligence defense.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q202",
+      "family": "family-20",
+      "question": "Which defense matters have North 20 Counsel representing Harbor 20 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q203",
+      "family": "family-20",
+      "question": "As known before March 2024, which matters concern contributory negligence defense?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q204",
+      "family": "family-20",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q211",
+      "family": "family-21",
+      "question": "Find defense matters involving tower crane counterweight latch.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q212",
+      "family": "family-21",
+      "question": "Which defense matters have North 21 Counsel representing Harbor 21 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q213",
+      "family": "family-21",
+      "question": "As known before March 2024, which matters concern tower crane counterweight latch?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q214",
+      "family": "family-21",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q221",
+      "family": "family-22",
+      "question": "Find defense matters involving warehouse freezer door gasket.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q222",
+      "family": "family-22",
+      "question": "Which defense matters have North 22 Counsel representing Harbor 22 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q223",
+      "family": "family-22",
+      "question": "As known before March 2024, which matters concern warehouse freezer door gasket?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q224",
+      "family": "family-22",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q231",
+      "family": "family-23",
+      "question": "Find defense matters involving survey drone battery latch.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q232",
+      "family": "family-23",
+      "question": "Which defense matters have North 23 Counsel representing Harbor 23 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q233",
+      "family": "family-23",
+      "question": "As known before March 2024, which matters concern survey drone battery latch?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q234",
+      "family": "family-23",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q241",
+      "family": "family-24",
+      "question": "Find defense matters involving municipal pump check valve.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q242",
+      "family": "family-24",
+      "question": "Which defense matters have North 24 Counsel representing Harbor 24 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q243",
+      "family": "family-24",
+      "question": "As known before March 2024, which matters concern municipal pump check valve?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q244",
+      "family": "family-24",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q251",
+      "family": "family-25",
+      "question": "Find defense matters involving hotel awning anchor plate.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q252",
+      "family": "family-25",
+      "question": "Which defense matters have North 25 Counsel representing Harbor 25 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q253",
+      "family": "family-25",
+      "question": "As known before March 2024, which matters concern hotel awning anchor plate?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q254",
+      "family": "family-25",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q261",
+      "family": "family-26",
+      "question": "Find defense matters involving rental kayak seat buckle.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q262",
+      "family": "family-26",
+      "question": "Which defense matters have North 26 Counsel representing Harbor 26 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q263",
+      "family": "family-26",
+      "question": "As known before March 2024, which matters concern rental kayak seat buckle?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q264",
+      "family": "family-26",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q271",
+      "family": "family-27",
+      "question": "Find defense matters involving freight elevator call button.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q272",
+      "family": "family-27",
+      "question": "Which defense matters have North 27 Counsel representing Harbor 27 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q273",
+      "family": "family-27",
+      "question": "As known before March 2024, which matters concern freight elevator call button?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q274",
+      "family": "family-27",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q281",
+      "family": "family-28",
+      "question": "Find defense matters involving sprinkler head winter inspection.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q282",
+      "family": "family-28",
+      "question": "Which defense matters have North 28 Counsel representing Harbor 28 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q283",
+      "family": "family-28",
+      "question": "As known before March 2024, which matters concern sprinkler head winter inspection?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q284",
+      "family": "family-28",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q291",
+      "family": "family-29",
+      "question": "Find defense matters involving backup generator load test.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q292",
+      "family": "family-29",
+      "question": "Which defense matters have North 29 Counsel representing Harbor 29 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q293",
+      "family": "family-29",
+      "question": "As known before March 2024, which matters concern backup generator load test?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q294",
+      "family": "family-29",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q301",
+      "family": "family-30",
+      "question": "Find defense matters involving loading dock gate inspection.",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q302",
+      "family": "family-30",
+      "question": "Which defense matters have North 30 Counsel representing Harbor 30 Mutual?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    },
+    {
+      "id": "Q303",
+      "family": "family-30",
+      "question": "As known before March 2024, which matters concern loading dock gate inspection?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-02-15"
+    },
+    {
+      "id": "Q304",
+      "family": "family-30",
+      "question": "Which files contain a civil complaint pleading?",
+      "as_of": "2024-12-31",
+      "known_by": "2024-12-31"
+    }
+  ]
+}

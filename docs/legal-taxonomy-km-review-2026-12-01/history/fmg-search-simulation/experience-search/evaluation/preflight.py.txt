@@ -1,0 +1,49 @@
+"""Neutral fixture preflight and transparent old-style as-of projection.
+
+Not the legacy verified API: blind input lacks the old contract's transport subtype,
+party litigation role, and independently attested scope. No labels or key read.
+"""
+import argparse, hashlib, json
+from pathlib import Path
+
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parent
+INPUT=ROOT/'blind'/'input.json'
+
+def active(start,end,day): return start<=day and (end is None or day<end)
+
+def projection(record,q):
+    e=record['engagement']; r=record['representation']; a=record['allegation']; day=q['as_of']
+    sources={x['id']:x for x in record['evidence']}
+    # No claim direction, claim kind or completed-engagement semantics in this proxy.
+    return (record['practice']==q['practice'] and e['firm_id']==q['firm_id'] and r['firm_id']==q['firm_id']
+       and r['relationship']=='client' and r['state']=='affirmed' and a['state']=='affirmed'
+       and r['engagement_id']==e['id']==a['engagement_id'] and r['proceeding_id']==a['proceeding_id']
+       and r['client_id']==a['target_party_id'] and a['issue']==q['issue']
+       and all(sources.get(x) and sources[x]['known_on']<=q['known_by'] for x in (r['evidence_id'],a['evidence_id']))
+       and active(e['start'],e['end_exclusive'],day) and active(r['start'],r['end_exclusive'],day)
+       and active(a['start'],a['end_exclusive'],day))
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--input',default=str(INPUT));p.add_argument('--output',default=str(HERE/'preflight.json')); args=p.parse_args()
+    blob=Path(args.input).read_bytes(); x=json.loads(blob); rows=[]; predictions={}
+    for q in x['queries']:
+        hits=[]
+        for r in x['records']:
+            matched=projection(r,q)
+            if matched: hits.append(r['id'])
+            rows.append({'query_id':q['id'],'record_id':r['id'],'matter_id':r['matter_id'],
+             'legacy_verified_api':'not_representable','new_api_as_supplied':'not_representable',
+             'prior_style_point_in_time_projection':matched,
+             'representation_evidence':r['representation']['evidence_id'],'claim_evidence':r['allegation']['evidence_id'],
+             'claim_id':r['allegation']['id']})
+        predictions[q['id']]=sorted(hits)
+    out={'input_sha256':hashlib.sha256(blob).hexdigest(),'rows':rows,'projection_predictions':predictions,
+         'coverage':{'queries':len(x['queries']),'records':len(x['records']),'pairs':len(rows)},
+         'limitations':['Projection is not the original verified-search API and is not a claim-level matched search.',
+           'Original verified API requires subtype, litigation role, typed source and scoped attestation absent from neutral records; do not infer them.',
+           'As-supplied new API requires scoped attestations not present in the neutral fixture.',
+           'Projection ignores direction, claim type and requested engagement state; as-of checks active representation and allegation and misses historical experience.',
+           'Evidence identifiers are supplied by fictional fixture; source authenticity has not been checked.']}
+    Path(args.output).write_text(json.dumps(out,indent=2)+'\n',encoding='utf8');print('wrote',len(rows),'pairs')
+if __name__=='__main__':main()

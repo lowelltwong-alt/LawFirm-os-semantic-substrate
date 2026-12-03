@@ -1,0 +1,1913 @@
+{
+  "packet": {
+    "bundle": {
+      "version": "draft-1",
+      "synthetic": true,
+      "matters": [
+        {
+          "id": "zid-6d61747465722d4e3031",
+          "incident": "zid-696e636964656e742d4e3031",
+          "label": "Synthetic freight or premises dispute N01"
+        },
+        {
+          "id": "zid-6d61747465722d4e3032",
+          "incident": "zid-696e636964656e742d4e3032",
+          "label": "Synthetic freight or premises dispute N02"
+        },
+        {
+          "id": "zid-6d61747465722d4e3033",
+          "incident": "zid-696e636964656e742d4e3033",
+          "label": "Synthetic freight or premises dispute N03"
+        },
+        {
+          "id": "zid-6d61747465722d4e3034",
+          "incident": "zid-696e636964656e742d4e3034",
+          "label": "Synthetic freight or premises dispute N04"
+        },
+        {
+          "id": "zid-6d61747465722d4e3035",
+          "incident": "zid-696e636964656e742d4e3035",
+          "label": "Synthetic freight or premises dispute N05"
+        },
+        {
+          "id": "zid-6d61747465722d4e3036",
+          "incident": "zid-696e636964656e742d4e3036",
+          "label": "Synthetic freight or premises dispute N06"
+        },
+        {
+          "id": "zid-6d61747465722d4e3037",
+          "incident": "zid-696e636964656e742d4e3037",
+          "label": "Synthetic freight or premises dispute N07"
+        },
+        {
+          "id": "zid-6d61747465722d4e3038",
+          "incident": "zid-696e636964656e742d4e3038",
+          "label": "Synthetic freight or premises dispute N08"
+        },
+        {
+          "id": "zid-6d61747465722d4e3039",
+          "incident": "zid-696e636964656e742d4e3039",
+          "label": "Synthetic freight or premises dispute N09"
+        }
+      ],
+      "parties": [
+        {
+          "id": "firm-a",
+          "kind": "law-firm"
+        },
+        {
+          "id": "firm-b",
+          "kind": "law-firm"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3031",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3031",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3032",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3032",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3033",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3033",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3034",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3034",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3035",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3035",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3036",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3036",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3037",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3037",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3038",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3038",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-62726f6b65722d4e3039",
+          "kind": "organization"
+        },
+        {
+          "id": "zid-6f70706f6e656e742d4e3039",
+          "kind": "organization"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "zid-6c65747465722d4e3031",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N01 in proc-N01 under eng-N01."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3031",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N01: broker-N01 defended issue-negligent-carrier-selection; opposing party is opponent-N01."
+        },
+        {
+          "id": "zid-6c65747465722d4e3032",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N02 in proc-N02 under eng-N02."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3032",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic counterclaim in proc-N02: broker-N02 asserted issue-negligent-carrier-selection; opposing party is opponent-N02."
+        },
+        {
+          "id": "zid-6c65747465722d4e3033",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N03 in proc-N03 under eng-N03."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3033",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic counterclaim in proc-N03: broker-N03 defended issue-negligent-carrier-selection; opposing party is opponent-N03."
+        },
+        {
+          "id": "zid-6c65747465722d4e3034",
+          "kind": "engagement-letter",
+          "date": "2024-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N04 in proc-N04 under eng-N04."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3034",
+          "kind": "pleading",
+          "date": "2024-03-01",
+          "description": "Synthetic original in proc-N04: broker-N04 defended issue-negligent-carrier-selection; opposing party is opponent-N04."
+        },
+        {
+          "id": "zid-6c65747465722d4e3035",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-b represents freight broker broker-N05 in proc-N05 under eng-N05."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3035",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N05: broker-N05 defended issue-negligent-carrier-selection; opposing party is opponent-N05."
+        },
+        {
+          "id": "zid-6c65747465722d4e3036",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N06 in proc-N06 under eng-N06."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3036",
+          "kind": "pleading",
+          "date": "2025-08-01",
+          "description": "Synthetic original in proc-N06: broker-N06 defended issue-negligent-carrier-selection; opposing party is opponent-N06."
+        },
+        {
+          "id": "zid-6c65747465722d4e3037",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N07 in proc-N07 under eng-N07."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3037",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N07: broker-N07 defended issue-negligent-carrier-selection; opposing party is opponent-N07."
+        },
+        {
+          "id": "zid-6c65747465722d4e3038",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N08 in proc-N08 under eng-N08."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3038",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N08: broker-N08 defended issue-negligent-driver-hiring; opposing party is opponent-N08."
+        },
+        {
+          "id": "zid-6c65747465722d4e3039",
+          "kind": "engagement-letter",
+          "date": "2025-01-01",
+          "description": "Signed synthetic engagement: firm-a represents freight broker broker-N09 in proc-N09 under eng-N09."
+        },
+        {
+          "id": "zid-706c656164696e672d4e3039",
+          "kind": "pleading",
+          "date": "2025-02-01",
+          "description": "Synthetic original in proc-N09: broker-N09 defended issue-premises-security; opposing party is opponent-N09."
+        }
+      ],
+      "engagements": [
+        {
+          "id": "zid-656e672d4e3031",
+          "matter": "zid-6d61747465722d4e3031",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3032",
+          "matter": "zid-6d61747465722d4e3032",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3033",
+          "matter": "zid-6d61747465722d4e3033",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3034",
+          "matter": "zid-6d61747465722d4e3034",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3035",
+          "matter": "zid-6d61747465722d4e3035",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3036",
+          "matter": "zid-6d61747465722d4e3036",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3037",
+          "matter": "zid-6d61747465722d4e3037",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3038",
+          "matter": "zid-6d61747465722d4e3038",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        },
+        {
+          "id": "zid-656e672d4e3039",
+          "matter": "zid-6d61747465722d4e3039",
+          "service": "underlying-defense",
+          "period": {
+            "from": "2025-01-01"
+          }
+        }
+      ],
+      "proceedings": [
+        {
+          "id": "zid-70726f632d4e3031",
+          "matter": "zid-6d61747465722d4e3031",
+          "engagements": [
+            "zid-656e672d4e3031"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3032",
+          "matter": "zid-6d61747465722d4e3032",
+          "engagements": [
+            "zid-656e672d4e3032"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3033",
+          "matter": "zid-6d61747465722d4e3033",
+          "engagements": [
+            "zid-656e672d4e3033"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3034",
+          "matter": "zid-6d61747465722d4e3034",
+          "engagements": [
+            "zid-656e672d4e3034"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3035",
+          "matter": "zid-6d61747465722d4e3035",
+          "engagements": [
+            "zid-656e672d4e3035"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3036",
+          "matter": "zid-6d61747465722d4e3036",
+          "engagements": [
+            "zid-656e672d4e3036"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3037",
+          "matter": "zid-6d61747465722d4e3037",
+          "engagements": [
+            "zid-656e672d4e3037"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3038",
+          "matter": "zid-6d61747465722d4e3038",
+          "engagements": [
+            "zid-656e672d4e3038"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        },
+        {
+          "id": "zid-70726f632d4e3039",
+          "matter": "zid-6d61747465722d4e3039",
+          "engagements": [
+            "zid-656e672d4e3039"
+          ],
+          "forum": "state-trial",
+          "stage": "trial"
+        }
+      ],
+      "policies": [],
+      "roles": [
+        {
+          "engagement": "zid-656e672d4e3031",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3031",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3031",
+          "party": "zid-62726f6b65722d4e3031",
+          "evidence": "zid-6c65747465722d4e3031",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3031",
+          "party": "zid-62726f6b65722d4e3031",
+          "evidence": "zid-706c656164696e672d4e3031",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3031"
+        },
+        {
+          "engagement": "zid-656e672d4e3032",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3032",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3032",
+          "party": "zid-62726f6b65722d4e3032",
+          "evidence": "zid-6c65747465722d4e3032",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3032",
+          "party": "zid-62726f6b65722d4e3032",
+          "evidence": "zid-706c656164696e672d4e3032",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3032"
+        },
+        {
+          "engagement": "zid-656e672d4e3033",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3033",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3033",
+          "party": "zid-62726f6b65722d4e3033",
+          "evidence": "zid-6c65747465722d4e3033",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3033",
+          "party": "zid-62726f6b65722d4e3033",
+          "evidence": "zid-706c656164696e672d4e3033",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3033"
+        },
+        {
+          "engagement": "zid-656e672d4e3034",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3034",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3034",
+          "party": "zid-62726f6b65722d4e3034",
+          "evidence": "zid-6c65747465722d4e3034",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3034",
+          "party": "zid-62726f6b65722d4e3034",
+          "evidence": "zid-706c656164696e672d4e3034",
+          "period": {
+            "from": "2024-01-01",
+            "until": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3034"
+        },
+        {
+          "engagement": "zid-656e672d4e3035",
+          "party": "firm-b",
+          "evidence": "zid-6c65747465722d4e3035",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3035",
+          "party": "zid-62726f6b65722d4e3035",
+          "evidence": "zid-6c65747465722d4e3035",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3035",
+          "party": "zid-62726f6b65722d4e3035",
+          "evidence": "zid-706c656164696e672d4e3035",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3035"
+        },
+        {
+          "engagement": "zid-656e672d4e3036",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3036",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3036",
+          "party": "zid-62726f6b65722d4e3036",
+          "evidence": "zid-6c65747465722d4e3036",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3036",
+          "party": "zid-62726f6b65722d4e3036",
+          "evidence": "zid-706c656164696e672d4e3036",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3036"
+        },
+        {
+          "engagement": "zid-656e672d4e3037",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3037",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3037",
+          "party": "zid-62726f6b65722d4e3037",
+          "evidence": "zid-6c65747465722d4e3037",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3037",
+          "party": "zid-62726f6b65722d4e3037",
+          "evidence": "zid-706c656164696e672d4e3037",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3037"
+        },
+        {
+          "engagement": "zid-656e672d4e3038",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3038",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3038",
+          "party": "zid-62726f6b65722d4e3038",
+          "evidence": "zid-6c65747465722d4e3038",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3038",
+          "party": "zid-62726f6b65722d4e3038",
+          "evidence": "zid-706c656164696e672d4e3038",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3038"
+        },
+        {
+          "engagement": "zid-656e672d4e3039",
+          "party": "firm-a",
+          "evidence": "zid-6c65747465722d4e3039",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "counsel"
+        },
+        {
+          "engagement": "zid-656e672d4e3039",
+          "party": "zid-62726f6b65722d4e3039",
+          "evidence": "zid-6c65747465722d4e3039",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "client"
+        },
+        {
+          "engagement": "zid-656e672d4e3039",
+          "party": "zid-62726f6b65722d4e3039",
+          "evidence": "zid-706c656164696e672d4e3039",
+          "period": {
+            "from": "2025-01-01"
+          },
+          "state": "affirmed",
+          "role": "defendant",
+          "proceeding": "zid-70726f632d4e3039"
+        }
+      ],
+      "coverage": [],
+      "filing": []
+    },
+    "proof_mode": "scoped-v1",
+    "proof": [
+      {
+        "evidence": "zid-6c65747465722d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3031",
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3032",
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3032",
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3032",
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3032",
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3032",
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3033",
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-01-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-01-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-01-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-03-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3034",
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2024-03-01",
+        "effective_from": "2024-01-01",
+        "reviewer": "synthetic-reviewer",
+        "effective_until": "2025-01-01"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3035",
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "firm": "firm-b",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3035",
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "firm": "firm-b",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3035",
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "firm": "firm-b",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3035",
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "firm": "firm-b",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3035",
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "firm": "firm-b",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3036",
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3036",
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3036",
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3036",
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-08-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3036",
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-08-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3037",
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3037",
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3037",
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3037",
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-carrier-selection"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3037",
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3038",
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3038",
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3038",
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3038",
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-negligent-driver-hiring"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3038",
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3039",
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "purpose": "representation",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3039",
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "purpose": "client",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-6c65747465722d4e3039",
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "purpose": "counsel",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-01-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3039",
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "purpose": "assertion",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer",
+        "issue": "issue-premises-security"
+      },
+      {
+        "evidence": "zid-706c656164696e672d4e3039",
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "purpose": "litigation-role",
+        "authenticity": "verified",
+        "status": "current",
+        "reviewed_on": "2025-02-01",
+        "effective_from": "2025-01-01",
+        "reviewer": "synthetic-reviewer"
+      }
+    ],
+    "representations": [
+      {
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3031"
+      },
+      {
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3032"
+      },
+      {
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3033"
+      },
+      {
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2024-01-01",
+          "until": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3034"
+      },
+      {
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "firm": "firm-b",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3035"
+      },
+      {
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3036"
+      },
+      {
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "disputed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3037"
+      },
+      {
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3038"
+      },
+      {
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-01-01"
+        },
+        "evidence": "zid-6c65747465722d4e3039"
+      }
+    ],
+    "assertions": [
+      {
+        "engagement": "zid-656e672d4e3031",
+        "proceeding": "zid-70726f632d4e3031",
+        "party": "zid-62726f6b65722d4e3031",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3031"
+      },
+      {
+        "engagement": "zid-656e672d4e3032",
+        "proceeding": "zid-70726f632d4e3032",
+        "party": "zid-62726f6b65722d4e3032",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3032"
+      },
+      {
+        "engagement": "zid-656e672d4e3033",
+        "proceeding": "zid-70726f632d4e3033",
+        "party": "zid-62726f6b65722d4e3033",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3033"
+      },
+      {
+        "engagement": "zid-656e672d4e3034",
+        "proceeding": "zid-70726f632d4e3034",
+        "party": "zid-62726f6b65722d4e3034",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2024-03-01",
+          "until": "2025-01-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3034"
+      },
+      {
+        "engagement": "zid-656e672d4e3035",
+        "proceeding": "zid-70726f632d4e3035",
+        "party": "zid-62726f6b65722d4e3035",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3035"
+      },
+      {
+        "engagement": "zid-656e672d4e3036",
+        "proceeding": "zid-70726f632d4e3036",
+        "party": "zid-62726f6b65722d4e3036",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3036"
+      },
+      {
+        "engagement": "zid-656e672d4e3037",
+        "proceeding": "zid-70726f632d4e3037",
+        "party": "zid-62726f6b65722d4e3037",
+        "issue": "issue-negligent-carrier-selection",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3037"
+      },
+      {
+        "engagement": "zid-656e672d4e3038",
+        "proceeding": "zid-70726f632d4e3038",
+        "party": "zid-62726f6b65722d4e3038",
+        "issue": "issue-negligent-driver-hiring",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3038"
+      },
+      {
+        "engagement": "zid-656e672d4e3039",
+        "proceeding": "zid-70726f632d4e3039",
+        "party": "zid-62726f6b65722d4e3039",
+        "issue": "issue-premises-security",
+        "state": "affirmed",
+        "period": {
+          "from": "2025-02-01"
+        },
+        "evidence": "zid-706c656164696e672d4e3039"
+      }
+    ],
+    "queries": [
+      {
+        "id": "zid-4f31",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-negligent-carrier-selection",
+        "as_of": "2025-06-30",
+        "known_by": "2025-06-30"
+      },
+      {
+        "id": "zid-4f32",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-negligent-carrier-selection",
+        "as_of": "2024-06-30",
+        "known_by": "2024-06-30"
+      },
+      {
+        "id": "zid-4f33",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-negligent-driver-hiring",
+        "as_of": "2025-06-30",
+        "known_by": "2025-06-30"
+      },
+      {
+        "id": "zid-4f34",
+        "firm": "firm-a",
+        "client_subtype": "freight-broker",
+        "issue": "issue-premises-security",
+        "as_of": "2025-06-30",
+        "known_by": "2025-06-30"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "zid-636c61696d2d4e3031",
+      "engagement": "zid-656e672d4e3031",
+      "proceeding": "zid-70726f632d4e3031",
+      "claimant": "zid-6f70706f6e656e742d4e3031",
+      "respondent": "zid-62726f6b65722d4e3031",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3031"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3032",
+      "engagement": "zid-656e672d4e3032",
+      "proceeding": "zid-70726f632d4e3032",
+      "claimant": "zid-62726f6b65722d4e3032",
+      "respondent": "zid-6f70706f6e656e742d4e3032",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3032"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3033",
+      "engagement": "zid-656e672d4e3033",
+      "proceeding": "zid-70726f632d4e3033",
+      "claimant": "zid-6f70706f6e656e742d4e3033",
+      "respondent": "zid-62726f6b65722d4e3033",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3033"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3034",
+      "engagement": "zid-656e672d4e3034",
+      "proceeding": "zid-70726f632d4e3034",
+      "claimant": "zid-6f70706f6e656e742d4e3034",
+      "respondent": "zid-62726f6b65722d4e3034",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2024-03-01",
+        "until": "2025-01-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3034"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3035",
+      "engagement": "zid-656e672d4e3035",
+      "proceeding": "zid-70726f632d4e3035",
+      "claimant": "zid-6f70706f6e656e742d4e3035",
+      "respondent": "zid-62726f6b65722d4e3035",
+      "firm": "firm-b",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3035"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3036",
+      "engagement": "zid-656e672d4e3036",
+      "proceeding": "zid-70726f632d4e3036",
+      "claimant": "zid-6f70706f6e656e742d4e3036",
+      "respondent": "zid-62726f6b65722d4e3036",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3036"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3037",
+      "engagement": "zid-656e672d4e3037",
+      "proceeding": "zid-70726f632d4e3037",
+      "claimant": "zid-6f70706f6e656e742d4e3037",
+      "respondent": "zid-62726f6b65722d4e3037",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3037"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3038",
+      "engagement": "zid-656e672d4e3038",
+      "proceeding": "zid-70726f632d4e3038",
+      "claimant": "zid-6f70706f6e656e742d4e3038",
+      "respondent": "zid-62726f6b65722d4e3038",
+      "firm": "firm-a",
+      "issue": "issue-negligent-driver-hiring",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3038"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3039",
+      "engagement": "zid-656e672d4e3039",
+      "proceeding": "zid-70726f632d4e3039",
+      "claimant": "zid-6f70706f6e656e742d4e3039",
+      "respondent": "zid-62726f6b65722d4e3039",
+      "firm": "firm-a",
+      "issue": "issue-premises-security",
+      "claim_kind": "original",
+      "state": "affirmed",
+      "period": {
+        "from": "2025-02-01"
+      },
+      "evidence": "zid-706c656164696e672d4e3039"
+    }
+  ],
+  "claim_proof": [
+    {
+      "claim_id": "zid-636c61696d2d4e3031",
+      "engagement": "zid-656e672d4e3031",
+      "proceeding": "zid-70726f632d4e3031",
+      "claimant": "zid-6f70706f6e656e742d4e3031",
+      "respondent": "zid-62726f6b65722d4e3031",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3031",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3032",
+      "engagement": "zid-656e672d4e3032",
+      "proceeding": "zid-70726f632d4e3032",
+      "claimant": "zid-62726f6b65722d4e3032",
+      "respondent": "zid-6f70706f6e656e742d4e3032",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "direction": "asserted",
+      "evidence": "zid-706c656164696e672d4e3032",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3033",
+      "engagement": "zid-656e672d4e3033",
+      "proceeding": "zid-70726f632d4e3033",
+      "claimant": "zid-6f70706f6e656e742d4e3033",
+      "respondent": "zid-62726f6b65722d4e3033",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "counterclaim",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3033",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3034",
+      "engagement": "zid-656e672d4e3034",
+      "proceeding": "zid-70726f632d4e3034",
+      "claimant": "zid-6f70706f6e656e742d4e3034",
+      "respondent": "zid-62726f6b65722d4e3034",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3034",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2024-03-01",
+      "effective_from": "2024-03-01",
+      "authenticity": "verified",
+      "status": "current",
+      "effective_until": "2025-01-01"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3035",
+      "engagement": "zid-656e672d4e3035",
+      "proceeding": "zid-70726f632d4e3035",
+      "claimant": "zid-6f70706f6e656e742d4e3035",
+      "respondent": "zid-62726f6b65722d4e3035",
+      "firm": "firm-b",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3035",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3036",
+      "engagement": "zid-656e672d4e3036",
+      "proceeding": "zid-70726f632d4e3036",
+      "claimant": "zid-6f70706f6e656e742d4e3036",
+      "respondent": "zid-62726f6b65722d4e3036",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3036",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-08-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3037",
+      "engagement": "zid-656e672d4e3037",
+      "proceeding": "zid-70726f632d4e3037",
+      "claimant": "zid-6f70706f6e656e742d4e3037",
+      "respondent": "zid-62726f6b65722d4e3037",
+      "firm": "firm-a",
+      "issue": "issue-negligent-carrier-selection",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3037",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3038",
+      "engagement": "zid-656e672d4e3038",
+      "proceeding": "zid-70726f632d4e3038",
+      "claimant": "zid-6f70706f6e656e742d4e3038",
+      "respondent": "zid-62726f6b65722d4e3038",
+      "firm": "firm-a",
+      "issue": "issue-negligent-driver-hiring",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3038",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    },
+    {
+      "claim_id": "zid-636c61696d2d4e3039",
+      "engagement": "zid-656e672d4e3039",
+      "proceeding": "zid-70726f632d4e3039",
+      "claimant": "zid-6f70706f6e656e742d4e3039",
+      "respondent": "zid-62726f6b65722d4e3039",
+      "firm": "firm-a",
+      "issue": "issue-premises-security",
+      "claim_kind": "original",
+      "direction": "defended",
+      "evidence": "zid-706c656164696e672d4e3039",
+      "purpose": "claim",
+      "reviewer": "synthetic-reviewer",
+      "reviewed_on": "2025-02-01",
+      "effective_from": "2025-02-01",
+      "authenticity": "verified",
+      "status": "current"
+    }
+  ],
+  "experience_queries": [
+    {
+      "id": "zid-5831",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "zid-5832",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "asserted",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any",
+      "claim_kind": "counterclaim"
+    },
+    {
+      "id": "zid-5833",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-driver-hiring",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "zid-5834",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-premises-security",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-07-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "zid-5835",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "defended",
+      "from": "2024-01-01",
+      "until": "2025-01-01",
+      "known_by": "2025-06-30",
+      "engagement_status": "any"
+    },
+    {
+      "id": "zid-5836",
+      "firm": "firm-a",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "direction": "defended",
+      "from": "2025-01-01",
+      "until": "2025-09-01",
+      "known_by": "2025-08-01",
+      "engagement_status": "any"
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "queries": {
+    "Q011": {
+      "relevant": [
+        "C01A"
+      ],
+      "nonrelevant": [
+        "C01B"
+      ],
+      "uncertain": [
+        "C01C"
+      ]
+    },
+    "Q012": {
+      "relevant": [
+        "C01A"
+      ],
+      "nonrelevant": [
+        "C01B"
+      ],
+      "uncertain": [
+        "C01C"
+      ]
+    },
+    "Q013": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C01A",
+        "C01B",
+        "C01C"
+      ]
+    },
+    "Q014": {
+      "relevant": [
+        "C01A"
+      ],
+      "nonrelevant": [
+        "C01B"
+      ],
+      "uncertain": [
+        "C01C"
+      ]
+    },
+    "Q021": {
+      "relevant": [
+        "C02A"
+      ],
+      "nonrelevant": [
+        "C02B"
+      ],
+      "uncertain": [
+        "C02C"
+      ]
+    },
+    "Q022": {
+      "relevant": [
+        "C02A"
+      ],
+      "nonrelevant": [
+        "C02B"
+      ],
+      "uncertain": [
+        "C02C"
+      ]
+    },
+    "Q023": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C02A",
+        "C02B",
+        "C02C"
+      ]
+    },
+    "Q024": {
+      "relevant": [
+        "C02A"
+      ],
+      "nonrelevant": [
+        "C02B"
+      ],
+      "uncertain": [
+        "C02C"
+      ]
+    },
+    "Q031": {
+      "relevant": [
+        "C03A"
+      ],
+      "nonrelevant": [
+        "C03B"
+      ],
+      "uncertain": [
+        "C03C"
+      ]
+    },
+    "Q032": {
+      "relevant": [
+        "C03A"
+      ],
+      "nonrelevant": [
+        "C03B"
+      ],
+      "uncertain": [
+        "C03C"
+      ]
+    },
+    "Q033": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C03A",
+        "C03B",
+        "C03C"
+      ]
+    },
+    "Q034": {
+      "relevant": [
+        "C03A"
+      ],
+      "nonrelevant": [
+        "C03B"
+      ],
+      "uncertain": [
+        "C03C"
+      ]
+    },
+    "Q041": {
+      "relevant": [
+        "C04A"
+      ],
+      "nonrelevant": [
+        "C04B"
+      ],
+      "uncertain": [
+        "C04C"
+      ]
+    },
+    "Q042": {
+      "relevant": [
+        "C04A"
+      ],
+      "nonrelevant": [
+        "C04B"
+      ],
+      "uncertain": [
+        "C04C"
+      ]
+    },
+    "Q043": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C04A",
+        "C04B",
+        "C04C"
+      ]
+    },
+    "Q044": {
+      "relevant": [
+        "C04A"
+      ],
+      "nonrelevant": [
+        "C04B"
+      ],
+      "uncertain": [
+        "C04C"
+      ]
+    },
+    "Q051": {
+      "relevant": [
+        "C05A"
+      ],
+      "nonrelevant": [
+        "C05B"
+      ],
+      "uncertain": [
+        "C05C"
+      ]
+    },
+    "Q052": {
+      "relevant": [
+        "C05A"
+      ],
+      "nonrelevant": [
+        "C05B"
+      ],
+      "uncertain": [
+        "C05C"
+      ]
+    },
+    "Q053": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C05A",
+        "C05B",
+        "C05C"
+      ]
+    },
+    "Q054": {
+      "relevant": [
+        "C05A"
+      ],
+      "nonrelevant": [
+        "C05B"
+      ],
+      "uncertain": [
+        "C05C"
+      ]
+    },
+    "Q061": {
+      "relevant": [
+        "C06A"
+      ],
+      "nonrelevant": [
+        "C06B"
+      ],
+      "uncertain": [
+        "C06C"
+      ]
+    },
+    "Q062": {
+      "relevant": [
+        "C06A"
+      ],
+      "nonrelevant": [
+        "C06B"
+      ],
+      "uncertain": [
+        "C06C"
+      ]
+    },
+    "Q063": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C06A",
+        "C06B",
+        "C06C"
+      ]
+    },
+    "Q064": {
+      "relevant": [
+        "C06A"
+      ],
+      "nonrelevant": [
+        "C06B"
+      ],
+      "uncertain": [
+        "C06C"
+      ]
+    },
+    "Q071": {
+      "relevant": [
+        "C07A"
+      ],
+      "nonrelevant": [
+        "C07B"
+      ],
+      "uncertain": [
+        "C07C"
+      ]
+    },
+    "Q072": {
+      "relevant": [
+        "C07A"
+      ],
+      "nonrelevant": [
+        "C07B"
+      ],
+      "uncertain": [
+        "C07C"
+      ]
+    },
+    "Q073": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C07A",
+        "C07B",
+        "C07C"
+      ]
+    },
+    "Q074": {
+      "relevant": [
+        "C07A"
+      ],
+      "nonrelevant": [
+        "C07B"
+      ],
+      "uncertain": [
+        "C07C"
+      ]
+    },
+    "Q081": {
+      "relevant": [
+        "C08A"
+      ],
+      "nonrelevant": [
+        "C08B"
+      ],
+      "uncertain": [
+        "C08C"
+      ]
+    },
+    "Q082": {
+      "relevant": [
+        "C08A"
+      ],
+      "nonrelevant": [
+        "C08B"
+      ],
+      "uncertain": [
+        "C08C"
+      ]
+    },
+    "Q083": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C08A",
+        "C08B",
+        "C08C"
+      ]
+    },
+    "Q084": {
+      "relevant": [
+        "C08A"
+      ],
+      "nonrelevant": [
+        "C08B"
+      ],
+      "uncertain": [
+        "C08C"
+      ]
+    },
+    "Q091": {
+      "relevant": [
+        "C09A"
+      ],
+      "nonrelevant": [
+        "C09B"
+      ],
+      "uncertain": [
+        "C09C"
+      ]
+    },
+    "Q092": {
+      "relevant": [
+        "C09A"
+      ],
+      "nonrelevant": [
+        "C09B"
+      ],
+      "uncertain": [
+        "C09C"
+      ]
+    },
+    "Q093": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C09A",
+        "C09B",
+        "C09C"
+      ]
+    },
+    "Q094": {
+      "relevant": [
+        "C09A"
+      ],
+      "nonrelevant": [
+        "C09B"
+      ],
+      "uncertain": [
+        "C09C"
+      ]
+    },
+    "Q101": {
+      "relevant": [
+        "C10A"
+      ],
+      "nonrelevant": [
+        "C10B"
+      ],
+      "uncertain": [
+        "C10C"
+      ]
+    },
+    "Q102": {
+      "relevant": [
+        "C10A"
+      ],
+      "nonrelevant": [
+        "C10B"
+      ],
+      "uncertain": [
+        "C10C"
+      ]
+    },
+    "Q103": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C10A",
+        "C10B",
+        "C10C"
+      ]
+    },
+    "Q104": {
+      "relevant": [
+        "C10A"
+      ],
+      "nonrelevant": [
+        "C10B"
+      ],
+      "uncertain": [
+        "C10C"
+      ]
+    },
+    "Q111": {
+      "relevant": [
+        "C11A"
+      ],
+      "nonrelevant": [
+        "C11B"
+      ],
+      "uncertain": [
+        "C11C"
+      ]
+    },
+    "Q112": {
+      "relevant": [
+        "C11A"
+      ],
+      "nonrelevant": [
+        "C11B"
+      ],
+      "uncertain": [
+        "C11C"
+      ]
+    },
+    "Q113": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C11A",
+        "C11B",
+        "C11C"
+      ]
+    },
+    "Q114": {
+      "relevant": [
+        "C11A"
+      ],
+      "nonrelevant": [
+        "C11B"
+      ],
+      "uncertain": [
+        "C11C"
+      ]
+    },
+    "Q121": {
+      "relevant": [
+        "C12A"
+      ],
+      "nonrelevant": [
+        "C12B"
+      ],
+      "uncertain": [
+        "C12C"
+      ]
+    },
+    "Q122": {
+      "relevant": [
+        "C12A"
+      ],
+      "nonrelevant": [
+        "C12B"
+      ],
+      "uncertain": [
+        "C12C"
+      ]
+    },
+    "Q123": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C12A",
+        "C12B",
+        "C12C"
+      ]
+    },
+    "Q124": {
+      "relevant": [
+        "C12A"
+      ],
+      "nonrelevant": [
+        "C12B"
+      ],
+      "uncertain": [
+        "C12C"
+      ]
+    },
+    "Q131": {
+      "relevant": [
+        "C13A"
+      ],
+      "nonrelevant": [
+        "C13B"
+      ],
+      "uncertain": [
+        "C13C"
+      ]
+    },
+    "Q132": {
+      "relevant": [
+        "C13A"
+      ],
+      "nonrelevant": [
+        "C13B"
+      ],
+      "uncertain": [
+        "C13C"
+      ]
+    },
+    "Q133": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C13A",
+        "C13B",
+        "C13C"
+      ]
+    },
+    "Q134": {
+      "relevant": [
+        "C13A"
+      ],
+      "nonrelevant": [
+        "C13B"
+      ],
+      "uncertain": [
+        "C13C"
+      ]
+    },
+    "Q141": {
+      "relevant": [
+        "C14A"
+      ],
+      "nonrelevant": [
+        "C14B"
+      ],
+      "uncertain": [
+        "C14C"
+      ]
+    },
+    "Q142": {
+      "relevant": [
+        "C14A"
+      ],
+      "nonrelevant": [
+        "C14B"
+      ],
+      "uncertain": [
+        "C14C"
+      ]
+    },
+    "Q143": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C14A",
+        "C14B",
+        "C14C"
+      ]
+    },
+    "Q144": {
+      "relevant": [
+        "C14A"
+      ],
+      "nonrelevant": [
+        "C14B"
+      ],
+      "uncertain": [
+        "C14C"
+      ]
+    },
+    "Q151": {
+      "relevant": [
+        "C15A"
+      ],
+      "nonrelevant": [
+        "C15B"
+      ],
+      "uncertain": [
+        "C15C"
+      ]
+    },
+    "Q152": {
+      "relevant": [
+        "C15A"
+      ],
+      "nonrelevant": [
+        "C15B"
+      ],
+      "uncertain": [
+        "C15C"
+      ]
+    },
+    "Q153": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C15A",
+        "C15B",
+        "C15C"
+      ]
+    },
+    "Q154": {
+      "relevant": [
+        "C15A"
+      ],
+      "nonrelevant": [
+        "C15B"
+      ],
+      "uncertain": [
+        "C15C"
+      ]
+    },
+    "Q161": {
+      "relevant": [
+        "C16A"
+      ],
+      "nonrelevant": [
+        "C16B"
+      ],
+      "uncertain": [
+        "C16C"
+      ]
+    },
+    "Q162": {
+      "relevant": [
+        "C16A"
+      ],
+      "nonrelevant": [
+        "C16B"
+      ],
+      "uncertain": [
+        "C16C"
+      ]
+    },
+    "Q163": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C16A",
+        "C16B",
+        "C16C"
+      ]
+    },
+    "Q164": {
+      "relevant": [
+        "C16A"
+      ],
+      "nonrelevant": [
+        "C16B"
+      ],
+      "uncertain": [
+        "C16C"
+      ]
+    },
+    "Q171": {
+      "relevant": [
+        "C17A"
+      ],
+      "nonrelevant": [
+        "C17B"
+      ],
+      "uncertain": [
+        "C17C"
+      ]
+    },
+    "Q172": {
+      "relevant": [
+        "C17A"
+      ],
+      "nonrelevant": [
+        "C17B"
+      ],
+      "uncertain": [
+        "C17C"
+      ]
+    },
+    "Q173": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C17A",
+        "C17B",
+        "C17C"
+      ]
+    },
+    "Q174": {
+      "relevant": [
+        "C17A"
+      ],
+      "nonrelevant": [
+        "C17B"
+      ],
+      "uncertain": [
+        "C17C"
+      ]
+    },
+    "Q181": {
+      "relevant": [
+        "C18A"
+      ],
+      "nonrelevant": [
+        "C18B"
+      ],
+      "uncertain": [
+        "C18C"
+      ]
+    },
+    "Q182": {
+      "relevant": [
+        "C18A"
+      ],
+      "nonrelevant": [
+        "C18B"
+      ],
+      "uncertain": [
+        "C18C"
+      ]
+    },
+    "Q183": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C18A",
+        "C18B",
+        "C18C"
+      ]
+    },
+    "Q184": {
+      "relevant": [
+        "C18A"
+      ],
+      "nonrelevant": [
+        "C18B"
+      ],
+      "uncertain": [
+        "C18C"
+      ]
+    },
+    "Q191": {
+      "relevant": [
+        "C19A"
+      ],
+      "nonrelevant": [
+        "C19B"
+      ],
+      "uncertain": [
+        "C19C"
+      ]
+    },
+    "Q192": {
+      "relevant": [
+        "C19A"
+      ],
+      "nonrelevant": [
+        "C19B"
+      ],
+      "uncertain": [
+        "C19C"
+      ]
+    },
+    "Q193": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C19A",
+        "C19B",
+        "C19C"
+      ]
+    },
+    "Q194": {
+      "relevant": [
+        "C19A"
+      ],
+      "nonrelevant": [
+        "C19B"
+      ],
+      "uncertain": [
+        "C19C"
+      ]
+    },
+    "Q201": {
+      "relevant": [
+        "C20A"
+      ],
+      "nonrelevant": [
+        "C20B"
+      ],
+      "uncertain": [
+        "C20C"
+      ]
+    },
+    "Q202": {
+      "relevant": [
+        "C20A"
+      ],
+      "nonrelevant": [
+        "C20B"
+      ],
+      "uncertain": [
+        "C20C"
+      ]
+    },
+    "Q203": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C20A",
+        "C20B",
+        "C20C"
+      ]
+    },
+    "Q204": {
+      "relevant": [
+        "C20A"
+      ],
+      "nonrelevant": [
+        "C20B"
+      ],
+      "uncertain": [
+        "C20C"
+      ]
+    },
+    "Q211": {
+      "relevant": [
+        "C21A"
+      ],
+      "nonrelevant": [
+        "C21B"
+      ],
+      "uncertain": [
+        "C21C"
+      ]
+    },
+    "Q212": {
+      "relevant": [
+        "C21A"
+      ],
+      "nonrelevant": [
+        "C21B"
+      ],
+      "uncertain": [
+        "C21C"
+      ]
+    },
+    "Q213": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C21A",
+        "C21B",
+        "C21C"
+      ]
+    },
+    "Q214": {
+      "relevant": [
+        "C21A"
+      ],
+      "nonrelevant": [
+        "C21B"
+      ],
+      "uncertain": [
+        "C21C"
+      ]
+    },
+    "Q221": {
+      "relevant": [
+        "C22A"
+      ],
+      "nonrelevant": [
+        "C22B"
+      ],
+      "uncertain": [
+        "C22C"
+      ]
+    },
+    "Q222": {
+      "relevant": [
+        "C22A"
+      ],
+      "nonrelevant": [
+        "C22B"
+      ],
+      "uncertain": [
+        "C22C"
+      ]
+    },
+    "Q223": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C22A",
+        "C22B",
+        "C22C"
+      ]
+    },
+    "Q224": {
+      "relevant": [
+        "C22A"
+      ],
+      "nonrelevant": [
+        "C22B"
+      ],
+      "uncertain": [
+        "C22C"
+      ]
+    },
+    "Q231": {
+      "relevant": [
+        "C23A"
+      ],
+      "nonrelevant": [
+        "C23B"
+      ],
+      "uncertain": [
+        "C23C"
+      ]
+    },
+    "Q232": {
+      "relevant": [
+        "C23A"
+      ],
+      "nonrelevant": [
+        "C23B"
+      ],
+      "uncertain": [
+        "C23C"
+      ]
+    },
+    "Q233": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C23A",
+        "C23B",
+        "C23C"
+      ]
+    },
+    "Q234": {
+      "relevant": [
+        "C23A"
+      ],
+      "nonrelevant": [
+        "C23B"
+      ],
+      "uncertain": [
+        "C23C"
+      ]
+    },
+    "Q241": {
+      "relevant": [
+        "C24A"
+      ],
+      "nonrelevant": [
+        "C24B"
+      ],
+      "uncertain": [
+        "C24C"
+      ]
+    },
+    "Q242": {
+      "relevant": [
+        "C24A"
+      ],
+      "nonrelevant": [
+        "C24B"
+      ],
+      "uncertain": [
+        "C24C"
+      ]
+    },
+    "Q243": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C24A",
+        "C24B",
+        "C24C"
+      ]
+    },
+    "Q244": {
+      "relevant": [
+        "C24A"
+      ],
+      "nonrelevant": [
+        "C24B"
+      ],
+      "uncertain": [
+        "C24C"
+      ]
+    },
+    "Q251": {
+      "relevant": [
+        "C25A"
+      ],
+      "nonrelevant": [
+        "C25B"
+      ],
+      "uncertain": [
+        "C25C"
+      ]
+    },
+    "Q252": {
+      "relevant": [
+        "C25A"
+      ],
+      "nonrelevant": [
+        "C25B"
+      ],
+      "uncertain": [
+        "C25C"
+      ]
+    },
+    "Q253": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C25A",
+        "C25B",
+        "C25C"
+      ]
+    },
+    "Q254": {
+      "relevant": [
+        "C25A"
+      ],
+      "nonrelevant": [
+        "C25B"
+      ],
+      "uncertain": [
+        "C25C"
+      ]
+    },
+    "Q261": {
+      "relevant": [
+        "C26A"
+      ],
+      "nonrelevant": [
+        "C26B"
+      ],
+      "uncertain": [
+        "C26C"
+      ]
+    },
+    "Q262": {
+      "relevant": [
+        "C26A"
+      ],
+      "nonrelevant": [
+        "C26B"
+      ],
+      "uncertain": [
+        "C26C"
+      ]
+    },
+    "Q263": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C26A",
+        "C26B",
+        "C26C"
+      ]
+    },
+    "Q264": {
+      "relevant": [
+        "C26A"
+      ],
+      "nonrelevant": [
+        "C26B"
+      ],
+      "uncertain": [
+        "C26C"
+      ]
+    },
+    "Q271": {
+      "relevant": [
+        "C27A"
+      ],
+      "nonrelevant": [
+        "C27B"
+      ],
+      "uncertain": [
+        "C27C"
+      ]
+    },
+    "Q272": {
+      "relevant": [
+        "C27A"
+      ],
+      "nonrelevant": [
+        "C27B"
+      ],
+      "uncertain": [
+        "C27C"
+      ]
+    },
+    "Q273": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C27A",
+        "C27B",
+        "C27C"
+      ]
+    },
+    "Q274": {
+      "relevant": [
+        "C27A"
+      ],
+      "nonrelevant": [
+        "C27B"
+      ],
+      "uncertain": [
+        "C27C"
+      ]
+    },
+    "Q281": {
+      "relevant": [
+        "C28A"
+      ],
+      "nonrelevant": [
+        "C28B"
+      ],
+      "uncertain": [
+        "C28C"
+      ]
+    },
+    "Q282": {
+      "relevant": [
+        "C28A"
+      ],
+      "nonrelevant": [
+        "C28B"
+      ],
+      "uncertain": [
+        "C28C"
+      ]
+    },
+    "Q283": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C28A",
+        "C28B",
+        "C28C"
+      ]
+    },
+    "Q284": {
+      "relevant": [
+        "C28A"
+      ],
+      "nonrelevant": [
+        "C28B"
+      ],
+      "uncertain": [
+        "C28C"
+      ]
+    },
+    "Q291": {
+      "relevant": [
+        "C29A"
+      ],
+      "nonrelevant": [
+        "C29B"
+      ],
+      "uncertain": [
+        "C29C"
+      ]
+    },
+    "Q292": {
+      "relevant": [
+        "C29A"
+      ],
+      "nonrelevant": [
+        "C29B"
+      ],
+      "uncertain": [
+        "C29C"
+      ]
+    },
+    "Q293": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C29A",
+        "C29B",
+        "C29C"
+      ]
+    },
+    "Q294": {
+      "relevant": [
+        "C29A"
+      ],
+      "nonrelevant": [
+        "C29B"
+      ],
+      "uncertain": [
+        "C29C"
+      ]
+    },
+    "Q301": {
+      "relevant": [
+        "C30A"
+      ],
+      "nonrelevant": [
+        "C30B"
+      ],
+      "uncertain": [
+        "C30C"
+      ]
+    },
+    "Q302": {
+      "relevant": [
+        "C30A"
+      ],
+      "nonrelevant": [
+        "C30B"
+      ],
+      "uncertain": [
+        "C30C"
+      ]
+    },
+    "Q303": {
+      "relevant": [],
+      "nonrelevant": [],
+      "uncertain": [
+        "C30A",
+        "C30B",
+        "C30C"
+      ]
+    },
+    "Q304": {
+      "relevant": [
+        "C30A"
+      ],
+      "nonrelevant": [
+        "C30B"
+      ],
+      "uncertain": [
+        "C30C"
+      ]
+    }
+  }
+}

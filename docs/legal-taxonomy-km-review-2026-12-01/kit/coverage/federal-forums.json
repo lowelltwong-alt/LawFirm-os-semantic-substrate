@@ -1,0 +1,2924 @@
+{
+  "as_of": "2026-11-30",
+  "inventories": {
+    "source_scope": "Standard/default evidence lane; official public sources only; no paid tools.",
+    "federal_courts": {
+      "district_courts": 94,
+      "courts_of_appeals": 13,
+      "standalone_bankruptcy_courts": 90,
+      "bankruptcy_in_territorial_district_courts": 3,
+      "article_i_and_specialized_courts": "Selected nationally scoped courts listed below; not exhaustive of every federal adjudicator.",
+      "bankruptcy_appellate_panels": 5,
+      "individually_listed_district_courts": 94,
+      "individually_listed_standalone_bankruptcy_courts": 90
+    },
+    "agencies": {
+      "count": 10,
+      "scope": "Federal agencies/programs with demonstrated dispute, enforcement, adjudication, compensation, health, or insurance relevance in official sources."
+    },
+    "adr": {
+      "count": 6,
+      "scope": "Federal judiciary and federal agency dispute resolution programs; program entity types are not courts."
+    }
+  },
+  "entities": [
+    {
+      "id": "us-supreme-court",
+      "label": "Supreme Court of the United States",
+      "kind": "article_iii_court",
+      "source_url": "https://www.supremecourt.gov/",
+      "jurisdiction": "United States"
+    },
+    {
+      "id": "ca1",
+      "label": "U.S. Court of Appeals for the First Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca1.uscourts.gov/",
+      "jurisdiction": "First Circuit"
+    },
+    {
+      "id": "ca2",
+      "label": "U.S. Court of Appeals for the Second Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca2.uscourts.gov/",
+      "jurisdiction": "Second Circuit"
+    },
+    {
+      "id": "ca3",
+      "label": "U.S. Court of Appeals for the Third Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca3.uscourts.gov/",
+      "jurisdiction": "Third Circuit"
+    },
+    {
+      "id": "ca4",
+      "label": "U.S. Court of Appeals for the Fourth Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca4.uscourts.gov/",
+      "jurisdiction": "Fourth Circuit"
+    },
+    {
+      "id": "ca5",
+      "label": "U.S. Court of Appeals for the Fifth Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca5.uscourts.gov/",
+      "jurisdiction": "Fifth Circuit"
+    },
+    {
+      "id": "ca6",
+      "label": "U.S. Court of Appeals for the Sixth Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca6.uscourts.gov/",
+      "jurisdiction": "Sixth Circuit"
+    },
+    {
+      "id": "ca7",
+      "label": "U.S. Court of Appeals for the Seventh Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca7.uscourts.gov/",
+      "jurisdiction": "Seventh Circuit"
+    },
+    {
+      "id": "ca8",
+      "label": "U.S. Court of Appeals for the Eighth Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca8.uscourts.gov/",
+      "jurisdiction": "Eighth Circuit"
+    },
+    {
+      "id": "ca9",
+      "label": "U.S. Court of Appeals for the Ninth Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca9.uscourts.gov/",
+      "jurisdiction": "Ninth Circuit"
+    },
+    {
+      "id": "ca10",
+      "label": "U.S. Court of Appeals for the Tenth Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca10.uscourts.gov/",
+      "jurisdiction": "Tenth Circuit"
+    },
+    {
+      "id": "ca11",
+      "label": "U.S. Court of Appeals for the Eleventh Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.ca11.uscourts.gov/",
+      "jurisdiction": "Eleventh Circuit"
+    },
+    {
+      "id": "cadc",
+      "label": "U.S. Court of Appeals for the District of Columbia Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.cadc.uscourts.gov/",
+      "jurisdiction": "District of Columbia Circuit"
+    },
+    {
+      "id": "cafc",
+      "label": "U.S. Court of Appeals for the Federal Circuit",
+      "kind": "article_iii_court_of_appeals",
+      "source_url": "https://www.cafc.uscourts.gov/",
+      "jurisdiction": "Nationwide subject-matter appellate jurisdiction"
+    },
+    {
+      "id": "cit",
+      "label": "U.S. Court of International Trade",
+      "kind": "article_iii_specialized_trial_court",
+      "source_url": "https://www.cit.uscourts.gov/",
+      "jurisdiction": "Nationwide international trade and customs cases"
+    },
+    {
+      "id": "cfc",
+      "label": "U.S. Court of Federal Claims",
+      "kind": "article_i_specialized_trial_court",
+      "source_url": "https://www.uscfc.uscourts.gov/",
+      "jurisdiction": "Nationwide; specified claims against the United States"
+    },
+    {
+      "id": "ustc",
+      "label": "United States Tax Court",
+      "kind": "article_i_specialized_court",
+      "source_url": "https://www.ustaxcourt.gov/",
+      "jurisdiction": "United States; federal tax cases within statutory jurisdiction"
+    },
+    {
+      "id": "uscavc",
+      "label": "U.S. Court of Appeals for Veterans Claims",
+      "kind": "article_i_specialized_court_of_appeals",
+      "source_url": "https://www.uscourts.cavc.gov/",
+      "jurisdiction": "Nationwide; veterans benefits decisions"
+    },
+    {
+      "id": "caaf",
+      "label": "U.S. Court of Appeals for the Armed Forces",
+      "kind": "article_i_specialized_court_of_appeals",
+      "source_url": "https://www.armfor.uscourts.gov/",
+      "jurisdiction": "Nationwide; military justice appellate jurisdiction"
+    },
+    {
+      "id": "jpml",
+      "label": "Judicial Panel on Multidistrict Litigation",
+      "kind": "judicial_panel",
+      "source_url": "https://www.jpml.uscourts.gov/",
+      "jurisdiction": "Nationwide; multidistrict litigation transfer proceedings"
+    },
+    {
+      "id": "uscourts-directory",
+      "label": "Official U.S. courts directory (individual district, bankruptcy and appellate court links)",
+      "kind": "official_directory_source",
+      "source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "jurisdiction": "United States and listed territories"
+    },
+    {
+      "id": "eeoc",
+      "label": "U.S. Equal Employment Opportunity Commission",
+      "kind": "federal_agency_enforcement_and_adr",
+      "source_url": "https://www.eeoc.gov/mediation",
+      "jurisdiction": "Federal employment discrimination charges; agency mediation program"
+    },
+    {
+      "id": "nlrb",
+      "label": "National Labor Relations Board",
+      "kind": "federal_agency_adjudication_and_adr",
+      "source_url": "https://www.nlrb.gov/news-outreach/news-story/nlrb-launches-pilot-of-proactive-alternative-dispute-resolution-program",
+      "jurisdiction": "National labor relations matters under NLRB jurisdiction"
+    },
+    {
+      "id": "dol-oalj",
+      "label": "U.S. Department of Labor, Office of Administrative Law Judges",
+      "kind": "federal_agency_adjudication_and_adr",
+      "source_url": "https://www.dol.gov/agencies/oalj/topics/information/Alternative_Dispute_Resolution",
+      "jurisdiction": "Specified DOL administrative adjudications"
+    },
+    {
+      "id": "osha",
+      "label": "Occupational Safety and Health Administration",
+      "kind": "federal_agency_regulator",
+      "source_url": "https://www.osha.gov/whistleblower",
+      "jurisdiction": "Federal workplace safety and whistleblower matters, subject to statutory coverage and state-plan allocation"
+    },
+    {
+      "id": "dol-ebsa",
+      "label": "U.S. Department of Labor, Employee Benefits Security Administration",
+      "kind": "federal_agency_regulator_and_adr",
+      "source_url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/enforcement/mediation",
+      "jurisdiction": "ERISA-related employee benefit plan matters within federal jurisdiction"
+    },
+    {
+      "id": "hhs-ocr",
+      "label": "U.S. Department of Health and Human Services, Office for Civil Rights",
+      "kind": "federal_agency_enforcement",
+      "source_url": "https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html",
+      "jurisdiction": "Specified health-program civil rights and privacy matters"
+    },
+    {
+      "id": "cms",
+      "label": "Centers for Medicare & Medicaid Services",
+      "kind": "federal_agency_administration_and_appeals",
+      "source_url": "https://www.cms.gov/medicare/appeals-grievances/fee-for-service/medicare-appeals",
+      "jurisdiction": "Medicare administrative coverage/payment appeals"
+    },
+    {
+      "id": "fema-nfip",
+      "label": "Federal Emergency Management Agency, National Flood Insurance Program",
+      "kind": "federal_agency_insurance_program",
+      "source_url": "https://www.fema.gov/flood-insurance/find-form/understanding-claims-appeal-process",
+      "jurisdiction": "Federal flood insurance claims and administrative appeals under NFIP"
+    },
+    {
+      "id": "treasury-fio",
+      "label": "U.S. Department of the Treasury, Federal Insurance Office",
+      "kind": "federal_agency_insurance_policy",
+      "source_url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/federal-insurance-office",
+      "jurisdiction": "Federal insurance monitoring and policy; not a general insurer claims regulator"
+    },
+    {
+      "id": "pbgc",
+      "label": "Pension Benefit Guaranty Corporation",
+      "kind": "federal_agency_insurance_program",
+      "source_url": "https://www.pbgc.gov/about/faq",
+      "jurisdiction": "Federal pension insurance program and related benefit determinations"
+    },
+    {
+      "id": "fed-court-adr",
+      "label": "Federal district court ADR programs (court-specific; local rules and programs vary)",
+      "kind": "court_adr_program_family",
+      "source_url": "https://www.uscourts.gov/data-news/judiciary-news/2012/06/25/alternative-dispute-resolution-now-established-practice-federal-courts",
+      "jurisdiction": "District-specific federal civil proceedings"
+    },
+    {
+      "id": "fed-circuit-adr",
+      "label": "Federal appellate mediation programs (court-specific)",
+      "kind": "court_adr_program_family",
+      "source_url": "https://www.cafc.uscourts.gov/home/case-information/mediation/",
+      "jurisdiction": "Appellate matters eligible under individual circuit rules"
+    },
+    {
+      "id": "eeoc-mediation",
+      "label": "EEOC National Mediation Program",
+      "kind": "agency_mediation_program",
+      "source_url": "https://www.eeoc.gov/mediation",
+      "jurisdiction": "Eligible EEOC employment discrimination charges"
+    },
+    {
+      "id": "nlrb-adr",
+      "label": "NLRB Alternative Dispute Resolution Program",
+      "kind": "agency_mediation_program",
+      "source_url": "https://www.nlrb.gov/news-outreach/news-story/nlrb-launches-pilot-of-proactive-alternative-dispute-resolution-program",
+      "jurisdiction": "Eligible matters pending before the Board"
+    },
+    {
+      "id": "dol-oalj-adr",
+      "label": "DOL Office of Administrative Law Judges settlement judge and mediation services",
+      "kind": "agency_adr_program",
+      "source_url": "https://www.dol.gov/agencies/oalj/topics/information/Alternative_Dispute_Resolution",
+      "jurisdiction": "Most eligible cases pending before DOL OALJ, with published exclusions"
+    },
+    {
+      "id": "fmcs",
+      "label": "Federal Mediation and Conciliation Service",
+      "kind": "independent_federal_adr_agency",
+      "source_url": "https://www.fmcs.gov/",
+      "jurisdiction": "Labor-management dispute resolution and related federal programs"
+    },
+    {
+      "id": "us-district-www-almd",
+      "label": "United States District Court for the Middle District of Alabama",
+      "kind": "federal_district_court",
+      "source_url": "https://www.almd.uscourts.gov",
+      "jurisdiction": "AL",
+      "aliases": [
+        "Alabama Middle",
+        "United States District Court for the Middle District of Alabama"
+      ],
+      "official_directory_label": "Alabama Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-alnd",
+      "label": "United States District Court for the Northern District of Alabama",
+      "kind": "federal_district_court",
+      "source_url": "https://www.alnd.uscourts.gov",
+      "jurisdiction": "AL",
+      "aliases": [
+        "Alabama Northern",
+        "United States District Court for the Northern District of Alabama"
+      ],
+      "official_directory_label": "Alabama Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-alsd",
+      "label": "United States District Court for the Southern District of Alabama",
+      "kind": "federal_district_court",
+      "source_url": "https://www.alsd.uscourts.gov",
+      "jurisdiction": "AL",
+      "aliases": [
+        "Alabama Southern",
+        "United States District Court for the Southern District of Alabama"
+      ],
+      "official_directory_label": "Alabama Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-almb",
+      "label": "United States Bankruptcy Court for the Middle District of Alabama",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.almb.uscourts.gov",
+      "jurisdiction": "AL",
+      "aliases": [
+        "Alabama Middle",
+        "United States Bankruptcy Court for the Middle District of Alabama"
+      ],
+      "official_directory_label": "Alabama Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-alnb",
+      "label": "United States Bankruptcy Court for the Northern District of Alabama",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.alnb.uscourts.gov",
+      "jurisdiction": "AL",
+      "aliases": [
+        "Alabama Northern",
+        "United States Bankruptcy Court for the Northern District of Alabama"
+      ],
+      "official_directory_label": "Alabama Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-alsb",
+      "label": "United States Bankruptcy Court for the Southern District of Alabama",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.alsb.uscourts.gov",
+      "jurisdiction": "AL",
+      "aliases": [
+        "Alabama Southern",
+        "United States Bankruptcy Court for the Southern District of Alabama"
+      ],
+      "official_directory_label": "Alabama Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-akd",
+      "label": "United States District Court for the District of Alaska",
+      "kind": "federal_district_court",
+      "source_url": "https://www.akd.uscourts.gov",
+      "jurisdiction": "AK",
+      "aliases": [
+        "Alaska",
+        "United States District Court for the District of Alaska"
+      ],
+      "official_directory_label": "Alaska",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-akb",
+      "label": "United States Bankruptcy Court for the District of Alaska",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.akb.uscourts.gov",
+      "jurisdiction": "AK",
+      "aliases": [
+        "Alaska",
+        "United States Bankruptcy Court for the District of Alaska"
+      ],
+      "official_directory_label": "Alaska",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-azd",
+      "label": "United States District Court for the District of Arizona",
+      "kind": "federal_district_court",
+      "source_url": "https://www.azd.uscourts.gov",
+      "jurisdiction": "AZ",
+      "aliases": [
+        "Arizona",
+        "United States District Court for the District of Arizona"
+      ],
+      "official_directory_label": "Arizona",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-azb",
+      "label": "United States Bankruptcy Court for the District of Arizona",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.azb.uscourts.gov",
+      "jurisdiction": "AZ",
+      "aliases": [
+        "Arizona",
+        "United States Bankruptcy Court for the District of Arizona"
+      ],
+      "official_directory_label": "Arizona",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-are",
+      "label": "United States District Court for the Eastern District of Arkansas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.are.uscourts.gov",
+      "jurisdiction": "AR",
+      "aliases": [
+        "Arkansas Eastern",
+        "United States District Court for the Eastern District of Arkansas"
+      ],
+      "official_directory_label": "Arkansas Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-arwd",
+      "label": "United States District Court for the Western District of Arkansas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.arwd.uscourts.gov",
+      "jurisdiction": "AR",
+      "aliases": [
+        "Arkansas Western",
+        "United States District Court for the Western District of Arkansas"
+      ],
+      "official_directory_label": "Arkansas Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-areb",
+      "label": "United States Bankruptcy Court for the Eastern and Western Districts of Arkansas",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.areb.uscourts.gov",
+      "jurisdiction": "AR",
+      "aliases": [
+        "Arkansas Eastern & Western",
+        "United States Bankruptcy Court for the Eastern and Western Districts of Arkansas"
+      ],
+      "official_directory_label": "Arkansas Eastern & Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-cacd",
+      "label": "United States District Court for the Central District of California",
+      "kind": "federal_district_court",
+      "source_url": "https://www.cacd.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Central",
+        "United States District Court for the Central District of California"
+      ],
+      "official_directory_label": "California Central",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-caed",
+      "label": "United States District Court for the Eastern District of California",
+      "kind": "federal_district_court",
+      "source_url": "https://www.caed.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Eastern",
+        "United States District Court for the Eastern District of California"
+      ],
+      "official_directory_label": "California Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-cand",
+      "label": "United States District Court for the Northern District of California",
+      "kind": "federal_district_court",
+      "source_url": "https://www.cand.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Northern",
+        "United States District Court for the Northern District of California"
+      ],
+      "official_directory_label": "California Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-casd",
+      "label": "United States District Court for the Southern District of California",
+      "kind": "federal_district_court",
+      "source_url": "https://www.casd.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Southern",
+        "United States District Court for the Southern District of California"
+      ],
+      "official_directory_label": "California Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-cacb",
+      "label": "United States Bankruptcy Court for the Central District of California",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.cacb.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Central",
+        "United States Bankruptcy Court for the Central District of California"
+      ],
+      "official_directory_label": "California Central",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-caeb",
+      "label": "United States Bankruptcy Court for the Eastern District of California",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.caeb.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Eastern",
+        "United States Bankruptcy Court for the Eastern District of California"
+      ],
+      "official_directory_label": "California Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-canb",
+      "label": "United States Bankruptcy Court for the Northern District of California",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.canb.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Northern",
+        "United States Bankruptcy Court for the Northern District of California"
+      ],
+      "official_directory_label": "California Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-casb",
+      "label": "United States Bankruptcy Court for the Southern District of California",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.casb.uscourts.gov",
+      "jurisdiction": "CA",
+      "aliases": [
+        "California Southern",
+        "United States Bankruptcy Court for the Southern District of California"
+      ],
+      "official_directory_label": "California Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-cod",
+      "label": "United States District Court for the District of Colorado",
+      "kind": "federal_district_court",
+      "source_url": "https://www.cod.uscourts.gov",
+      "jurisdiction": "CO",
+      "aliases": [
+        "Colorado",
+        "United States District Court for the District of Colorado"
+      ],
+      "official_directory_label": "Colorado",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-cob",
+      "label": "United States Bankruptcy Court for the District of Colorado",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.cob.uscourts.gov",
+      "jurisdiction": "CO",
+      "aliases": [
+        "Colorado",
+        "United States Bankruptcy Court for the District of Colorado"
+      ],
+      "official_directory_label": "Colorado",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ctd",
+      "label": "United States District Court for the District of Connecticut",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ctd.uscourts.gov",
+      "jurisdiction": "CT",
+      "aliases": [
+        "Connecticut",
+        "United States District Court for the District of Connecticut"
+      ],
+      "official_directory_label": "Connecticut",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ctb",
+      "label": "United States Bankruptcy Court for the District of Connecticut",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ctb.uscourts.gov",
+      "jurisdiction": "CT",
+      "aliases": [
+        "Connecticut",
+        "United States Bankruptcy Court for the District of Connecticut"
+      ],
+      "official_directory_label": "Connecticut",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ded",
+      "label": "United States District Court for the District of Delaware",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ded.uscourts.gov",
+      "jurisdiction": "DE",
+      "aliases": [
+        "Delaware",
+        "United States District Court for the District of Delaware"
+      ],
+      "official_directory_label": "Delaware",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-deb",
+      "label": "United States Bankruptcy Court for the District of Delaware",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.deb.uscourts.gov",
+      "jurisdiction": "DE",
+      "aliases": [
+        "Delaware",
+        "United States Bankruptcy Court for the District of Delaware"
+      ],
+      "official_directory_label": "Delaware",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-dcd",
+      "label": "United States District Court for the District of Columbia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.dcd.uscourts.gov",
+      "jurisdiction": "DC",
+      "aliases": [
+        "District of Columbia"
+      ],
+      "official_directory_label": "District of Columbia",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-dcb",
+      "label": "United States Bankruptcy Court for the District of Columbia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.dcb.uscourts.gov",
+      "jurisdiction": "DC",
+      "aliases": [
+        "District of Columbia"
+      ],
+      "official_directory_label": "District of Columbia",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-flmd",
+      "label": "United States District Court for the Middle District of Florida",
+      "kind": "federal_district_court",
+      "source_url": "https://www.flmd.uscourts.gov",
+      "jurisdiction": "FL",
+      "aliases": [
+        "Florida Middle",
+        "United States District Court for the Middle District of Florida"
+      ],
+      "official_directory_label": "Florida Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-flnd",
+      "label": "United States District Court for the Northern District of Florida",
+      "kind": "federal_district_court",
+      "source_url": "https://www.flnd.uscourts.gov",
+      "jurisdiction": "FL",
+      "aliases": [
+        "Florida Northern",
+        "United States District Court for the Northern District of Florida"
+      ],
+      "official_directory_label": "Florida Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-flsd",
+      "label": "United States District Court for the Southern District of Florida",
+      "kind": "federal_district_court",
+      "source_url": "https://www.flsd.uscourts.gov",
+      "jurisdiction": "FL",
+      "aliases": [
+        "Florida Southern",
+        "United States District Court for the Southern District of Florida"
+      ],
+      "official_directory_label": "Florida Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-flmb",
+      "label": "United States Bankruptcy Court for the Middle District of Florida",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.flmb.uscourts.gov",
+      "jurisdiction": "FL",
+      "aliases": [
+        "Florida Middle",
+        "United States Bankruptcy Court for the Middle District of Florida"
+      ],
+      "official_directory_label": "Florida Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-flnb",
+      "label": "United States Bankruptcy Court for the Northern District of Florida",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.flnb.uscourts.gov",
+      "jurisdiction": "FL",
+      "aliases": [
+        "Florida Northern",
+        "United States Bankruptcy Court for the Northern District of Florida"
+      ],
+      "official_directory_label": "Florida Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-flsb",
+      "label": "United States Bankruptcy Court for the Southern District of Florida",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.flsb.uscourts.gov",
+      "jurisdiction": "FL",
+      "aliases": [
+        "Florida Southern",
+        "United States Bankruptcy Court for the Southern District of Florida"
+      ],
+      "official_directory_label": "Florida Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-gamd",
+      "label": "United States District Court for the Middle District of Georgia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.gamd.uscourts.gov",
+      "jurisdiction": "GA",
+      "aliases": [
+        "Georgia Middle",
+        "United States District Court for the Middle District of Georgia"
+      ],
+      "official_directory_label": "Georgia Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-gand",
+      "label": "United States District Court for the Northern District of Georgia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.gand.uscourts.gov",
+      "jurisdiction": "GA",
+      "aliases": [
+        "Georgia Northern",
+        "United States District Court for the Northern District of Georgia"
+      ],
+      "official_directory_label": "Georgia Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-gasd",
+      "label": "United States District Court for the Southern District of Georgia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.gasd.uscourts.gov",
+      "jurisdiction": "GA",
+      "aliases": [
+        "Georgia Southern",
+        "United States District Court for the Southern District of Georgia"
+      ],
+      "official_directory_label": "Georgia Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-gamb",
+      "label": "United States Bankruptcy Court for the Middle District of Georgia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.gamb.uscourts.gov",
+      "jurisdiction": "GA",
+      "aliases": [
+        "Georgia Middle",
+        "United States Bankruptcy Court for the Middle District of Georgia"
+      ],
+      "official_directory_label": "Georgia Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ganb",
+      "label": "United States Bankruptcy Court for the Northern District of Georgia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ganb.uscourts.gov",
+      "jurisdiction": "GA",
+      "aliases": [
+        "Georgia Northern",
+        "United States Bankruptcy Court for the Northern District of Georgia"
+      ],
+      "official_directory_label": "Georgia Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-gasb",
+      "label": "United States Bankruptcy Court for the Southern District of Georgia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.gasb.uscourts.gov",
+      "jurisdiction": "GA",
+      "aliases": [
+        "Georgia Southern",
+        "United States Bankruptcy Court for the Southern District of Georgia"
+      ],
+      "official_directory_label": "Georgia Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-gud",
+      "label": "District Court of Guam",
+      "kind": "federal_district_court",
+      "source_url": "https://www.gud.uscourts.gov",
+      "jurisdiction": "GU",
+      "aliases": [
+        "Guam",
+        "District Court of Guam"
+      ],
+      "official_directory_label": "Guam",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-hid",
+      "label": "United States District Court for the District of Hawaii",
+      "kind": "federal_district_court",
+      "source_url": "https://www.hid.uscourts.gov",
+      "jurisdiction": "HI",
+      "aliases": [
+        "Hawaii",
+        "United States District Court for the District of Hawaii"
+      ],
+      "official_directory_label": "Hawaii",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-hib",
+      "label": "United States Bankruptcy Court for the District of Hawaii",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.hib.uscourts.gov",
+      "jurisdiction": "HI",
+      "aliases": [
+        "Hawaii",
+        "United States Bankruptcy Court for the District of Hawaii"
+      ],
+      "official_directory_label": "Hawaii",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-id",
+      "label": "United States District Court for the District of Idaho",
+      "kind": "federal_district_court",
+      "source_url": "https://www.id.uscourts.gov",
+      "jurisdiction": "ID",
+      "aliases": [
+        "Idaho",
+        "United States District Court for the District of Idaho"
+      ],
+      "official_directory_label": "Idaho",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-id",
+      "label": "United States Bankruptcy Court for the District of Idaho",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.id.uscourts.gov",
+      "jurisdiction": "ID",
+      "aliases": [
+        "Idaho",
+        "United States Bankruptcy Court for the District of Idaho"
+      ],
+      "official_directory_label": "Idaho",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ilcd",
+      "label": "United States District Court for the Central District of Illinois",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ilcd.uscourts.gov",
+      "jurisdiction": "IL",
+      "aliases": [
+        "Illinois Central",
+        "United States District Court for the Central District of Illinois"
+      ],
+      "official_directory_label": "Illinois Central",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ilnd",
+      "label": "United States District Court for the Northern District of Illinois",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ilnd.uscourts.gov",
+      "jurisdiction": "IL",
+      "aliases": [
+        "Illinois Northern",
+        "United States District Court for the Northern District of Illinois"
+      ],
+      "official_directory_label": "Illinois Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ilsd",
+      "label": "United States District Court for the Southern District of Illinois",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ilsd.uscourts.gov",
+      "jurisdiction": "IL",
+      "aliases": [
+        "Illinois Southern",
+        "United States District Court for the Southern District of Illinois"
+      ],
+      "official_directory_label": "Illinois Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ilcb",
+      "label": "United States Bankruptcy Court for the Central District of Illinois",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ilcb.uscourts.gov",
+      "jurisdiction": "IL",
+      "aliases": [
+        "Illinois Central",
+        "United States Bankruptcy Court for the Central District of Illinois"
+      ],
+      "official_directory_label": "Illinois Central",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ilnb",
+      "label": "United States Bankruptcy Court for the Northern District of Illinois",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ilnb.uscourts.gov",
+      "jurisdiction": "IL",
+      "aliases": [
+        "Illinois Northern",
+        "United States Bankruptcy Court for the Northern District of Illinois"
+      ],
+      "official_directory_label": "Illinois Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ilsb",
+      "label": "United States Bankruptcy Court for the Southern District of Illinois",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ilsb.uscourts.gov",
+      "jurisdiction": "IL",
+      "aliases": [
+        "Illinois Southern",
+        "United States Bankruptcy Court for the Southern District of Illinois"
+      ],
+      "official_directory_label": "Illinois Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-innd",
+      "label": "United States District Court for the Northern District of Indiana",
+      "kind": "federal_district_court",
+      "source_url": "https://www.innd.uscourts.gov",
+      "jurisdiction": "IN",
+      "aliases": [
+        "Indiana Northern",
+        "United States District Court for the Northern District of Indiana"
+      ],
+      "official_directory_label": "Indiana Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-insd",
+      "label": "United States District Court for the Southern District of Indiana",
+      "kind": "federal_district_court",
+      "source_url": "https://www.insd.uscourts.gov",
+      "jurisdiction": "IN",
+      "aliases": [
+        "Indiana Southern",
+        "United States District Court for the Southern District of Indiana"
+      ],
+      "official_directory_label": "Indiana Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-innb",
+      "label": "United States Bankruptcy Court for the Northern District of Indiana",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.innb.uscourts.gov",
+      "jurisdiction": "IN",
+      "aliases": [
+        "Indiana Northern",
+        "United States Bankruptcy Court for the Northern District of Indiana"
+      ],
+      "official_directory_label": "Indiana Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-insb",
+      "label": "United States Bankruptcy Court for the Southern District of Indiana",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.insb.uscourts.gov",
+      "jurisdiction": "IN",
+      "aliases": [
+        "Indiana Southern",
+        "United States Bankruptcy Court for the Southern District of Indiana"
+      ],
+      "official_directory_label": "Indiana Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-iand",
+      "label": "United States District Court for the Northern District of Iowa",
+      "kind": "federal_district_court",
+      "source_url": "https://www.iand.uscourts.gov",
+      "jurisdiction": "IA",
+      "aliases": [
+        "Iowa Northern",
+        "United States District Court for the Northern District of Iowa"
+      ],
+      "official_directory_label": "Iowa Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-iasd",
+      "label": "United States District Court for the Southern District of Iowa",
+      "kind": "federal_district_court",
+      "source_url": "https://www.iasd.uscourts.gov",
+      "jurisdiction": "IA",
+      "aliases": [
+        "Iowa Southern",
+        "United States District Court for the Southern District of Iowa"
+      ],
+      "official_directory_label": "Iowa Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ianb",
+      "label": "United States Bankruptcy Court for the Northern District of Iowa",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ianb.uscourts.gov",
+      "jurisdiction": "IA",
+      "aliases": [
+        "Iowa Northern",
+        "United States Bankruptcy Court for the Northern District of Iowa"
+      ],
+      "official_directory_label": "Iowa Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-iasb",
+      "label": "United States Bankruptcy Court for the Southern District of Iowa",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.iasb.uscourts.gov",
+      "jurisdiction": "IA",
+      "aliases": [
+        "Iowa Southern",
+        "United States Bankruptcy Court for the Southern District of Iowa"
+      ],
+      "official_directory_label": "Iowa Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ksd",
+      "label": "United States District Court for the District of Kansas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ksd.uscourts.gov",
+      "jurisdiction": "KS",
+      "aliases": [
+        "Kansas",
+        "United States District Court for the District of Kansas"
+      ],
+      "official_directory_label": "Kansas",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ksb",
+      "label": "United States Bankruptcy Court for the District of Kansas",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ksb.uscourts.gov",
+      "jurisdiction": "KS",
+      "aliases": [
+        "Kansas",
+        "United States Bankruptcy Court for the District of Kansas"
+      ],
+      "official_directory_label": "Kansas",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-kyed",
+      "label": "United States District Court for the Eastern District of Kentucky",
+      "kind": "federal_district_court",
+      "source_url": "https://www.kyed.uscourts.gov",
+      "jurisdiction": "KY",
+      "aliases": [
+        "Kentucky Eastern",
+        "United States District Court for the Eastern District of Kentucky"
+      ],
+      "official_directory_label": "Kentucky Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-kywd",
+      "label": "United States District Court for the Western District of Kentucky",
+      "kind": "federal_district_court",
+      "source_url": "https://www.kywd.uscourts.gov",
+      "jurisdiction": "KY",
+      "aliases": [
+        "Kentucky Western",
+        "United States District Court for the Western District of Kentucky"
+      ],
+      "official_directory_label": "Kentucky Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-kyeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Kentucky",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.kyeb.uscourts.gov",
+      "jurisdiction": "KY",
+      "aliases": [
+        "Kentucky Eastern",
+        "United States Bankruptcy Court for the Eastern District of Kentucky"
+      ],
+      "official_directory_label": "Kentucky Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-kywb",
+      "label": "United States Bankruptcy Court for the Western District of Kentucky",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.kywb.uscourts.gov",
+      "jurisdiction": "KY",
+      "aliases": [
+        "Kentucky Western",
+        "United States Bankruptcy Court for the Western District of Kentucky"
+      ],
+      "official_directory_label": "Kentucky Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-laed",
+      "label": "United States District Court for the Eastern District of Louisiana",
+      "kind": "federal_district_court",
+      "source_url": "https://www.laed.uscourts.gov",
+      "jurisdiction": "LA",
+      "aliases": [
+        "Louisiana Eastern",
+        "United States District Court for the Eastern District of Louisiana"
+      ],
+      "official_directory_label": "Louisiana Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-lamd",
+      "label": "United States District Court for the Middle District of Louisiana",
+      "kind": "federal_district_court",
+      "source_url": "https://www.lamd.uscourts.gov",
+      "jurisdiction": "LA",
+      "aliases": [
+        "Louisiana Middle",
+        "United States District Court for the Middle District of Louisiana"
+      ],
+      "official_directory_label": "Louisiana Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-lawd",
+      "label": "United States District Court for the Western District of Louisiana",
+      "kind": "federal_district_court",
+      "source_url": "https://www.lawd.uscourts.gov",
+      "jurisdiction": "LA",
+      "aliases": [
+        "Louisiana Western",
+        "United States District Court for the Western District of Louisiana"
+      ],
+      "official_directory_label": "Louisiana Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-laeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Louisiana",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.laeb.uscourts.gov",
+      "jurisdiction": "LA",
+      "aliases": [
+        "Louisiana Eastern",
+        "United States Bankruptcy Court for the Eastern District of Louisiana"
+      ],
+      "official_directory_label": "Louisiana Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-lamb",
+      "label": "United States Bankruptcy Court for the Middle District of Louisiana",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.lamb.uscourts.gov",
+      "jurisdiction": "LA",
+      "aliases": [
+        "Louisiana Middle",
+        "United States Bankruptcy Court for the Middle District of Louisiana"
+      ],
+      "official_directory_label": "Louisiana Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-lawb",
+      "label": "United States Bankruptcy Court for the Western District of Louisiana",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.lawb.uscourts.gov",
+      "jurisdiction": "LA",
+      "aliases": [
+        "Louisiana Western",
+        "United States Bankruptcy Court for the Western District of Louisiana"
+      ],
+      "official_directory_label": "Louisiana Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-med",
+      "label": "United States District Court for the District of Maine",
+      "kind": "federal_district_court",
+      "source_url": "https://www.med.uscourts.gov",
+      "jurisdiction": "ME",
+      "aliases": [
+        "Maine",
+        "United States District Court for the District of Maine"
+      ],
+      "official_directory_label": "Maine",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-meb",
+      "label": "United States Bankruptcy Court for the District of Maine",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.meb.uscourts.gov",
+      "jurisdiction": "ME",
+      "aliases": [
+        "Maine",
+        "United States Bankruptcy Court for the District of Maine"
+      ],
+      "official_directory_label": "Maine",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mdd",
+      "label": "United States District Court for the District of Maryland",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mdd.uscourts.gov",
+      "jurisdiction": "MD",
+      "aliases": [
+        "Maryland",
+        "United States District Court for the District of Maryland"
+      ],
+      "official_directory_label": "Maryland",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mdb",
+      "label": "United States Bankruptcy Court for the District of Maryland",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mdb.uscourts.gov",
+      "jurisdiction": "MD",
+      "aliases": [
+        "Maryland",
+        "United States Bankruptcy Court for the District of Maryland"
+      ],
+      "official_directory_label": "Maryland",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mad",
+      "label": "United States District Court for the District of Massachusetts",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mad.uscourts.gov",
+      "jurisdiction": "MA",
+      "aliases": [
+        "Massachusetts",
+        "United States District Court for the District of Massachusetts"
+      ],
+      "official_directory_label": "Massachusetts",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mab",
+      "label": "United States Bankruptcy Court for the District of Massachusetts",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mab.uscourts.gov",
+      "jurisdiction": "MA",
+      "aliases": [
+        "Massachusetts",
+        "United States Bankruptcy Court for the District of Massachusetts"
+      ],
+      "official_directory_label": "Massachusetts",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mied",
+      "label": "United States District Court for the Eastern District of Michigan",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mied.uscourts.gov",
+      "jurisdiction": "MI",
+      "aliases": [
+        "Michigan Eastern",
+        "United States District Court for the Eastern District of Michigan"
+      ],
+      "official_directory_label": "Michigan Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-miwd",
+      "label": "United States District Court for the Western District of Michigan",
+      "kind": "federal_district_court",
+      "source_url": "https://www.miwd.uscourts.gov",
+      "jurisdiction": "MI",
+      "aliases": [
+        "Michigan Western",
+        "United States District Court for the Western District of Michigan"
+      ],
+      "official_directory_label": "Michigan Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mieb",
+      "label": "United States Bankruptcy Court for the Eastern District of Michigan",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mieb.uscourts.gov",
+      "jurisdiction": "MI",
+      "aliases": [
+        "Michigan Eastern",
+        "United States Bankruptcy Court for the Eastern District of Michigan"
+      ],
+      "official_directory_label": "Michigan Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-miwb",
+      "label": "United States Bankruptcy Court for the Western District of Michigan",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.miwb.uscourts.gov",
+      "jurisdiction": "MI",
+      "aliases": [
+        "Michigan Western",
+        "United States Bankruptcy Court for the Western District of Michigan"
+      ],
+      "official_directory_label": "Michigan Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mnd",
+      "label": "United States District Court for the District of Minnesota",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mnd.uscourts.gov",
+      "jurisdiction": "MN",
+      "aliases": [
+        "Minnesota",
+        "United States District Court for the District of Minnesota"
+      ],
+      "official_directory_label": "Minnesota",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mnb",
+      "label": "United States Bankruptcy Court for the District of Minnesota",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mnb.uscourts.gov",
+      "jurisdiction": "MN",
+      "aliases": [
+        "Minnesota",
+        "United States Bankruptcy Court for the District of Minnesota"
+      ],
+      "official_directory_label": "Minnesota",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-msnd",
+      "label": "United States District Court for the Northern District of Mississippi",
+      "kind": "federal_district_court",
+      "source_url": "https://www.msnd.uscourts.gov",
+      "jurisdiction": "MS",
+      "aliases": [
+        "Mississippi Northern",
+        "United States District Court for the Northern District of Mississippi"
+      ],
+      "official_directory_label": "Mississippi Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mssd",
+      "label": "United States District Court for the Southern District of Mississippi",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mssd.uscourts.gov",
+      "jurisdiction": "MS",
+      "aliases": [
+        "Mississippi Southern",
+        "United States District Court for the Southern District of Mississippi"
+      ],
+      "official_directory_label": "Mississippi Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-msnb",
+      "label": "United States Bankruptcy Court for the Northern District of Mississippi",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.msnb.uscourts.gov",
+      "jurisdiction": "MS",
+      "aliases": [
+        "Mississippi Northern",
+        "United States Bankruptcy Court for the Northern District of Mississippi"
+      ],
+      "official_directory_label": "Mississippi Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mssb",
+      "label": "United States Bankruptcy Court for the Southern District of Mississippi",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mssb.uscourts.gov",
+      "jurisdiction": "MS",
+      "aliases": [
+        "Mississippi Southern",
+        "United States Bankruptcy Court for the Southern District of Mississippi"
+      ],
+      "official_directory_label": "Mississippi Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-moed",
+      "label": "United States District Court for the Eastern District of Missouri",
+      "kind": "federal_district_court",
+      "source_url": "https://www.moed.uscourts.gov",
+      "jurisdiction": "MO",
+      "aliases": [
+        "Missouri Eastern",
+        "United States District Court for the Eastern District of Missouri"
+      ],
+      "official_directory_label": "Missouri Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mow",
+      "label": "United States District Court for the Western District of Missouri",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mow.uscourts.gov",
+      "jurisdiction": "MO",
+      "aliases": [
+        "Missouri Western",
+        "United States District Court for the Western District of Missouri"
+      ],
+      "official_directory_label": "Missouri Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-moeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Missouri",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.moeb.uscourts.gov",
+      "jurisdiction": "MO",
+      "aliases": [
+        "Missouri Eastern",
+        "United States Bankruptcy Court for the Eastern District of Missouri"
+      ],
+      "official_directory_label": "Missouri Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mow",
+      "label": "United States Bankruptcy Court for the Western District of Missouri",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mow.uscourts.gov",
+      "jurisdiction": "MO",
+      "aliases": [
+        "Missouri Western",
+        "United States Bankruptcy Court for the Western District of Missouri"
+      ],
+      "official_directory_label": "Missouri Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-mtd",
+      "label": "United States District Court for the District of Montana",
+      "kind": "federal_district_court",
+      "source_url": "https://www.mtd.uscourts.gov",
+      "jurisdiction": "MT",
+      "aliases": [
+        "Montana",
+        "United States District Court for the District of Montana"
+      ],
+      "official_directory_label": "Montana",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-mtb",
+      "label": "United States Bankruptcy Court for the District of Montana",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.mtb.uscourts.gov",
+      "jurisdiction": "MT",
+      "aliases": [
+        "Montana",
+        "United States Bankruptcy Court for the District of Montana"
+      ],
+      "official_directory_label": "Montana",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ned",
+      "label": "United States District Court for the District of Nebraska",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ned.uscourts.gov",
+      "jurisdiction": "NE",
+      "aliases": [
+        "Nebraska",
+        "United States District Court for the District of Nebraska"
+      ],
+      "official_directory_label": "Nebraska",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-neb",
+      "label": "United States Bankruptcy Court for the District of Nebraska",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.neb.uscourts.gov",
+      "jurisdiction": "NE",
+      "aliases": [
+        "Nebraska",
+        "United States Bankruptcy Court for the District of Nebraska"
+      ],
+      "official_directory_label": "Nebraska",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nvd",
+      "label": "United States District Court for the District of Nevada",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nvd.uscourts.gov",
+      "jurisdiction": "NV",
+      "aliases": [
+        "Nevada",
+        "United States District Court for the District of Nevada"
+      ],
+      "official_directory_label": "Nevada",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nvb",
+      "label": "United States Bankruptcy Court for the District of Nevada",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nvb.uscourts.gov",
+      "jurisdiction": "NV",
+      "aliases": [
+        "Nevada",
+        "United States Bankruptcy Court for the District of Nevada"
+      ],
+      "official_directory_label": "Nevada",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nhd",
+      "label": "United States District Court for the District of New Hampshire",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nhd.uscourts.gov",
+      "jurisdiction": "NH",
+      "aliases": [
+        "New Hampshire",
+        "United States District Court for the District of New Hampshire"
+      ],
+      "official_directory_label": "New Hampshire",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nhb",
+      "label": "United States Bankruptcy Court for the District of New Hampshire",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nhb.uscourts.gov",
+      "jurisdiction": "NH",
+      "aliases": [
+        "New Hampshire",
+        "United States Bankruptcy Court for the District of New Hampshire"
+      ],
+      "official_directory_label": "New Hampshire",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-njd",
+      "label": "United States District Court for the District of New Jersey",
+      "kind": "federal_district_court",
+      "source_url": "https://www.njd.uscourts.gov",
+      "jurisdiction": "NJ",
+      "aliases": [
+        "New Jersey",
+        "United States District Court for the District of New Jersey"
+      ],
+      "official_directory_label": "New Jersey",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-njb",
+      "label": "United States Bankruptcy Court for the District of New Jersey",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.njb.uscourts.gov",
+      "jurisdiction": "NJ",
+      "aliases": [
+        "New Jersey",
+        "United States Bankruptcy Court for the District of New Jersey"
+      ],
+      "official_directory_label": "New Jersey",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nmd",
+      "label": "United States District Court for the District of New Mexico",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nmd.uscourts.gov",
+      "jurisdiction": "NM",
+      "aliases": [
+        "New Mexico",
+        "United States District Court for the District of New Mexico"
+      ],
+      "official_directory_label": "New Mexico",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nmb",
+      "label": "United States Bankruptcy Court for the District of New Mexico",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nmb.uscourts.gov",
+      "jurisdiction": "NM",
+      "aliases": [
+        "New Mexico",
+        "United States Bankruptcy Court for the District of New Mexico"
+      ],
+      "official_directory_label": "New Mexico",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nyed",
+      "label": "United States District Court for the Eastern District of New York",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nyed.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Eastern",
+        "United States District Court for the Eastern District of New York"
+      ],
+      "official_directory_label": "New York Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nynd",
+      "label": "United States District Court for the Northern District of New York",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nynd.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Northern",
+        "United States District Court for the Northern District of New York"
+      ],
+      "official_directory_label": "New York Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nysd",
+      "label": "United States District Court for the Southern District of New York",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nysd.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Southern",
+        "United States District Court for the Southern District of New York"
+      ],
+      "official_directory_label": "New York Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nywd",
+      "label": "United States District Court for the Western District of New York",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nywd.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Western",
+        "United States District Court for the Western District of New York"
+      ],
+      "official_directory_label": "New York Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nyeb",
+      "label": "United States Bankruptcy Court for the Eastern District of New York",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nyeb.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Eastern",
+        "United States Bankruptcy Court for the Eastern District of New York"
+      ],
+      "official_directory_label": "New York Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nynb",
+      "label": "United States Bankruptcy Court for the Northern District of New York",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nynb.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Northern",
+        "United States Bankruptcy Court for the Northern District of New York"
+      ],
+      "official_directory_label": "New York Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nysb",
+      "label": "United States Bankruptcy Court for the Southern District of New York",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nysb.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Southern",
+        "United States Bankruptcy Court for the Southern District of New York"
+      ],
+      "official_directory_label": "New York Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nywb",
+      "label": "United States Bankruptcy Court for the Western District of New York",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nywb.uscourts.gov",
+      "jurisdiction": "NY",
+      "aliases": [
+        "New York Western",
+        "United States Bankruptcy Court for the Western District of New York"
+      ],
+      "official_directory_label": "New York Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nced",
+      "label": "United States District Court for the Eastern District of North Carolina",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nced.uscourts.gov",
+      "jurisdiction": "NC",
+      "aliases": [
+        "North Carolina Eastern",
+        "United States District Court for the Eastern District of North Carolina"
+      ],
+      "official_directory_label": "North Carolina Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ncmd",
+      "label": "United States District Court for the Middle District of North Carolina",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ncmd.uscourts.gov",
+      "jurisdiction": "NC",
+      "aliases": [
+        "North Carolina Middle",
+        "United States District Court for the Middle District of North Carolina"
+      ],
+      "official_directory_label": "North Carolina Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ncwd",
+      "label": "United States District Court for the Western District of North Carolina",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ncwd.uscourts.gov",
+      "jurisdiction": "NC",
+      "aliases": [
+        "North Carolina Western",
+        "United States District Court for the Western District of North Carolina"
+      ],
+      "official_directory_label": "North Carolina Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-nceb",
+      "label": "United States Bankruptcy Court for the Eastern District of North Carolina",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.nceb.uscourts.gov",
+      "jurisdiction": "NC",
+      "aliases": [
+        "North Carolina Eastern",
+        "United States Bankruptcy Court for the Eastern District of North Carolina"
+      ],
+      "official_directory_label": "North Carolina Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ncmb",
+      "label": "United States Bankruptcy Court for the Middle District of North Carolina",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ncmb.uscourts.gov",
+      "jurisdiction": "NC",
+      "aliases": [
+        "North Carolina Middle",
+        "United States Bankruptcy Court for the Middle District of North Carolina"
+      ],
+      "official_directory_label": "North Carolina Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ncwb",
+      "label": "United States Bankruptcy Court for the Western District of North Carolina",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ncwb.uscourts.gov",
+      "jurisdiction": "NC",
+      "aliases": [
+        "North Carolina Western",
+        "United States Bankruptcy Court for the Western District of North Carolina"
+      ],
+      "official_directory_label": "North Carolina Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ndd",
+      "label": "United States District Court for the District of North Dakota",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ndd.uscourts.gov",
+      "jurisdiction": "ND",
+      "aliases": [
+        "North Dakota",
+        "United States District Court for the District of North Dakota"
+      ],
+      "official_directory_label": "North Dakota",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ndb",
+      "label": "United States Bankruptcy Court for the District of North Dakota",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ndb.uscourts.gov",
+      "jurisdiction": "ND",
+      "aliases": [
+        "North Dakota",
+        "United States Bankruptcy Court for the District of North Dakota"
+      ],
+      "official_directory_label": "North Dakota",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-nmid",
+      "label": "District Court for the Northern Mariana Islands",
+      "kind": "federal_district_court",
+      "source_url": "https://www.nmid.uscourts.gov",
+      "jurisdiction": "MP",
+      "aliases": [
+        "Northern Mariana Islands",
+        "District Court for the Northern Mariana Islands"
+      ],
+      "official_directory_label": "Northern Mariana Islands",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ohnd",
+      "label": "United States District Court for the Northern District of Ohio",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ohnd.uscourts.gov",
+      "jurisdiction": "OH",
+      "aliases": [
+        "Ohio Northern",
+        "United States District Court for the Northern District of Ohio"
+      ],
+      "official_directory_label": "Ohio Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ohsd",
+      "label": "United States District Court for the Southern District of Ohio",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ohsd.uscourts.gov",
+      "jurisdiction": "OH",
+      "aliases": [
+        "Ohio Southern",
+        "United States District Court for the Southern District of Ohio"
+      ],
+      "official_directory_label": "Ohio Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ohnb",
+      "label": "United States Bankruptcy Court for the Northern District of Ohio",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ohnb.uscourts.gov",
+      "jurisdiction": "OH",
+      "aliases": [
+        "Ohio Northern",
+        "United States Bankruptcy Court for the Northern District of Ohio"
+      ],
+      "official_directory_label": "Ohio Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-ohsb",
+      "label": "United States Bankruptcy Court for the Southern District of Ohio",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.ohsb.uscourts.gov",
+      "jurisdiction": "OH",
+      "aliases": [
+        "Ohio Southern",
+        "United States Bankruptcy Court for the Southern District of Ohio"
+      ],
+      "official_directory_label": "Ohio Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-oked",
+      "label": "United States District Court for the Eastern District of Oklahoma",
+      "kind": "federal_district_court",
+      "source_url": "https://www.oked.uscourts.gov",
+      "jurisdiction": "OK",
+      "aliases": [
+        "Oklahoma Eastern",
+        "United States District Court for the Eastern District of Oklahoma"
+      ],
+      "official_directory_label": "Oklahoma Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-oknd",
+      "label": "United States District Court for the Northern District of Oklahoma",
+      "kind": "federal_district_court",
+      "source_url": "https://www.oknd.uscourts.gov",
+      "jurisdiction": "OK",
+      "aliases": [
+        "Oklahoma Northern",
+        "United States District Court for the Northern District of Oklahoma"
+      ],
+      "official_directory_label": "Oklahoma Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-okwd",
+      "label": "United States District Court for the Western District of Oklahoma",
+      "kind": "federal_district_court",
+      "source_url": "https://www.okwd.uscourts.gov",
+      "jurisdiction": "OK",
+      "aliases": [
+        "Oklahoma Western",
+        "United States District Court for the Western District of Oklahoma"
+      ],
+      "official_directory_label": "Oklahoma Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-okeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Oklahoma",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.okeb.uscourts.gov",
+      "jurisdiction": "OK",
+      "aliases": [
+        "Oklahoma Eastern",
+        "United States Bankruptcy Court for the Eastern District of Oklahoma"
+      ],
+      "official_directory_label": "Oklahoma Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-oknb",
+      "label": "United States Bankruptcy Court for the Northern District of Oklahoma",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.oknb.uscourts.gov",
+      "jurisdiction": "OK",
+      "aliases": [
+        "Oklahoma Northern",
+        "United States Bankruptcy Court for the Northern District of Oklahoma"
+      ],
+      "official_directory_label": "Oklahoma Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-okwb",
+      "label": "United States Bankruptcy Court for the Western District of Oklahoma",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.okwb.uscourts.gov",
+      "jurisdiction": "OK",
+      "aliases": [
+        "Oklahoma Western",
+        "United States Bankruptcy Court for the Western District of Oklahoma"
+      ],
+      "official_directory_label": "Oklahoma Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-ord",
+      "label": "United States District Court for the District of Oregon",
+      "kind": "federal_district_court",
+      "source_url": "https://www.ord.uscourts.gov",
+      "jurisdiction": "OR",
+      "aliases": [
+        "Oregon",
+        "United States District Court for the District of Oregon"
+      ],
+      "official_directory_label": "Oregon",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-orb",
+      "label": "United States Bankruptcy Court for the District of Oregon",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.orb.uscourts.gov",
+      "jurisdiction": "OR",
+      "aliases": [
+        "Oregon",
+        "United States Bankruptcy Court for the District of Oregon"
+      ],
+      "official_directory_label": "Oregon",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-paed",
+      "label": "United States District Court for the Eastern District of Pennsylvania",
+      "kind": "federal_district_court",
+      "source_url": "https://www.paed.uscourts.gov",
+      "jurisdiction": "PA",
+      "aliases": [
+        "Pennsylvania Eastern",
+        "United States District Court for the Eastern District of Pennsylvania"
+      ],
+      "official_directory_label": "Pennsylvania Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-pamd",
+      "label": "United States District Court for the Middle District of Pennsylvania",
+      "kind": "federal_district_court",
+      "source_url": "https://www.pamd.uscourts.gov",
+      "jurisdiction": "PA",
+      "aliases": [
+        "Pennsylvania Middle",
+        "United States District Court for the Middle District of Pennsylvania"
+      ],
+      "official_directory_label": "Pennsylvania Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-pawd",
+      "label": "United States District Court for the Western District of Pennsylvania",
+      "kind": "federal_district_court",
+      "source_url": "https://www.pawd.uscourts.gov",
+      "jurisdiction": "PA",
+      "aliases": [
+        "Pennsylvania Western",
+        "United States District Court for the Western District of Pennsylvania"
+      ],
+      "official_directory_label": "Pennsylvania Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-paeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Pennsylvania",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.paeb.uscourts.gov",
+      "jurisdiction": "PA",
+      "aliases": [
+        "Pennsylvania Eastern",
+        "United States Bankruptcy Court for the Eastern District of Pennsylvania"
+      ],
+      "official_directory_label": "Pennsylvania Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-pamb",
+      "label": "United States Bankruptcy Court for the Middle District of Pennsylvania",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.pamb.uscourts.gov",
+      "jurisdiction": "PA",
+      "aliases": [
+        "Pennsylvania Middle",
+        "United States Bankruptcy Court for the Middle District of Pennsylvania"
+      ],
+      "official_directory_label": "Pennsylvania Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-pawb",
+      "label": "United States Bankruptcy Court for the Western District of Pennsylvania",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.pawb.uscourts.gov",
+      "jurisdiction": "PA",
+      "aliases": [
+        "Pennsylvania Western",
+        "United States Bankruptcy Court for the Western District of Pennsylvania"
+      ],
+      "official_directory_label": "Pennsylvania Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-prd",
+      "label": "United States District Court for the District of Puerto Rico",
+      "kind": "federal_district_court",
+      "source_url": "https://www.prd.uscourts.gov",
+      "jurisdiction": "PR",
+      "aliases": [
+        "Puerto Rico",
+        "United States District Court for the District of Puerto Rico"
+      ],
+      "official_directory_label": "Puerto Rico",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-prb",
+      "label": "United States Bankruptcy Court for the District of Puerto Rico",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.prb.uscourts.gov",
+      "jurisdiction": "PR",
+      "aliases": [
+        "Puerto Rico",
+        "United States Bankruptcy Court for the District of Puerto Rico"
+      ],
+      "official_directory_label": "Puerto Rico",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-rid",
+      "label": "United States District Court for the District of Rhode Island",
+      "kind": "federal_district_court",
+      "source_url": "https://www.rid.uscourts.gov",
+      "jurisdiction": "RI",
+      "aliases": [
+        "Rhode Island",
+        "United States District Court for the District of Rhode Island"
+      ],
+      "official_directory_label": "Rhode Island",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-rib",
+      "label": "United States Bankruptcy Court for the District of Rhode Island",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.rib.uscourts.gov",
+      "jurisdiction": "RI",
+      "aliases": [
+        "Rhode Island",
+        "United States Bankruptcy Court for the District of Rhode Island"
+      ],
+      "official_directory_label": "Rhode Island",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-scd",
+      "label": "United States District Court for the District of South Carolina",
+      "kind": "federal_district_court",
+      "source_url": "https://www.scd.uscourts.gov",
+      "jurisdiction": "SC",
+      "aliases": [
+        "South Carolina",
+        "United States District Court for the District of South Carolina"
+      ],
+      "official_directory_label": "South Carolina",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-scb",
+      "label": "United States Bankruptcy Court for the District of South Carolina",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.scb.uscourts.gov",
+      "jurisdiction": "SC",
+      "aliases": [
+        "South Carolina",
+        "United States Bankruptcy Court for the District of South Carolina"
+      ],
+      "official_directory_label": "South Carolina",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-sdd",
+      "label": "United States District Court for the District of South Dakota",
+      "kind": "federal_district_court",
+      "source_url": "https://www.sdd.uscourts.gov",
+      "jurisdiction": "SD",
+      "aliases": [
+        "South Dakota",
+        "United States District Court for the District of South Dakota"
+      ],
+      "official_directory_label": "South Dakota",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-sdb",
+      "label": "United States Bankruptcy Court for the District of South Dakota",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.sdb.uscourts.gov",
+      "jurisdiction": "SD",
+      "aliases": [
+        "South Dakota",
+        "United States Bankruptcy Court for the District of South Dakota"
+      ],
+      "official_directory_label": "South Dakota",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-tned",
+      "label": "United States District Court for the Eastern District of Tennessee",
+      "kind": "federal_district_court",
+      "source_url": "https://www.tned.uscourts.gov",
+      "jurisdiction": "TN",
+      "aliases": [
+        "Tennessee Eastern",
+        "United States District Court for the Eastern District of Tennessee"
+      ],
+      "official_directory_label": "Tennessee Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-tnmd",
+      "label": "United States District Court for the Middle District of Tennessee",
+      "kind": "federal_district_court",
+      "source_url": "https://www.tnmd.uscourts.gov",
+      "jurisdiction": "TN",
+      "aliases": [
+        "Tennessee Middle",
+        "United States District Court for the Middle District of Tennessee"
+      ],
+      "official_directory_label": "Tennessee Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-tnwd",
+      "label": "United States District Court for the Western District of Tennessee",
+      "kind": "federal_district_court",
+      "source_url": "https://www.tnwd.uscourts.gov",
+      "jurisdiction": "TN",
+      "aliases": [
+        "Tennessee Western",
+        "United States District Court for the Western District of Tennessee"
+      ],
+      "official_directory_label": "Tennessee Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-tneb",
+      "label": "United States Bankruptcy Court for the Eastern District of Tennessee",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.tneb.uscourts.gov",
+      "jurisdiction": "TN",
+      "aliases": [
+        "Tennessee Eastern",
+        "United States Bankruptcy Court for the Eastern District of Tennessee"
+      ],
+      "official_directory_label": "Tennessee Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-tnmb",
+      "label": "United States Bankruptcy Court for the Middle District of Tennessee",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.tnmb.uscourts.gov",
+      "jurisdiction": "TN",
+      "aliases": [
+        "Tennessee Middle",
+        "United States Bankruptcy Court for the Middle District of Tennessee"
+      ],
+      "official_directory_label": "Tennessee Middle",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-tnwb",
+      "label": "United States Bankruptcy Court for the Western District of Tennessee",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.tnwb.uscourts.gov",
+      "jurisdiction": "TN",
+      "aliases": [
+        "Tennessee Western",
+        "United States Bankruptcy Court for the Western District of Tennessee"
+      ],
+      "official_directory_label": "Tennessee Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-txed",
+      "label": "United States District Court for the Eastern District of Texas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.txed.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Eastern",
+        "United States District Court for the Eastern District of Texas"
+      ],
+      "official_directory_label": "Texas Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-txnd",
+      "label": "United States District Court for the Northern District of Texas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.txnd.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Northern",
+        "United States District Court for the Northern District of Texas"
+      ],
+      "official_directory_label": "Texas Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-txs",
+      "label": "United States District Court for the Southern District of Texas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.txs.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Southern",
+        "United States District Court for the Southern District of Texas"
+      ],
+      "official_directory_label": "Texas Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-txwd",
+      "label": "United States District Court for the Western District of Texas",
+      "kind": "federal_district_court",
+      "source_url": "https://www.txwd.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Western",
+        "United States District Court for the Western District of Texas"
+      ],
+      "official_directory_label": "Texas Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-txeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Texas",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.txeb.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Eastern",
+        "United States Bankruptcy Court for the Eastern District of Texas"
+      ],
+      "official_directory_label": "Texas Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-txnb",
+      "label": "United States Bankruptcy Court for the Northern District of Texas",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.txnb.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Northern",
+        "United States Bankruptcy Court for the Northern District of Texas"
+      ],
+      "official_directory_label": "Texas Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-txs",
+      "label": "United States Bankruptcy Court for the Southern District of Texas",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.txs.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Southern",
+        "United States Bankruptcy Court for the Southern District of Texas"
+      ],
+      "official_directory_label": "Texas Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-txwb",
+      "label": "United States Bankruptcy Court for the Western District of Texas",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.txwb.uscourts.gov",
+      "jurisdiction": "TX",
+      "aliases": [
+        "Texas Western",
+        "United States Bankruptcy Court for the Western District of Texas"
+      ],
+      "official_directory_label": "Texas Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-utd",
+      "label": "United States District Court for the District of Utah",
+      "kind": "federal_district_court",
+      "source_url": "https://www.utd.uscourts.gov",
+      "jurisdiction": "UT",
+      "aliases": [
+        "Utah",
+        "United States District Court for the District of Utah"
+      ],
+      "official_directory_label": "Utah",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-utb",
+      "label": "United States Bankruptcy Court for the District of Utah",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.utb.uscourts.gov",
+      "jurisdiction": "UT",
+      "aliases": [
+        "Utah",
+        "United States Bankruptcy Court for the District of Utah"
+      ],
+      "official_directory_label": "Utah",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-vtd",
+      "label": "United States District Court for the District of Vermont",
+      "kind": "federal_district_court",
+      "source_url": "https://www.vtd.uscourts.gov",
+      "jurisdiction": "VT",
+      "aliases": [
+        "Vermont",
+        "United States District Court for the District of Vermont"
+      ],
+      "official_directory_label": "Vermont",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-vtb",
+      "label": "United States Bankruptcy Court for the District of Vermont",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.vtb.uscourts.gov",
+      "jurisdiction": "VT",
+      "aliases": [
+        "Vermont",
+        "United States Bankruptcy Court for the District of Vermont"
+      ],
+      "official_directory_label": "Vermont",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-vid",
+      "label": "District Court of the Virgin Islands",
+      "kind": "federal_district_court",
+      "source_url": "https://www.vid.uscourts.gov",
+      "jurisdiction": "VI",
+      "aliases": [
+        "Virgin Islands",
+        "District Court of the Virgin Islands"
+      ],
+      "official_directory_label": "Virgin Islands",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-vaed",
+      "label": "United States District Court for the Eastern District of Virginia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.vaed.uscourts.gov",
+      "jurisdiction": "VA",
+      "aliases": [
+        "Virginia Eastern",
+        "United States District Court for the Eastern District of Virginia"
+      ],
+      "official_directory_label": "Virginia Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-vawd",
+      "label": "United States District Court for the Western District of Virginia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.vawd.uscourts.gov",
+      "jurisdiction": "VA",
+      "aliases": [
+        "Virginia Western",
+        "United States District Court for the Western District of Virginia"
+      ],
+      "official_directory_label": "Virginia Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-vaeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Virginia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.vaeb.uscourts.gov",
+      "jurisdiction": "VA",
+      "aliases": [
+        "Virginia Eastern",
+        "United States Bankruptcy Court for the Eastern District of Virginia"
+      ],
+      "official_directory_label": "Virginia Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-vawb",
+      "label": "United States Bankruptcy Court for the Western District of Virginia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.vawb.uscourts.gov",
+      "jurisdiction": "VA",
+      "aliases": [
+        "Virginia Western",
+        "United States Bankruptcy Court for the Western District of Virginia"
+      ],
+      "official_directory_label": "Virginia Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-waed",
+      "label": "United States District Court for the Eastern District of Washington",
+      "kind": "federal_district_court",
+      "source_url": "https://www.waed.uscourts.gov",
+      "jurisdiction": "WA",
+      "aliases": [
+        "Washington Eastern",
+        "United States District Court for the Eastern District of Washington"
+      ],
+      "official_directory_label": "Washington Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-wawd",
+      "label": "United States District Court for the Western District of Washington",
+      "kind": "federal_district_court",
+      "source_url": "https://www.wawd.uscourts.gov",
+      "jurisdiction": "WA",
+      "aliases": [
+        "Washington Western",
+        "United States District Court for the Western District of Washington"
+      ],
+      "official_directory_label": "Washington Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-waeb",
+      "label": "United States Bankruptcy Court for the Eastern District of Washington",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.waeb.uscourts.gov",
+      "jurisdiction": "WA",
+      "aliases": [
+        "Washington Eastern",
+        "United States Bankruptcy Court for the Eastern District of Washington"
+      ],
+      "official_directory_label": "Washington Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-wawb",
+      "label": "United States Bankruptcy Court for the Western District of Washington",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.wawb.uscourts.gov",
+      "jurisdiction": "WA",
+      "aliases": [
+        "Washington Western",
+        "United States Bankruptcy Court for the Western District of Washington"
+      ],
+      "official_directory_label": "Washington Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-wvnd",
+      "label": "United States District Court for the Northern District of West Virginia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.wvnd.uscourts.gov",
+      "jurisdiction": "WV",
+      "aliases": [
+        "West Virginia Northern",
+        "United States District Court for the Northern District of West Virginia"
+      ],
+      "official_directory_label": "West Virginia Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-wvsd",
+      "label": "United States District Court for the Southern District of West Virginia",
+      "kind": "federal_district_court",
+      "source_url": "https://www.wvsd.uscourts.gov",
+      "jurisdiction": "WV",
+      "aliases": [
+        "West Virginia Southern",
+        "United States District Court for the Southern District of West Virginia"
+      ],
+      "official_directory_label": "West Virginia Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-wvnb",
+      "label": "United States Bankruptcy Court for the Northern District of West Virginia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.wvnb.uscourts.gov",
+      "jurisdiction": "WV",
+      "aliases": [
+        "West Virginia Northern",
+        "United States Bankruptcy Court for the Northern District of West Virginia"
+      ],
+      "official_directory_label": "West Virginia Northern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-wvsb",
+      "label": "United States Bankruptcy Court for the Southern District of West Virginia",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.wvsb.uscourts.gov",
+      "jurisdiction": "WV",
+      "aliases": [
+        "West Virginia Southern",
+        "United States Bankruptcy Court for the Southern District of West Virginia"
+      ],
+      "official_directory_label": "West Virginia Southern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-wied",
+      "label": "United States District Court for the Eastern District of Wisconsin",
+      "kind": "federal_district_court",
+      "source_url": "https://www.wied.uscourts.gov",
+      "jurisdiction": "WI",
+      "aliases": [
+        "Wisconsin Eastern",
+        "United States District Court for the Eastern District of Wisconsin"
+      ],
+      "official_directory_label": "Wisconsin Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-wiwd",
+      "label": "United States District Court for the Western District of Wisconsin",
+      "kind": "federal_district_court",
+      "source_url": "https://www.wiwd.uscourts.gov",
+      "jurisdiction": "WI",
+      "aliases": [
+        "Wisconsin Western",
+        "United States District Court for the Western District of Wisconsin"
+      ],
+      "official_directory_label": "Wisconsin Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-wieb",
+      "label": "United States Bankruptcy Court for the Eastern District of Wisconsin",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.wieb.uscourts.gov",
+      "jurisdiction": "WI",
+      "aliases": [
+        "Wisconsin Eastern",
+        "United States Bankruptcy Court for the Eastern District of Wisconsin"
+      ],
+      "official_directory_label": "Wisconsin Eastern",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-wiwb",
+      "label": "United States Bankruptcy Court for the Western District of Wisconsin",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.wiwb.uscourts.gov",
+      "jurisdiction": "WI",
+      "aliases": [
+        "Wisconsin Western",
+        "United States Bankruptcy Court for the Western District of Wisconsin"
+      ],
+      "official_directory_label": "Wisconsin Western",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-district-www-wyd",
+      "label": "United States District Court for the District of Wyoming",
+      "kind": "federal_district_court",
+      "source_url": "https://www.wyd.uscourts.gov",
+      "jurisdiction": "WY",
+      "aliases": [
+        "Wyoming",
+        "United States District Court for the District of Wyoming"
+      ],
+      "official_directory_label": "Wyoming",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bankruptcy-www-wyb",
+      "label": "United States Bankruptcy Court for the District of Wyoming",
+      "kind": "federal_bankruptcy_court",
+      "source_url": "https://www.wyb.uscourts.gov",
+      "jurisdiction": "WY",
+      "aliases": [
+        "Wyoming",
+        "United States Bankruptcy Court for the District of Wyoming"
+      ],
+      "official_directory_label": "Wyoming",
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bap-www-bap1",
+      "label": "United States Bankruptcy Appellate Panel for the First Circuit",
+      "kind": "bankruptcy_appellate_panel",
+      "source_url": "https://www.bap1.uscourts.gov/",
+      "jurisdiction": "First Circuit",
+      "aliases": "United States Bankruptcy Appellate Panel for the First Circuit",
+      "official_directory_label": null,
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bap-www-ca6",
+      "label": "United States Bankruptcy Appellate Panel for the Sixth Circuit",
+      "kind": "bankruptcy_appellate_panel",
+      "source_url": "https://www.ca6.uscourts.gov/bankruptcy-appellate-panel",
+      "jurisdiction": "Sixth Circuit",
+      "aliases": "United States Bankruptcy Appellate Panel for the Sixth Circuit",
+      "official_directory_label": null,
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bap-www-ca8",
+      "label": "United States Bankruptcy Appellate Panel for the Eighth Circuit",
+      "kind": "bankruptcy_appellate_panel",
+      "source_url": "https://www.ca8.uscourts.gov/bankruptcy-appellate-panel",
+      "jurisdiction": "Eighth Circuit",
+      "aliases": "United States Bankruptcy Appellate Panel for the Eighth Circuit",
+      "official_directory_label": null,
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bap-www-bap9",
+      "label": "United States Bankruptcy Appellate Panel for the Ninth Circuit",
+      "kind": "bankruptcy_appellate_panel",
+      "source_url": "https://www.bap9.uscourts.gov/",
+      "jurisdiction": "Ninth Circuit",
+      "aliases": "United States Bankruptcy Appellate Panel for the Ninth Circuit",
+      "official_directory_label": null,
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    },
+    {
+      "id": "us-bap-www-bap10",
+      "label": "United States Bankruptcy Appellate Panel for the Tenth Circuit",
+      "kind": "bankruptcy_appellate_panel",
+      "source_url": "https://www.bap10.uscourts.gov/",
+      "jurisdiction": "Tenth Circuit",
+      "aliases": "United States Bankruptcy Appellate Panel for the Tenth Circuit",
+      "official_directory_label": null,
+      "directory_source_url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/court-website-links",
+      "retrieved": "2026-11-25"
+    }
+  ],
+  "gaps": [
+    "The district and standalone bankruptcy court entities were normalized from the saved federal roster extracted from the official U.S. Courts Court Website Links directory (retrieved 2026-11-25). Direct court websites are retained in source_url and source directory labels/URL are preserved. These are individual directory memberships, not an independent check of each court's current operations, venue boundaries, or case-specific jurisdiction.",
+    "Bankruptcy jurisdiction in Guam, the Northern Mariana Islands, and the U.S. Virgin Islands is handled through territorial district courts rather than counted among the 90 standalone bankruptcy courts. The court link directory and older summary pages present these arrangements differently; use the current 2025 Judiciary Business description for count semantics and confirm each local court docket/URL before emitting records.",
+    "ADR coverage is program-level and selective. Local federal court ADR plans, mediator panels, arbitration/early-neutral-evaluation options, eligibility rules, current status and local rule links vary by court; no nationwide current per-district ADR roster was verified.",
+    "Agencies are a scoped sample, not an agency-wide court/tribunal census. Other federal boards, ALJs, commissions, benefits programs and agency-specific adjudication/ADR venues need matter-type evidence before inclusion.",
+    "Federal insurance is fragmented and most insurance regulation and ordinary policy disputes are state-specific. The listed FIO, NFIP and PBGC entries are discrete federal programs/offices, not a complete federal insurance forum inventory or generic insurance claims forum.",
+    "Healthcare examples cover CMS Medicare appeals and HHS OCR civil rights/privacy enforcement only. No census was performed of FDA, HHS Departmental Appeals Board, Medicare appeals contractors, state Medicaid hearings, or other health-related tribunals.",
+    "Specialized federal court families, BAPs, bankruptcy divisions, military commissions, territorial local courts, tribal forums, and agency adjudicators have not been exhaustively listed at individual venue level. Confirm whether each belongs in the standard tier using target matter evidence.",
+    "No commercial arbitration providers or privately administered ADR institutions are included; the lane is limited to evidenced public federal venues/programs. State courts and state agencies belong in a separate regional lane."
+  ]
+}

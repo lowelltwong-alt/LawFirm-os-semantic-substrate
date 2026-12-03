@@ -1,0 +1,429 @@
+{
+ "scheme": "lawfirm-reference-demo",
+ "version": "0.1.1+depth.2",
+ "concepts": [
+  {
+   "id": "practice-tort",
+   "facet": "practice",
+   "label": "Tort litigation",
+   "definition": "Work involving an asserted civil tort claim.",
+   "inclusion": "Premises negligence action",
+   "exclusion": "A standalone coverage opinion",
+   "broader": null
+  },
+  {
+   "id": "practice-premises",
+   "facet": "practice",
+   "label": "Premises liability",
+   "definition": "Work involving a claimed duty tied to the condition, use, or security of a premises.",
+   "inclusion": "Negligent-security suit against a hotel",
+   "exclusion": "A hotel wage dispute",
+   "broader": "practice-tort"
+  },
+  {
+   "id": "practice-insurance",
+   "facet": "practice",
+   "label": "Insurance law",
+   "definition": "Work addressing insurance rights, obligations, or relationships.",
+   "inclusion": "Interpretation of an insurer's obligations under a policy",
+   "exclusion": "A liability defense file whose only insurance fact is payment",
+   "broader": null
+  },
+  {
+   "id": "practice-coverage",
+   "facet": "practice",
+   "label": "Insurance coverage",
+   "definition": "Work examining whether and how a policy responds to a claim or loss.",
+   "inclusion": "Opinion on a water exclusion",
+   "exclusion": "Defending a hotel on the merits of a negligence claim",
+   "broader": "practice-insurance"
+  },
+  {
+   "id": "practice-property",
+   "facet": "practice",
+   "label": "Property insurance coverage",
+   "definition": "Coverage work on an insurance policy covering property or related losses.",
+   "inclusion": "First-party warehouse flood coverage advice",
+   "exclusion": "Coverage for a third-party bodily-injury suit",
+   "broader": "practice-coverage"
+  },
+  {
+   "id": "practice-employment",
+   "facet": "practice",
+   "label": "Labor and employment",
+   "definition": "Work addressing employment, labor relations, or employment-law obligations.",
+   "inclusion": "Defense of a wage-and-hour claim",
+   "exclusion": "Personal injury suit involving an employee unrelated to employment rights",
+   "broader": null
+  },
+  {
+   "id": "practice-privacy",
+   "facet": "practice",
+   "label": "Privacy law",
+   "definition": "Work addressing duties about personal information and privacy rights.",
+   "inclusion": "Advice on a customer privacy notice",
+   "exclusion": "Software license interpretation without privacy issues",
+   "broader": null
+  },
+  {
+   "id": "practice-appellate",
+   "facet": "practice",
+   "label": "Appellate practice",
+   "definition": "Legal work on the review of decisions in an appellate forum.",
+   "inclusion": "Appeal brief on a civil-rights decision",
+   "exclusion": "Pretrial motions in the original proceeding",
+   "broader": null
+  },
+  {
+   "id": "practice-transport",
+   "facet": "practice",
+   "label": "Transportation liability",
+   "definition": "Work involving legal liability from transportation operations.",
+   "inclusion": "Defense of a motor carrier in a collision claim",
+   "exclusion": "Property advice for a company that happens to own trucks",
+   "broader": "practice-tort"
+  },
+  {
+   "id": "practice-products",
+   "facet": "practice",
+   "label": "Products liability",
+   "definition": "Work involving allegations of harm from a product subject to product liability claims.",
+   "inclusion": "Design defect action over an unsafe battery",
+   "exclusion": "Warranty advice with no liability dispute",
+   "broader": null
+  },
+  {
+   "id": "practice-professional",
+   "facet": "practice",
+   "label": "Professional liability",
+   "definition": "Work involving responsibility for the standard of professional services.",
+   "inclusion": "Defense of an accountant accused of audit malpractice",
+   "exclusion": "Payment dispute without any alleged professional duty",
+   "broader": null
+  },
+  {
+   "id": "practice-construction",
+   "facet": "practice",
+   "label": "Construction",
+   "definition": "Work addressing building, design or construction relationships and obligations.",
+   "inclusion": "Building envelope defect dispute",
+   "exclusion": "Slip-and-fall unrelated to construction work",
+   "broader": null
+  },
+  {
+   "id": "practice-healthcare",
+   "facet": "practice",
+   "label": "Healthcare",
+   "definition": "Work about healthcare provision, institutions or healthcare law.",
+   "inclusion": "Hospital privacy or facility regulatory advice",
+   "exclusion": "Routine lease advice for a commercial landlord without healthcare issues",
+   "broader": null
+  },
+  {
+   "id": "practice-government",
+   "facet": "practice",
+   "label": "Government and public entity",
+   "definition": "Work addressing public entity authority, obligations or liability.",
+   "inclusion": "City defense in a public employment or civil rights claim",
+   "exclusion": "Private contract matter involving no public entity or public power",
+   "broader": null
+  },
+  {
+   "id": "practice-commercial",
+   "facet": "practice",
+   "label": "Commercial disputes",
+   "definition": "Work involving disputes over commercial rights or obligations.",
+   "inclusion": "Shareholder dispute over director duties",
+   "exclusion": "Corporate due diligence before a proposed sale",
+   "broader": null
+  },
+  {
+   "id": "practice-cyber",
+   "facet": "practice",
+   "label": "Cybersecurity",
+   "definition": "Work addressing security of systems or digital information.",
+   "inclusion": "Advising on response to a ransomware incident",
+   "exclusion": "Review of a privacy notice without a security issue",
+   "broader": null
+  },
+  {
+   "id": "issue-negligence",
+   "facet": "issue",
+   "label": "Negligence",
+   "definition": "An asserted negligence claim or topic requiring legal review. Assertion status is separate.",
+   "inclusion": "A pleading alleges negligent conduct",
+   "exclusion": "An incident report without a legal allegation",
+   "broader": null
+  },
+  {
+   "id": "issue-med-mal",
+   "facet": "issue",
+   "label": "Medical malpractice",
+   "definition": "A theory alleging breach of a healthcare professional standard of care.",
+   "inclusion": "Negligent surgery allegation",
+   "exclusion": "Inadequate facility security unrelated to professional care",
+   "broader": null
+  },
+  {
+   "id": "issue-duty-defend",
+   "facet": "issue",
+   "label": "Duty to defend",
+   "definition": "An issue about an insurer's contractual defense obligation.",
+   "inclusion": "Declaratory action over duty to defend",
+   "exclusion": "A carrier invoice without an issue about its obligation",
+   "broader": null
+  },
+  {
+   "id": "work-deposition",
+   "facet": "work-event",
+   "label": "Deposition",
+   "definition": "A deposition event involving recorded sworn testimony outside trial.",
+   "inclusion": "Witness deposition in discovery",
+   "exclusion": "Written transcript as a document",
+   "broader": null
+  },
+  {
+   "id": "document-deposition",
+   "facet": "document",
+   "label": "Deposition transcript",
+   "definition": "A written transcript of deposition testimony.",
+   "inclusion": "Official written deposition transcript",
+   "exclusion": "Counsel's summary of a deposition",
+   "broader": null
+  },
+  {
+   "id": "work-acquisition-dd",
+   "facet": "work-event",
+   "label": "Acquisition due diligence",
+   "definition": "An event in which information is investigated for a proposed acquisition.",
+   "inclusion": "Review of an acquisition target's material contracts",
+   "exclusion": "Vendor compliance review outside an acquisition",
+   "broader": null
+  },
+  {
+   "id": "issue-negligent-carrier-selection",
+   "facet": "issue",
+   "label": "Negligent selection of a freight motor carrier",
+   "definition": "An allegation or disputed theory about the care exercised in selecting a motor carrier to haul freight.",
+   "inclusion": "Complaint challenges the broker's choice of hauler.",
+   "exclusion": "A hauler hires a driver, or a passenger shuttle operator is selected to transport people.",
+   "broader": "issue-negligence"
+  },
+  {
+   "id": "issue-negligent-driver-hiring",
+   "facet": "issue",
+   "label": "Negligent hiring of a driver",
+   "definition": "An issue about the care exercised in hiring a driver for driving work.",
+   "inclusion": "Pleading alleges an employer ignored a driver's history when hiring.",
+   "exclusion": "Broker chose a trucking business without hiring its driver.",
+   "broader": "issue-negligence"
+  },
+  {
+   "id": "issue-premises-security",
+   "facet": "issue",
+   "label": "Negligent security of premises",
+   "definition": "An allegation that security precautions on premises were deficient in light of a risk of harm.",
+   "inclusion": "Guest alleges deficient access controls following an assault.",
+   "exclusion": "Guest alleges a fall caused solely by a loose tile.",
+   "broader": "issue-negligence"
+  },
+  {
+   "id": "issue-business-interruption",
+   "facet": "issue",
+   "label": "Business interruption coverage",
+   "definition": "A question about policy coverage for interrupted operations or resulting financial loss.",
+   "inclusion": "Client requests an opinion on the policy's business income waiting period.",
+   "exclusion": "Claimant seeks tort damages for lost sales without raising policy coverage.",
+   "broader": null
+  },
+  {
+   "id": "issue-property-causation",
+   "facet": "issue",
+   "label": "Cause of loss under property coverage",
+   "definition": "A coverage question about which cause produced the claimed property loss.",
+   "inclusion": "Coverage advice addresses competing explanations of wind and flood.",
+   "exclusion": "Engineer attributes a defect to poor design without addressing a policy.",
+   "broader": null
+  },
+  {
+   "id": "issue-policy-exclusion",
+   "facet": "issue",
+   "label": "Applicability of a policy exclusion",
+   "definition": "An issue about whether an identified policy exclusion limits the coverage claimed.",
+   "inclusion": "Counsel analyzes an exclusion cited in a reservation letter.",
+   "exclusion": "File records a denial without identifying any exclusion.",
+   "broader": null
+  },
+  {
+   "id": "issue-claims-handling-bad-faith",
+   "facet": "issue",
+   "label": "Alleged insurer bad faith",
+   "definition": "A dispute about alleged insurer bad faith in handling a claim.",
+   "inclusion": "Complaint alleges bad-faith delay in evaluating a tender.",
+   "exclusion": "Insurer and insured disagree about policy language alone.",
+   "broader": null
+  },
+  {
+   "id": "issue-design-defect",
+   "facet": "issue",
+   "label": "Defect in construction design",
+   "definition": "An issue about alleged deficiencies in plans, specifications or design decisions for a built project.",
+   "inclusion": "Claim attributes a drainage failure to specified grading.",
+   "exclusion": "Contractor installed a sound design incorrectly.",
+   "broader": null
+  },
+  {
+   "id": "issue-construction-workmanship",
+   "facet": "issue",
+   "label": "Defective construction workmanship",
+   "definition": "An issue about alleged deficiencies in execution of construction work.",
+   "inclusion": "Claim alleges waterproofing did not conform to valid specifications.",
+   "exclusion": "Loss allegedly arises solely from an error in the specifications.",
+   "broader": null
+  },
+  {
+   "id": "work-construction-contract-drafting",
+   "facet": "work-event",
+   "label": "Construction contract drafting",
+   "definition": "Drafting or revising an agreement for construction or design work.",
+   "inclusion": "Counsel revises payment terms in a design-build agreement.",
+   "exclusion": "Counsel litigates unpaid invoices under an existing agreement.",
+   "broader": null
+  },
+  {
+   "id": "issue-legal-malpractice",
+   "facet": "issue",
+   "label": "Alleged legal malpractice",
+   "definition": "A claim or issue alleging deficient professional legal services.",
+   "inclusion": "Former client alleges counsel missed a filing deadline.",
+   "exclusion": "Attorney is a witness to an ordinary commercial transaction.",
+   "broader": null
+  },
+  {
+   "id": "issue-clinical-credentialing",
+   "facet": "issue",
+   "label": "Clinical credentialing or privileges",
+   "definition": "A question concerning evaluation, award, restriction or renewal of clinical privileges or credentials by a provider organization.",
+   "inclusion": "Hospital requests advice about disputed staff privileges.",
+   "exclusion": "Licensing board investigates a physician's state license only.",
+   "broader": null
+  },
+  {
+   "id": "issue-professional-licensure",
+   "facet": "issue",
+   "label": "Professional license status",
+   "definition": "A matter-specific issue about issuance, retention, restriction or discipline of a professional license.",
+   "inclusion": "Board seeks suspension of a clinician's license.",
+   "exclusion": "Hospital limits privileges without any license question.",
+   "broader": null
+  },
+  {
+   "id": "issue-qualified-immunity",
+   "facet": "issue",
+   "label": "Qualified immunity",
+   "definition": "A matter raises the qualified-immunity defense for a government official.",
+   "inclusion": "Appellate briefing addresses the officer's qualified-immunity argument.",
+   "exclusion": "Municipality invokes sovereign immunity alone.",
+   "broader": null
+  },
+  {
+   "id": "issue-wage-hour",
+   "facet": "issue",
+   "label": "Wage and hour compliance or liability",
+   "definition": "An issue involving legal requirements governing wages or working time.",
+   "inclusion": "Workers contest the employer's overtime treatment.",
+   "exclusion": "Worker alleges retaliation with no pay or hours issue identified.",
+   "broader": null
+  },
+  {
+   "id": "issue-employment-restriction",
+   "facet": "issue",
+   "label": "Employment restrictive covenant",
+   "definition": "An issue about the scope, enforceability or effect of a restriction attached to employment.",
+   "inclusion": "Counsel reviews a non-solicitation clause for an incoming employee.",
+   "exclusion": "Land-use covenant restricts a parcel.",
+   "broader": null
+  },
+  {
+   "id": "issue-breach-contract",
+   "facet": "issue",
+   "label": "Alleged breach of contract",
+   "definition": "A dispute over whether a party failed to perform an obligation under an agreement.",
+   "inclusion": "Vendor alleges a customer failed to pay for contracted work.",
+   "exclusion": "Counsel drafts payment terms before any performance dispute.",
+   "broader": null
+  },
+  {
+   "id": "practice-securities-arbitration",
+   "facet": "practice",
+   "label": "Securities arbitration practice",
+   "definition": "Representation in arbitration arising from securities business or securities industry relationships.",
+   "inclusion": "Broker-dealer engages counsel for an arbitration over reported termination information.",
+   "exclusion": "Bank asks for advice on a data breach without an arbitration.",
+   "broader": null
+  },
+  {
+   "id": "work-breach-notification",
+   "facet": "work-event",
+   "label": "Data breach notification work",
+   "definition": "Assessing, preparing or coordinating notices arising from a data incident.",
+   "inclusion": "Counsel assesses whether to notify affected customers after exposure.",
+   "exclusion": "Counsel reviews a privacy notice for a new product without an incident.",
+   "broader": null
+  },
+  {
+   "id": "work-incident-investigation",
+   "facet": "work-event",
+   "label": "Data incident investigation coordination",
+   "definition": "Coordinating legal and forensic fact-finding about a specific data incident.",
+   "inclusion": "Counsel coordinates forensic scoping after an intrusion.",
+   "exclusion": "Annual incident response tabletop with no observed incident.",
+   "broader": null
+  },
+  {
+   "id": "work-policy-monitoring",
+   "facet": "work-event",
+   "label": "Public policy monitoring and analysis",
+   "definition": "Tracking proposed or changing public measures to assess implications for an organization.",
+   "inclusion": "Counsel tracks a pending state bill and briefs a trade group on implications.",
+   "exclusion": "Counsel interprets an insurance policy after a loss.",
+   "broader": null
+  },
+  {
+   "id": "work-economic-development",
+   "facet": "work-event",
+   "label": "Economic development strategy advice",
+   "definition": "Advising on an economic development strategy for a locality or project.",
+   "inclusion": "Team advises a county on attracting investment to a redevelopment area.",
+   "exclusion": "Lender seeks recovery in a private credit dispute.",
+   "broader": null
+  },
+  {
+   "id": "work-trial-takeover",
+   "facet": "work-event",
+   "label": "Trial counsel takeover",
+   "definition": "Assuming responsibility for trial from prior counsel in an existing proceeding.",
+   "inclusion": "New counsel takes over preparation and trial after discovery closes.",
+   "exclusion": "Original trial counsel consults a specialist and retains responsibility.",
+   "broader": null
+  },
+  {
+   "id": "document-appellate-brief",
+   "facet": "document",
+   "label": "Appellate brief",
+   "definition": "A written submission addressing a matter before an appellate tribunal.",
+   "inclusion": "Brief addresses an appeal from a civil judgment.",
+   "exclusion": "Trial-level summary judgment brief is later in the appellate record.",
+   "broader": null
+  },
+  {
+   "id": "work-appellate-argument",
+   "facet": "work-event",
+   "label": "Appellate oral argument",
+   "definition": "Presentation of oral argument in an appellate proceeding.",
+   "inclusion": "Counsel argues an appeal before a panel.",
+   "exclusion": "Counsel drafts an appellate brief; oral argument is waived.",
+   "broader": null
+  }
+ ]
+}

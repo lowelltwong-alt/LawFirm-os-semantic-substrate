@@ -1,0 +1,3619 @@
+{
+ "decision_file": "kmr-decisions-1",
+ "proposal_option": "km-review-claude-1",
+ "proposal_version": "0.1.1+depth.2.kmr.1",
+ "base_version": "0.1.1",
+ "base_commit_as_recorded": "d425ccee91c386e1fb9c6b6140b72fd82c7de6b2",
+ "written_after_comparison": true,
+ "sealed_inputs": {
+  "sealed_at_utc": "2026-11-25T16:15:53+00:00",
+  "seal_file": "fixtures/SEAL.json"
+ },
+ "authored_by": "Claude (claude-opus-5-5). No attorney, human KM reviewer or separate human labeler.",
+ "status": "Recommendations for Codex to adopt, revise, defer or reject. Nothing here is canon or adopted.",
+ "basis_legend": {
+  "executed": "Held-out query with 3+ relevant records or a measured false-inclusion difference.",
+  "executed-thin": "Held-out query with 1-2 relevant records: shows the search becomes expressible and one hard negative is excluded; not a ranking result.",
+  "observed": "Seen in blind-label behaviour; not a controlled contrast.",
+  "hypothesis": "Reasoned from sources or schema; not tested.",
+  "not-exercised": "No holdout query touches it; keep by default. Codex's own development evaluation covers it."
+ },
+ "evidence_format": "per search: '<vocabulary>/<gold|blind>' -> hits/relevant and false inclusions under the proposed-schema configuration; '-' = not expressible",
+ "new_terms": [
+  {
+   "id": "issue-negligent-retention-supervision",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Negligent retention or supervision of a worker",
+   "broader": "issue-negligence",
+   "definition": "An allegation that an employer or principal failed to use reasonable care in keeping, training or supervising a worker or driver after engagement.",
+   "inclusion": "Plaintiff alleges a carrier kept a driver despite repeated logbook violations.",
+   "exclusion": "Complaint challenges only the initial hiring decision.",
+   "source": {
+    "id": "depth-driver",
+    "url": "https://www.fmglaw.com/news/a-double-edged-sword-the-defense-of-trucking-claims-in-the-aftermath-of-the-eld-mandate/",
+    "title": "Defense of trucking claims",
+    "accessed_on": "2026-11-25",
+    "observation": "Article dated 2017-11-08: negligent hiring, retention or supervision, and entrustment claims against motor carriers; ELD data as evidence."
+   },
+   "recommendation": "adopt",
+   "basis": "executed",
+   "proposed_change": "Settle scope first: this definition covers any worker or driver, but issue-negligent-driver-hiring covers driving work only. Either narrow this term to drivers or add the generic parent D01.",
+   "rationale": "Without it the preview must widen Q04 to issue-negligence and returns 5 false inclusions; with it, none. The blind proposal miss (t-mixed-broker) comes from the mixed-matter tagging convention, not from this definition.",
+   "overlaps": "Sibling of issue-negligent-driver-hiring and issue-negligent-entrustment under issue-negligence. Vicarious liability (t-vicarious) is deliberately outside it.",
+   "review": [
+    "km"
+   ],
+   "searches": [
+    {
+     "query": "Q04",
+     "need": "Transportation matters alleging an employer's own negligence in hiring, retaining, supervising or entrusting a vehicle to a driver.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI4"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "5/5 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [
+        "t-mixed-broker"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "4/5 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-negligent-entrustment",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Negligent entrustment",
+   "broader": "issue-negligence",
+   "definition": "An allegation that a party negligently allowed another person to use a vehicle or other dangerous instrumentality.",
+   "inclusion": "Owner lent a tractor-trailer to a driver without a commercial license.",
+   "exclusion": "Employer is sued only as the driver's employer for acts within the course of employment.",
+   "source": {
+    "id": "depth-driver",
+    "url": "https://www.fmglaw.com/news/a-double-edged-sword-the-defense-of-trucking-claims-in-the-aftermath-of-the-eld-mandate/",
+    "title": "Defense of trucking claims",
+    "accessed_on": "2026-11-25",
+    "observation": "Article dated 2017-11-08: negligent hiring, retention or supervision, and entrustment claims against motor carriers; ELD data as evidence."
+   },
+   "recommendation": "adopt",
+   "basis": "executed",
+   "proposed_change": null,
+   "rationale": "Same Q04 contrast. Otherwise t-entrust is reachable only through issue-negligence.",
+   "overlaps": "Sibling of driver hiring and retention.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q04",
+     "need": "Transportation matters alleging an employer's own negligence in hiring, retaining, supervising or entrusting a vehicle to a driver.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI4"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "5/5 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [
+        "t-mixed-broker"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "4/5 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-motor-carrier-preemption",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Federal motor-carrier preemption",
+   "broader": null,
+   "definition": "An issue about whether federal law governing motor carrier and broker services preempts a state-law claim, including any safety exception.",
+   "inclusion": "Broker moves to dismiss a negligent-selection claim as preempted.",
+   "exclusion": "Carrier disputes a federal hours-of-service violation on the facts without any preemption argument.",
+   "source": {
+    "id": "depth-selection",
+    "url": "https://www.fmglaw.com/business-litigation/a-new-look-at-freight-broker-liability/",
+    "title": "Freight broker liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Article dated 2026-09-01: broker negligent-hiring (carrier selection) claims, FAAAA preemption and its safety exception, passive-shipper duty."
+   },
+   "recommendation": "adopt-after-review",
+   "basis": "executed-thin",
+   "proposed_change": "Attorney to confirm the label and scope. The source discusses FAAAA preemption of claims against brokers and its safety exception; 'motor-carrier preemption' could be read more broadly.",
+   "rationale": "The preview cannot express Q06; the proposal finds its one relevant record.",
+   "overlaps": "A defense issue that co-occurs with issue-negligent-carrier-selection (t-broker-sel); no hierarchy link.",
+   "review": [
+    "attorney"
+   ],
+   "searches": [
+    {
+     "query": "Q06",
+     "need": "Matters where a client raised federal motor-carrier preemption.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-premises-condition",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Dangerous premises condition injury",
+   "broader": "issue-negligence",
+   "definition": "An allegation that a physical condition of premises, such as a spill, defect or obstruction, caused bodily injury.",
+   "inclusion": "Customer alleges a fall on spilled liquid in a store aisle.",
+   "exclusion": "Guest alleges an assault enabled by deficient door locks.",
+   "source": {
+    "id": "depth-tort",
+    "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+    "title": "Tort & Catastrophic Liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists premises and negligent-security claims, slip-and-fall claims, dram shop and trucking defense (via fetch summary of a long page)."
+   },
+   "recommendation": "adopt",
+   "basis": "executed",
+   "proposed_change": null,
+   "rationale": "Separates bodily injury from a premises condition from mere property damage on premises: the preview returns p-water for Q08 (1 false inclusion) and the proposal does not. Cost: the proposal misses p-fire-mixed, which carries only generic negligence (counterexample C3).",
+   "overlaps": "Sibling of issue-premises-security; practice-premises stays the practice facet.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q08",
+     "need": "Defense of bodily-injury claims arising from a premises condition or premises security.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "p-fire-mixed",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "p-water"
+       ],
+       "unknown_returned": [
+        "c-missing"
+       ],
+       "short": "4/4 FI1"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "p-fire-mixed",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "p-water"
+       ],
+       "unknown_returned": [
+        "c-missing"
+       ],
+       "short": "4/4 FI1"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed",
+        "p-slip"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/4 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [
+        "c-missing"
+       ],
+       "short": "3/4 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-dram-shop",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Alcohol service liability",
+   "broader": null,
+   "definition": "A claim that a seller or server of alcohol is liable for harm caused by a patron it served.",
+   "inclusion": "Bar allegedly kept serving a visibly intoxicated patron before a crash.",
+   "exclusion": "Patron slips on a wet bar floor.",
+   "source": {
+    "id": "kmr-retail",
+    "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+    "title": "Retail, Hospitality & Beverage",
+    "accessed_on": "2026-11-25",
+    "observation": "Lists dram shop and liquor liability work and hotel clients; does not name slip-and-fall or negligent security."
+   },
+   "recommendation": "adopt-after-review",
+   "basis": "executed-thin",
+   "proposed_change": "Attorney to decide whether a broader term fits. None is set because the liability basis (statute or negligence) varies by state.",
+   "rationale": "The preview cannot express Q12; one relevant record.",
+   "overlaps": "Co-occurs with hospitality premises matters; no hierarchy link.",
+   "review": [
+    "attorney"
+   ],
+   "searches": [
+    {
+     "query": "Q12",
+     "need": "Alcohol service (dram shop) claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "p-dram"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "p-dram"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-trafficking-liability",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Civil human-trafficking liability",
+   "broader": null,
+   "definition": "A civil claim alleging that a defendant participated in or knowingly benefited from human trafficking.",
+   "inclusion": "Hotel operator is alleged to have profited from rooms used for trafficking.",
+   "exclusion": "Guest alleges an assault caused by broken locks with no trafficking allegation.",
+   "source": {
+    "id": "kmr-trafficking",
+    "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+    "title": "Sexual Misconduct & Human Trafficking",
+    "accessed_on": "2026-11-25",
+    "observation": "Names human trafficking in the title only; body cites no statute and does not mention hotels. Weak definitional source."
+   },
+   "recommendation": "adopt-after-review",
+   "basis": "executed-thin",
+   "proposed_change": "Attorney to write or confirm the definition. The only public source names trafficking in a page title and gives no statute or elements.",
+   "rationale": "The preview cannot express Q11; the proposal finds both records, including mixed p-traffick-mixed. Weak source.",
+   "overlaps": "Co-occurs with issue-premises-security (p-traffick-mixed); kept as a sibling, not a child.",
+   "review": [
+    "attorney"
+   ],
+   "searches": [
+    {
+     "query": "Q11",
+     "need": "Civil human-trafficking claims against hospitality businesses.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "p-traffick",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "p-traffick",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-duty-indemnify",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Duty to indemnify",
+   "broader": null,
+   "definition": "An issue about an insurer's contractual obligation to pay a covered judgment or settlement.",
+   "inclusion": "Carrier asks whether its policy must pay a judgment entered against its insured.",
+   "exclusion": "Carrier asks only whether it must provide a defense.",
+   "source": {
+    "id": "depth-coverage",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+    "title": "Insurance Coverage & Extra-Contractual Liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": "Pair with S5 so the tag and coverage.issue = indemnity cannot disagree.",
+   "rationale": "The preview cannot express Q17. The base issue-duty-defend is a sibling, and c-indemnity is not a defense dispute.",
+   "overlaps": "Overlaps engagement.schema coverage.issue 'indemnity' (a structured position). Equivalence is uncertain: related, not exact.",
+   "review": [
+    "schema"
+   ],
+   "searches": [
+    {
+     "query": "Q17",
+     "need": "Disputes about an insurer's duty to indemnify.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "c-indemnity"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "c-indemnity"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-failure-to-settle",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Insurer failure to settle within limits",
+   "broader": "issue-claims-handling-bad-faith",
+   "definition": "An allegation that an insurer unreasonably failed to accept or pursue a settlement within policy limits.",
+   "inclusion": "Insured alleges the carrier refused a limits demand before an excess verdict.",
+   "exclusion": "Policyholder alleges slow adjustment of its own property claim.",
+   "source": {
+    "id": "depth-coverage",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+    "title": "Insurance Coverage & Extra-Contractual Liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": null,
+   "rationale": "The preview falls back to issue-claims-handling-bad-faith and returns c-delay for Q15; the proposal does not. Q16 (any bad faith) still finds both records through the broader link.",
+   "overlaps": "Narrower than issue-claims-handling-bad-faith.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q15",
+     "need": "Insurer failure-to-settle-within-limits claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-delay"
+       ],
+       "unknown_returned": [],
+       "short": "1/1 FI1"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-delay"
+       ],
+       "unknown_returned": [],
+       "short": "1/1 FI1"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q16",
+     "need": "Insurer bad-faith claims of any kind.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-insurance-producer-liability",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Insurance agent or broker liability",
+   "broader": null,
+   "definition": "A claim that an insurance agent or broker breached a duty in procuring, placing or servicing insurance.",
+   "inclusion": "Business owner alleges the agent failed to obtain requested flood coverage.",
+   "exclusion": "Freight broker is sued over its selection of a motor carrier.",
+   "source": {
+    "id": "depth-coverage",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+    "title": "Insurance Coverage & Extra-Contractual Liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": "KM to decide the practice placement (practice-professional or practice-insurance). Two of three blind labelers put c-producer under practice-insurance.",
+   "rationale": "The preview cannot express Q18.",
+   "overlaps": "A professional-liability sibling of issue-legal-malpractice, not an insurer-obligation issue.",
+   "review": [
+    "km"
+   ],
+   "searches": [
+    {
+     "query": "Q18",
+     "need": "Claims against insurance agents or brokers.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "c-producer"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "c-producer"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "work-policy-advocacy",
+   "origin": "claude-kmr.1",
+   "facet": "work-event",
+   "label": "Public policy advocacy",
+   "broader": null,
+   "definition": "Presenting a client's position on an identified public measure to legislators, executive officials or agencies, including proposed language, comments or testimony.",
+   "inclusion": "Counsel drafts amendment language and presents it to a legislative committee.",
+   "exclusion": "Counsel tracks a pending bill and reports its implications without presenting a position.",
+   "source": {
+    "id": "depth-policy",
+    "url": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+    "title": "Government Relations – Freeman Mathis Decisions",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page: legislative and executive relationships and tracking of policy changes; drafting and testimony not mentioned; economic development team."
+   },
+   "recommendation": "adopt-after-review",
+   "basis": "executed",
+   "proposed_change": "Attorney to confirm the label implies no lobbying-registration conclusion. The public source names legislative and executive relationships and policy tracking, not drafting or testimony, so those inclusion details are unsourced.",
+   "rationale": "The preview has no advocacy term. Under my sealed fallback (advocacy -> monitoring), gold-tag preview runs return g-monitor for Q19 and g-advocacy and g-comment for Q20. The blind preview labeler did not apply that fallback: it left advocacy untagged, so Q19 found only 1 of 3. The proposal is exact on Q19 and Q20 with gold and blind labels.",
+   "overlaps": "Sibling of work-policy-monitoring; g-track-advocate carries both.",
+   "review": [
+    "attorney"
+   ],
+   "searches": [
+    {
+     "query": "Q19",
+     "need": "Matters where the firm did substantive public-policy work for a client: drafting, comments, or presenting positions to officials.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "g-advocacy",
+        "g-comment",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "g-monitor"
+       ],
+       "unknown_returned": [],
+       "short": "3/3 FI1"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "g-track-advocate"
+       ],
+       "missed": [
+        "g-advocacy",
+        "g-comment"
+       ],
+       "false_inclusions": [
+        "g-monitor"
+       ],
+       "unknown_returned": [],
+       "short": "1/3 FI1"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "g-advocacy",
+        "g-comment",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/3 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "g-advocacy",
+        "g-comment",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/3 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q20",
+     "need": "Matters tracking identified pending public measures for a specific client.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "g-advocacy",
+        "g-comment"
+       ],
+       "unknown_returned": [],
+       "short": "2/2 FI2"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "work-compliance-program",
+   "origin": "claude-kmr.1",
+   "facet": "work-event",
+   "label": "Privacy and security compliance program work",
+   "broader": null,
+   "definition": "Designing or revising an organization's privacy or data-security policies, procedures, training or incident response plans outside a specific incident.",
+   "inclusion": "Counsel builds an incident response plan and runs a tabletop exercise.",
+   "exclusion": "Counsel coordinates forensic investigation of an actual intrusion.",
+   "source": {
+    "id": "kmr-compliance",
+    "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+    "title": "Compliance & Cyber Risk Management",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes privacy and security policies, training, incident response plans and tabletop exercises."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": "Map to an engagement service value (S4).",
+   "rationale": "The preview cannot express Q21. Hard negative g-forensics (an actual incident) is excluded.",
+   "overlaps": "Distinct from work-incident-investigation and work-breach-notification, which require an actual incident.",
+   "review": [
+    "schema"
+   ],
+   "searches": [
+    {
+     "query": "Q21",
+     "need": "Privacy or security compliance program work with no active incident.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "g-compliance"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "g-compliance"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-sovereign-immunity",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Sovereign or governmental immunity",
+   "broader": null,
+   "definition": "An issue about whether a public entity's immunity from suit or liability bars a claim.",
+   "inclusion": "County moves to dismiss a road-defect claim on sovereign immunity.",
+   "exclusion": "Individual officer asserts qualified immunity.",
+   "source": {
+    "id": "depth-gov",
+    "url": "https://www.fmglaw.com/practices/government-law/",
+    "title": "Government",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists qualified immunity, ante litem notice, open records, excessive force, sovereign immunity."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": null,
+   "rationale": "The preview cannot express Q22. Hard negative o-qi (qualified immunity) is excluded.",
+   "overlaps": "Sibling of issue-qualified-immunity. A shared immunity-defense parent is untested.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q22",
+     "need": "Sovereign or governmental immunity defenses.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-sovereign"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-sovereign"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-employment-discrimination",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Employment discrimination or harassment",
+   "broader": null,
+   "definition": "A claim that an employer treated a worker adversely, or allowed harassment, because of a protected characteristic.",
+   "inclusion": "Former supervisor alleges age discrimination and a hostile work environment.",
+   "exclusion": "Worker alleges termination for reporting safety violations with no protected-characteristic theory.",
+   "source": {
+    "id": "depth-labor",
+    "url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+    "title": "Labor & Employment",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists Title VII, ADEA, ADA, FMLA, harassment, retaliation, wage and hour, NLRB, workers' compensation."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": null,
+   "rationale": "The preview cannot express Q24. o-retaliation is excluded.",
+   "overlaps": "Sibling of issue-employment-retaliation and issue-wage-hour.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q24",
+     "need": "Employment discrimination or harassment claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-discrim"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-discrim"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-employment-retaliation",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Employment retaliation",
+   "broader": null,
+   "definition": "A claim that an employer took adverse action because a worker engaged in protected activity, such as complaining or reporting.",
+   "inclusion": "Employees allege shifts were cut after they complained about unpaid overtime.",
+   "exclusion": "Worker alleges a demotion based on age with no protected activity.",
+   "source": {
+    "id": "depth-labor",
+    "url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+    "title": "Labor & Employment",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists Title VII, ADEA, ADA, FMLA, harassment, retaliation, wage and hour, NLRB, workers' compensation."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": null,
+   "rationale": "The preview cannot express Q25. The proposal also finds o-wage-retal, a mixed wage-and-retaliation matter.",
+   "overlaps": "Co-occurs with issue-wage-hour; no hierarchy link.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q25",
+     "need": "Employment retaliation claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-retaliation",
+        "o-wage-retal"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-retaliation",
+        "o-wage-retal"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-false-claims-act",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "False Claims Act liability",
+   "broader": null,
+   "definition": "A claim or investigation alleging false or fraudulent claims for government payment, including qui tam actions.",
+   "inclusion": "Relator alleges a home health agency billed Medicare for unneeded visits.",
+   "exclusion": "Hospital disputes a commercial insurer's payment denial under a network contract.",
+   "source": {
+    "id": "depth-health",
+    "url": "https://www.fmglaw.com/practices/healthcare/",
+    "title": "Healthcare",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists medical malpractice, long-term care, False Claims Act and anti-kickback, licensing and staff proceedings, payor disputes."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": null,
+   "rationale": "The preview cannot express Q27. o-payor (a payor contract dispute) is excluded.",
+   "overlaps": "Not healthcare-only: public sources place it under both Healthcare and Commercial Litigation, so it has no practice-specific broader term.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q27",
+     "need": "False Claims Act matters.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-fca"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-fca"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-tracking-technology-privacy",
+   "origin": "claude-kmr.1",
+   "facet": "issue",
+   "label": "Online tracking privacy claim",
+   "broader": null,
+   "definition": "A claim that website or app tracking technology, such as pixels or session replay, unlawfully collected or intercepted user information.",
+   "inclusion": "Visitors allege a session-replay script intercepted their communications.",
+   "exclusion": "Patients sue over records exposed in a ransomware incident.",
+   "source": {
+    "id": "kmr-privacy-lit",
+    "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+    "title": "Data Breach & Privacy",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes data breach class actions and pixel, session-replay and wiretap claims."
+   },
+   "recommendation": "adopt",
+   "basis": "executed-thin",
+   "proposed_change": null,
+   "rationale": "The preview cannot express Q28. o-breach-class (a breach class action) is excluded.",
+   "overlaps": "Distinct from breach notification and incident work. Class posture belongs in S6.",
+   "review": [],
+   "searches": [
+    {
+     "query": "Q28",
+     "need": "Online tracking-technology privacy claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-pixel"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-pixel"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "codex_terms": [
+  {
+   "id": "issue-negligent-carrier-selection",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Negligent selection of a freight motor carrier",
+   "broader": "issue-negligence",
+   "definition": "An allegation or disputed theory about the care exercised in selecting a motor carrier to haul freight.",
+   "inclusion": "Complaint challenges the broker's choice of hauler.",
+   "exclusion": "A hauler hires a driver, or a passenger shuttle operator is selected to transport people.",
+   "source": {
+    "id": "depth-selection",
+    "url": "https://www.fmglaw.com/business-litigation/a-new-look-at-freight-broker-liability/",
+    "title": "Freight broker liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Article dated 2026-09-01: broker negligent-hiring (carrier selection) claims, FAAAA preemption and its safety exception, passive-shipper duty."
+   },
+   "recommendation": "keep (revision withdrawn)",
+   "basis": "executed",
+   "proposed_change": "None. I proposed new inclusion and exclusion text and now withdraw it.",
+   "rationale": "The blind preview labeler, working from Codex's text, tagged the shipper and broker records and left the passenger-shuttle record untagged (Q01 exact). My text showed no measured gain, and the comparison did not isolate wording.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q01",
+     "need": "Matters involving a claim that someone negligently selected a freight carrier.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-shipper"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-missing",
+        "o-breach-class",
+        "p-fire-mixed",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed",
+        "p-water",
+        "t-carrier-hire",
+        "t-carrier-paid",
+        "t-entrust",
+        "t-retention",
+        "t-shuttle",
+        "t-staffing-hire",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "4/4 FI14"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-shipper"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-producer",
+        "p-dram",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed",
+        "t-carrier-hire",
+        "t-entrust",
+        "t-retention",
+        "t-shuttle",
+        "t-staffing-hire",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "4/4 FI11"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-shipper"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "4/4 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-shipper"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "4/4 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-shipper"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "4/4 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker",
+        "t-shipper"
+       ],
+       "missed": [
+        "t-mixed-carrier"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q02",
+     "need": "Matters where we defended a freight broker against a negligent carrier-selection claim.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-broker-sel",
+        "t-mixed-broker"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ],
+   "composed_proposal_text": {
+    "inclusion": "A shipper or broker is alleged to have chosen an unsafe hauler without checking its safety record.",
+    "exclusion": "A motor carrier hires, retains or entrusts a vehicle to its own driver, or a passenger carrier is selected."
+   },
+   "note": "Fields above are Codex's. The sealed composed proposal used composed_proposal_text, so proposal-column evidence reflects that text; the recommendation says whether to keep it."
+  },
+  {
+   "id": "issue-negligent-driver-hiring",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Negligent hiring of a driver",
+   "broader": "issue-negligence",
+   "definition": "An issue about the care exercised in hiring a driver for driving work.",
+   "inclusion": "Pleading alleges an employer ignored a driver's history when hiring.",
+   "exclusion": "Broker chose a trucking business without hiring its driver.",
+   "source": {
+    "id": "depth-driver",
+    "url": "https://www.fmglaw.com/news/a-double-edged-sword-the-defense-of-trucking-claims-in-the-aftermath-of-the-eld-mandate/",
+    "title": "Defense of trucking claims",
+    "accessed_on": "2026-11-25",
+    "observation": "Article dated 2017-11-08: negligent hiring, retention or supervision, and entrustment claims against motor carriers; ELD data as evidence."
+   },
+   "recommendation": "keep; conditional exclusion change",
+   "basis": "executed",
+   "proposed_change": "If issue-negligent-retention-supervision is adopted, use the exclusion 'Carrier kept or supervised a driver after hiring, with no challenge to the hiring decision' to point at the new sibling. Otherwise keep Codex's text.",
+   "rationale": "Q03 is exact in the preview and the proposal. Q05 (generic negligent hiring) misses t-staffing-hire in every preview and proposal run, because this term covers driving work only. See D01.",
+   "overlaps": null,
+   "review": [
+    "km"
+   ],
+   "searches": [
+    {
+     "query": "Q03",
+     "need": "Matters where we defended a motor carrier against a negligent driver-hiring claim.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-carrier-paid",
+        "t-entrust",
+        "t-retention",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "2/2 FI4"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-entrust",
+        "t-retention",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "2/2 FI3"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q04",
+     "need": "Transportation matters alleging an employer's own negligence in hiring, retaining, supervising or entrusting a vehicle to a driver.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI4"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "5/5 FI5"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "5/5 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-carrier",
+        "t-retention"
+       ],
+       "missed": [
+        "t-mixed-broker"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "4/5 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q05",
+     "need": "Matters with a claim that an employer negligently hired an employee or driver, in any industry.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-staffing-hire"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-missing",
+        "o-breach-class",
+        "p-fire-mixed",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed",
+        "p-water",
+        "t-broker-sel",
+        "t-carrier-paid",
+        "t-entrust",
+        "t-retention",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "4/4 FI14"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-staffing-hire"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-producer",
+        "p-dram",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed",
+        "t-broker-sel",
+        "t-entrust",
+        "t-retention",
+        "t-shipper",
+        "t-shuttle",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "4/4 FI11"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-broker",
+        "t-mixed-carrier"
+       ],
+       "missed": [
+        "t-staffing-hire"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-broker",
+        "t-mixed-carrier"
+       ],
+       "missed": [
+        "t-staffing-hire"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-broker",
+        "t-mixed-carrier"
+       ],
+       "missed": [
+        "t-staffing-hire"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "t-carrier-hire",
+        "t-mixed-carrier"
+       ],
+       "missed": [
+        "t-mixed-broker",
+        "t-staffing-hire"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/4 FI0"
+      }
+     }
+    }
+   ],
+   "composed_proposal_text": {
+    "exclusion": "Carrier kept or supervised a driver after hiring, with no challenge to the hiring decision itself."
+   },
+   "note": "Fields above are Codex's. The sealed composed proposal used composed_proposal_text, so proposal-column evidence reflects that text; the recommendation says whether to keep it."
+  },
+  {
+   "id": "issue-premises-security",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Negligent security of premises",
+   "broader": "issue-negligence",
+   "definition": "An allegation that security precautions on premises were deficient in light of a risk of harm.",
+   "inclusion": "Guest alleges deficient access controls following an assault.",
+   "exclusion": "Guest alleges a fall caused solely by a loose tile.",
+   "source": {
+    "id": "depth-premises",
+    "url": "https://www.fmglaw.com/lawyers/amy-dessel/",
+    "title": "Public profile of Amy Dessel",
+    "accessed_on": "2026-11-25",
+    "observation": "Lists negligent security and slip-and-fall work as examples within premises liability."
+   },
+   "recommendation": "keep",
+   "basis": "executed",
+   "proposed_change": "Optional: add depth-tort as a second source. My composed proposal replaced depth-premises (a lawyer profile) with depth-tort (the section page); the definition is unchanged.",
+   "rationale": "Q10 is exact in the preview and the proposal; the base floods.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q08",
+     "need": "Defense of bodily-injury claims arising from a premises condition or premises security.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "p-fire-mixed",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "p-water"
+       ],
+       "unknown_returned": [
+        "c-missing"
+       ],
+       "short": "4/4 FI1"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "p-fire-mixed",
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "p-water"
+       ],
+       "unknown_returned": [
+        "c-missing"
+       ],
+       "short": "4/4 FI1"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed",
+        "p-slip"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/4 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [
+        "c-missing"
+       ],
+       "short": "3/4 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-slip",
+        "p-traffick-mixed"
+       ],
+       "missed": [
+        "p-fire-mixed"
+       ],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "3/4 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q10",
+     "need": "Negligent security claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-missing",
+        "o-breach-class",
+        "p-fire-mixed",
+        "p-slip",
+        "p-water",
+        "t-broker-sel",
+        "t-carrier-hire",
+        "t-carrier-paid",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention",
+        "t-shipper",
+        "t-shuttle",
+        "t-staffing-hire",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "2/2 FI16"
+      },
+      "base/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-producer",
+        "p-dram",
+        "p-slip",
+        "t-broker-sel",
+        "t-carrier-hire",
+        "t-entrust",
+        "t-mixed-broker",
+        "t-mixed-carrier",
+        "t-retention",
+        "t-shipper",
+        "t-shuttle",
+        "t-staffing-hire",
+        "t-vicarious"
+       ],
+       "unknown_returned": [],
+       "short": "2/2 FI13"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "p-security",
+        "p-traffick-mixed"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ],
+   "composed_proposal_text": {
+    "source": "depth-tort"
+   },
+   "note": "Fields above are Codex's. The sealed composed proposal used composed_proposal_text, so proposal-column evidence reflects that text; the recommendation says whether to keep it."
+  },
+  {
+   "id": "issue-business-interruption",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Business interruption coverage",
+   "broader": null,
+   "definition": "A question about policy coverage for interrupted operations or resulting financial loss.",
+   "inclusion": "Client requests an opinion on the policy's business income waiting period.",
+   "exclusion": "Claimant seeks tort damages for lost sales without raising policy coverage.",
+   "source": {
+    "id": "depth-property",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+    "title": "Property Insurance Coverage",
+    "accessed_on": "2026-11-25",
+    "observation": "Subpage: first-party property, business interruption, covered cause of loss, bad faith; appraisal not mentioned."
+   },
+   "recommendation": "keep",
+   "basis": "hypothesis",
+   "proposed_change": "Crosswalk to coverage.issue = business-interruption (S5).",
+   "rationale": "No query targets it.",
+   "overlaps": null,
+   "review": [
+    "schema"
+   ],
+   "searches": []
+  },
+  {
+   "id": "issue-property-causation",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Cause of loss under property coverage",
+   "broader": null,
+   "definition": "A coverage question about which cause produced the claimed property loss.",
+   "inclusion": "Coverage advice addresses competing explanations of wind and flood.",
+   "exclusion": "Engineer attributes a defect to poor design without addressing a policy.",
+   "source": {
+    "id": "depth-property",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+    "title": "Property Insurance Coverage",
+    "accessed_on": "2026-11-25",
+    "observation": "Subpage: first-party property, business interruption, covered cause of loss, bad faith; appraisal not mentioned."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-policy-exclusion",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Applicability of a policy exclusion",
+   "broader": null,
+   "definition": "An issue about whether an identified policy exclusion limits the coverage claimed.",
+   "inclusion": "Counsel analyzes an exclusion cited in a reservation letter.",
+   "exclusion": "File records a denial without identifying any exclusion.",
+   "source": {
+    "id": "depth-property",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+    "title": "Property Insurance Coverage",
+    "accessed_on": "2026-11-25",
+    "observation": "Subpage: first-party property, business interruption, covered cause of loss, bad faith; appraisal not mentioned."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-claims-handling-bad-faith",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Alleged insurer bad faith",
+   "broader": null,
+   "definition": "A dispute about alleged insurer bad faith in handling a claim.",
+   "inclusion": "Complaint alleges bad-faith delay in evaluating a tender.",
+   "exclusion": "Insurer and insured disagree about policy language alone.",
+   "source": {
+    "id": "depth-coverage",
+    "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+    "title": "Insurance Coverage & Extra-Contractual Liability",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability."
+   },
+   "recommendation": "keep",
+   "basis": "executed",
+   "proposed_change": "Becomes the broader term of issue-failure-to-settle.",
+   "rationale": "Q16 is exact in the preview and the proposal.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q15",
+     "need": "Insurer failure-to-settle-within-limits claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-delay"
+       ],
+       "unknown_returned": [],
+       "short": "1/1 FI1"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "c-delay"
+       ],
+       "unknown_returned": [],
+       "short": "1/1 FI1"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q16",
+     "need": "Insurer bad-faith claims of any kind.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "c-delay",
+        "c-limits"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-design-defect",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Defect in construction design",
+   "broader": null,
+   "definition": "An issue about alleged deficiencies in plans, specifications or design decisions for a built project.",
+   "inclusion": "Claim attributes a drainage failure to specified grading.",
+   "exclusion": "Contractor installed a sound design incorrectly.",
+   "source": {
+    "id": "depth-build",
+    "url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+    "title": "Construction & Design",
+    "accessed_on": "2026-11-25",
+    "observation": "Distinguishes design and construction defects and identifies contract preparation and payment work."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-construction-workmanship",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Defective construction workmanship",
+   "broader": null,
+   "definition": "An issue about alleged deficiencies in execution of construction work.",
+   "inclusion": "Claim alleges waterproofing did not conform to valid specifications.",
+   "exclusion": "Loss allegedly arises solely from an error in the specifications.",
+   "source": {
+    "id": "depth-build",
+    "url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+    "title": "Construction & Design",
+    "accessed_on": "2026-11-25",
+    "observation": "Distinguishes design and construction defects and identifies contract preparation and payment work."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "work-construction-contract-drafting",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Construction contract drafting",
+   "broader": null,
+   "definition": "Drafting or revising an agreement for construction or design work.",
+   "inclusion": "Counsel revises payment terms in a design-build agreement.",
+   "exclusion": "Counsel litigates unpaid invoices under an existing agreement.",
+   "source": {
+    "id": "depth-build",
+    "url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+    "title": "Construction & Design",
+    "accessed_on": "2026-11-25",
+    "observation": "Distinguishes design and construction defects and identifies contract preparation and payment work."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-legal-malpractice",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Alleged legal malpractice",
+   "broader": null,
+   "definition": "A claim or issue alleging deficient professional legal services.",
+   "inclusion": "Former client alleges counsel missed a filing deadline.",
+   "exclusion": "Attorney is a witness to an ordinary commercial transaction.",
+   "source": {
+    "id": "depth-eo",
+    "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+    "title": "Professional Liability / E&O",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes professional liability and an alleged legal malpractice example."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No query; sibling of issue-insurance-producer-liability.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-clinical-credentialing",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Clinical credentialing or privileges",
+   "broader": null,
+   "definition": "A question concerning evaluation, award, restriction or renewal of clinical privileges or credentials by a provider organization.",
+   "inclusion": "Hospital requests advice about disputed staff privileges.",
+   "exclusion": "Licensing board investigates a physician's state license only.",
+   "source": {
+    "id": "depth-health",
+    "url": "https://www.fmglaw.com/practices/healthcare/",
+    "title": "Healthcare",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists medical malpractice, long-term care, False Claims Act and anti-kickback, licensing and staff proceedings, payor disputes."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-professional-licensure",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Professional license status",
+   "broader": null,
+   "definition": "A matter-specific issue about issuance, retention, restriction or discipline of a professional license.",
+   "inclusion": "Board seeks suspension of a clinician's license.",
+   "exclusion": "Hospital limits privileges without any license question.",
+   "source": {
+    "id": "depth-health",
+    "url": "https://www.fmglaw.com/practices/healthcare/",
+    "title": "Healthcare",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists medical malpractice, long-term care, False Claims Act and anti-kickback, licensing and staff proceedings, payor disputes."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-qualified-immunity",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Qualified immunity",
+   "broader": null,
+   "definition": "A matter raises the qualified-immunity defense for a government official.",
+   "inclusion": "Appellate briefing addresses the officer's qualified-immunity argument.",
+   "exclusion": "Municipality invokes sovereign immunity alone.",
+   "source": {
+    "id": "depth-appeal",
+    "url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+    "title": "Appellate Advocacy",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes briefs, oral advocacy and cross-practice appeals."
+   },
+   "recommendation": "keep",
+   "basis": "executed",
+   "proposed_change": null,
+   "rationale": "Control Q23 is exact; it is the hard negative for Q22.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q23",
+     "need": "Qualified immunity defenses.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "o-qi"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "o-qi"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-qi"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-qi"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q22",
+     "need": "Sovereign or governmental immunity defenses.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-sovereign"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-sovereign"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-wage-hour",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Wage and hour compliance or liability",
+   "broader": null,
+   "definition": "An issue involving legal requirements governing wages or working time.",
+   "inclusion": "Workers contest the employer's overtime treatment.",
+   "exclusion": "Worker alleges retaliation with no pay or hours issue identified.",
+   "source": {
+    "id": "depth-wage",
+    "url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+    "title": "Wage & Hour",
+    "accessed_on": "2026-11-25",
+    "observation": "Identifies wage-and-hour practice and FLSA matters."
+   },
+   "recommendation": "keep",
+   "basis": "executed",
+   "proposed_change": null,
+   "rationale": "Control query is exact.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q26",
+     "need": "Wage and hour claims.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "o-wage-retal"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "o-wage-retal"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "o-wage-retal"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "o-wage-retal"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "issue-employment-restriction",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Employment restrictive covenant",
+   "broader": null,
+   "definition": "An issue about the scope, enforceability or effect of a restriction attached to employment.",
+   "inclusion": "Counsel reviews a non-solicitation clause for an incoming employee.",
+   "exclusion": "Land-use covenant restricts a parcel.",
+   "source": {
+    "id": "depth-covenant",
+    "url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+    "title": "Employer Restrictive Covenants",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes enforceability and employee mobility counseling."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "issue-breach-contract",
+   "origin": "codex-depth.2",
+   "facet": "issue",
+   "label": "Alleged breach of contract",
+   "broader": null,
+   "definition": "A dispute over whether a party failed to perform an obligation under an agreement.",
+   "inclusion": "Vendor alleges a customer failed to pay for contracted work.",
+   "exclusion": "Counsel drafts payment terms before any performance dispute.",
+   "source": {
+    "id": "depth-commercial",
+    "url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+    "title": "Commercial Litigation / Directors & Officers",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page lists derivative actions, False Claims Act qui tam suits, restrictive covenants, class actions."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "Used only as the hard negative o-payor for Q27.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "practice-securities-arbitration",
+   "origin": "codex-depth.2",
+   "facet": "practice",
+   "label": "Securities arbitration practice",
+   "broader": null,
+   "definition": "Representation in arbitration arising from securities business or securities industry relationships.",
+   "inclusion": "Broker-dealer engages counsel for an arbitration over reported termination information.",
+   "exclusion": "Bank asks for advice on a data breach without an arbitration.",
+   "source": {
+    "id": "depth-bank",
+    "url": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+    "title": "Banking & Financial Services",
+    "accessed_on": "2026-11-25",
+    "observation": "Distinguishes arbitration, litigation and counseling involving financial services professionals."
+   },
+   "recommendation": "revise (scope note; keep ID)",
+   "basis": "hypothesis",
+   "proposed_change": "Record that it combines a forum (arbitration) with a practice (the securities industry), or move the forum to S6 and keep this concept as a precombined search label.",
+   "rationale": "No query. FMG's Banking & Financial Services page separates arbitration, litigation and counseling.",
+   "overlaps": null,
+   "review": [
+    "km"
+   ],
+   "searches": []
+  },
+  {
+   "id": "work-breach-notification",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Data breach notification work",
+   "broader": null,
+   "definition": "Assessing, preparing or coordinating notices arising from a data incident.",
+   "inclusion": "Counsel assesses whether to notify affected customers after exposure.",
+   "exclusion": "Counsel reviews a privacy notice for a new product without an incident.",
+   "source": {
+    "id": "depth-notice",
+    "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+    "title": "Data Breach & Incident Response",
+    "accessed_on": "2026-11-25",
+    "observation": "Distinguishes investigation, notification, regulatory response and remediation."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "work-incident-investigation",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Data incident investigation coordination",
+   "broader": null,
+   "definition": "Coordinating legal and forensic fact-finding about a specific data incident.",
+   "inclusion": "Counsel coordinates forensic scoping after an intrusion.",
+   "exclusion": "Annual incident response tabletop with no observed incident.",
+   "source": {
+    "id": "depth-notice",
+    "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+    "title": "Data Breach & Incident Response",
+    "accessed_on": "2026-11-25",
+    "observation": "Distinguishes investigation, notification, regulatory response and remediation."
+   },
+   "recommendation": "keep",
+   "basis": "executed",
+   "proposed_change": null,
+   "rationale": "Control Q29 is exact; it is the hard negative for Q21.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q29",
+     "need": "Counsel-directed investigation of an actual data incident.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "g-forensics"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "g-forensics"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "g-forensics"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "g-forensics"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    },
+    {
+     "query": "Q21",
+     "need": "Privacy or security compliance program work with no active incident.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "g-compliance"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "g-compliance"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "1/1 FI0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "work-policy-monitoring",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Public policy monitoring and analysis",
+   "broader": null,
+   "definition": "Tracking proposed or changing public measures to assess implications for an organization.",
+   "inclusion": "Counsel tracks a pending state bill and briefs a trade group on implications.",
+   "exclusion": "Counsel interprets an insurance policy after a loss.",
+   "source": {
+    "id": "depth-policy",
+    "url": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+    "title": "Government Relations – Freeman Mathis Decisions",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page: legislative and executive relationships and tracking of policy changes; drafting and testimony not mentioned; economic development team."
+   },
+   "recommendation": "keep (revision withdrawn)",
+   "basis": "executed",
+   "proposed_change": "No change to the definition: my narrowing ('identified ... specific client') would change its meaning, so I withdraw it. Optional exclusion text: 'Internal compliance monitoring, or a general client alert with no client-specific analysis.'",
+   "rationale": "All three blind labelers left g-internal and g-newsletter untagged, and the blind preview labeler was exact on Q20. The gold-tag preview false inclusions on Q20 come from my own fallback assumption, not from Codex's text.",
+   "overlaps": null,
+   "review": [],
+   "searches": [
+    {
+     "query": "Q20",
+     "need": "Matters tracking identified pending public measures for a specific client.",
+     "evidence_proposed_schema": {
+      "base/gold": {
+       "expressible": false,
+       "short": "-"
+      },
+      "base/blind": {
+       "expressible": false,
+       "short": "-"
+      },
+      "preview/gold": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [
+        "g-advocacy",
+        "g-comment"
+       ],
+       "unknown_returned": [],
+       "short": "2/2 FI2"
+      },
+      "preview/blind": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/gold": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      },
+      "proposal/blind": {
+       "expressible": true,
+       "hits": [
+        "g-monitor",
+        "g-track-advocate"
+       ],
+       "missed": [],
+       "false_inclusions": [],
+       "unknown_returned": [],
+       "short": "2/2 FI0"
+      }
+     }
+    }
+   ],
+   "composed_proposal_text": {
+    "definition": "Tracking identified proposed or changing public measures and reporting their implications to a specific client.",
+    "exclusion": "Internal compliance monitoring, or a general client alert with no client-specific analysis."
+   },
+   "note": "Fields above are Codex's. The sealed composed proposal used composed_proposal_text, so proposal-column evidence reflects that text; the recommendation says whether to keep it."
+  },
+  {
+   "id": "work-economic-development",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Economic development strategy advice",
+   "broader": null,
+   "definition": "Advising on an economic development strategy for a locality or project.",
+   "inclusion": "Team advises a county on attracting investment to a redevelopment area.",
+   "exclusion": "Lender seeks recovery in a private credit dispute.",
+   "source": {
+    "id": "depth-policy",
+    "url": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+    "title": "Government Relations – Freeman Mathis Decisions",
+    "accessed_on": "2026-11-25",
+    "observation": "Section page: legislative and executive relationships and tracking of policy changes; drafting and testimony not mentioned; economic development team."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "work-trial-takeover",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Trial counsel takeover",
+   "broader": null,
+   "definition": "Assuming responsibility for trial from prior counsel in an existing proceeding.",
+   "inclusion": "New counsel takes over preparation and trial after discovery closes.",
+   "exclusion": "Original trial counsel consults a specialist and retains responsibility.",
+   "source": {
+    "id": "depth-trial",
+    "url": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+    "title": "On-Call / Trial Advocacy",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes takeover by trial counsel approaching trial and trial preparation roundtables."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "document-appellate-brief",
+   "origin": "codex-depth.2",
+   "facet": "document",
+   "label": "Appellate brief",
+   "broader": null,
+   "definition": "A written submission addressing a matter before an appellate tribunal.",
+   "inclusion": "Brief addresses an appeal from a civil judgment.",
+   "exclusion": "Trial-level summary judgment brief is later in the appellate record.",
+   "source": {
+    "id": "depth-appeal",
+    "url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+    "title": "Appellate Advocacy",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes briefs, oral advocacy and cross-practice appeals."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  },
+  {
+   "id": "work-appellate-argument",
+   "origin": "codex-depth.2",
+   "facet": "work-event",
+   "label": "Appellate oral argument",
+   "broader": null,
+   "definition": "Presentation of oral argument in an appellate proceeding.",
+   "inclusion": "Counsel argues an appeal before a panel.",
+   "exclusion": "Counsel drafts an appellate brief; oral argument is waived.",
+   "source": {
+    "id": "depth-appeal",
+    "url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+    "title": "Appellate Advocacy",
+    "accessed_on": "2026-11-25",
+    "observation": "Describes briefs, oral advocacy and cross-practice appeals."
+   },
+   "recommendation": "keep",
+   "basis": "not-exercised",
+   "proposed_change": null,
+   "rationale": "No holdout query targets it.",
+   "overlaps": null,
+   "review": [],
+   "searches": []
+  }
+ ],
+ "schema_proposals": [
+  {
+   "id": "S1",
+   "name": "Party subtype",
+   "basis": "executed (jointly with S2)",
+   "proposal": "party.kind has no subtype. Add an optional subtype (for example freight-broker, motor-carrier, shipper) or a controlled organization-type list."
+  },
+  {
+   "id": "S2",
+   "name": "Issue-assertion relation",
+   "basis": "executed (jointly with S1) + observed",
+   "proposal": "Record which party each issue is asserted against, so 'we defended a broker against a carrier-selection claim' differs from 'carrier selection was pleaded against a co-defendant'. Pair it with a written tagging rule: tag every pleaded issue at matter level and record the target through S2."
+  },
+  {
+   "id": "S3",
+   "name": "Role verification state",
+   "basis": "executed",
+   "proposal": "role.state allows affirmed or disputed. Add unverified (or a record-level flag) so role-filtered searches withhold matters with unconfirmed roles instead of silently including or dropping them."
+  },
+  {
+   "id": "S4",
+   "name": "Service values",
+   "basis": "hypothesis",
+   "proposal": "engagement.service = underlying-defense, coverage-advice, coverage-litigation, appellate-advocacy, transactional-advice, regulatory-advice. Public-policy work, compliance programs and incident investigation fit only loosely under regulatory-advice. Add values, or document the mapping."
+  },
+  {
+   "id": "S5",
+   "name": "coverage.issue crosswalk",
+   "basis": "hypothesis",
+   "proposal": "Relate coverage.issue duty-to-defend, indemnity and business-interruption to issue-duty-defend, issue-duty-indemnify and issue-business-interruption, and property-loss to practice-property (most uncertain). The structured field records a position or outcome and the tag supports retrieval, so treat the equivalence as related, not exact."
+  },
+  {
+   "id": "S6",
+   "name": "Forum and aggregation posture",
+   "basis": "hypothesis",
+   "proposal": "proceeding.stage = trial, appeal, administrative. There is no arbitration forum and no class or collective posture, so practice-securities-arbitration and class cases (o-breach-class) must carry them in practice or issue terms."
+  },
+  {
+   "id": "S7",
+   "name": "Policy-line values and extra-contractual position",
+   "basis": "observed",
+   "proposal": "policy.line = commercial-liability, commercial-property, umbrella, cyber, professional-liability. It has no personal lines or auto, and c-delay is a homeowner's hail claim. All three blind labelers put the bad-faith records under practice-insurance rather than practice-coverage or practice-property. Consider policy-line values plus D02."
+  },
+  {
+   "id": "S8",
+   "name": "Alternate and hidden labels",
+   "basis": "hypothesis",
+   "proposal": "Concept records have id, facet, label, definition, inclusion, exclusion, broader, source and status, but no alternate-label field. Synonyms (inadequate security, liquor liability, qui tam, pixel tracking) would help free-text search, which these tests did not measure."
+  }
+ ],
+ "schema_evidence_computed": [
+  "proposal/supplied-gold: Q02/Q03 false inclusions tags-only {'Q02': ['t-mixed-carrier', 't-shipper'], 'Q03': ['t-mixed-broker']} -> proposed-schema {'Q02': [], 'Q03': []}",
+  "proposal/blind-proposal: Q02/Q03 false inclusions tags-only {'Q02': ['t-shipper'], 'Q03': []} -> proposed-schema {'Q02': [], 'Q03': []}",
+  "S3: proposal/gold proposed-schema withheld 6 record-query pairs with unconfirmed roles; Q13/Q14 withheld {'Q13': ['c-missing', 'x-bare', 'x-unconfirmed'], 'Q14': ['c-missing', 'x-bare', 'x-unconfirmed']}"
+ ],
+ "deferred_candidates": [
+  {
+   "id": "D01",
+   "candidate": "issue-negligent-hiring (generic parent of issue-negligent-driver-hiring)",
+   "basis": "hypothesis",
+   "source": "depth-selection, depth-driver",
+   "note": "Would fix the Q05 miss (t-staffing-hire). It changes driver-hiring's broader link from issue-negligence to the new term; ancestors still include issue-negligence. KM review."
+  },
+  {
+   "id": "D02",
+   "candidate": "practice-extra-contractual (under practice-insurance)",
+   "basis": "observed",
+   "source": "depth-coverage",
+   "note": "FMG's public section pairs coverage with extra-contractual liability. c-delay: all three blind labelers avoided practice-coverage and practice-property. Attorney/KM review, with S7."
+  },
+  {
+   "id": "D03",
+   "candidate": "issue-ante-litem-notice",
+   "basis": "hypothesis",
+   "source": "depth-gov",
+   "note": "Procedural and state-specific. Attorney review."
+  },
+  {
+   "id": "D04",
+   "candidate": "issue-insurer-contribution",
+   "basis": "hypothesis",
+   "source": "depth-coverage",
+   "note": "Listed on the coverage section page."
+  },
+  {
+   "id": "D05",
+   "candidate": "work-trial-roundtable",
+   "basis": "hypothesis",
+   "source": "depth-trial",
+   "note": "Listed on the trial-advocacy page."
+  },
+  {
+   "id": "D06",
+   "candidate": "long-term-care term (practice or issue)",
+   "basis": "hypothesis",
+   "source": "depth-health",
+   "note": "Listed on the healthcare page; facet undecided."
+  },
+  {
+   "id": "D07",
+   "candidate": "issue-construction-payment (payment or lien)",
+   "basis": "hypothesis",
+   "source": "depth-build",
+   "note": "The page names payment work."
+  },
+  {
+   "id": "D08",
+   "candidate": "R&W insurance claims; amicus briefs; accountant and real-estate E&O",
+   "basis": "hypothesis",
+   "source": "not pinned",
+   "note": "Noted during the directory scan, but no page was recorded as a source. Re-verify before use."
+  }
+ ],
+ "public_labels": [
+  {
+   "source_id": "depth-appeal",
+   "public_label": "Appellate Advocacy",
+   "url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+   "accessed_on": "2026-11-25",
+   "observation": "Describes briefs, oral advocacy and cross-practice appeals.",
+   "motivated_terms": [
+    "document-appellate-brief",
+    "issue-qualified-immunity",
+    "work-appellate-argument"
+   ]
+  },
+  {
+   "source_id": "depth-bank",
+   "public_label": "Banking & Financial Services",
+   "url": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+   "accessed_on": "2026-11-25",
+   "observation": "Distinguishes arbitration, litigation and counseling involving financial services professionals.",
+   "motivated_terms": [
+    "practice-securities-arbitration"
+   ]
+  },
+  {
+   "source_id": "depth-commercial",
+   "public_label": "Commercial Litigation / Directors & Officers",
+   "url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page lists derivative actions, False Claims Act qui tam suits, restrictive covenants, class actions.",
+   "motivated_terms": [
+    "issue-breach-contract",
+    "issue-false-claims-act"
+   ]
+  },
+  {
+   "source_id": "depth-build",
+   "public_label": "Construction & Design",
+   "url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+   "accessed_on": "2026-11-25",
+   "observation": "Distinguishes design and construction defects and identifies contract preparation and payment work.",
+   "motivated_terms": [
+    "issue-construction-workmanship",
+    "issue-design-defect",
+    "work-construction-contract-drafting"
+   ]
+  },
+  {
+   "source_id": "depth-cyber",
+   "public_label": "Data Security, Privacy & Technology",
+   "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+   "accessed_on": "2026-11-25",
+   "observation": "Provides a section route for information security, privacy and technology work.",
+   "motivated_terms": [
+    "issue-tracking-technology-privacy",
+    "work-breach-notification",
+    "work-compliance-program",
+    "work-incident-investigation"
+   ]
+  },
+  {
+   "source_id": "depth-gov",
+   "public_label": "Government",
+   "url": "https://www.fmglaw.com/practices/government-law/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page lists qualified immunity, ante litem notice, open records, excessive force, sovereign immunity.",
+   "motivated_terms": [
+    "issue-qualified-immunity",
+    "issue-sovereign-immunity"
+   ]
+  },
+  {
+   "source_id": "depth-policy",
+   "public_label": "Government Relations – Freeman Mathis Decisions",
+   "url": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page: legislative and executive relationships and tracking of policy changes; drafting and testimony not mentioned; economic development team.",
+   "motivated_terms": [
+    "work-economic-development",
+    "work-policy-advocacy",
+    "work-policy-monitoring"
+   ]
+  },
+  {
+   "source_id": "depth-health",
+   "public_label": "Healthcare",
+   "url": "https://www.fmglaw.com/practices/healthcare/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page lists medical malpractice, long-term care, False Claims Act and anti-kickback, licensing and staff proceedings, payor disputes.",
+   "motivated_terms": [
+    "issue-clinical-credentialing",
+    "issue-false-claims-act",
+    "issue-professional-licensure"
+   ]
+  },
+  {
+   "source_id": "depth-coverage",
+   "public_label": "Insurance Coverage & Extra-Contractual Liability",
+   "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability.",
+   "motivated_terms": [
+    "issue-business-interruption",
+    "issue-claims-handling-bad-faith",
+    "issue-duty-indemnify",
+    "issue-failure-to-settle",
+    "issue-insurance-producer-liability",
+    "issue-policy-exclusion",
+    "issue-property-causation"
+   ]
+  },
+  {
+   "source_id": "depth-labor",
+   "public_label": "Labor & Employment",
+   "url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page lists Title VII, ADEA, ADA, FMLA, harassment, retaliation, wage and hour, NLRB, workers' compensation.",
+   "motivated_terms": [
+    "issue-employment-discrimination",
+    "issue-employment-restriction",
+    "issue-employment-retaliation",
+    "issue-wage-hour"
+   ]
+  },
+  {
+   "source_id": "depth-trial",
+   "public_label": "On-Call / Trial Advocacy",
+   "url": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+   "accessed_on": "2026-11-25",
+   "observation": "Describes takeover by trial counsel approaching trial and trial preparation roundtables.",
+   "motivated_terms": [
+    "work-trial-takeover"
+   ]
+  },
+  {
+   "source_id": "depth-eo",
+   "public_label": "Professional Liability / E&O",
+   "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+   "accessed_on": "2026-11-25",
+   "observation": "Describes professional liability and an alleged legal malpractice example.",
+   "motivated_terms": [
+    "issue-design-defect",
+    "issue-legal-malpractice"
+   ]
+  },
+  {
+   "source_id": "depth-tort",
+   "public_label": "Tort & Catastrophic Liability",
+   "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+   "accessed_on": "2026-11-25",
+   "observation": "Section page lists premises and negligent-security claims, slip-and-fall claims, dram shop and trucking defense (via fetch summary of a long page).",
+   "motivated_terms": [
+    "issue-dram-shop",
+    "issue-motor-carrier-preemption",
+    "issue-negligent-carrier-selection",
+    "issue-negligent-driver-hiring",
+    "issue-negligent-entrustment",
+    "issue-negligent-retention-supervision",
+    "issue-premises-condition",
+    "issue-premises-security",
+    "issue-trafficking-liability"
+   ]
+  },
+  {
+   "source_id": "depth-selection",
+   "public_label": "Freight broker liability",
+   "url": "https://www.fmglaw.com/business-litigation/a-new-look-at-freight-broker-liability/",
+   "accessed_on": "2026-11-25",
+   "observation": "Article dated 2026-09-01: broker negligent-hiring (carrier selection) claims, FAAAA preemption and its safety exception, passive-shipper duty.",
+   "motivated_terms": [
+    "issue-motor-carrier-preemption",
+    "issue-negligent-carrier-selection"
+   ]
+  },
+  {
+   "source_id": "depth-driver",
+   "public_label": "Defense of trucking claims",
+   "url": "https://www.fmglaw.com/news/a-double-edged-sword-the-defense-of-trucking-claims-in-the-aftermath-of-the-eld-mandate/",
+   "accessed_on": "2026-11-25",
+   "observation": "Article dated 2017-11-08: negligent hiring, retention or supervision, and entrustment claims against motor carriers; ELD data as evidence.",
+   "motivated_terms": [
+    "issue-negligent-driver-hiring",
+    "issue-negligent-entrustment",
+    "issue-negligent-retention-supervision"
+   ]
+  },
+  {
+   "source_id": "depth-property",
+   "public_label": "Property Insurance Coverage",
+   "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+   "accessed_on": "2026-11-25",
+   "observation": "Subpage: first-party property, business interruption, covered cause of loss, bad faith; appraisal not mentioned.",
+   "motivated_terms": [
+    "issue-business-interruption",
+    "issue-policy-exclusion",
+    "issue-property-causation"
+   ]
+  },
+  {
+   "source_id": "depth-notice",
+   "public_label": "Data Breach & Incident Response",
+   "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+   "accessed_on": "2026-11-25",
+   "observation": "Distinguishes investigation, notification, regulatory response and remediation.",
+   "motivated_terms": [
+    "work-breach-notification",
+    "work-incident-investigation"
+   ]
+  },
+  {
+   "source_id": "depth-covenant",
+   "public_label": "Employer Restrictive Covenants",
+   "url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+   "accessed_on": "2026-11-25",
+   "observation": "Describes enforceability and employee mobility counseling.",
+   "motivated_terms": [
+    "issue-employment-restriction"
+   ]
+  },
+  {
+   "source_id": "depth-wage",
+   "public_label": "Wage & Hour",
+   "url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+   "accessed_on": "2026-11-25",
+   "observation": "Identifies wage-and-hour practice and FLSA matters.",
+   "motivated_terms": [
+    "issue-wage-hour"
+   ]
+  },
+  {
+   "source_id": "depth-premises",
+   "public_label": "Public profile of Amy Dessel",
+   "url": "https://www.fmglaw.com/lawyers/amy-dessel/",
+   "accessed_on": "2026-11-25",
+   "observation": "Lists negligent security and slip-and-fall work as examples within premises liability.",
+   "motivated_terms": []
+  },
+  {
+   "source_id": "kmr-retail",
+   "public_label": "Retail, Hospitality & Beverage",
+   "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+   "accessed_on": "2026-11-25",
+   "observation": "Lists dram shop and liquor liability work and hotel clients; does not name slip-and-fall or negligent security.",
+   "motivated_terms": [
+    "issue-dram-shop"
+   ]
+  },
+  {
+   "source_id": "kmr-trafficking",
+   "public_label": "Sexual Misconduct & Human Trafficking",
+   "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+   "accessed_on": "2026-11-25",
+   "observation": "Names human trafficking in the title only; body cites no statute and does not mention hotels. Weak definitional source.",
+   "motivated_terms": [
+    "issue-trafficking-liability"
+   ]
+  },
+  {
+   "source_id": "kmr-compliance",
+   "public_label": "Compliance & Cyber Risk Management",
+   "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+   "accessed_on": "2026-11-25",
+   "observation": "Describes privacy and security policies, training, incident response plans and tabletop exercises.",
+   "motivated_terms": [
+    "work-compliance-program"
+   ]
+  },
+  {
+   "source_id": "kmr-privacy-lit",
+   "public_label": "Data Breach & Privacy",
+   "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+   "accessed_on": "2026-11-25",
+   "observation": "Describes data breach class actions and pixel, session-replay and wiretap claims.",
+   "motivated_terms": [
+    "issue-tracking-technology-privacy"
+   ]
+  }
+ ],
+ "public_label_caveat": "Public directory headings are marketing labels, not FMG's internal matter codes; FMG's internal codes and search habits are unknown."
+}

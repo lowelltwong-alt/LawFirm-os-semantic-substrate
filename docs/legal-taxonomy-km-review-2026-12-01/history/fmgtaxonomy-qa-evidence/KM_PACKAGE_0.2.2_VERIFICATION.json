@@ -1,0 +1,28 @@
+{
+  "artifact": "lawfirm-taxonomy-km-review-0.2.2.zip",
+  "sha256": "91cde4f9a436cdc4d054677bf119862794828ba3600275f76891cdc8cd7b6cde",
+  "files": 34,
+  "entry_points": [
+    "START_HERE.md",
+    "review/KM_REVIEW.md",
+    "review/ai/START_HERE.md"
+  ],
+  "relative_links_checked": 46,
+  "relative_links_by_file": {
+    "examples/slices/04-legal-taxonomy-reference/README.md": 1,
+    "review/ai/PROMPTS.md": 0,
+    "review/ai/QA.md": 4,
+    "review/ai/RETRIEVAL_RESEARCH.md": 2,
+    "review/ai/START_HERE.md": 22,
+    "review/evidence/INDEPENDENT-REVIEW.md": 1,
+    "review/evidence/LATER-QA.md": 7,
+    "review/KM_REVIEW.md": 6,
+    "START_HERE.md": 3
+  },
+  "archive_replay_exit": 0,
+  "archive_replay_command": "python -B verify_review.py --sali-owl <PINNED_LMSS.owl>",
+  "archive_replay": "----------------------------------------------------------------------\nRan 45 tests in 11.606s\n\nOK",
+  "demo_matches_saved_output": true,
+  "independent_review": "review/evidence/INDEPENDENT-REVIEW.md",
+  "public_repository_publication": "pending scoped repository gates"
+}

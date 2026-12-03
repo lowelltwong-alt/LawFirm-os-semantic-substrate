@@ -1,0 +1,86 @@
+"""Pool distinct first results, blind the reviewers, then join grades to each method."""
+import argparse
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ARMS = ("lexical", "discovery")
+GRADES = {"usable", "partial", "wrong"}
+
+
+def read(name):
+    return json.loads((HERE / name).read_text(encoding="utf-8-sig"))
+
+
+def write(name, value):
+    (HERE / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def pool():
+    tasks = read("practice-breadth-tasks.json")["tasks"]
+    corpus = {r["id"]: r["text"] for r in read("synthetic-matters.json")["cases"]}
+    ranks = read("practice-breadth-run.json")["rankings"]
+    examples, key = {}, {}
+    for task in tasks:
+        for arm in ARMS:
+            ids = ranks[task["id"]][arm]["ids"]
+            if not ids:
+                continue
+            pair = (task["id"], ids[0])
+            token = sha256(json.dumps(pair).encode()).hexdigest()[:12]
+            item = {"token": token, "question": task["query"], "text": corpus[ids[0]]}
+            if token in examples and examples[token] != item:
+                raise ValueError("blind key collision")
+            examples[token] = item
+            key[(task["id"], arm)] = token
+    return [examples[k] for k in sorted(examples)], key, tasks
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("phase", choices=("prepare", "score"))
+    args = parser.parse_args()
+    items, key, tasks = pool()
+    if args.phase == "prepare":
+        write("breadth-blind-input.json", items)
+        print(len(items), "distinct first-result pairs")
+        return
+    if items != read("breadth-blind-input.json"):
+        raise ValueError("input differs from frozen rankings or corpus")
+    texts = {i["token"]: i["text"] for i in items}
+    panels = []
+    for name in ("a", "b"):
+        rows = read(f"breadth-panel-{name}.json")
+        by_key = {r["token"]: r for r in rows}
+        if len(by_key) != len(rows) or set(by_key) != set(texts):
+            raise ValueError(f"panel {name}: incomplete or duplicate keys")
+        for token, row in by_key.items():
+            if (row["grade"] not in GRADES or not row["reason"].strip() or
+                    not row["quote"].strip() or row["quote"] not in texts[token]):
+                raise ValueError(f"panel {name}: invalid grade, rationale or source quote for {token}")
+        panels.append(by_key)
+    totals = {arm: Counter() for arm in ARMS}
+    rankings = read("practice-breadth-run.json")["rankings"]
+    detail = []
+    for t in tasks:
+        row = {"practice": t["directory_label"], "id": t["id"], "query": t["query"], "source": t["source_url"]}
+        for arm in ARMS:
+            token = key.get((t["id"], arm))
+            votes = [p[token]["grade"] for p in panels] if token else []
+            grade = "no_result" if not votes else votes[0] if votes[0] == votes[1] else "disagreed"
+            totals[arm][grade] += 1
+            ranked_ids = rankings[t["id"]][arm]["ids"]
+            row[arm] = {"record_id": ranked_ids[0] if ranked_ids else None,
+                        "token": token, "grade": grade, "votes": votes}
+        detail.append(row)
+    paths = ["practice-breadth-run.json", "breadth-blind-input.json", "breadth-panel-a.json", "breadth-panel-b.json"]
+    write("breadth-first-results.json", {"scope": "One public practice-inspired development question per directory entry, rank one only. Two independent model readers judged explicit text.", "distinct_pairs": len(items),
+          "sha256": {n: sha256((HERE / n).read_bytes()).hexdigest() for n in paths},
+          "by_arm": totals, "tasks": detail})
+    print(totals)
+
+
+if __name__ == "__main__":
+    main()

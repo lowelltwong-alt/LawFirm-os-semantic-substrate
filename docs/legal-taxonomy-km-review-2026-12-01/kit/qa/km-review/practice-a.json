@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "id": "A1",
+      "practice": "tort",
+      "case": "Felder v. Sam's East, Inc.",
+      "citation": "S.D. Fla., No. 0:22-cv-60962, ECF 43, May 23, 2023",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-0_22-cv-60962/pdf/USCOURTS-flsd-0_22-cv-60962-0.pdf",
+      "pinpoint": "pp. 1–2, 12–14, including conclusion on p. 13",
+      "summary": "A shopper alleged she fell on water in a warehouse club's coffee aisle. The court found insufficient evidence that the club had notice and declined an adverse inference based on the absence of scene photographs. It granted the retailer summary judgment."
+    },
+    {
+      "id": "A2",
+      "practice": "tort",
+      "case": "Herrera v. Walmart, Inc.",
+      "citation": "S.D. Fla., No. 1:23-cv-20329, ECF 44, March 25, 2024",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-1_23-cv-20329/pdf/USCOURTS-flsd-1_23-cv-20329-0.pdf",
+      "pinpoint": "pp. 1–2, 10–14, especially pp. 13–14",
+      "summary": "A shopper fell on a discarded wipe. Considering its observed condition and other evidence, the judge found a factual dispute over how long the hazard had been present. The retailer's summary-judgment motion failed and the case was reopened for scheduling."
+    },
+    {
+      "id": "A3",
+      "practice": "coverage",
+      "case": "Viera v. Amica Mutual Insurance Co.",
+      "citation": "D. Colo., No. 1:20-cv-00495, ECF 80, Feb. 13, 2023",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf",
+      "pinpoint": "pp. 1–2, 14–17, especially numbered rulings on pp. 16–17",
+      "summary": "In a homeowners' hail-loss dispute the judge declined to vacate the appraisal. The coverage-determination theory failed with prejudice, whereas the bias or incompetence challenge could be renewed following limited discovery. The court declined sanctions without prejudice."
+    },
+    {
+      "id": "A4",
+      "practice": "coverage",
+      "case": "Cincinnati Insurance Co. v. Rymer Companies, LLC",
+      "citation": "D. Minn., No. 0:19-cv-01025, ECF 114, June 20, 2023, after remand",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-1.pdf",
+      "pinpoint": "pp. 1–4, 8–9, especially numbered disposition on p. 9",
+      "summary": "After the earlier insurer judgment was reversed, the district judge considered renewed motions in a mall roof coverage dispute. Uncertainty about the scope of the appraised repairs required panel clarification. The court denied both motions and stayed the case pending that determination."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "QA1",
+      "query": "Find the ruling we could use for a retailer that won before trial on notice of a floor hazard despite a shopper's objection about missing photographs.",
+      "usable": [
+        "A1"
+      ],
+      "hard_negative": [
+        "A2"
+      ],
+      "rationale": "The club won its motion in Felder; the shopper did not obtain the requested adverse inference. Herrera instead survived the retailer's motion.",
+      "pinpoint": "A1 pp. 12–14; A2 pp. 13–14",
+      "practice": "tort"
+    },
+    {
+      "id": "QA2",
+      "query": "I need a store-fall case where the condition of debris on the floor helped the shopper get past the store's summary judgment motion.",
+      "usable": [
+        "A2"
+      ],
+      "hard_negative": [
+        "A1"
+      ],
+      "rationale": "The wipe's condition contributed to a genuine dispute about constructive notice. Felder's liquid-spill claim did not survive.",
+      "pinpoint": "A2 pp. 2, 10–14; A1 p. 13",
+      "practice": "tort"
+    },
+    {
+      "id": "QA3",
+      "query": "Find a jury verdict awarding damages to a shopper after deciding a store had constructive notice of an aisle hazard.",
+      "usable": [],
+      "hard_negative": [
+        "A1",
+        "A2"
+      ],
+      "rationale": "These are pretrial orders. Neither records a jury's liability or damages decision. A ruling allowing an action to proceed to trial supplies neither.",
+      "pinpoint": "A1 p. 13; A2 p. 14",
+      "practice": "tort"
+    },
+    {
+      "id": "QA4",
+      "query": "Which storm-loss appraisal order let the homeowners investigate possible appraiser bias before trying again to set the award aside?",
+      "usable": [
+        "A3"
+      ],
+      "hard_negative": [
+        "A4"
+      ],
+      "rationale": "Viera permits renewed challenge after discovery while leaving the award in place. Rymer directs the parties to seek clarification of the award itself.",
+      "pinpoint": "A3 pp. 16–17; A4 pp. 8–9",
+      "practice": "coverage"
+    },
+    {
+      "id": "QA5",
+      "query": "Find a coverage ruling where neither side won summary judgment because appraisers first had to explain what their roof award covered.",
+      "usable": [
+        "A4"
+      ],
+      "hard_negative": [
+        "A3"
+      ],
+      "rationale": "On remand the Rymer court denied both motions and stayed the action for panel clarification. Viera decides a request to vacate an award and allow discovery.",
+      "pinpoint": "A4 pp. 8–9; A3 pp. 16–17",
+      "practice": "coverage"
+    },
+    {
+      "id": "QA6",
+      "query": "Find a court order that actually vacated a property appraisal award on a finding that the appraiser or umpire was biased.",
+      "usable": [],
+      "hard_negative": [
+        "A3",
+        "A4"
+      ],
+      "rationale": "Viera leaves a bias challenge open for discovery, without vacating the award. Rymer sends an ambiguous award back for clarification without finding bias.",
+      "pinpoint": "A3 p. 16; A4 pp. 8–9",
+      "practice": "coverage"
+    }
+  ]
+}

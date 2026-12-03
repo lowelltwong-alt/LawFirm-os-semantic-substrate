@@ -1,0 +1,45 @@
+@prefix legal: <urn:lawfirm-os:example:anchored-search:v1:> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lawfirm-os:example:anchored-search:v1:snapshot/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541> a legal:SearchSnapshot ;
+    legal:asOf "2026-06-20"^^xsd:date ;
+    legal:knownBy "2026-06-20"^^xsd:date ;
+    legal:result <urn:lawfirm-os:example:anchored-search:v1:result/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541/example-hotel-transcript> ;
+    legal:saliRelease "v2.0.0" ;
+    legal:saliSHA256 "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04" .
+
+<urn:lawfirm-os:example:anchored-search:v1:assignment/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541/example-hotel-transcript/http%3A%2F%2Flmss.sali.org%2FR9lGDb8R7BEFaHDwz4Qe1vB> a legal:TermAssignment ;
+    prov:wasDerivedFrom <urn:lawfirm-os:example:anchored-search:v1:span/3ea13332741e80bbeecf7bbec6b2c8e0f2280009cebec6196fa27522bad09325> ;
+    legal:facet "document" ;
+    legal:term <http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB> .
+
+<urn:lawfirm-os:example:anchored-search:v1:representation/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541/example-hotel-transcript/atlas%20counsel/shore%20hotel> a legal:Representation ;
+    prov:wasDerivedFrom <urn:lawfirm-os:example:anchored-search:v1:span/ec19078a0a49d7ac10d13378999ce10be08fcd974cb7cc49b8d362e05b6830da> ;
+    legal:client <urn:lawfirm-os:example:anchored-search:v1:party/shore%20hotel> ;
+    legal:firm <urn:lawfirm-os:example:anchored-search:v1:party/atlas%20counsel> .
+
+<urn:lawfirm-os:example:anchored-search:v1:result/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541/example-hotel-transcript> a legal:ScopedResult ;
+    legal:assignment <urn:lawfirm-os:example:anchored-search:v1:assignment/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541/example-hotel-transcript/http%3A%2F%2Flmss.sali.org%2FR9lGDb8R7BEFaHDwz4Qe1vB> ;
+    legal:effective "2026-06-01"^^xsd:date ;
+    legal:engagement <urn:lawfirm-os:example:anchored-search:v1:engagement/hotel-tort-defense> ;
+    legal:observed "2026-06-05"^^xsd:date ;
+    legal:proceeding <urn:lawfirm-os:example:anchored-search:v1:proceeding/hotel-tort-defense/Tort%20Trial> ;
+    legal:representation <urn:lawfirm-os:example:anchored-search:v1:representation/5c2804e9d7aa9a1ebbc090a14f0a89107856c940bf98352a68a63940650bb541/example-hotel-transcript/atlas%20counsel/shore%20hotel> .
+
+<urn:lawfirm-os:example:anchored-search:v1:span/3ea13332741e80bbeecf7bbec6b2c8e0f2280009cebec6196fa27522bad09325> a legal:SourceSpan ;
+    prov:wasDerivedFrom <urn:lawfirm-os:example:anchored-search:v1:source-revision/example-hotel-transcript/26932a8e902c28114fa76f1eb4208d6488bbf94ab36ea642bcdb97df0e7b6fc5> ;
+    legal:end 139 ;
+    legal:quoteSHA256 "45343f040480a336b9c5d9b908db5b88bb42c0f31eaf6f90a45715b26708277f" ;
+    legal:start 118 .
+
+<urn:lawfirm-os:example:anchored-search:v1:span/ec19078a0a49d7ac10d13378999ce10be08fcd974cb7cc49b8d362e05b6830da> a legal:SourceSpan ;
+    prov:wasDerivedFrom <urn:lawfirm-os:example:anchored-search:v1:source-revision/example-hotel-transcript/26932a8e902c28114fa76f1eb4208d6488bbf94ab36ea642bcdb97df0e7b6fc5> ;
+    legal:end 37 ;
+    legal:quoteSHA256 "cc1dd523be55c58f8a37bbddf337dd77ea97f51199752160e3a75063dc2f2a1b" ;
+    legal:start 0 .
+
+<urn:lawfirm-os:example:anchored-search:v1:source-revision/example-hotel-transcript/26932a8e902c28114fa76f1eb4208d6488bbf94ab36ea642bcdb97df0e7b6fc5> a legal:SourceRevision ;
+    legal:sourceSHA256 "26932a8e902c28114fa76f1eb4208d6488bbf94ab36ea642bcdb97df0e7b6fc5" .
+
+

@@ -1,0 +1,121 @@
+{
+  "source_revision": "SALI LMSS v2.0.0",
+  "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "method": "Author-assigned structured observations. Calibration only. No crosswalk approval or raw text extraction.",
+  "results": [
+    {
+      "question": "Find an appellate amicus brief.",
+      "source_label": "Amicus Brief",
+      "source_iri": "http://lmss.sali.org/RBckTayoftAJnEN41kdiawZ",
+      "records": [
+        {
+          "id": "p",
+          "text": "Counsel filed a friend-of-the-court brief on appeal for an association.",
+          "terms": [
+            "document-appellate-brief"
+          ],
+          "observations": [
+            {
+              "facet": "document",
+              "iri": "http://lmss.sali.org/RBckTayoftAJnEN41kdiawZ"
+            }
+          ]
+        },
+        {
+          "id": "n",
+          "text": "Counsel filed the appellant's opening brief on appeal for the named party.",
+          "terms": [
+            "document-appellate-brief"
+          ],
+          "observations": []
+        }
+      ],
+      "depth3_proxy": [
+        "n",
+        "p"
+      ],
+      "with_preassigned_sali_observation": [
+        "p"
+      ],
+      "expected": [
+        "p"
+      ]
+    },
+    {
+      "question": "Find an accountant malpractice allegation.",
+      "source_label": "Accountant Malpractice",
+      "source_iri": "http://lmss.sali.org/RCS9DmZE8jjTniBhxCaRPEm",
+      "records": [
+        {
+          "id": "p",
+          "text": "A complaint alleges that an accountant negligently audited the client's inventory.",
+          "terms": [
+            "practice-professional"
+          ],
+          "observations": [
+            {
+              "facet": "issue",
+              "iri": "http://lmss.sali.org/RCS9DmZE8jjTniBhxCaRPEm"
+            }
+          ]
+        },
+        {
+          "id": "n",
+          "text": "A complaint alleges that a lawyer negligently prepared a will. An accountant is only a witness.",
+          "terms": [
+            "practice-professional"
+          ],
+          "observations": []
+        }
+      ],
+      "depth3_proxy": [
+        "n",
+        "p"
+      ],
+      "with_preassigned_sali_observation": [
+        "p"
+      ],
+      "expected": [
+        "p"
+      ]
+    },
+    {
+      "question": "Find a class certification event in a commercial dispute.",
+      "source_label": "Class Action Certification Event",
+      "source_iri": "http://lmss.sali.org/R9cd2WZCsfwJiHkhJ4VKbVM",
+      "records": [
+        {
+          "id": "p",
+          "text": "In a fee dispute the court entered an order granting class certification.",
+          "terms": [
+            "practice-commercial"
+          ],
+          "observations": [
+            {
+              "facet": "event",
+              "iri": "http://lmss.sali.org/R9cd2WZCsfwJiHkhJ4VKbVM"
+            }
+          ]
+        },
+        {
+          "id": "n",
+          "text": "The complaint in a fee dispute proposed a class. The record contains only that complaint.",
+          "terms": [
+            "practice-commercial"
+          ],
+          "observations": []
+        }
+      ],
+      "depth3_proxy": [
+        "n",
+        "p"
+      ],
+      "with_preassigned_sali_observation": [
+        "p"
+      ],
+      "expected": [
+        "p"
+      ]
+    }
+  ]
+}

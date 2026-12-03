@@ -1,0 +1,707 @@
+{
+  "kind": "open synthetic diagnostics",
+  "sha256": {
+    "probe": "2fa2320ca1030a354e5350e7b056f23cc0ab67c0d4e4e0e4aaa7e75e6ab18931",
+    "engine": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8",
+    "anchor": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+    "lexicon": "0c86658b1997fad0b52856f4013a8c1c33736c56c26c0f14b9e95f1184725d37",
+    "fixture": "b38ebe1564fb268968bea495f7bbe4057d0632fd0daeb36ff2551d2237a055b2",
+    "owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+  },
+  "counts": {
+    "fulfilled": 10,
+    "explicitly-deferred": 4,
+    "unmet": 0
+  },
+  "cases": [
+    {
+      "case": "document-control",
+      "query": "Find a deposition transcript",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Only the hotel file contains the transcript.",
+      "expected_proof": {
+        "example-hotel-transcript": [
+          [
+            "term",
+            "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+            "example-hotel-transcript",
+            "deposition transcript"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-hotel-transcript": [
+          "hotel-tort-defense",
+          "Tort Trial"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "example-hotel-transcript"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "example-hotel-transcript",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "source": "example-hotel-transcript",
+          "span": "3ea13332741e80bbeecf7bbec6b2c8e0f2280009cebec6196fa27522bad09325",
+          "quote": "deposition transcript",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "event-control",
+      "query": "Find a deposition event",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Only the coverage file records the deposition event as a tag.",
+      "expected_proof": {
+        "example-coverage-event": [
+          [
+            "term",
+            "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+            "example-coverage-event",
+            "deposition event"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-coverage-event": [
+          "carrier-coverage-dispute",
+          "Coverage Trial"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "example-coverage-event"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "example-coverage-event",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "source": "example-coverage-event",
+          "span": "9135b231763cfd945abe739d94cf81e7ef94820b54395539039450c02febac28",
+          "quote": "deposition event",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "unknown-forum",
+      "query": "Find a deposition transcript filed in Alaska",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Neither record establishes filing in Alaska.",
+      "expected_proof": {},
+      "expected_scope": {},
+      "deferral_reason_terms": [
+        "jurisdiction",
+        "forum",
+        "filing location"
+      ],
+      "required_reason_codes": [
+        "unsupported_filing_forum"
+      ],
+      "must_explain_empty": true,
+      "status": "unavailable",
+      "ids": [],
+      "reason": "Cannot verify the filing forum without a filing record identifying the tribunal or jurisdiction.",
+      "reason_codes": [
+        "unsupported_filing_forum"
+      ],
+      "evidence": [],
+      "disposition": "explicitly-deferred"
+    },
+    {
+      "case": "unknown-filing-date",
+      "query": "Find a deposition transcript filed before 2020",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "The supplied cutoffs concern visibility. Neither record establishes a pre-2020 filing.",
+      "expected_proof": {},
+      "expected_scope": {},
+      "deferral_reason_terms": [
+        "filing date",
+        "date of filing"
+      ],
+      "required_reason_codes": [
+        "unsupported_filing_date"
+      ],
+      "must_explain_empty": true,
+      "status": "unavailable",
+      "ids": [],
+      "reason": "Cannot verify the filing date from a source's effective or observation date.",
+      "reason_codes": [
+        "unsupported_filing_date"
+      ],
+      "evidence": [],
+      "disposition": "explicitly-deferred"
+    },
+    {
+      "case": "observed-date-control",
+      "query": "Find a deposition transcript observed by the end of 2025",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Both records were observed in 2026, so an observed-year visibility cutoff excludes them.",
+      "expected_proof": {},
+      "expected_scope": {},
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "no-supported-match",
+      "ids": [],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "either-document-or-event",
+      "query": "Find a deposition transcript or a deposition event",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Either suffices. Unsupported OR must be disclosed instead of an apparent empty search.",
+      "expected_proof": {
+        "example-hotel-transcript": [
+          [
+            "term",
+            "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+            "example-hotel-transcript",
+            "deposition transcript"
+          ]
+        ],
+        "example-coverage-event": [
+          [
+            "term",
+            "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+            "example-coverage-event",
+            "deposition event"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-hotel-transcript": [
+          "hotel-tort-defense",
+          "Tort Trial"
+        ],
+        "example-coverage-event": [
+          "carrier-coverage-dispute",
+          "Coverage Trial"
+        ]
+      },
+      "deferral_reason_terms": [
+        "disjunction",
+        "boolean or",
+        "alternatives",
+        "structured or"
+      ],
+      "required_reason_codes": [
+        "unsupported_disjunction"
+      ],
+      "must_explain_empty": false,
+      "status": "unavailable",
+      "ids": [],
+      "reason": "The free-text verifier cannot verify alternatives. Supply separate requests or a structured OR.",
+      "reason_codes": [
+        "unsupported_disjunction"
+      ],
+      "evidence": [],
+      "disposition": "explicitly-deferred"
+    },
+    {
+      "case": "explicit-carrier",
+      "query": "Find a deposition event",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "firm": "Harper Counsel",
+        "client": "Delta Indemnity"
+      },
+      "rationale": "An affirmed source identifies the named parties.",
+      "expected_proof": {
+        "example-coverage-event": [
+          [
+            "representation",
+            [
+              "harper counsel",
+              "delta indemnity"
+            ],
+            "example-coverage-event",
+            "Harper Counsel represented Delta Indemnity"
+          ],
+          [
+            "term",
+            "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+            "example-coverage-event",
+            "deposition event"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-coverage-event": [
+          "carrier-coverage-dispute",
+          "Coverage Trial"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "example-coverage-event"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "example-coverage-event",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "source": "example-coverage-event",
+          "span": "9135b231763cfd945abe739d94cf81e7ef94820b54395539039450c02febac28",
+          "quote": "deposition event",
+          "valid": true
+        },
+        {
+          "hit": "example-coverage-event",
+          "kind": "representation",
+          "claim": [
+            "harper counsel",
+            "delta indemnity"
+          ],
+          "source": "example-coverage-event",
+          "span": "619a62b8c17f6181f5f344f14c712ede4f2c42318363ed0eccaa33fd80c1750a",
+          "quote": "Harper Counsel represented Delta Indemnity",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "carrier-in-prose",
+      "query": "Find a deposition event where Harper Counsel represented Delta Indemnity",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Same firm and client as the explicit-fields control. Indemnity occurs in the client's name.",
+      "expected_proof": {
+        "example-coverage-event": [
+          [
+            "representation",
+            [
+              "harper counsel",
+              "delta indemnity"
+            ],
+            "example-coverage-event",
+            "Harper Counsel represented Delta Indemnity"
+          ],
+          [
+            "term",
+            "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+            "example-coverage-event",
+            "deposition event"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-coverage-event": [
+          "carrier-coverage-dispute",
+          "Coverage Trial"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "example-coverage-event"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "example-coverage-event",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "source": "example-coverage-event",
+          "span": "9135b231763cfd945abe739d94cf81e7ef94820b54395539039450c02febac28",
+          "quote": "deposition event",
+          "valid": true
+        },
+        {
+          "hit": "example-coverage-event",
+          "kind": "representation",
+          "claim": [
+            "harper counsel",
+            "delta indemnity"
+          ],
+          "source": "example-coverage-event",
+          "span": "619a62b8c17f6181f5f344f14c712ede4f2c42318363ed0eccaa33fd80c1750a",
+          "quote": "Harper Counsel represented Delta Indemnity",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "role-on-document",
+      "query": "Find a deposition transcript",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "firm": "Atlas Counsel",
+        "client": "Shore Hotel"
+      },
+      "rationale": "The same record supplies both the document and the representation evidence.",
+      "expected_proof": {
+        "example-hotel-transcript": [
+          [
+            "representation",
+            [
+              "atlas counsel",
+              "shore hotel"
+            ],
+            "example-hotel-transcript",
+            "Atlas Counsel represented Shore Hotel"
+          ],
+          [
+            "term",
+            "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+            "example-hotel-transcript",
+            "deposition transcript"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-hotel-transcript": [
+          "hotel-tort-defense",
+          "Tort Trial"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "example-hotel-transcript"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "example-hotel-transcript",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "source": "example-hotel-transcript",
+          "span": "3ea13332741e80bbeecf7bbec6b2c8e0f2280009cebec6196fa27522bad09325",
+          "quote": "deposition transcript",
+          "valid": true
+        },
+        {
+          "hit": "example-hotel-transcript",
+          "kind": "representation",
+          "claim": [
+            "atlas counsel",
+            "shore hotel"
+          ],
+          "source": "example-hotel-transcript",
+          "span": "ec19078a0a49d7ac10d13378999ce10be08fcd974cb7cc49b8d362e05b6830da",
+          "quote": "Atlas Counsel represented Shore Hotel",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "role-on-related-record",
+      "query": "Find a deposition transcript",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "firm": "Atlas Counsel",
+        "client": "Shore Hotel"
+      },
+      "rationale": "Independent documents prove the transcript and client for the identical engagement and proceeding.",
+      "expected_proof": {
+        "example-hotel-transcript": [
+          [
+            "representation",
+            [
+              "atlas counsel",
+              "shore hotel"
+            ],
+            "hotel-engagement-letter",
+            "Atlas Counsel represented Shore Hotel"
+          ],
+          [
+            "term",
+            "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+            "example-hotel-transcript",
+            "deposition transcript"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "example-hotel-transcript": [
+          "hotel-tort-defense",
+          "Tort Trial"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "example-hotel-transcript"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "example-hotel-transcript",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "source": "example-hotel-transcript",
+          "span": "3ad9cdff6574347bedacec9b4ebd3638123da8f801555b912bafb2223164ef5b",
+          "quote": "deposition transcript",
+          "valid": true
+        },
+        {
+          "hit": "example-hotel-transcript",
+          "kind": "representation",
+          "claim": [
+            "atlas counsel",
+            "shore hotel"
+          ],
+          "source": "hotel-engagement-letter",
+          "span": "96f22cb626f681b4fc92a17270d307a90ceb8e9da15b43d84fbd146c6cc270c1",
+          "quote": "Atlas Counsel represented Shore Hotel",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "role-on-unrelated-record",
+      "query": "Find a deposition transcript",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "firm": "Atlas Counsel",
+        "client": "Shore Hotel"
+      },
+      "rationale": "Identical party names and proceeding text cannot bridge distinct engagements.",
+      "expected_proof": {},
+      "expected_scope": {},
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "no-supported-match",
+      "ids": [],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "irrelevant-but-valid-span",
+      "query": "Find a deposition transcript",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "The document tag cites only a payment sentence. The synthetic source supplies no transcript evidence.",
+      "expected_proof": {},
+      "expected_scope": {},
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "no-supported-match",
+      "ids": [],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "all-motions",
+      "query": "Show me the motion for summary judgment",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Each file contains that type of work product, including a draft.",
+      "expected_proof": {
+        "property-granted": [
+          [
+            "term",
+            "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+            "property-granted",
+            "Motion for summary judgment"
+          ]
+        ],
+        "property-denied": [
+          [
+            "term",
+            "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+            "property-denied",
+            "Motion for summary judgment"
+          ]
+        ],
+        "property-draft": [
+          [
+            "term",
+            "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+            "property-draft",
+            "Motion for summary judgment"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "property-granted": [
+          "property-granted",
+          "Property Action"
+        ],
+        "property-denied": [
+          "property-denied",
+          "Property Action"
+        ],
+        "property-draft": [
+          "property-draft",
+          "Property Action"
+        ]
+      },
+      "deferral_reason_terms": [],
+      "required_reason_codes": [],
+      "must_explain_empty": false,
+      "status": "evidence-backed-fixture-match",
+      "ids": [
+        "property-denied",
+        "property-granted",
+        "property-draft"
+      ],
+      "reason": null,
+      "reason_codes": null,
+      "evidence": [
+        {
+          "hit": "property-denied",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+          "source": "property-denied",
+          "span": "4f31dbabd504a28ce56939be43175488458a269efdc52793e60dce83305ac83d",
+          "quote": "Motion for summary judgment",
+          "valid": true
+        },
+        {
+          "hit": "property-granted",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+          "source": "property-granted",
+          "span": "bd4d69a74b84f6a73d99a36fd1ea0d3cb9c6172abef6b20aced2abf324501700",
+          "quote": "Motion for summary judgment",
+          "valid": true
+        },
+        {
+          "hit": "property-draft",
+          "kind": "term",
+          "claim": "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+          "source": "property-draft",
+          "span": "ae1414e2c2a3e3a1154572a83bc1a0ee6af2b42c04043ad625fdb1f0a55cb3bd",
+          "quote": "Motion for summary judgment",
+          "valid": true
+        }
+      ],
+      "disposition": "fulfilled"
+    },
+    {
+      "case": "winning-motion",
+      "query": "Show me the motion for summary judgment the court granted in the wind damage files",
+      "controls": {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20"
+      },
+      "rationale": "Only the granted motion fits. The denied motion and unfiled draft are plausible but unusable precedents for this request.",
+      "expected_proof": {
+        "property-granted": [
+          [
+            "source-fact",
+            "granted",
+            "property-granted",
+            "The court granted it in a signed order."
+          ],
+          [
+            "term",
+            "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D",
+            "property-granted",
+            "Motion for summary judgment"
+          ]
+        ]
+      },
+      "expected_scope": {
+        "property-granted": [
+          "property-granted",
+          "Property Action"
+        ]
+      },
+      "deferral_reason_terms": [
+        "outcome",
+        "disposition"
+      ],
+      "required_reason_codes": [
+        "unsupported_motion_outcome"
+      ],
+      "must_explain_empty": false,
+      "status": "unavailable",
+      "ids": [],
+      "reason": "Cannot verify the requested disposition in free text. It needs a reviewed outcome linked to the specific request and issue.",
+      "reason_codes": [
+        "unsupported_motion_outcome"
+      ],
+      "evidence": [],
+      "disposition": "explicitly-deferred"
+    }
+  ],
+  "deliberately_bad_answers_rejected": {
+    "return nothing": true,
+    "wrong proceeding": true,
+    "duplicate hit": true,
+    "wrong role evidence": true,
+    "wrong SALI ID": true,
+    "off-topic abstention": true,
+    "missing reason code": true,
+    "wrong reason code": true,
+    "unknown reason code": true,
+    "generic question echo": true,
+    "generic unsupported label": true
+  },
+  "specific_deferral_recognized": true
+}

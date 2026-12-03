@@ -1,0 +1,178 @@
+[
+  {
+    "state": "OH",
+    "apex_url": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+    "trial": "Court of Claims",
+    "trial_url": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+    "local_note": "Specialized court hears civil actions against Ohio and its agencies.",
+    "doc": "Civil Rule 3(A): complaint",
+    "doc_url": "https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/civil/CivilProcedure.pdf",
+    "doc_meaning": "Addresses commencement through filing and service conditions; a complaint alone does not prove service or liability.",
+    "apex": "OH Supreme Court"
+  },
+  {
+    "state": "OK",
+    "apex_url": "https://oksc.oscn.net/justices/john-kane-iv/",
+    "trial": "District Court",
+    "trial_url": "https://efile.oscn.net/docs/eFiling%20User%20Guide%20-%20Filer%20Interface.pdf",
+    "local_note": "District courts accept civil case filings; county must be established separately.",
+    "doc": "Petition for certiorari to Court of Civil Appeals",
+    "doc_url": "https://oksc.oscn.net/clerk-of-the-supreme-court/",
+    "doc_meaning": "A petition seeking Supreme Court review; its filing does not establish that review was granted.",
+    "apex": "OK Supreme Court"
+  },
+  {
+    "state": "OR",
+    "apex_url": "https://www.courts.oregon.gov/about/Documents/StateCourtsOverview.pdf",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.courts.oregon.gov/about/Documents/StateCourtsOverview.pdf",
+    "local_note": "Circuit courts are trial courts handling civil and criminal matters, with tax cases excepted.",
+    "doc": "Complaint or petition",
+    "doc_url": "https://www.courts.oregon.gov/how/pages/file.aspx",
+    "doc_meaning": "Usually the first document filed in a circuit court case; it does not prove the allegations.",
+    "apex": "OR Supreme Court"
+  },
+  {
+    "state": "PA",
+    "apex_url": "https://www.pacourts.us/learn",
+    "trial": "Court of Common Pleas",
+    "trial_url": "https://www.pacourts.us/courts",
+    "local_note": "Common Pleas courts are trial courts in judicial districts largely following county lines.",
+    "doc": "Praecipe for writ of summons",
+    "doc_url": "https://www.pacourts.us/assets/opinions/Supreme/out/Attachment%20%2010385516448046778.pdf?cb=1",
+    "doc_meaning": "Rule 1007 identifies this as one way to commence an action; it does not establish adjudication or liability.",
+    "apex": "PA Supreme Court"
+  },
+  {
+    "state": "RI",
+    "apex_url": "https://www.courts.ri.gov/Courts/SupremeCourt/Pages/default.aspx",
+    "trial": "District Court",
+    "trial_url": "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx",
+    "local_note": "District Court hears both civil and criminal matters.",
+    "doc": "Civil complaint",
+    "doc_url": "https://www.courts.ri.gov/Courts/districtcourt/Pages/General-Info-on-Civil-Matters.aspx",
+    "doc_meaning": "A complaint is filed to commence a civil action under the described process; it does not establish liability.",
+    "apex": "RI Supreme Court"
+  },
+  {
+    "state": "SC",
+    "apex_url": "https://www.sccourts.org/courts/supreme-court/",
+    "trial": "Magistrate Court",
+    "trial_url": "https://www.sccourts.org/courts/trial-courts/magistrate-court/",
+    "local_note": "Magistrates have limited civil jurisdiction.",
+    "doc": "Magistrate summons",
+    "doc_url": "https://www.sccourts.org/resources/judicial-community/court-rules/magistrate/rule-6/",
+    "doc_meaning": "Rule 6 provides for issuance and service with the complaint; issuance does not establish completed service or judgment.",
+    "apex": "SC Supreme Court"
+  },
+  {
+    "state": "SD",
+    "apex_url": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+    "trial": "Magistrate Court",
+    "trial_url": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+    "local_note": "Magistrate courts assist circuit courts and hear minor civil and small claims matters.",
+    "doc": "Summons and complaint",
+    "doc_url": "https://ujs.sd.gov/self-help/representing-yourself/starting-a-court-action/",
+    "doc_meaning": "These are early lawsuit documents; their filing does not establish a judgment.",
+    "apex": "SD Supreme Court"
+  },
+  {
+    "state": "TN",
+    "apex_url": "https://old.tncourts.gov/sites/default/files/mediaguidetotnlegalsystem.pdf",
+    "trial": "General Sessions Court",
+    "trial_url": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+    "local_note": "An official opinion identifies a civil warrant initiated in general sessions court.",
+    "doc": "Civil warrant",
+    "doc_url": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+    "doc_meaning": "The opinion identifies it as the initiating civil claim in general sessions; it does not itself establish a judgment.",
+    "apex": "TN Supreme Court"
+  },
+  {
+    "state": "TX",
+    "apex_url": "https://www.txcourts.gov/media/1460294/judicial-system-pamphlet-2025.pdf",
+    "trial": "Justice Court",
+    "trial_url": "https://www.txcourts.gov/media/1459447/court-structure-chart-september-2024.pdf",
+    "local_note": "Justice courts have limited jurisdiction; actual scope depends on law and case facts.",
+    "doc": "Petition for review",
+    "doc_url": "https://www.txcourts.gov/supreme/self-help-resources/",
+    "doc_meaning": "A request for Texas Supreme Court review; it does not prove review was granted.",
+    "apex": "TX Supreme Court"
+  },
+  {
+    "state": "UT",
+    "apex_url": "https://www.utcourts.gov/en/courts/court-types/appellate-courts/sup/overview.html",
+    "trial": "Justice Court",
+    "trial_url": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+    "local_note": "Justice court handles small claims with a stated Cache County exception.",
+    "doc": "Complaint or petition",
+    "doc_url": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+    "doc_meaning": "A document starting a civil case; it does not establish that the claims were proved.",
+    "apex": "UT Supreme Court"
+  },
+  {
+    "state": "VT",
+    "apex_url": "https://www.vermontjudiciary.org/supreme-court",
+    "trial": "Superior Court Civil Division",
+    "trial_url": "https://www.vermontjudiciary.org/media/19068",
+    "local_note": "A civil division of the Vermont Superior Court; identify the unit from the underlying record.",
+    "doc": "Rule 12(b)(6) motion to dismiss",
+    "doc_url": "https://www.vermontjudiciary.org/media/19068",
+    "doc_meaning": "A request to dismiss for failure to state a claim; the motion alone does not show the court granted it.",
+    "apex": "VT Supreme Court"
+  },
+  {
+    "state": "VA",
+    "apex_url": "https://inopencourt.vacourts.gov/the_judicial_system_supremecourt",
+    "trial": "General District Court",
+    "trial_url": "https://www.vacourts.gov/courts/gd/home",
+    "local_note": "General district courts hear specified civil disputes and sit in each city and county.",
+    "doc": "Warrant in debt, small claims division",
+    "doc_url": "https://www.vacourts.gov/static/resources/small_claims_court_procedures.pdf",
+    "doc_meaning": "A civil warrant form for a money judgment claim in the described small claims context; not proof of a judgment or criminal arrest.",
+    "apex": "VA Supreme Court"
+  },
+  {
+    "state": "WA",
+    "apex_url": "https://www.courts.wa.gov/appellate_trial_courts/supremecourt/",
+    "trial": "Superior Court",
+    "trial_url": "https://www.courts.wa.gov/newsinfo/resources/?fa=newsinfo_jury.termguide",
+    "local_note": "Superior court is a state trial court of general jurisdiction.",
+    "doc": "Civil case information cover sheet",
+    "doc_url": "https://www.courts.wa.gov/forms/index.cfm?fa=forms.contribute&formID=59",
+    "doc_meaning": "A case information cover sheet for civil matters; it does not establish liability or a result.",
+    "apex": "WA Supreme Court"
+  },
+  {
+    "state": "WV",
+    "apex_url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/about-the-court",
+    "trial": "Magistrate Court",
+    "trial_url": "https://www.courtswv.gov/info-for/public",
+    "local_note": "Magistrate courts have limited jurisdiction and hear specified civil cases.",
+    "doc": "Civil Complaint SCA-M207",
+    "doc_url": "https://www.courtswv.gov/node/675",
+    "doc_meaning": "A magistrate court civil complaint form; it is not a court finding that allegations are true.",
+    "apex": "Supreme Court of Appeals of West Virginia"
+  },
+  {
+    "state": "WI",
+    "apex_url": "https://www.wicourts.gov/courts/supreme/index.htm",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.wicourts.gov/courts/overview/overview.htm",
+    "local_note": "Circuit courts handle trial-level matters; consult the case to identify the county.",
+    "doc": "Summons and Complaint (Small Claims), SC-500",
+    "doc_url": "https://www.wicourts.gov/forms1/circuit/ccform.jsp?FormName=SC-500",
+    "doc_meaning": "Form opens or starts a small claims action; it does not establish service or judgment.",
+    "apex": "WI Supreme Court"
+  },
+  {
+    "state": "WY",
+    "apex_url": "https://www.courts.state.wy.us/supreme-court/",
+    "trial": "Circuit Court",
+    "trial_url": "https://www.courts.state.wy.us/about-the-courts/",
+    "local_note": "Circuit courts hear limited civil and small claims matters.",
+    "doc": "Small Claims Affidavit SC 01",
+    "doc_url": "https://www.courts.state.wy.us/self-help",
+    "doc_meaning": "A small claims affidavit form; completing it does not prove the claim or establish judgment.",
+    "apex": "WY Supreme Court"
+  }
+]

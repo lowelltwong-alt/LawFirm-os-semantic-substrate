@@ -1,0 +1,57 @@
+import hashlib
+import unittest
+
+from evidence_anchors import anchor_text
+
+
+class EvidenceAnchorTests(unittest.TestCase):
+    def test_exact_unicode_and_line_endings(self):
+        text = "😀e\u0301\r\n雪\n"
+        quote = "e\u0301\r\n雪"
+        result = anchor_text(source_id="source", text=text, quote=quote)
+        self.assertEqual((result["start"], result["end"]), (1, 6))
+        self.assertEqual(result["source_sha256"], hashlib.sha256(text.encode()).hexdigest())
+        self.assertEqual(result["quote_sha256"], hashlib.sha256(quote.encode()).hexdigest())
+        self.assertEqual(set(result), {"source_id", "source_sha256", "start", "end", "quote_sha256", "span_id"})
+        with self.assertRaises(ValueError):
+            anchor_text(source_id="source", text=text, quote="é\n雪")
+
+    def test_duplicate_and_overlapping_matches(self):
+        with self.assertRaises(ValueError):
+            anchor_text(source_id="s", text="aaa", quote="aa")
+        self.assertEqual(anchor_text(source_id="s", text="aaa", quote="aa", start=1)["end"], 3)
+        with self.assertRaises(ValueError):
+            anchor_text(source_id="s", text="one one", quote="one")
+
+    def test_identity_and_revision(self):
+        def anchor(source, text, offset):
+            return anchor_text(source_id=source, text=text, quote="x", start=offset)
+        base = anchor("a", "x x", 0)
+        self.assertEqual(base, anchor("a", "x x", 0))
+        self.assertNotEqual(base["span_id"], anchor("b", "x x", 0)["span_id"])
+        self.assertNotEqual(base["span_id"], anchor("a", "x x", 2)["span_id"])
+        revised = anchor("a", "x x!", 0)
+        self.assertNotEqual(base["source_sha256"], revised["source_sha256"])
+        self.assertNotEqual(base["span_id"], revised["span_id"])
+        self.assertEqual(base["quote_sha256"], revised["quote_sha256"])
+
+    def test_invalid_inputs(self):
+        cases = [
+            dict(source_id="", text="abc", quote="a"),
+            dict(source_id="s", text="abc", quote=""),
+            dict(source_id="s", text="abc", quote="d"),
+            dict(source_id="s", text="abc", quote="a", start=-1),
+            dict(source_id="s", text="abc", quote="a", start=4),
+            dict(source_id="s", text="abc", quote="a", start=1),
+            dict(source_id="s", text="abc", quote="a", start=True),
+            dict(source_id="s", text="abc", quote="a", start=0.0),
+            dict(source_id="s", text="\ud800", quote="x"),
+            dict(source_id="\ud800", text="a", quote="a"),
+        ]
+        for case in cases:
+            with self.subTest(case=case), self.assertRaises(ValueError):
+                anchor_text(**case)
+
+
+if __name__ == "__main__":
+    unittest.main()

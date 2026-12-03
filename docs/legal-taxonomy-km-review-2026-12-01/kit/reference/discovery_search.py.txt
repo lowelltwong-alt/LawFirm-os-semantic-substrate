@@ -1,0 +1,135 @@
+"""Offline discovery of source leads; discovery does not verify a free-text claim."""
+from collections import defaultdict
+from evidence_search import day, words, mentions, EXPLICIT_SCOPE, REPRESENTATION, OBSERVED_YEAR
+import re
+
+
+def discover(engine, question, *, as_of, known_by, firm=None, client=None, proceeding=None,
+             requirements=None, request_scope=None, limit=5):
+    as_of, known_by = day(as_of), day(known_by)
+    if limit < 1:
+        raise ValueError('limit must be positive')
+    if any(v is not None and (not isinstance(v, str) or not words(v)) for v in (firm, client, proceeding)):
+        raise ValueError('scope values must be nonempty strings')
+    result = {'status': 'no-supported-match', 'mode': 'discovery', 'release': engine.release,
+              'as_of': as_of, 'known_by': known_by, 'scope': {'firm': firm, 'client': client, 'proceeding': proceeding},
+              'matches': [], 'reason': None,
+              'trust_boundary': 'Discovery results are leads, not verified answers to the question.'}
+    years = OBSERVED_YEAR.findall(question)
+    if len(set(years)) > 1:
+        result.update(status='unavailable', reason='conflicting observed-year constraints')
+        return result
+    if years:
+        known_by = min(known_by, day(f'{years[0]}-12-31'))
+        result['known_by'] = known_by
+    rows = engine._visible(as_of, known_by)
+    if set(words(question)) & {'not', 'except', 'excluding', 'exclude', 'without', 'neither', 'never'}:
+        result.update(status='unavailable', reason='negative or exclusion scope requires explicit supported interpretation')
+        return result
+    # A named visible proceeding is a real restriction; unknown explicitly named proceedings fail closed.
+    mentioned = {r['proceeding'] for r in rows if r['proceeding'] and mentions(words(question), words(r['proceeding']))}
+    if len(mentioned) > 1 or (proceeding and mentioned and words(proceeding) not in {words(x) for x in mentioned}):
+        result.update(status='unavailable', reason='conflicting or multiple proceeding scopes')
+        return result
+    if not proceeding and mentioned:
+        proceeding = next(iter(mentioned))
+    if not proceeding and EXPLICIT_SCOPE.search(question):
+        result.update(status='unavailable', reason='named proceeding is unavailable in this evidence view')
+        return result
+    if proceeding:
+        rows = [r for r in rows if r['proceeding'] and words(r['proceeding']) == words(proceeding)]
+    # Infer no identity from "we". Named identities in the query must match requested explicit scope.
+    named_pairs = {p for r in engine._visible(as_of, known_by) for p in r['roles']
+                   if mentions(words(question), p[0]) and mentions(words(question), p[1])}
+    # Explicit named role statements that cannot be resolved are not silently widened.
+    if re.search(r'\b(?:represented|represents|defended)\s+[A-Z][a-z]+\b', question) and not named_pairs:
+        result.update(status='unavailable', reason='named representation scope is unresolved')
+        return result
+    if named_pairs and re.search(r'\b(?:represented|represents|defended)\s+[A-Z][\w]*(?:\s+[A-Z][\w]*)*\s+and\s+[A-Z]', question):
+        result.update(status='unavailable', reason='multiple named clients require explicit scoped evidence')
+        return result
+    all_pairs = {pair for row in engine._visible(as_of, known_by) for pair in row['roles']}
+    named_firms = {pair[0] for pair in all_pairs if mentions(words(question), pair[0])}
+    named_clients = {pair[1] for pair in all_pairs if mentions(words(question), pair[1])}
+    if len(named_firms) > 1 or len(named_clients) > 1:
+        result.update(status='unavailable', reason='multiple named parties require explicit supported scope')
+        return result
+    if named_firms:
+        selected = next(iter(named_firms))
+        if firm and words(firm) != selected:
+            result.update(status='unavailable', reason='text and explicit firm scopes conflict')
+            return result
+        firm = ' '.join(selected)
+    if named_clients:
+        selected = next(iter(named_clients))
+        if client and words(client) != selected:
+            result.update(status='unavailable', reason='text and explicit client scopes conflict')
+            return result
+        client = ' '.join(selected)
+    if named_pairs and REPRESENTATION.search(question.casefold()):
+        parsed, error = engine._requested_pair(question, engine._visible(as_of, known_by), firm, client)
+        if error or parsed not in named_pairs:
+            result.update(status='unavailable', reason=error or 'representation direction is unresolved')
+            return result
+    if named_pairs:
+        if len(named_pairs) != 1:
+            result.update(status='unavailable', reason='ambiguous named representation scope')
+            return result
+        named = next(iter(named_pairs))
+        if (firm and words(firm) != named[0]) or (client and words(client) != named[1]):
+            result.update(status='unavailable', reason='text and explicit representation scopes conflict')
+            return result
+        firm, client = ' '.join(named[0]), ' '.join(named[1])
+    scope_sources = rows
+    if firm or client:
+        states = defaultdict(set)
+        for r in rows:
+            for pair, proofs in r['roles'].items():
+                if (firm is None or pair[0] == words(firm)) and (client is None or pair[1] == words(client)):
+                    states[(r['engagement'], r['proceeding'], pair)].update(status for status, _ in proofs)
+        eligible = {key for key, status in states.items() if status == {'affirmed'}}
+        eligible_scopes = {(engagement, proc) for engagement, proc, _ in eligible}
+        rows = [r for r in rows if (r['engagement'], r['proceeding']) in eligible_scopes]
+    else:
+        eligible = set()
+    if (requirements is None) != (request_scope is None):
+        raise ValueError('typed requirements and their explicit request_scope must be supplied together')
+    if request_scope is not None and (not isinstance(request_scope, dict) or
+            not all(isinstance(request_scope.get(k), str) and request_scope[k] for k in ('engagement', 'proceeding'))):
+        raise ValueError('request_scope requires engagement and proceeding')
+    iris, ambiguous = engine.resolve(question)
+    # Generic request and legal-work boilerplate alone cannot create a lead.
+    stop = {'a', 'an', 'the', 'and', 'or', 'of', 'in', 'on', 'for', 'to', 'with', 'by', 'at',
+            'who', 'which', 'what', 'where', 'have', 'has', 'had', 'we', 'our', 'i', 'me',
+            'find', 'show', 'search', 'any', 'all', 'that', 'were', 'was', 'is', 'are',
+            'lawyer', 'lawyers', 'attorney', 'attorneys', 'firm', 'counsel', 'matter', 'matters',
+            'case', 'cases', 'work', 'worked', 'experience', 'document', 'documents', 'record', 'records',
+            'defend', 'defended', 'defending', 'represented', 'represent', 'represents', 'representation'}
+    stop.update({'who', 'which', 'what', 'where', 'when', 'how', 'have', 'has', 'had', 'we', 'our', 'i', 'me', 'you', 'your', 'the', 'for', 'and', 'with', 'from', 'about', 'any', 'show', 'find', 'against', 'been', 'this', 'those', 'their', 'they', 'did', 'does', 'can', 'please', 'there'})
+    topical = [token for token in words(question) if token not in stop and len(token) > 1]
+    rank = engine._lexical(' '.join(topical), rows) if topical else []
+    positions = {r['id']: i for i, r in enumerate(rank)}
+    # Include term matches even when the user's wording uses a lexicon alias.
+    ranked = sorted((r for r in rows if r['id'] in positions or iris.intersection(r['terms'])),
+                    key=lambda r: (-(len(iris.intersection(r['terms']))), positions.get(r['id'], len(rank)), r['id']))
+    proof_engine = None
+    if requirements is not None:
+        from matter_proof import MatterProof
+        proof_engine = MatterProof(engine.source_cases)
+    for r in ranked[:limit]:
+        anchors = [anchor for source in scope_sources
+                   if (source['engagement'], source['proceeding']) == (r['engagement'], r['proceeding'])
+                   for pair, proofs in source['roles'].items()
+                   if (r['engagement'], r['proceeding'], pair) in eligible for status, anchor in proofs if status == 'affirmed']
+        hit = {'id': r['id'], 'engagement': r['engagement'], 'proceeding': r['proceeding'],
+               'status': 'lead', 'matched_iris': sorted(iris.intersection(r['terms'])),
+               'representation_evidence': anchors}
+        if proof_engine and (r['engagement'], r['proceeding']) == (request_scope['engagement'], request_scope['proceeding']):
+            hit['typed_proof'] = proof_engine.verify(r['engagement'], r['proceeding'], requirements,
+                                                     as_of=as_of, known_by=known_by)
+            hit['typed_proof_scope'] = 'separate explicit request; does not verify free-text question'
+        result['matches'].append(hit)
+    result['status'] = 'candidates' if result['matches'] else 'no-supported-match'
+    result['ambiguous'] = ambiguous
+    result['scope'] = {'firm': firm, 'client': client, 'proceeding': proceeding}
+    return result

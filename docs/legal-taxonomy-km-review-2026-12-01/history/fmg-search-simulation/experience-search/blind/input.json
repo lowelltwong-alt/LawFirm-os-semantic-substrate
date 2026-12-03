@@ -1,0 +1,1559 @@
+{
+  "schema_version": "blind-v1",
+  "records": [
+    {
+      "id": "R01",
+      "matter_id": "M01",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C01",
+          "type": "organization"
+        },
+        {
+          "id": "O01",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E01",
+        "matter_id": "M01",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P01",
+          "matter_id": "M01",
+          "engagement_id": "E01"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C01",
+        "engagement_id": "E01",
+        "proceeding_id": "P01",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L01"
+      },
+      "allegation": {
+        "id": "A01",
+        "engagement_id": "E01",
+        "proceeding_id": "P01",
+        "target_party_id": "C01",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D01"
+      },
+      "evidence": [
+        {
+          "id": "L01",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D01",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M01: F1 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R02",
+      "matter_id": "M02",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C02",
+          "type": "organization"
+        },
+        {
+          "id": "O02",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E02",
+        "matter_id": "M02",
+        "firm_id": "F1",
+        "start": "2023-01-01",
+        "end_exclusive": "2024-01-01"
+      },
+      "proceedings": [
+        {
+          "id": "P02",
+          "matter_id": "M02",
+          "engagement_id": "E02"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C02",
+        "engagement_id": "E02",
+        "proceeding_id": "P02",
+        "relationship": "client",
+        "start": "2023-01-01",
+        "end_exclusive": "2024-01-01",
+        "state": "affirmed",
+        "evidence_id": "L02"
+      },
+      "allegation": {
+        "id": "A02",
+        "engagement_id": "E02",
+        "proceeding_id": "P02",
+        "target_party_id": "C02",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2023-03-01",
+        "end_exclusive": "2023-12-01",
+        "state": "affirmed",
+        "evidence_id": "D02"
+      },
+      "evidence": [
+        {
+          "id": "L02",
+          "kind": "engagement-record",
+          "known_on": "2023-01-01"
+        },
+        {
+          "id": "D02",
+          "kind": "pleading",
+          "known_on": "2023-03-01"
+        }
+      ],
+      "description": "Synthetic premises matter M02: F1 has a completed engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R03",
+      "matter_id": "M03",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C03",
+          "type": "organization"
+        },
+        {
+          "id": "O03",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E03",
+        "matter_id": "M03",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P03",
+          "matter_id": "M03",
+          "engagement_id": "E03"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C03",
+        "engagement_id": "E03",
+        "proceeding_id": "P03",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L03"
+      },
+      "allegation": {
+        "id": "A03",
+        "engagement_id": "E03",
+        "proceeding_id": "P03",
+        "target_party_id": "O03",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D03"
+      },
+      "evidence": [
+        {
+          "id": "L03",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D03",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M03: F1 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope.",
+      "co_client": {
+        "firm_id": "F1",
+        "client_id": "O03",
+        "engagement_id": "E03",
+        "proceeding_id": "P03"
+      }
+    },
+    {
+      "id": "R04",
+      "matter_id": "M04",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C04",
+          "type": "organization"
+        },
+        {
+          "id": "O04",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E04",
+        "matter_id": "M04",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P04",
+          "matter_id": "M04",
+          "engagement_id": "E04"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C04",
+        "engagement_id": "E04",
+        "proceeding_id": "P04",
+        "relationship": "payer",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L04"
+      },
+      "allegation": {
+        "id": "A04",
+        "engagement_id": "E04",
+        "proceeding_id": "P04",
+        "target_party_id": "C04",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D04"
+      },
+      "evidence": [
+        {
+          "id": "L04",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D04",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M04: F1 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R05",
+      "matter_id": "M05",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C05",
+          "type": "organization"
+        },
+        {
+          "id": "O05",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E05",
+        "matter_id": "M05",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P05",
+          "matter_id": "M05",
+          "engagement_id": "E05"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C05",
+        "engagement_id": "E05",
+        "proceeding_id": "P05",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L05"
+      },
+      "allegation": {
+        "id": "A05",
+        "engagement_id": "E05",
+        "proceeding_id": "P05",
+        "target_party_id": "C05",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D05"
+      },
+      "evidence": [
+        {
+          "id": "L05",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D05",
+          "kind": "pleading",
+          "known_on": "2025-08-01"
+        }
+      ],
+      "description": "Synthetic premises matter M05: F1 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R06",
+      "matter_id": "M06",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C06",
+          "type": "organization"
+        },
+        {
+          "id": "O06",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E06",
+        "matter_id": "M06",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P06",
+          "matter_id": "M06",
+          "engagement_id": "E06"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C06",
+        "engagement_id": "E06",
+        "proceeding_id": "P06",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "disputed",
+        "evidence_id": "L06"
+      },
+      "allegation": {
+        "id": "A06",
+        "engagement_id": "E06",
+        "proceeding_id": "P06",
+        "target_party_id": "C06",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D06"
+      },
+      "evidence": [
+        {
+          "id": "L06",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D06",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M06: F1 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R07",
+      "matter_id": "M07",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C07",
+          "type": "organization"
+        },
+        {
+          "id": "O07",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E07",
+        "matter_id": "M07",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P07",
+          "matter_id": "M07",
+          "engagement_id": "E07"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C07",
+        "engagement_id": "E07",
+        "proceeding_id": "P07",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": "2025-02-01",
+        "state": "affirmed",
+        "evidence_id": "L07"
+      },
+      "allegation": {
+        "id": "A07",
+        "engagement_id": "E07",
+        "proceeding_id": "P07",
+        "target_party_id": "C07",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D07"
+      },
+      "evidence": [
+        {
+          "id": "L07",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D07",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M07: F1 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R08",
+      "matter_id": "M08",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C08",
+          "type": "organization"
+        },
+        {
+          "id": "O08",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E08",
+        "matter_id": "M08",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P08",
+          "matter_id": "M08",
+          "engagement_id": "E08"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C08",
+        "engagement_id": "E08",
+        "proceeding_id": "P08",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L08"
+      },
+      "allegation": {
+        "id": "A08",
+        "engagement_id": "E08",
+        "proceeding_id": "P08",
+        "target_party_id": "C08",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "counterclaim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D08"
+      },
+      "evidence": [
+        {
+          "id": "L08",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D08",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M08: F1 has a active engagement; the counterclaim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R09",
+      "matter_id": "M09",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C09",
+          "type": "organization"
+        },
+        {
+          "id": "O09",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E09",
+        "matter_id": "M09",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P09",
+          "matter_id": "M09",
+          "engagement_id": "E09"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C09",
+        "engagement_id": "E09",
+        "proceeding_id": "P09",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L09"
+      },
+      "allegation": {
+        "id": "A09",
+        "engagement_id": "E09",
+        "proceeding_id": "P09",
+        "target_party_id": "C09",
+        "issue": "slip-fall",
+        "direction": "asserted",
+        "claim_type": "counterclaim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D09"
+      },
+      "evidence": [
+        {
+          "id": "L09",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D09",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M09: F1 has a active engagement; the counterclaim concerning slip-fall is asserted for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R10",
+      "matter_id": "M10",
+      "practice": "employment",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C10",
+          "type": "organization"
+        },
+        {
+          "id": "O10",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E10",
+        "matter_id": "M10",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P10",
+          "matter_id": "M10",
+          "engagement_id": "E10"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C10",
+        "engagement_id": "E10",
+        "proceeding_id": "P10",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L10"
+      },
+      "allegation": {
+        "id": "A10",
+        "engagement_id": "E10",
+        "proceeding_id": "P10",
+        "target_party_id": "C10",
+        "issue": "harassment",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D10"
+      },
+      "evidence": [
+        {
+          "id": "L10",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D10",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic employment matter M10: F1 has a active engagement; the claim concerning harassment is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R11",
+      "matter_id": "M11",
+      "practice": "employment",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C11",
+          "type": "organization"
+        },
+        {
+          "id": "O11",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E11",
+        "matter_id": "M11",
+        "firm_id": "F1",
+        "start": "2023-01-01",
+        "end_exclusive": "2024-01-01"
+      },
+      "proceedings": [
+        {
+          "id": "P11",
+          "matter_id": "M11",
+          "engagement_id": "E11"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C11",
+        "engagement_id": "E11",
+        "proceeding_id": "P11",
+        "relationship": "client",
+        "start": "2023-01-01",
+        "end_exclusive": "2024-01-01",
+        "state": "affirmed",
+        "evidence_id": "L11"
+      },
+      "allegation": {
+        "id": "A11",
+        "engagement_id": "E11",
+        "proceeding_id": "P11",
+        "target_party_id": "C11",
+        "issue": "harassment",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2023-03-01",
+        "end_exclusive": "2023-12-01",
+        "state": "affirmed",
+        "evidence_id": "D11"
+      },
+      "evidence": [
+        {
+          "id": "L11",
+          "kind": "engagement-record",
+          "known_on": "2023-01-01"
+        },
+        {
+          "id": "D11",
+          "kind": "pleading",
+          "known_on": "2023-03-01"
+        }
+      ],
+      "description": "Synthetic employment matter M11: F1 has a completed engagement; the claim concerning harassment is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R12",
+      "matter_id": "M12",
+      "practice": "employment",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C12",
+          "type": "organization"
+        },
+        {
+          "id": "O12",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E12",
+        "matter_id": "M12",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P12",
+          "matter_id": "M12",
+          "engagement_id": "E12"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C12",
+        "engagement_id": "E12",
+        "proceeding_id": "P12",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L12"
+      },
+      "allegation": {
+        "id": "A12",
+        "engagement_id": "E12",
+        "proceeding_id": "P12",
+        "target_party_id": "C12",
+        "issue": "harassment",
+        "direction": "defended",
+        "claim_type": "counterclaim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D12"
+      },
+      "evidence": [
+        {
+          "id": "L12",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D12",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic employment matter M12: F1 has a active engagement; the counterclaim concerning harassment is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R13",
+      "matter_id": "M13",
+      "practice": "employment",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C13",
+          "type": "organization"
+        },
+        {
+          "id": "O13",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E13",
+        "matter_id": "M13",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P13",
+          "matter_id": "M13",
+          "engagement_id": "E13"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C13",
+        "engagement_id": "E13",
+        "proceeding_id": "P13",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L13"
+      },
+      "allegation": {
+        "id": "A13",
+        "engagement_id": "E13",
+        "proceeding_id": "P13",
+        "target_party_id": "C13",
+        "issue": "harassment",
+        "direction": "asserted",
+        "claim_type": "counterclaim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D13"
+      },
+      "evidence": [
+        {
+          "id": "L13",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D13",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic employment matter M13: F1 has a active engagement; the counterclaim concerning harassment is asserted for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R14",
+      "matter_id": "M14",
+      "practice": "transport",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C14",
+          "type": "organization"
+        },
+        {
+          "id": "O14",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E14",
+        "matter_id": "M14",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P14",
+          "matter_id": "M14",
+          "engagement_id": "E14"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C14",
+        "engagement_id": "E14",
+        "proceeding_id": "P14",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L14"
+      },
+      "allegation": {
+        "id": "A14",
+        "engagement_id": "E14",
+        "proceeding_id": "P14",
+        "target_party_id": "C14",
+        "issue": "carrier-selection",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D14"
+      },
+      "evidence": [
+        {
+          "id": "L14",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D14",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic transport matter M14: F1 has a active engagement; the claim concerning carrier-selection is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R15",
+      "matter_id": "M15",
+      "practice": "transport",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C15",
+          "type": "organization"
+        },
+        {
+          "id": "O15",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E15",
+        "matter_id": "M15",
+        "firm_id": "F1",
+        "start": "2023-01-01",
+        "end_exclusive": "2024-01-01"
+      },
+      "proceedings": [
+        {
+          "id": "P15",
+          "matter_id": "M15",
+          "engagement_id": "E15"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C15",
+        "engagement_id": "E15",
+        "proceeding_id": "P15",
+        "relationship": "client",
+        "start": "2023-01-01",
+        "end_exclusive": "2024-01-01",
+        "state": "affirmed",
+        "evidence_id": "L15"
+      },
+      "allegation": {
+        "id": "A15",
+        "engagement_id": "E15",
+        "proceeding_id": "P15",
+        "target_party_id": "C15",
+        "issue": "carrier-selection",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2023-03-01",
+        "end_exclusive": "2023-12-01",
+        "state": "affirmed",
+        "evidence_id": "D15"
+      },
+      "evidence": [
+        {
+          "id": "L15",
+          "kind": "engagement-record",
+          "known_on": "2023-01-01"
+        },
+        {
+          "id": "D15",
+          "kind": "pleading",
+          "known_on": "2023-03-01"
+        }
+      ],
+      "description": "Synthetic transport matter M15: F1 has a completed engagement; the claim concerning carrier-selection is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R16",
+      "matter_id": "M16",
+      "practice": "transport",
+      "parties": [
+        {
+          "id": "F2",
+          "type": "firm"
+        },
+        {
+          "id": "C16",
+          "type": "organization"
+        },
+        {
+          "id": "O16",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E16",
+        "matter_id": "M16",
+        "firm_id": "F2",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P16",
+          "matter_id": "M16",
+          "engagement_id": "E16"
+        }
+      ],
+      "representation": {
+        "firm_id": "F2",
+        "client_id": "C16",
+        "engagement_id": "E16",
+        "proceeding_id": "P16",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L16"
+      },
+      "allegation": {
+        "id": "A16",
+        "engagement_id": "E16",
+        "proceeding_id": "P16",
+        "target_party_id": "C16",
+        "issue": "carrier-selection",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D16"
+      },
+      "evidence": [
+        {
+          "id": "L16",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D16",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic transport matter M16: F2 has a active engagement; the claim concerning carrier-selection is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R17",
+      "matter_id": "M17",
+      "practice": "employment",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C17",
+          "type": "organization"
+        },
+        {
+          "id": "O17",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E17",
+        "matter_id": "M17",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P17",
+          "matter_id": "M17",
+          "engagement_id": "E17"
+        },
+        {
+          "id": "P17-alt",
+          "matter_id": "M17",
+          "engagement_id": "E17"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C17",
+        "engagement_id": "E17",
+        "proceeding_id": "P17",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L17"
+      },
+      "allegation": {
+        "id": "A17",
+        "engagement_id": "E17",
+        "proceeding_id": "P17-alt",
+        "target_party_id": "C17",
+        "issue": "harassment",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D17"
+      },
+      "evidence": [
+        {
+          "id": "L17",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D17",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic employment matter M17: F1 has a active engagement; the claim concerning harassment is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R18",
+      "matter_id": "M18",
+      "practice": "transport",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C18",
+          "type": "organization"
+        },
+        {
+          "id": "O18",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E18",
+        "matter_id": "M18",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P18",
+          "matter_id": "M18",
+          "engagement_id": "E18"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C18",
+        "engagement_id": "E18",
+        "proceeding_id": "P18",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "disputed",
+        "evidence_id": "L18"
+      },
+      "allegation": {
+        "id": "A18",
+        "engagement_id": "E18",
+        "proceeding_id": "P18",
+        "target_party_id": "C18",
+        "issue": "carrier-selection",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D18"
+      },
+      "evidence": [
+        {
+          "id": "L18",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D18",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic transport matter M18: F1 has a active engagement; the claim concerning carrier-selection is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R19",
+      "matter_id": "M19",
+      "practice": "premises",
+      "parties": [
+        {
+          "id": "F2",
+          "type": "firm"
+        },
+        {
+          "id": "C19",
+          "type": "organization"
+        },
+        {
+          "id": "O19",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E19",
+        "matter_id": "M19",
+        "firm_id": "F2",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P19",
+          "matter_id": "M19",
+          "engagement_id": "E19"
+        }
+      ],
+      "representation": {
+        "firm_id": "F2",
+        "client_id": "C19",
+        "engagement_id": "E19",
+        "proceeding_id": "P19",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L19"
+      },
+      "allegation": {
+        "id": "A19",
+        "engagement_id": "E19",
+        "proceeding_id": "P19",
+        "target_party_id": "C19",
+        "issue": "slip-fall",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D19"
+      },
+      "evidence": [
+        {
+          "id": "L19",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D19",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic premises matter M19: F2 has a active engagement; the claim concerning slip-fall is defended for its named target. Fixture facts and IDs control scope."
+    },
+    {
+      "id": "R20",
+      "matter_id": "M20",
+      "practice": "employment",
+      "parties": [
+        {
+          "id": "F1",
+          "type": "firm"
+        },
+        {
+          "id": "C20",
+          "type": "organization"
+        },
+        {
+          "id": "O20",
+          "type": "organization"
+        }
+      ],
+      "engagement": {
+        "id": "E20",
+        "matter_id": "M20",
+        "firm_id": "F1",
+        "start": "2025-01-01",
+        "end_exclusive": null
+      },
+      "proceedings": [
+        {
+          "id": "P20",
+          "matter_id": "M20",
+          "engagement_id": "E20"
+        }
+      ],
+      "representation": {
+        "firm_id": "F1",
+        "client_id": "C20",
+        "engagement_id": "E20",
+        "proceeding_id": "P20",
+        "relationship": "client",
+        "start": "2025-01-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "L20"
+      },
+      "allegation": {
+        "id": "A20",
+        "engagement_id": "E20",
+        "proceeding_id": "P20",
+        "target_party_id": "C20",
+        "issue": "harassment",
+        "direction": "defended",
+        "claim_type": "claim",
+        "start": "2025-02-01",
+        "end_exclusive": null,
+        "state": "affirmed",
+        "evidence_id": "D20"
+      },
+      "evidence": [
+        {
+          "id": "L20",
+          "kind": "engagement-record",
+          "known_on": "2025-01-01"
+        },
+        {
+          "id": "D20",
+          "kind": "pleading",
+          "known_on": "2025-02-01"
+        }
+      ],
+      "description": "Synthetic employment matter M20: F1 has a active engagement; the claim concerning harassment is defended for its named target. Fixture facts and IDs control scope.",
+      "co_client": {
+        "firm_id": "F1",
+        "client_id": "O20",
+        "engagement_id": "E20",
+        "proceeding_id": "P20"
+      }
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "question": "Find F1 slip-and-fall defense experience, including completed engagements.",
+      "firm_id": "F1",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "defended",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q02",
+      "question": "Find F1 completed slip-and-fall defense engagements.",
+      "firm_id": "F1",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "defended",
+      "engagement_state": "completed",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q03",
+      "question": "Find F1 active slip-and-fall defense engagements.",
+      "firm_id": "F1",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "defended",
+      "engagement_state": "active",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q04",
+      "question": "Find F1 slip-and-fall counterclaims defended.",
+      "firm_id": "F1",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "defended",
+      "claim_type": "counterclaim",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q05",
+      "question": "Find F1 slip-and-fall counterclaims asserted on a client’s behalf.",
+      "firm_id": "F1",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "asserted",
+      "claim_type": "counterclaim",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q06",
+      "question": "Find F1 harassment defense experience, including completed engagements.",
+      "firm_id": "F1",
+      "practice": "employment",
+      "issue": "harassment",
+      "direction": "defended",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q07",
+      "question": "Find F1 completed harassment defense engagements.",
+      "firm_id": "F1",
+      "practice": "employment",
+      "issue": "harassment",
+      "direction": "defended",
+      "engagement_state": "completed",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q08",
+      "question": "Find F1 carrier-selection defense experience, including completed engagements.",
+      "firm_id": "F1",
+      "practice": "transport",
+      "issue": "carrier-selection",
+      "direction": "defended",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q09",
+      "question": "Find F2 slip-and-fall defense experience.",
+      "firm_id": "F2",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "defended",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q10",
+      "question": "Find F2 carrier-selection defense experience.",
+      "firm_id": "F2",
+      "practice": "transport",
+      "issue": "carrier-selection",
+      "direction": "defended",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    },
+    {
+      "id": "Q11",
+      "question": "Find F1 slip-and-fall defense experience known by September 2025.",
+      "firm_id": "F1",
+      "practice": "premises",
+      "issue": "slip-fall",
+      "direction": "defended",
+      "engagement_state": "any",
+      "as_of": "2025-09-01",
+      "known_by": "2025-09-01"
+    },
+    {
+      "id": "Q12",
+      "question": "Find F1 harassment counterclaims defended.",
+      "firm_id": "F1",
+      "practice": "employment",
+      "issue": "harassment",
+      "direction": "defended",
+      "claim_type": "counterclaim",
+      "engagement_state": "any",
+      "as_of": "2025-06-30",
+      "known_by": "2025-06-30"
+    }
+  ]
+}

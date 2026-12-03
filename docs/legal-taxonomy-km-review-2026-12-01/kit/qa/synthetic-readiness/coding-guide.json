@@ -1,0 +1,13 @@
+{
+  "purpose": "Small open development check of whether reviewers agree on legally meaningful facets for published decision summaries. These local field values are a QA rubric, not approved SALI identifiers.",
+  "input": "fmg-search-simulation/permutations/public-qa/public-holdout/challenge.json records, passage only",
+  "fields": {
+    "issue": ["defense-duty", "motor-liability", "premises-liability", "professional-negligence", "commercial-contract", "workers-comp-discovery", "unknown"],
+    "deciding_body": ["court", "administrative-board", "unknown"],
+    "decision_effect": ["duty-declared", "interlocutory-motion-denial-upheld", "dismissal-upheld", "summary-judgment-granted-on-claim", "discovery-order-rescinded-and-returned", "unknown"],
+    "beneficiary_of_decided_issue": ["policyholder", "liability-defendant", "commercial-claimant", "compensation-worker", "unknown"],
+    "defense_counsel_retained_by_carrier": ["established", "contradicted", "unknown"],
+    "indemnity_obligation_decided": ["established", "contradicted", "unknown"]
+  },
+  "instructions": "Code only what each passage supports. Beneficiary means the side favored on the specific issue before the adjudicator; it does not imply ultimate success. Use unknown for silence or missing evidence. For each record include a literal passage excerpt supporting your coding and one short explanation of anything ambiguous. Do not look up the cases, use rankings, existing answers, or other reviewers' files."
+}

@@ -1,0 +1,151 @@
+{
+  "fixture_sha256": "a92b9e3fae1e88c1da11d46fe608d7532a8e4b1e588422682d9ceb890e45f762",
+  "key_sha256": "73a348dcd7fbd3ccbbcb4cb8da3a1290af190bdb98ceda6aecc70327787d96e3",
+  "new_6_queries": {
+    "abstentions": 0,
+    "conditional_mutual_information_bits": 0.6416041678685935,
+    "confusion": {
+      "fn": 0,
+      "fp": 0,
+      "tn": 44,
+      "tp": 10
+    },
+    "information_weight": "equal queries; each has same 9-record universe",
+    "precision": 1.0,
+    "queries": [
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.9182958340544893,
+        "query_id": "X1",
+        "tn": 6,
+        "tp": 3
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "X2",
+        "tn": 8,
+        "tp": 1
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "X3",
+        "tn": 8,
+        "tp": 1
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "X4",
+        "tn": 8,
+        "tp": 1
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "X5",
+        "tn": 8,
+        "tp": 1
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.9182958340544893,
+        "query_id": "X6",
+        "tn": 6,
+        "tp": 3
+      }
+    ],
+    "query_coverage": 1.0,
+    "recall": 1.0
+  },
+  "old_4_defense_queries": {
+    "abstentions": 0,
+    "conditional_mutual_information_bits": 0.49197022487101516,
+    "confusion": {
+      "fn": 0,
+      "fp": 1,
+      "tn": 30,
+      "tp": 5
+    },
+    "information_weight": "equal queries; each has same 9-record universe",
+    "precision": 0.8333333333333334,
+    "queries": [
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [
+          "eng-N02"
+        ],
+        "fn": 0,
+        "fp": 1,
+        "query_conditional_information_bits": 0.4581058951571238,
+        "query_id": "O1",
+        "tn": 6,
+        "tp": 2
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "O2",
+        "tn": 8,
+        "tp": 1
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "O3",
+        "tn": 8,
+        "tp": 1
+      },
+      {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "fn": 0,
+        "fp": 0,
+        "query_conditional_information_bits": 0.5032583347756456,
+        "query_id": "O4",
+        "tn": 8,
+        "tp": 1
+      }
+    ],
+    "query_coverage": 1.0,
+    "recall": 1.0
+  },
+  "output_sha256": "76f330bcb7e55f660447ef2fb74e4a54dff76950d637933ae9364ad02c071ca9",
+  "universe_engagements": 9,
+  "warning": "Query sets differ; metrics are not a paired before/after comparison. Old direction mismatch is capability/annotation limitation, not necessarily implementation error."
+}

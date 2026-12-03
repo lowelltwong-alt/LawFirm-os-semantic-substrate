@@ -1,0 +1,506 @@
+{
+  "cases": [
+    {
+      "id": "ce-001",
+      "family": "wind",
+      "engagement": "carrier-analysis",
+      "proceeding": "Pre-suit",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Aster Counsel represented Meridian Mutual. The adjuster requests analysis of a first-party insurance policy claim for wind damage to the roof of a fictional warehouse. Photographs show torn flashing; the engineer has not yet determined when water entered.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Policy Claim",
+          "quote": "insurance policy claim"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Aster Counsel",
+          "client": "Meridian Mutual",
+          "status": "affirmed",
+          "quote": "Aster Counsel represented Meridian Mutual"
+        }
+      ]
+    },
+    {
+      "id": "ce-002",
+      "family": "wind",
+      "engagement": "carrier-analysis",
+      "proceeding": "Pre-suit",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Aster Counsel represented Meridian Mutual. The revised coverage memorandum compares wind-driven rain with the policy water exclusion for the same warehouse. The engineer\u2019s final report is still outstanding.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Aster Counsel",
+          "client": "Meridian Mutual",
+          "status": "affirmed",
+          "quote": "Aster Counsel represented Meridian Mutual"
+        }
+      ]
+    },
+    {
+      "id": "ce-003",
+      "family": "wind",
+      "engagement": "insured-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Birch Counsel represented Oak Wharf LLC. The complaint alleges falling roof material injured a delivery driver at the warehouse. Meridian Mutual retained separate counsel to examine coverage.",
+      "tags": [
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "complaint"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Birch Counsel",
+          "client": "Oak Wharf LLC",
+          "status": "affirmed",
+          "quote": "Birch Counsel represented Oak Wharf LLC"
+        }
+      ]
+    },
+    {
+      "id": "ce-004",
+      "family": "water",
+      "engagement": "property-claim",
+      "proceeding": "Claim investigation",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Aster Counsel represented Flint Harbor Insurance. A burst supply line flooded an unoccupied fictional bakery, and the insurer seeks the date of discovery. The policy and the plumber\u2019s report have not been supplied.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Aster Counsel",
+          "client": "Flint Harbor Insurance",
+          "status": "affirmed",
+          "quote": "Aster Counsel represented Flint Harbor Insurance"
+        }
+      ]
+    },
+    {
+      "id": "ce-005",
+      "family": "water",
+      "engagement": "construction-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Birch Counsel represented Larch Plumbing. The complaint alleges defective installation caused water damage to a bakery. The demand is for repair costs, and no coverage opinion is requested.",
+      "tags": [
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "complaint"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Birch Counsel",
+          "client": "Larch Plumbing",
+          "status": "affirmed",
+          "quote": "Birch Counsel represented Larch Plumbing"
+        }
+      ]
+    },
+    {
+      "id": "ce-006",
+      "family": "tender",
+      "engagement": "carrier-analysis",
+      "proceeding": "Coverage dispute",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Cedar Counsel represented Alder Casualty. The general contractor tendered its defense as an additional insured under a subcontractor\u2019s liability policy. The file includes an endorsement but no executed subcontract.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Cedar Counsel",
+          "client": "Alder Casualty",
+          "status": "affirmed",
+          "quote": "Cedar Counsel represented Alder Casualty"
+        }
+      ]
+    },
+    {
+      "id": "ce-007",
+      "family": "tender",
+      "engagement": "carrier-analysis",
+      "proceeding": "Coverage dispute",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Cedar Counsel represented Alder Casualty. The later coverage memorandum examines the executed subcontract and the additional insured endorsement. It requests the underlying pleadings before reaching a duty-to-defend conclusion.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Cedar Counsel",
+          "client": "Alder Casualty",
+          "status": "affirmed",
+          "quote": "Cedar Counsel represented Alder Casualty"
+        }
+      ]
+    },
+    {
+      "id": "ce-008",
+      "family": "tender",
+      "engagement": "insured-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Dune Counsel represented Summit Builders. A claimant alleges a worker fell while installing glass at a fictional office building. The subcontractor\u2019s carrier received a defense tender, but the outcome is unknown.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Dune Counsel",
+          "client": "Summit Builders",
+          "status": "affirmed",
+          "quote": "Dune Counsel represented Summit Builders"
+        }
+      ]
+    },
+    {
+      "id": "ce-009",
+      "family": "demand",
+      "engagement": "claim-handling",
+      "proceeding": "Pre-suit",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Cedar Counsel represented Lantern Insurance. A claimant submitted a time-limited settlement demand after a collision with its insured driver. The adjuster seeks confirmation of the requested release and available limits; no settlement is recorded.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Cedar Counsel",
+          "client": "Lantern Insurance",
+          "status": "affirmed",
+          "quote": "Cedar Counsel represented Lantern Insurance"
+        }
+      ]
+    },
+    {
+      "id": "ce-010",
+      "family": "demand",
+      "engagement": "insured-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Elm Counsel represented Harbor Parcel. A claimant demanded payment after a loading dock injury. Counsel is investigating liability and has not received the insurance policy.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Elm Counsel",
+          "client": "Harbor Parcel",
+          "status": "affirmed",
+          "quote": "Elm Counsel represented Harbor Parcel"
+        }
+      ]
+    },
+    {
+      "id": "ce-011",
+      "family": "retaliation",
+      "engagement": "employment-defense",
+      "proceeding": "Administrative charge",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Fir Counsel represented Bluefield Foods. An EEOC charge alleges the company terminated an employee after she complained about a supervisor\u2019s conduct. The personnel file does not yet include the decisionmaker\u2019s explanation.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Bluefield Foods",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Bluefield Foods"
+        }
+      ]
+    },
+    {
+      "id": "ce-012",
+      "family": "retaliation",
+      "engagement": "employment-defense",
+      "proceeding": "Administrative charge",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Fir Counsel represented Bluefield Foods. The draft position statement addresses the same EEOC charge and discusses the chronology of complaint and termination. Counsel asks the client to preserve relevant messages.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Bluefield Foods",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Bluefield Foods"
+        }
+      ]
+    },
+    {
+      "id": "ce-013",
+      "family": "accommodation",
+      "engagement": "employment-advice",
+      "proceeding": "Internal advice",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Fir Counsel represented Quiet Mesa Clinics. A nurse requested a modified schedule after a medical restriction, and the employer seeks advice on accommodation discussions. The current record does not establish whether the requested schedule is feasible.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Quiet Mesa Clinics",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Quiet Mesa Clinics"
+        }
+      ]
+    },
+    {
+      "id": "ce-014",
+      "family": "accommodation",
+      "engagement": "employment-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Grove Counsel represented Eastgate Transit. The complaint alleges employment discrimination claims arising from a denied accommodation. The client disputes that the employee requested the particular shift described in the pleading.",
+      "tags": [
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "complaint"
+        },
+        {
+          "facet": "issue",
+          "label": "Employment Discrimination Claims",
+          "quote": "employment discrimination claims"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Grove Counsel",
+          "client": "Eastgate Transit",
+          "status": "affirmed",
+          "quote": "Grove Counsel represented Eastgate Transit"
+        }
+      ]
+    },
+    {
+      "id": "ce-015",
+      "family": "wages",
+      "engagement": "employment-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Fir Counsel represented Willow Markets. Former shift leads allege unpaid overtime under federal wage law. Counsel asks payroll to preserve time records and job descriptions for the relevant period.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Willow Markets",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Willow Markets"
+        }
+      ]
+    },
+    {
+      "id": "ce-016",
+      "family": "wages",
+      "engagement": "commercial-dispute",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Grove Counsel represented Ash Payroll Systems. A customer alleges the software invoice included duplicate service fees. The pleadings do not assert an employee wage claim.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Grove Counsel",
+          "client": "Ash Payroll Systems",
+          "status": "affirmed",
+          "quote": "Grove Counsel represented Ash Payroll Systems"
+        }
+      ]
+    },
+    {
+      "id": "ce-017",
+      "family": "design",
+      "engagement": "professional-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Hollow Counsel represented Reed Studio Architects. A building owner alleges that the architect\u2019s drainage design contributed to ponding at a fictional library. The contractor\u2019s installation records have not been produced.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Hollow Counsel",
+          "client": "Reed Studio Architects",
+          "status": "affirmed",
+          "quote": "Hollow Counsel represented Reed Studio Architects"
+        }
+      ]
+    },
+    {
+      "id": "ce-018",
+      "family": "design",
+      "engagement": "construction-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Iris Counsel represented Stoneway Construction. The same library owner alleges the contractor deviated from drainage plans. Reed Studio Architects is a separate defendant represented by other counsel.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Iris Counsel",
+          "client": "Stoneway Construction",
+          "status": "affirmed",
+          "quote": "Iris Counsel represented Stoneway Construction"
+        }
+      ]
+    },
+    {
+      "id": "ce-019",
+      "family": "incident",
+      "engagement": "incident-response",
+      "proceeding": "Investigation",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Juniper Counsel represented Maple Grove Health. Counsel coordinates forensic review after a vendor reported unauthorized access to a fictional patient portal. The scope of affected information remains under investigation.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Juniper Counsel",
+          "client": "Maple Grove Health",
+          "status": "affirmed",
+          "quote": "Juniper Counsel represented Maple Grove Health"
+        }
+      ]
+    },
+    {
+      "id": "ce-020",
+      "family": "incident",
+      "engagement": "carrier-coverage",
+      "proceeding": "Coverage analysis",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Kestrel Counsel represented Harborline Indemnity. The insurer asks whether notice, business interruption, and privacy liability provisions apply to the portal incident. The policy wording and forensic report are pending.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Kestrel Counsel",
+          "client": "Harborline Indemnity",
+          "status": "affirmed",
+          "quote": "Kestrel Counsel represented Harborline Indemnity"
+        }
+      ]
+    },
+    {
+      "id": "ce-021",
+      "family": "legal-malpractice",
+      "engagement": "professional-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Linden Counsel represented Vale Legal Group. The complaint alleges that a lawyer missed an appellate filing deadline in a fictional commercial case. Counsel is reviewing the docket and the engagement terms before assessing causation.",
+      "tags": [
+        {
+          "facet": "document",
+          "label": "Complaint",
+          "quote": "complaint"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Linden Counsel",
+          "client": "Vale Legal Group",
+          "status": "affirmed",
+          "quote": "Linden Counsel represented Vale Legal Group"
+        }
+      ]
+    },
+    {
+      "id": "ce-022",
+      "family": "appeal",
+      "engagement": "appellate-defense",
+      "proceeding": "Appeal",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "Morrow Counsel represented Riverbend Retail. The notice of appeal follows an adverse trial judgment, and appellate counsel is assessing whether objections were preserved. The trial transcript has not yet been delivered.",
+      "tags": [
+        {
+          "facet": "document",
+          "label": "Notice of Appeal",
+          "quote": "notice of appeal"
+        },
+        {
+          "facet": "document",
+          "label": "Trial Transcript",
+          "quote": "trial transcript"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Morrow Counsel",
+          "client": "Riverbend Retail",
+          "status": "affirmed",
+          "quote": "Morrow Counsel represented Riverbend Retail"
+        }
+      ]
+    },
+    {
+      "id": "ce-023",
+      "family": "civil-rights",
+      "engagement": "public-entity-defense",
+      "proceeding": "Civil action",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "North Counsel represented the fictional City of Bracken. A complaint asserts civil-rights claims arising from a police stop and alleges that city training was inadequate. Counsel requests body-camera recordings and training materials.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North Counsel",
+          "client": "the fictional City of Bracken",
+          "status": "affirmed",
+          "quote": "North Counsel represented the fictional City of Bracken"
+        }
+      ]
+    },
+    {
+      "id": "ce-024",
+      "family": "civil-rights",
+      "engagement": "public-entity-advice",
+      "proceeding": "Internal advice",
+      "effective": "2026-05-01",
+      "observed": "2026-05-04",
+      "access": "public-synthetic",
+      "text": "North Counsel represented the fictional Town of Westmere. Officials requested a review of public meeting procedures after a resident was removed from a council meeting. No lawsuit or insurance coverage position appears in the file.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North Counsel",
+          "client": "the fictional Town of Westmere",
+          "status": "affirmed",
+          "quote": "North Counsel represented the fictional Town of Westmere"
+        }
+      ]
+    }
+  ]
+}

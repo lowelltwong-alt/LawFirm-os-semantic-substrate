@@ -1,0 +1,260 @@
+"""Offline retrieve/select/cite handoff; no vendor API or automatic fact verification.
+
+CLI: python reference/ai_handoff.py retrieve --query QUESTION --result result.json
+     --sources sources.json > handoff.json
+     python reference/ai_handoff.py replay --input handoff.jsonl
+The source registry is caller-supplied; its identities and authorizations must be
+independently maintained. JSONL is one JSON record per line: an envelope record
+followed by zero or more hit records. Replay preserves exactly the same envelope.
+Use HandoffSession.select and cite with a fresh current registry and entitlement date.
+Quotes/anchors establish exact text identity, not authenticity or entailment.
+"""
+import argparse
+import hashlib
+import json
+from datetime import date
+from pathlib import Path
+
+
+def digest(text):
+    return hashlib.sha256(text.encode('utf-8')).hexdigest()
+
+
+def valid_date(value):
+    if not isinstance(value, str) or date.fromisoformat(value).isoformat() != value:
+        raise ValueError('date must be YYYY-MM-DD')
+    return value
+
+
+def source_key(source):
+    return (source['namespace'], source['id'], source['version'], source['sha256'], source['locator'])
+
+
+def registry_index(sources):
+    result = {}
+    for source in sources:
+        for field in ('namespace', 'id', 'version', 'sha256', 'locator', 'text', 'access', 'state', 'effective', 'observed'):
+            if not isinstance(source.get(field), str) or not source[field]:
+                raise ValueError('missing source field: ' + field)
+        if source['sha256'] != digest(source['text']):
+            raise ValueError('source digest mismatch')
+        if source['access'] not in ('authorized', 'restricted') or source['state'] not in ('active', 'revoked', 'superseded'):
+            raise ValueError('invalid source access or state')
+        valid_date(source['effective']); valid_date(source['observed'])
+        if source.get('until') is not None and valid_date(source['until']) <= source['effective']:
+            raise ValueError('invalid source interval')
+        identity = (source['namespace'], source['id'])
+        if identity in result:
+            raise ValueError('duplicate current source identity')
+        result[identity] = source
+        for field in ('permission_from', 'permission_until'):
+            if source.get(field) is not None:
+                valid_date(source[field])
+    return result
+
+
+def authorized(source, as_of, known_by, now):
+    valid_date(now)
+    return ((source.get('permission_from') is None or source['permission_from'] <= now)
+            and (source.get('permission_until') is None or now < source['permission_until'])
+            and source['access'] == 'authorized' and source['state'] == 'active'
+            and source['effective'] <= as_of and source['observed'] <= known_by
+            and (source.get('until') is None or as_of < source['until']))
+
+
+def retrieve(query, result, sources, namespace, *, now):
+    """Adapt an offline search result; all hits are leads, including typed proof."""
+    if not isinstance(query, str) or not query or not namespace:
+        raise ValueError('original query and source namespace required')
+    as_of, known_by = valid_date(result['as_of']), valid_date(result['known_by'])
+    index = registry_index(sources)
+    hits = []
+    seen = set()
+    for match in result['matches']:
+        identity = (namespace, match['id'])
+        source = index.get(identity)
+        if source is None or not authorized(source, as_of, known_by, now):
+            raise ValueError('search hit missing an authorized current source')
+        if identity in seen:
+            raise ValueError('duplicate search hit')
+        seen.add(identity)
+        hits.append({'source': {k: source[k] for k in ('namespace', 'id', 'version', 'sha256', 'locator')},
+                     'status': 'lead', 'result': clean_hit(match, index, namespace, as_of, known_by, now)})
+    return {'contract': 'offline-ai-handoff-v1', 'query': query,
+            'search': clean_search(result),
+            'as_of': as_of, 'known_by': known_by, 'hits': hits}
+
+
+def to_jsonl(handoff):
+    envelope = {k: v for k, v in handoff.items() if k != 'hits'}
+    return '\n'.join(json.dumps(x, ensure_ascii=False, sort_keys=True) for x in
+                     [{'type': 'envelope', 'value': envelope}] +
+                     [{'type': 'hit', 'value': hit} for hit in handoff['hits']]) + '\n'
+
+
+def from_jsonl(text):
+    rows = [json.loads(line) for line in text.splitlines() if line.strip()]
+    if not rows or rows[0].get('type') != 'envelope' or any(r.get('type') != 'hit' for r in rows[1:]):
+        raise ValueError('invalid replay records')
+    envelope = rows[0]['value']
+    if envelope.get('contract') != 'offline-ai-handoff-v1' or 'hits' in envelope:
+        raise ValueError('invalid replay envelope')
+    return {**envelope, 'hits': [r['value'] for r in rows[1:]]}
+
+
+def clean_search(result):
+    out = {k: result[k] for k in ('status', 'mode', 'release', 'source_sha256', 'reason', 'query_iris') if k in result}
+    if isinstance(result.get('scope'), dict):
+        out['scope'] = {k: result['scope'][k] for k in ('firm', 'client', 'proceeding') if k in result['scope']}
+    if isinstance(result.get('requested_facts'), list):
+        out['requested_facts'] = [{k: f[k] for k in ('facet', 'label') if k in f} for f in result['requested_facts']]
+    return out
+
+
+def _anchor(anchor):
+    return {k: anchor[k] for k in ('source_id', 'source_sha256', 'start', 'end', 'quote_sha256', 'span_id') if k in anchor}
+
+
+def checked_anchor(anchor, index, namespace, as_of, known_by, now):
+    source = index.get((namespace, anchor.get('source_id')))
+    start, end = anchor.get('start'), anchor.get('end')
+    if (source is None or not authorized(source, as_of, known_by, now)
+        or anchor.get('source_sha256') != source['sha256'] or isinstance(start, bool)
+        or isinstance(end, bool) or not isinstance(start, int) or not isinstance(end, int)
+        or start < 0 or end <= start or end > len(source['text'])
+        or digest(source['text'][start:end]) != anchor.get('quote_sha256')):
+        raise ValueError('invalid or unauthorized proof anchor')
+    canonical = json.dumps(['evidence-span-v1', source['id'], source['sha256'], start, end, anchor['quote_sha256']], ensure_ascii=True, separators=(',', ':'))
+    if anchor.get('span_id') != digest(canonical):
+        raise ValueError('invalid canonical span id')
+    return _anchor(anchor)
+
+
+def clean_hit(match, index, namespace, as_of, known_by, now):
+    """Export known structural fields, never arbitrary result or source fields."""
+    out = {k: match[k] for k in ('id', 'engagement', 'proceeding', 'score', 'matched_iris', 'observed', 'effective') if k in match}
+    out['representation_evidence'] = []
+    for anchor in match.get('representation_evidence', []):
+        checked = checked_anchor(anchor, index, namespace, as_of, known_by, now)
+        src = index[(namespace, anchor['source_id'])]
+        out['representation_evidence'].append({'source': {k: src[k] for k in ('namespace', 'id', 'version', 'sha256', 'locator')}, 'anchor': checked})
+    proof = match.get('typed_proof')
+    if isinstance(proof, dict) and 'requirements' in proof:
+        details = []
+        for detail in proof['requirements']:
+            req = detail.get('requirement', {})
+            entry = {'requirement': {k: req[k] for k in ('type', 'subject', 'resource', 'key', 'value') if k in req},
+                     'status': detail.get('status'), 'evidence': []}
+            for ev in detail.get('evidence', []):
+                src = index.get((namespace, ev.get('source_id')))
+                anchor = ev.get('anchor', {})
+                if (src is None or anchor.get('source_id') != ev.get('source_id') or ev.get('source_version') != src['version'] or
+                    anchor.get('source_sha256') != src['sha256'] or not authorized(src, as_of, known_by, now)):
+                    raise ValueError('typed proof source is stale or unauthorized')
+                entry['evidence'].append({'source': {k: src[k] for k in ('namespace', 'id', 'version', 'sha256', 'locator')},
+                    'assertion': {k: ev.get('assertion', {}).get(k) for k in ('type', 'subject', 'resource', 'key', 'value')},
+                    'assertion_status': ev.get('assertion_status'), 'anchor': checked_anchor(anchor, index, namespace, as_of, known_by, now)})
+            details.append(entry)
+        out['typed_proof'] = {k: proof[k] for k in ('status', 'engagement', 'proceeding', 'as_of', 'known_by', 'op', 'subject') if k in proof}
+        out['typed_proof']['requirements'] = details
+        out['typed_proof_scope'] = 'separate explicit request; does not verify free-text question'
+    return out
+
+
+class HandoffSession:
+    """Trusted in-process authority; portable JSON alone grants no selection rights.
+
+    Construct from an authoritative retrieval and registry. Replay must match that
+    retrieval exactly. Handles are process-local capabilities and cannot be fabricated
+    from exported JSON. A fresh registry and current entitlement date are required at
+    selection and citation. Callers own identity, permission and clock authenticity.
+    """
+    def __init__(self, query, result, sources, namespace, *, now):
+        self._handoff = retrieve(query, result, sources, namespace, now=now)
+        self._issued = {}
+        self._hits = {source_key(hit['source']): hit for hit in self._handoff['hits']}
+
+    def export(self, current_sources, *, now):
+        current = registry_index(current_sources)
+        self._check_dependencies(self._hits, current, now)
+        return json.loads(json.dumps(self._handoff))
+
+    def select(self, replay, identities, current_sources, *, now):
+        if replay != self._handoff:
+            raise ValueError('replay differs from authoritative retrieval')
+        current = registry_index(current_sources)
+        as_of, known_by = replay['as_of'], replay['known_by']
+        hits = self._hits
+        keys = [source_key(identity) for identity in identities]
+        if len(set(keys)) != len(keys):
+            raise ValueError('duplicate selections')
+        for key in keys:
+            source = current.get(key[:2])
+            if key not in hits or source is None or source_key(source) != key or not authorized(source, as_of, known_by, now):
+                raise ValueError('selection is stale, unauthorized, or not retrieved')
+        self._check_dependencies(keys, current, now)
+        handle = object()
+        self._issued[handle] = tuple(keys)
+        return handle
+
+    def _check_dependencies(self, keys, current, now):
+        as_of, known_by = self._handoff['as_of'], self._handoff['known_by']
+        for key in keys:
+            source = current.get(key[:2])
+            if source is None or source_key(source) != key or not authorized(source, as_of, known_by, now):
+                raise ValueError('hit source is stale or unauthorized')
+            hit = self._hits[key]
+            dependencies = list(hit['result'].get('representation_evidence', []))
+            proof = hit['result'].get('typed_proof', {})
+            for requirement in proof.get('requirements', []):
+                dependencies.extend(requirement.get('evidence', []))
+            for dependency in dependencies:
+                expected = source_key(dependency['source'])
+                source = current.get(expected[:2])
+                if source is None or source_key(source) != expected or not authorized(source, as_of, known_by, now):
+                    raise ValueError('proof dependency is stale or unauthorized')
+                checked_anchor(dependency['anchor'], current, expected[0], as_of, known_by, now)
+
+    def cite(self, handle, identity, start, end, current_sources, *, now):
+        key = source_key(identity)
+        if handle not in self._issued or key not in self._issued[handle]:
+            raise ValueError('citation source was not selected by this session')
+        current = registry_index(current_sources)
+        self._check_dependencies(self._issued[handle], current, now)
+        source = current.get(key[:2])
+        if source is None or source_key(source) != key or not authorized(source, self._handoff['as_of'], self._handoff['known_by'], now):
+            raise ValueError('citation source is stale or no longer authorized')
+        if (isinstance(start, bool) or isinstance(end, bool) or not isinstance(start, int)
+                or not isinstance(end, int) or start < 0 or end <= start or end > len(source['text'])):
+            raise ValueError('invalid citation span')
+        quote = source['text'][start:end]
+        return {'source': dict(identity), 'start': start, 'end': end,
+                'quote_sha256': digest(quote), 'status': 'source-text-only'}
+
+
+def generated_text(text, citations):
+    """A citation cannot automatically verify generated prose or entailment."""
+    return {'text': text, 'citations': citations, 'status': 'unverified'}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest='command', required=True)
+    p = sub.add_parser('retrieve'); p.add_argument('--query', required=True); p.add_argument('--result', required=True)
+    p.add_argument('--sources', required=True); p.add_argument('--namespace', required=True); p.add_argument('--now', required=True)
+    p = sub.add_parser('replay'); p.add_argument('--input', required=True)
+    args = parser.parse_args()
+    try:
+        if args.command == 'retrieve':
+            result = json.loads(Path(args.result).read_text(encoding='utf-8'))
+            sources = json.loads(Path(args.sources).read_text(encoding='utf-8'))
+            output = retrieve(args.query, result, sources, args.namespace, now=args.now)
+        else:
+            output = from_jsonl(Path(args.input).read_text(encoding='utf-8'))
+        print(json.dumps(output, ensure_ascii=False, indent=2))
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        parser.exit(1, f'Invalid handoff: {exc}\n')
+
+
+if __name__ == '__main__':
+    main()

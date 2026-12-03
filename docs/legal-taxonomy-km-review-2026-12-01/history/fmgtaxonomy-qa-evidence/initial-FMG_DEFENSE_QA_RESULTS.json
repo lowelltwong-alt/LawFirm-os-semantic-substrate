@@ -1,0 +1,675 @@
+{
+  "run_type": "Design conformance and repository inventory, not a production validator or independent benchmark",
+  "command": [
+    "python",
+    "-B",
+    "run_fmg_defense_design_qa.py"
+  ],
+  "head": "54bdb2ac5261d5626e3fa946a2c18ff2b677ea08",
+  "input_sha256": "94ce3219171111d45a4aeb8bf4deabb022f2e575906394a681f22d7cad1b6112",
+  "runner_sha256": "97748e6541c89b4ae8cf9db46d8f24ca609ac5a1fefd6edd07ea0b23b8d4e20f",
+  "taxonomy_sha256": "9b4630a99b81c95f8dc5cb1c3a71e47d074c31d3f525b79c514b6eb5b7ef0e74",
+  "drafts_sha256": {
+    "LAWFIRM_REFERENCE_TAXONOMY_DESIGN_REVIEW.md": "ee7138e697dcbe310b30274279699007d3d6ce54082ed29871f231ae5c60e2f7",
+    "LAWFIRM_REFERENCE_TAXONOMY_DESIGN_REVIEW.revised-draft.md": "2101c73a52f6dddc89894e44cd0b533c14e43cc454757f129ddc5203bf6e9695"
+  },
+  "worktree_status_before": [
+    "## codex/legal-taxonomy-20261020"
+  ],
+  "worktree_status_after": [
+    "## codex/legal-taxonomy-20261020"
+  ],
+  "cases": 32,
+  "case_families": 26,
+  "passed": 48,
+  "failed": 2,
+  "checks": [
+    {
+      "id": "public-concept-count",
+      "kind": "public repo",
+      "expected": 23,
+      "actual": 23,
+      "passed": true
+    },
+    {
+      "id": "public-PracticeArea-direct-children",
+      "kind": "public repo",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "public-MatterType-direct-children",
+      "kind": "public repo",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "public-RiskClass-direct-children",
+      "kind": "public repo",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "directory-counts",
+      "kind": "public directory",
+      "expected": {
+        "practice area": 13,
+        "team": 36
+      },
+      "actual": {
+        "practice area": 13,
+        "team": 36
+      },
+      "passed": true
+    },
+    {
+      "id": "source-case-ids-unique",
+      "kind": "control",
+      "expected": 32,
+      "actual": 32,
+      "passed": true
+    },
+    {
+      "id": "premises_defense",
+      "kind": "design sketch",
+      "expected": [
+        "T01"
+      ],
+      "actual": [
+        "T01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "premises_defense-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "T01"
+      ],
+      "actual": [
+        "T01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "coverage_litigation",
+      "kind": "design sketch",
+      "expected": [
+        "C01",
+        "C04"
+      ],
+      "actual": [
+        "C01",
+        "C04"
+      ],
+      "passed": true
+    },
+    {
+      "id": "coverage_litigation-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "C01",
+        "C04"
+      ],
+      "actual": [
+        "C01",
+        "C04"
+      ],
+      "passed": true
+    },
+    {
+      "id": "our_insurer_clients",
+      "kind": "design sketch",
+      "expected": [
+        "C02",
+        "C03",
+        "C04",
+        "R01",
+        "Y02"
+      ],
+      "actual": [
+        "C02",
+        "C03",
+        "C04",
+        "R01",
+        "Y02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "our_insurer_clients-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "C02",
+        "C03",
+        "C04",
+        "R01",
+        "Y02"
+      ],
+      "actual": [
+        "C02",
+        "C03",
+        "C04",
+        "R01",
+        "Y02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "insurer_instructed_defense",
+      "kind": "design sketch",
+      "expected": [
+        "E01",
+        "P01"
+      ],
+      "actual": [
+        "E01",
+        "P01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "insurer_instructed_defense-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "E01",
+        "P01"
+      ],
+      "actual": [
+        "E01",
+        "P01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "insurer_paid_defense",
+      "kind": "design sketch",
+      "expected": [
+        "M01",
+        "P02",
+        "T01",
+        "T02",
+        "X01"
+      ],
+      "actual": [
+        "M01",
+        "P02",
+        "T01",
+        "T02",
+        "X01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "insurer_paid_defense-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "M01",
+        "P02",
+        "T01",
+        "T02",
+        "X01"
+      ],
+      "actual": [
+        "M01",
+        "P02",
+        "T01",
+        "T02",
+        "X01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "presuit_first_party_property_our_insurer",
+      "kind": "design sketch",
+      "expected": [
+        "C03"
+      ],
+      "actual": [
+        "C03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "presuit_first_party_property_our_insurer-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "C03"
+      ],
+      "actual": [
+        "C03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bodily_injury_defense",
+      "kind": "design sketch",
+      "expected": [
+        "D01",
+        "H01",
+        "T01",
+        "T04",
+        "T05"
+      ],
+      "actual": [
+        "D01",
+        "H01",
+        "T01",
+        "T04",
+        "T05"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bodily_injury_defense-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "D01",
+        "H01",
+        "T01",
+        "T04",
+        "T05"
+      ],
+      "actual": [
+        "D01",
+        "H01",
+        "T01",
+        "T04",
+        "T05"
+      ],
+      "passed": true
+    },
+    {
+      "id": "known_coverage_outcome",
+      "kind": "design sketch",
+      "expected": [
+        "C04"
+      ],
+      "actual": [
+        "C04"
+      ],
+      "passed": true
+    },
+    {
+      "id": "known_coverage_outcome-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "C04"
+      ],
+      "actual": [
+        "C04"
+      ],
+      "passed": true
+    },
+    {
+      "id": "coverage_denial_position",
+      "kind": "design sketch",
+      "expected": [
+        "C03"
+      ],
+      "actual": [
+        "C03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "coverage_denial_position-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "C03"
+      ],
+      "actual": [
+        "C03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "trucking_client_defense",
+      "kind": "design sketch",
+      "expected": [
+        "T02"
+      ],
+      "actual": [
+        "T02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "trucking_client_defense-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "T02"
+      ],
+      "actual": [
+        "T02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "class_actions",
+      "kind": "design sketch",
+      "expected": [
+        "E02",
+        "M01"
+      ],
+      "actual": [
+        "E02",
+        "M01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "class_actions-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "E02",
+        "M01"
+      ],
+      "actual": [
+        "E02",
+        "M01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "appeal_with_civil_rights",
+      "kind": "design sketch",
+      "expected": [
+        "G01"
+      ],
+      "actual": [
+        "G01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "appeal_with_civil_rights-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "G01"
+      ],
+      "actual": [
+        "G01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nondefense_roles",
+      "kind": "design sketch",
+      "expected": [
+        "A01",
+        "A02",
+        "A03",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "E02",
+        "G01",
+        "G03",
+        "R01",
+        "T06",
+        "Y01",
+        "Y02"
+      ],
+      "actual": [
+        "A01",
+        "A02",
+        "A03",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "E02",
+        "G03",
+        "R01",
+        "T06",
+        "Y01",
+        "Y02"
+      ],
+      "passed": false
+    },
+    {
+      "id": "nondefense_roles-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "A01",
+        "A02",
+        "A03",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "E02",
+        "G01",
+        "G03",
+        "R01",
+        "T06",
+        "Y01",
+        "Y02"
+      ],
+      "actual": [
+        "A01",
+        "A02",
+        "A03",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "E02",
+        "G03",
+        "R01",
+        "T06",
+        "Y01",
+        "Y02"
+      ],
+      "passed": false
+    },
+    {
+      "id": "one_loss_hotel_defense_vs_coverage",
+      "kind": "design sketch",
+      "expected": [
+        "C01",
+        "T01"
+      ],
+      "actual": [
+        "C01",
+        "T01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "one_loss_hotel_defense_vs_coverage-reverse-input",
+      "kind": "order replay",
+      "expected": [
+        "C01",
+        "T01"
+      ],
+      "actual": [
+        "C01",
+        "T01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "payer-as-client",
+      "kind": "negative injection",
+      "expected": [
+        "T01"
+      ],
+      "actual": [
+        "T01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "outside-counsel-as-our-firm",
+      "kind": "negative injection",
+      "expected": [
+        "C01"
+      ],
+      "actual": [
+        "C01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "payer-as-instructor",
+      "kind": "negative injection",
+      "expected": [
+        "T01"
+      ],
+      "actual": [
+        "T01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "silence-as-presuit",
+      "kind": "negative injection",
+      "expected": [
+        "C02"
+      ],
+      "actual": [
+        "C02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "silence-as-harm",
+      "kind": "negative injection",
+      "expected": [
+        "T02"
+      ],
+      "actual": [
+        "T02"
+      ],
+      "passed": true
+    },
+    {
+      "id": "reservation-as-outcome",
+      "kind": "negative injection",
+      "expected": [
+        "C01"
+      ],
+      "actual": [
+        "C01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "denial-position-as-outcome",
+      "kind": "negative injection",
+      "expected": [
+        "C03"
+      ],
+      "actual": [
+        "C03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "incident-industry-as-client-industry",
+      "kind": "negative injection",
+      "expected": [
+        "T03"
+      ],
+      "actual": [
+        "T03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mass-tort-as-class",
+      "kind": "negative injection",
+      "expected": [
+        "T05"
+      ],
+      "actual": [
+        "T05"
+      ],
+      "passed": true
+    },
+    {
+      "id": "coverage-as-underlying-defense",
+      "kind": "negative injection",
+      "expected": [
+        "C01"
+      ],
+      "actual": [
+        "C01"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remove-negative-filing-fact",
+      "kind": "control",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "remove-negative-filing-fact-date",
+      "kind": "control",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "reject-every-record-exposes-misses",
+      "kind": "negative injection",
+      "expected": [
+        "C03"
+      ],
+      "actual": [
+        "C03"
+      ],
+      "passed": true
+    },
+    {
+      "id": "compound-exact-match-chain-leaks",
+      "kind": "negative injection",
+      "expected": [
+        "payer:insurer",
+        "stage:filed"
+      ],
+      "actual": [
+        "payer:insurer",
+        "stage:filed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "compound-component-records-avoid-equivalence",
+      "kind": "control",
+      "expected": [
+        "service:defense"
+      ],
+      "actual": [
+        "service:defense"
+      ],
+      "passed": true
+    },
+    {
+      "id": "read-only-worktree-status",
+      "kind": "control",
+      "expected": [
+        "## codex/legal-taxonomy-20261020"
+      ],
+      "actual": [
+        "## codex/legal-taxonomy-20261020"
+      ],
+      "passed": true
+    }
+  ],
+  "limits": [
+    "Structured analyst-tagged inputs",
+    "No automatic matter classification or repository SHACL coverage claim",
+    "No held-out legal labels",
+    "No comparison against SALI as a working classifier",
+    "No timing or real intake evidence"
+  ]
+}

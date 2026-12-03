@@ -1,0 +1,51 @@
+{
+  "description": "Six neutral paraphrased public decision evidence units; classify only what each passage supports. Unknown means not established by passage. A defendant with counsel does not establish insurer engagement.",
+  "records": [
+    {
+      "id": "R8Q2",
+      "passage": "A property policyholder requested a defense after neighbors alleged a tree nuisance and diminution of property value. The insurer denied the request. In the later declaratory action the court concluded that the insurer had a duty to defend."
+    },
+    {
+      "id": "K4M7",
+      "passage": "A delivery truck backing across traffic toward a garage contacted another vehicle. The injured driver sued the truck owner and driver. Counsel appeared for the defendants; an appellate court affirmed denial of the plaintiff’s motion on comparative fault."
+    },
+    {
+      "id": "T9B3",
+      "passage": "An injured person sued a residential property owner after allegedly slipping on a wet interior staircase. The owner moved for summary judgment and the appellate court affirmed dismissal."
+    },
+    {
+      "id": "V2J8",
+      "passage": "An estate brought a medical malpractice and wrongful death action against a hospital and treating physicians. The defendants separately moved for summary judgment; the appellate court affirmed the dismissals."
+    },
+    {
+      "id": "H6N1",
+      "passage": "A buyer alleged it paid for two orders of testing kits that were not delivered and was not fully refunded. The buyer sued for breach of contract; an appellate court reversed and granted summary judgment on the contract claims."
+    },
+    {
+      "id": "P3D5",
+      "passage": "A worker sought reconsideration of a workers’ compensation judge’s discovery order concerning disclosure of the employer’s insurer. The appeals board held additional information about liable entities and policies must be disclosed, rescinded the order and returned the matter for further proceedings."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "Q1",
+      "text": "Which records describe an insurer duty-to-defend or coverage dispute? Identify the relevant parties and do not infer indemnity."
+    },
+    {
+      "id": "Q2",
+      "text": "Which records describe a liability defendant represented by counsel, and can insurer engagement be established?"
+    },
+    {
+      "id": "Q3",
+      "text": "Which records concern personal-injury tort allegations without an established insurer coverage dispute?"
+    },
+    {
+      "id": "Q4",
+      "text": "Which records describe a workers’ compensation agency proceeding, and what procedural issue is decided?"
+    },
+    {
+      "id": "Q5",
+      "text": "Which records describe a commercial contract dispute over delivery, rather than an insurance coverage determination?"
+    }
+  ]
+}

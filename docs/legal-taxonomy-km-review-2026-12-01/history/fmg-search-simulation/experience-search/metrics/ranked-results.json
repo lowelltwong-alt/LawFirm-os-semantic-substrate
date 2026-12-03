@@ -1,0 +1,8219 @@
+{
+  "bootstrap": {
+    "hit1_lower": {
+      "mean_delta": 0.05442176870748299,
+      "percentile_95": [
+        0.02040816326530612,
+        0.09523809523809523
+      ],
+      "resamples": 5000,
+      "unit": "query, paired"
+    },
+    "hit5_lower": {
+      "mean_delta": 0.047619047619047616,
+      "percentile_95": [
+        0.013605442176870748,
+        0.08163265306122448
+      ],
+      "resamples": 5000,
+      "unit": "query, paired"
+    },
+    "p5_lower": {
+      "mean_delta": 0.019047619047619046,
+      "percentile_95": [
+        0.009523809523809523,
+        0.02993197278911565
+      ],
+      "resamples": 5000,
+      "unit": "query, paired"
+    }
+  },
+  "confirmed_changes": {
+    "hit1_lower": {
+      "gains": 8,
+      "losses": 0,
+      "ties": 139
+    },
+    "hit5_lower": {
+      "gains": 7,
+      "losses": 0,
+      "ties": 140
+    },
+    "p5_lower": {
+      "gains": 13,
+      "losses": 0,
+      "ties": 134
+    }
+  },
+  "n": 147,
+  "overlap": {
+    "identical_order": 61,
+    "mean_shared_top5": 4.462585034013605,
+    "same_set": 85
+  },
+  "per_query": [
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m8a11327",
+          "me6aae6f",
+          "m881033f",
+          "m98322db",
+          "m7269bee"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q007ec8f",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Find a patient's claim alleging negligent diagnosis by a treating physician.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m8a11327",
+          "m98322db",
+          "m7269bee",
+          "me6aae6f",
+          "m2bd2423"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3178fb0",
+          "m44c5434",
+          "m5e26219",
+          "m2badce8",
+          "m976aa09"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q05e6050",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Find an appellate engagement where our client defended at trial but is now the appellant.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m44c5434",
+          "m5e26219",
+          "m3178fb0",
+          "m2badce8",
+          "m976aa09"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1031dc0",
+          "m224352e",
+          "mf1793c9",
+          "m0706c13",
+          "m9f5cf60"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q062368b",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Has anyone handled defective product injury defense?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1031dc0",
+          "m224352e",
+          "m0706c13",
+          "m9f5cf60",
+          "mf1793c9"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5af43e5",
+          "m0706c13",
+          "m7ee6326",
+          "m653efd2",
+          "me51e285"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "uncertain",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q07cc3a7",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Has anyone handled benefit administration advice?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5af43e5",
+          "m0706c13",
+          "m7ee6326",
+          "m653efd2",
+          "me51e285"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "uncertain",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5af43e5",
+          "m0706c13",
+          "me5ad8ff",
+          "ma533d04",
+          "m7ee6326"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q0846146",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Has anyone handled employee benefit plan disputes?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5af43e5",
+          "m0706c13",
+          "me5ad8ff",
+          "ma533d04",
+          "m7ee6326"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b2980d",
+          "m017d7d8",
+          "m90ab934",
+          "m7e68679",
+          "mf94514d"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q0b6c696",
+      "overlap_at_5": 5,
+      "pool": "p13.json",
+      "question": "Find a trucking company's defense of a serious collision claim involving its driver.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b2980d",
+          "m017d7d8",
+          "m90ab934",
+          "m7e68679",
+          "mf94514d"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9d64840",
+          "mc0de495",
+          "m788d2d7",
+          "meb7530d",
+          "m160baee"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q0b73003",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Which workplace-safety matters involve repeated employee reports of an unguarded machine before a serious injury?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9d64840",
+          "mc0de495",
+          "m788d2d7",
+          "meb7530d",
+          "m160baee"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m23d1982",
+          "m679aaba",
+          "m15b2612",
+          "md8f183f",
+          "mf88d52d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q0bb5871",
+      "overlap_at_5": 5,
+      "pool": "p05.json",
+      "question": "Which disputes allege a cloud provider failed contractual uptime commitments, causing a customer's business interruption?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m23d1982",
+          "m15b2612",
+          "m679aaba",
+          "md8f183f",
+          "mf88d52d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5108ada",
+          "me9af323",
+          "m7b04167",
+          "m8184ec0",
+          "m8363321"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q0c6288b",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Who represented a hospitality business facing a civil trafficking allegation?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5108ada",
+          "me9af323",
+          "m7b04167",
+          "m8184ec0",
+          "m8363321"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdf98953",
+          "m50383ba",
+          "m9f5cf60",
+          "mf7a7870",
+          "m90ab934"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "uncertain",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q0f94ad4",
+      "overlap_at_5": 4,
+      "pool": "p12.json",
+      "question": "Find a hotel defense of a guest's serious slip-and-fall injury claim.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdf98953",
+          "m9f5cf60",
+          "m50383ba",
+          "m90ab934",
+          "meb7530d"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9f5cf60",
+          "m466d429",
+          "mf2ba7c7",
+          "ma307548",
+          "m84a8ffe"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q107c3cb",
+      "overlap_at_5": 4,
+      "pool": "p12.json",
+      "question": "Find a liability defense engagement, rather than the insurer's separate coverage dispute about the same loss.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m466d429",
+          "mf2ba7c7",
+          "ma307548",
+          "m84a8ffe",
+          "mbac6b9d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m33aeb32",
+          "m0706c13",
+          "m9ebcd4a",
+          "ma21f32f",
+          "m7269bee"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q1093ecf",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Has anyone handled prepublication legal review?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m33aeb32",
+          "m0706c13",
+          "m9ebcd4a",
+          "ma21f32f",
+          "m7269bee"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m07378f8",
+          "m1d20925",
+          "m41ca140",
+          "m7ee6326",
+          "m976aa09"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q10d646c",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Which engagements advise a county on tax-increment financing for a brownfield redevelopment project?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m07378f8",
+          "m1d20925",
+          "m41ca140",
+          "m7ee6326",
+          "m976aa09"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mab087da",
+          "m0706c13",
+          "md972d2e",
+          "m135c436",
+          "me538ea5"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q124c477",
+      "overlap_at_5": 3,
+      "pool": "p03.json",
+      "question": "Has anyone handled representations and warranties insurance coverage advice?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mab087da",
+          "m0706c13",
+          "m9f811f8",
+          "mbac6b9d",
+          "md972d2e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "me6aae6f",
+          "m6b36075",
+          "md92a3cf",
+          "m5666aaf",
+          "m5108ada"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q127aa58",
+      "overlap_at_5": 5,
+      "pool": "p08.json",
+      "question": "Find a post-surgical malpractice claim alleging clinicians failed to diagnose an infection before discharge.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "me6aae6f",
+          "m6b36075",
+          "md92a3cf",
+          "m5666aaf",
+          "m5108ada"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "meec5fc7",
+          "m135c436",
+          "m38c93f1",
+          "m871c14e",
+          "madf6260"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q12d9419",
+      "overlap_at_5": 3,
+      "pool": "p02.json",
+      "question": "Find an unpaid-premium case, not a policyholder's separate dispute over whether a loss is covered.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "madf6260",
+          "meec5fc7",
+          "m84a8ffe",
+          "mbac6b9d",
+          "m135c436"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5108ada",
+          "me9af323",
+          "m0706c13",
+          "me59ffe7",
+          "m7b04167"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q13f6fd8",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Has anyone handled hospitality trafficking civil claims?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5108ada",
+          "me9af323",
+          "m0706c13",
+          "me59ffe7",
+          "m7b04167"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m629c6ad",
+          "m466d429",
+          "me76b360",
+          "m0706c13",
+          "mf1793c9"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q17bbacc",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Find a CERCLA cost-recovery dispute involving a former industrial site.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m629c6ad",
+          "m466d429",
+          "me76b360",
+          "m0706c13",
+          "mf1793c9"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1031dc0",
+          "mf1793c9",
+          "m224352e",
+          "mb08f22c",
+          "m094b7b2"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q1807754",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Who defended a distributor in a defective equipment property damage claim?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1031dc0",
+          "mf1793c9",
+          "mb08f22c",
+          "m094b7b2",
+          "m224352e"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m7b3dd30",
+          "m1863c70",
+          "m96ef0ba",
+          "me5f18c8",
+          "m1031dc0"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q18cd9cd",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Find mass tort coordination without assuming class certification or a single class action.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m7b3dd30",
+          "m1863c70",
+          "m96ef0ba",
+          "me5f18c8",
+          "m1031dc0"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1b76207",
+          "m883ddaf",
+          "mda73d48",
+          "mf051c43",
+          "m81612fb"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q19e82ef",
+      "overlap_at_5": 4,
+      "pool": "p04.json",
+      "question": "Who defended an association manager against an owner\u2019s claim about maintenance decisions?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1b76207",
+          "m883ddaf",
+          "mf051c43",
+          "mf7d7e47",
+          "mda73d48"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m466d429",
+          "m629c6ad",
+          "mf2ba7c7",
+          "mf166f69",
+          "m07378f8"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q1c42bda",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Find an environmental dispute over CERCLA arranger liability for waste sent to an off-site disposal facility.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m466d429",
+          "m629c6ad",
+          "mf2ba7c7",
+          "mf166f69",
+          "m07378f8"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1d20925",
+          "ma307548",
+          "m0706c13",
+          "mb4e628d",
+          "me51e285"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q1f47b51",
+      "overlap_at_5": 5,
+      "pool": "p04.json",
+      "question": "Has anyone handled construction contract advice before work starts?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1d20925",
+          "ma307548",
+          "m0706c13",
+          "mb4e628d",
+          "me51e285"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5f86db1",
+          "m2badce8",
+          "mff2bdc6",
+          "m1cb2cf7",
+          "m6ae5a8e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q209055b",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Find counsel's work tracking proposed legislation that could change a client's operating requirements.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5f86db1",
+          "m2badce8",
+          "mff2bdc6",
+          "m1cb2cf7",
+          "m6ae5a8e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7b204a7",
+          "m7e68679",
+          "m5051ee4",
+          "m6b36075",
+          "m1db70ce"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q246cd66",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Which hospitality-employment matters challenge a tip pool that includes managers or supervisors?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7b204a7",
+          "m5051ee4",
+          "m6b36075",
+          "m1db70ce",
+          "m7e68679"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdc5d658",
+          "md676911",
+          "mb994152",
+          "m0cf722a",
+          "m203a614"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q24dbc02",
+      "overlap_at_5": 4,
+      "pool": "p05.json",
+      "question": "Find an incident-response engagement coordinating forensic investigation and customer notices after unauthorized access.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdc5d658",
+          "md676911",
+          "m0cf722a",
+          "m203a614",
+          "m87f48f7"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m47c88ff",
+          "m38c93f1",
+          "mf460c98",
+          "m302be7a",
+          "m37d24b1"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q25a1fed",
+      "overlap_at_5": 5,
+      "pool": "p02.json",
+      "question": "Who advised a financial services company responding to a nonparty subpoena?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m47c88ff",
+          "m38c93f1",
+          "mf460c98",
+          "m302be7a",
+          "m37d24b1"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me36981a",
+          "mab087da",
+          "m41ca140",
+          "m90ab934",
+          "meca04a4"
+        ],
+        "labels": [
+          "no",
+          "uncertain",
+          "no",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q275584b",
+      "overlap_at_5": 3,
+      "pool": "p03.json",
+      "question": "Who advised an insurer assessing a post-closing warranty claim?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "me36981a",
+          "m41ca140",
+          "m6b36075",
+          "m170f831",
+          "mab087da"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "uncertain"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1031dc0",
+          "m094b7b2",
+          "m23b246a",
+          "mb08f22c",
+          "m0706c13"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q2cad78f",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Has anyone handled product defect property damage without injury?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1031dc0",
+          "m094b7b2",
+          "m23b246a",
+          "mb08f22c",
+          "m0706c13"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "ma344531",
+          "m48a54c7",
+          "m6ae5a8e",
+          "m8c8240d",
+          "m81612fb"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q2d0c751",
+      "overlap_at_5": 5,
+      "pool": "p04.json",
+      "question": "Find a claim alleging an engineer's plans caused structural defects in a completed building.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "ma344531",
+          "m48a54c7",
+          "m6ae5a8e",
+          "m8c8240d",
+          "m81612fb"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b0157e",
+          "m0706c13",
+          "m73b9d0d",
+          "me51e285",
+          "m84a1d4e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q2df9c2a",
+      "overlap_at_5": 4,
+      "pool": "p04.json",
+      "question": "Has anyone handled design professional claims?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m9b0157e",
+          "m8c8240d",
+          "m73b9d0d",
+          "me51e285"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m4eb8250",
+          "mca25b93",
+          "m0706c13",
+          "m73b9d0d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q3018bd8",
+      "overlap_at_5": 4,
+      "pool": "p04.json",
+      "question": "Has anyone handled real estate professional negligence claims?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m4eb8250",
+          "mca25b93",
+          "m0706c13",
+          "m6ae5a8e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m50b2651",
+          "m0706c13",
+          "m9f5cf60",
+          "mda73d48",
+          "me76b360"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q32b2426",
+      "overlap_at_5": 4,
+      "pool": "p13.json",
+      "question": "Has anyone handled aircraft accident injury defense?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m50b2651",
+          "m0706c13",
+          "m9f5cf60",
+          "mb08f22c",
+          "mda73d48"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m881033f",
+          "m8a11327",
+          "m224352e",
+          "ma307548",
+          "m7269bee"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "uncertain"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q343465d",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Who has defended a hospital against a patient injury claim?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m881033f",
+          "m224352e",
+          "ma307548",
+          "m8a11327",
+          "m1031dc0"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m976aa09",
+          "m1031dc0",
+          "m224352e",
+          "mf1793c9",
+          "m679aaba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q3676fc7",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Who defended a tax preparer against an allegation of a defective return?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m976aa09",
+          "m1031dc0",
+          "m224352e",
+          "mf1793c9",
+          "m679aaba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "meb7530d",
+          "m788d2d7",
+          "m9f5cf60",
+          "m5ab040b",
+          "mf7a7870"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q3858d2f",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Find a workplace-safety dispute involving employer compliance duties, not a visitor's premises-injury claim.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "meb7530d",
+          "m788d2d7",
+          "m9f5cf60",
+          "m5ab040b",
+          "mf7a7870"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m3192dbb",
+          "m8a11327",
+          "md834cfb",
+          "mf9a227b",
+          "m170f831"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q38eb7b4",
+      "overlap_at_5": 4,
+      "pool": "p03.json",
+      "question": "Find an institutional-liability dispute, not a patient's claim that a clinician negligently treated them.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "mf9a227b",
+          "m8c8240d",
+          "m3192dbb",
+          "m8a11327",
+          "md834cfb"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m1031dc0",
+          "m84a8ffe",
+          "m2badce8",
+          "m5108ada",
+          "m23b246a"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q3f1e349",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Find a housing accessibility dispute under fair-housing law, not a premises-injury claim at the property.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m1031dc0",
+          "m84a8ffe",
+          "m2badce8",
+          "m5108ada",
+          "m23b246a"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m788d2d7",
+          "m160baee",
+          "mf7d7e47",
+          "m1db70ce",
+          "m8363321"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q41208e9",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Who advised an employer facing a workplace safety inspection?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m788d2d7",
+          "m160baee",
+          "mf7d7e47",
+          "m1db70ce",
+          "m8363321"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdf98953",
+          "m9f5cf60",
+          "meb7530d",
+          "m5e26219",
+          "m9d64840"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q413cefc",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Find a corporate defendant's premises-liability case involving a serious guest injury.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9f5cf60",
+          "meb7530d",
+          "mdf98953",
+          "m5e26219",
+          "m9d64840"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5497f3c",
+          "mf166f69",
+          "m0706c13",
+          "ma020aed",
+          "m170f831"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q446c460",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Has anyone handled advice for senior living operators before a claim?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf166f69",
+          "m5497f3c",
+          "m0706c13",
+          "ma020aed",
+          "m7e68679"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m15b2612",
+          "md8f183f",
+          "md676911",
+          "m466d429",
+          "me5f18c8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q44cca2e",
+      "overlap_at_5": 4,
+      "pool": "p05.json",
+      "question": "Find a regulatory inquiry where no data breach has been reported, rather than litigation after a confirmed breach.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m15b2612",
+          "m466d429",
+          "md8f183f",
+          "md676911",
+          "m9f811f8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "ma21f32f",
+          "m60c3e1a",
+          "m5e26219",
+          "mdc5d658",
+          "mb4e628d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q462a0f8",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Who advised on preserving electronic evidence when litigation was anticipated?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "ma21f32f",
+          "m60c3e1a",
+          "m5e26219",
+          "mdc5d658",
+          "mb4e628d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5dde8e1",
+          "m07378f8",
+          "m5497f3c",
+          "me59ffe7",
+          "m44c5434"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q47515ef",
+      "overlap_at_5": 3,
+      "pool": "p07.json",
+      "question": "Find public-private contracting advice for a local government considering a private operator for a regional transit service.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5dde8e1",
+          "m07378f8",
+          "m5497f3c",
+          "m7b04167",
+          "mc42a53e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3e47238",
+          "mf1793c9",
+          "m47893c9",
+          "ma020aed",
+          "m96ef0ba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q48621b0",
+      "overlap_at_5": 4,
+      "pool": "p12.json",
+      "question": "Which matters involve alleged failure to warn about serious cardiac risks from a prescription drug?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3e47238",
+          "m47893c9",
+          "ma020aed",
+          "m96ef0ba",
+          "m1b76207"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mbac6b9d",
+          "m84a8ffe",
+          "m0790ba3",
+          "m4044c32",
+          "m23b246a"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q4bd16e9",
+      "overlap_at_5": 4,
+      "pool": "p09.json",
+      "question": "Find a first-party property coverage dispute over the cause of a commercial building loss.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "mbac6b9d",
+          "m84a8ffe",
+          "m4044c32",
+          "m23b246a",
+          "m19d4bc0"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7721987",
+          "mf94514d",
+          "md151086",
+          "m0706c13",
+          "madf6260"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "uncertain",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q50acd80",
+      "overlap_at_5": 4,
+      "pool": "p10.json",
+      "question": "Has anyone handled unpaid overtime defense?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7721987",
+          "mf94514d",
+          "m0706c13",
+          "md151086",
+          "m4743a87"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "uncertain",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m7b04167",
+          "me59ffe7",
+          "m0a6778a",
+          "m6497919"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.4,
+      "id": "q50e5346",
+      "overlap_at_5": 3,
+      "pool": "p06.json",
+      "question": "Has anyone handled local government civil disputes?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7b04167",
+          "m0706c13",
+          "mc42a53e",
+          "m5108ada",
+          "me59ffe7"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m8363321",
+          "m10f201a",
+          "m2cff243",
+          "m5af43e5",
+          "mf94514d"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q51e5e98",
+      "overlap_at_5": 4,
+      "pool": "p06.json",
+      "question": "Find an ADA retaliation claim after an employee requested a modified return-to-work schedule following disability leave.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m8363321",
+          "m10f201a",
+          "m2cff243",
+          "mab087da",
+          "m5af43e5"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mb4e628d",
+          "m0706c13",
+          "m60c3e1a",
+          "ma21f32f",
+          "mbee5cba"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q53769d4",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Has anyone handled electronic discovery assistance?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mb4e628d",
+          "m0706c13",
+          "m60c3e1a",
+          "ma21f32f",
+          "mbee5cba"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m2badce8",
+          "m5dd3358",
+          "m33aeb32",
+          "m31c730e",
+          "md92a3cf"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q5672be6",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Find a legal malpractice claim alleging counsel missed a filing deadline.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m2badce8",
+          "m5dd3358",
+          "m33aeb32",
+          "m31c730e",
+          "md92a3cf"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mfe7aa80",
+          "m2badce8",
+          "m0cf722a",
+          "m1863c70",
+          "mbe9890e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q5b986b2",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Which engagements help a law firm revise conflict checks when lateral partners bring clients from former firms?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mfe7aa80",
+          "m2badce8",
+          "m0cf722a",
+          "m1863c70",
+          "mbe9890e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6589187",
+          "me5ad8ff",
+          "m788d2d7",
+          "m6529a20",
+          "mf88d52d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q5d47aa4",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Which matters seek contingent business-interruption benefits after a supplier's plant was damaged by fire?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6589187",
+          "me5ad8ff",
+          "m788d2d7",
+          "m6529a20",
+          "mf88d52d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m5666aaf",
+          "m73b9d0d",
+          "m2badce8",
+          "m4eb8250"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q5f21fc4",
+      "overlap_at_5": 4,
+      "pool": "p04.json",
+      "question": "Who defended a real estate agent against a buyer\u2019s disclosure claim?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m5666aaf",
+          "m4eb8250",
+          "meca04a4",
+          "m73b9d0d"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mda73d48",
+          "me76b360",
+          "mb08f22c",
+          "m50b2651",
+          "m1031dc0"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q618079a",
+      "overlap_at_5": 5,
+      "pool": "p13.json",
+      "question": "Who defended an aviation operator against a hangar damage claim?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mda73d48",
+          "mb08f22c",
+          "me76b360",
+          "m1031dc0",
+          "m50b2651"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m60c3e1a",
+          "mb4e628d",
+          "m0706c13",
+          "m170f831",
+          "ma21f32f"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q61fc44f",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Has anyone handled records management before litigation?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m60c3e1a",
+          "mb4e628d",
+          "m0706c13",
+          "m170f831",
+          "ma21f32f"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m1e619f5",
+          "m9ebcd4a",
+          "m1863c70",
+          "m5666aaf",
+          "mbe9890e"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q62b2d8a",
+      "overlap_at_5": 2,
+      "pool": "p05.json",
+      "question": "Which matters defend privacy claims over a platform's retention and sale of users' precise location histories?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m1e619f5",
+          "m5666aaf",
+          "m679aaba",
+          "m19d4bc0",
+          "m4044c32"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me9adb11",
+          "mf7fdf61",
+          "mf7d7e47",
+          "m224352e",
+          "m9d64840"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q6984304",
+      "overlap_at_5": 5,
+      "pool": "p13.json",
+      "question": "Find a shipper's carrier-selection case where it allegedly ignored prior safety violations before tendering freight.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me9adb11",
+          "mf7fdf61",
+          "mf7d7e47",
+          "m224352e",
+          "m9d64840"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf0c866b",
+          "mbf505f9",
+          "m38c93f1",
+          "m0a2757a",
+          "m15b2612"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q6b1881c",
+      "overlap_at_5": 5,
+      "pool": "p08.json",
+      "question": "Who advised a life sciences company responding to a regulator?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf0c866b",
+          "mbf505f9",
+          "m38c93f1",
+          "m0a2757a",
+          "m15b2612"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m31c730e",
+          "m302be7a",
+          "m788d2d7",
+          "m37d24b1",
+          "m4044c32"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q6c8dfe6",
+      "overlap_at_5": 5,
+      "pool": "p02.json",
+      "question": "Who advised a lender on a workout after a borrower defaulted?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m31c730e",
+          "m302be7a",
+          "m788d2d7",
+          "m37d24b1",
+          "m4044c32"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m23b246a",
+          "m19d4bc0",
+          "m058bcb5",
+          "m84a8ffe",
+          "m0706c13"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q6d1981f",
+      "overlap_at_5": 5,
+      "pool": "p03.json",
+      "question": "Who has litigated a dispute over intellectual property rights?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m23b246a",
+          "m19d4bc0",
+          "m058bcb5",
+          "m84a8ffe",
+          "m0706c13"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9f811f8",
+          "m9ebcd4a",
+          "mbe9890e",
+          "me00c0d6",
+          "m170f831"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "yes",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q6dba7bf",
+      "overlap_at_5": 5,
+      "pool": "p05.json",
+      "question": "Who advised on cyber compliance before any security incident?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9f811f8",
+          "m9ebcd4a",
+          "me00c0d6",
+          "m170f831",
+          "mbe9890e"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "yes",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1db70ce",
+          "mf2ba7c7",
+          "mf9a227b",
+          "m653efd2",
+          "mbee5cba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q6e56e82",
+      "overlap_at_5": 4,
+      "pool": "p06.json",
+      "question": "Find an employer defense involving a denied accommodation request under the ADA.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf2ba7c7",
+          "m1db70ce",
+          "mbee5cba",
+          "mf9a227b",
+          "m4743a87"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m2badce8",
+          "m8c8240d",
+          "m1cb2cf7",
+          "mfe7aa80",
+          "m976aa09"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q705e047",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Find a lawyer-liability matter where the client is suing the law firm, not the firm's insurer disputing coverage.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m2badce8",
+          "m8c8240d",
+          "m1cb2cf7",
+          "mfe7aa80",
+          "m976aa09"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m89e90e3",
+          "m8363321",
+          "m8184ec0",
+          "me51e285",
+          "mf7fdf61"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q7656c34",
+      "overlap_at_5": 5,
+      "pool": "p02.json",
+      "question": "Who represented a securities broker facing a customer arbitration?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m89e90e3",
+          "m8363321",
+          "m8184ec0",
+          "me51e285",
+          "mf7fdf61"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1db70ce",
+          "m09b4019",
+          "m653efd2",
+          "mbee5cba",
+          "ma020aed"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q786f63d",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Find a landlord defense involving an alleged refusal to make a disability-related housing accommodation.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1db70ce",
+          "m09b4019",
+          "m653efd2",
+          "mbee5cba",
+          "ma020aed"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me76b360",
+          "m50b2651",
+          "mda73d48",
+          "mb08f22c",
+          "ma5d9955"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q7d5736e",
+      "overlap_at_5": 5,
+      "pool": "p13.json",
+      "question": "Who pursued recovery for damage to a hangar following an aircraft ground incident?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me76b360",
+          "m50b2651",
+          "mda73d48",
+          "mb08f22c",
+          "ma5d9955"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9ebcd4a",
+          "m7ee6326",
+          "m60c3e1a",
+          "mbe9890e",
+          "m679aaba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q7f11834",
+      "overlap_at_5": 4,
+      "pool": "p05.json",
+      "question": "Find a client asking for privacy and security program advice before any breach or lawsuit.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9ebcd4a",
+          "m7ee6326",
+          "m60c3e1a",
+          "m679aaba",
+          "me5f18c8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3178fb0",
+          "mff2bdc6",
+          "me9af323",
+          "m1b56ed8",
+          "m6d36b2b"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q82105f3",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Find appeals where counsel is challenging dismissal of a plaintiff's complaint.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3178fb0",
+          "mff2bdc6",
+          "me9af323",
+          "m1b56ed8",
+          "m6d36b2b"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m9f5cf60",
+          "meb7530d",
+          "m6b36075",
+          "ma1d592a",
+          "m1db70ce"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q8361b04",
+      "overlap_at_5": 4,
+      "pool": "p12.json",
+      "question": "Find a hospitality matter where the issue is employment law, not a guest's premises injury.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m9f5cf60",
+          "meb7530d",
+          "ma1d592a",
+          "m2badce8",
+          "m6b36075"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "mc0de495",
+          "m4eb8250",
+          "m2bd2423",
+          "me00c0d6",
+          "m15b2612"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q83e5407",
+      "overlap_at_5": 4,
+      "pool": "p03.json",
+      "question": "Which matters concern a behavioral-health board's alleged failure to oversee suicide-risk safeguards at its facilities?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "mc0de495",
+          "m4eb8250",
+          "me00c0d6",
+          "m15b2612",
+          "mca25b93"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7269bee",
+          "m881033f",
+          "m170f831",
+          "m98322db",
+          "ma307548"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q84a044d",
+      "overlap_at_5": 5,
+      "pool": "p08.json",
+      "question": "Find a healthcare case about clinical treatment, not a hospital's credentialing or management decision.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "ma307548",
+          "m7269bee",
+          "m881033f",
+          "m170f831",
+          "m98322db"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m9f811f8",
+          "md8f183f",
+          "ma307548",
+          "m23b246a",
+          "mbac6b9d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q866088e",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Find a cyber incident response engagement without a dispute about insurance coverage.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m9f811f8",
+          "md8f183f",
+          "ma307548",
+          "m23b246a",
+          "mbac6b9d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1863c70",
+          "m1e619f5",
+          "m679aaba",
+          "m77c6d50",
+          "m203a614"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q868b8d8",
+      "overlap_at_5": 4,
+      "pool": "p05.json",
+      "question": "Which matters defend a biometric-privacy class action over voiceprints retained after customer-service calls?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1863c70",
+          "m679aaba",
+          "m77c6d50",
+          "m1e619f5",
+          "m96ef0ba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m75e33e7",
+          "mf045d9c",
+          "mdaa06e7",
+          "m041cec5",
+          "mf166f69"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q89832c6",
+      "overlap_at_5": 5,
+      "pool": "p08.json",
+      "question": "Has anyone handled resident care claims against nursing facilities?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m75e33e7",
+          "mf045d9c",
+          "mdaa06e7",
+          "m041cec5",
+          "mf166f69"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6b36075",
+          "mece8613",
+          "mf94514d",
+          "m0706c13",
+          "ma1d592a"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q89eaa19",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Has anyone handled enforcement of former employee restrictions?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6b36075",
+          "mf94514d",
+          "mece8613",
+          "m0706c13",
+          "ma1d592a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf7fdf61",
+          "me9adb11",
+          "m017d7d8",
+          "m5e26219",
+          "me51e285"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q8a30e2e",
+      "overlap_at_5": 5,
+      "pool": "p13.json",
+      "question": "Find a transportation claim where the defendant is the freight broker, not the motor carrier or driver.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf7fdf61",
+          "me9adb11",
+          "m017d7d8",
+          "m5e26219",
+          "me51e285"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m466d429",
+          "m4743a87",
+          "m47893c9",
+          "md8f183f",
+          "mf2ba7c7"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q8a8bda5",
+      "overlap_at_5": 4,
+      "pool": "p03.json",
+      "question": "Find a dispute where a D&O insurer's coverage position is being litigated, rather than the directors' underlying liability.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m466d429",
+          "m4743a87",
+          "md8f183f",
+          "mf2ba7c7",
+          "me72afba"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m41ca140",
+          "m84a8ffe",
+          "mbac6b9d",
+          "m0706c13",
+          "m07378f8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q8bf7017",
+      "overlap_at_5": 5,
+      "pool": "p02.json",
+      "question": "Has anyone handled bank financing advice before closing?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m41ca140",
+          "m84a8ffe",
+          "mbac6b9d",
+          "m0706c13",
+          "m07378f8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7721987",
+          "mf94514d",
+          "md151086",
+          "m0706c13",
+          "madf6260"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "yes",
+          "no",
+          "uncertain"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.8,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q8d380a8",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Has anyone handled unpaid overtime claims?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7721987",
+          "mf94514d",
+          "m0706c13",
+          "md151086",
+          "madf6260"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "yes",
+          "uncertain"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.8,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "me51e285",
+          "m31d3879",
+          "m4eb8250",
+          "mbe052ca"
+        ],
+        "labels": [
+          "no",
+          "uncertain",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q908a928",
+      "overlap_at_5": 4,
+      "pool": "p11.json",
+      "question": "Who advised a real estate professional on reducing liability risk?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m4eb8250",
+          "me51e285",
+          "m31d3879",
+          "mca25b93"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "uncertain",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf88d52d",
+          "meec5fc7",
+          "m90ab934",
+          "md8f183f",
+          "m0a99e54"
+        ],
+        "labels": [
+          "uncertain",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q908ebd6",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Find an insurer's analysis of whether a cyber policy covers ransomware-related business interruption.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf88d52d",
+          "m90ab934",
+          "meec5fc7",
+          "md8f183f",
+          "m0a99e54"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m881033f",
+          "m7b3dd30",
+          "me6aae6f",
+          "mf7a7870",
+          "m1863c70"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q90c34c7",
+      "overlap_at_5": 3,
+      "pool": "p01.json",
+      "question": "Find a single-plaintiff claim involving the same alleged conduct, without class or collective treatment.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m7b3dd30",
+          "m1863c70",
+          "ma020aed",
+          "m1031dc0",
+          "m881033f"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0cf722a",
+          "md972d2e",
+          "m0706c13",
+          "m203a614",
+          "m60c3e1a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q94c51f9",
+      "overlap_at_5": 5,
+      "pool": "p05.json",
+      "question": "Has anyone handled employee records exposed by unauthorized access?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0cf722a",
+          "md972d2e",
+          "m0706c13",
+          "m203a614",
+          "m60c3e1a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m160baee",
+          "m788d2d7",
+          "mf7d7e47",
+          "m653efd2",
+          "m87f48f7"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q9505597",
+      "overlap_at_5": 4,
+      "pool": "p07.json",
+      "question": "Find an employer's advice on workplace-safety compliance after an agency inspection notice.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m160baee",
+          "m788d2d7",
+          "mf7d7e47",
+          "m653efd2",
+          "mf0c866b"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m871c14e",
+          "ma5d9955",
+          "meec5fc7",
+          "m135c436",
+          "m5051ee4"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q962a4ca",
+      "overlap_at_5": 4,
+      "pool": "p02.json",
+      "question": "Find a policyholder's challenge to a retrospective-premium audit that reclassified payroll into higher-rated job codes.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m871c14e",
+          "m5051ee4",
+          "m0a2757a",
+          "ma5d9955",
+          "meec5fc7"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m058bcb5",
+          "m170f831",
+          "mf7d7e47",
+          "me00c0d6"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q9635e34",
+      "overlap_at_5": 5,
+      "pool": "p03.json",
+      "question": "Has anyone handled claims brought by software companies against competitors?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m058bcb5",
+          "m170f831",
+          "mf7d7e47",
+          "me00c0d6"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdaa06e7",
+          "m75e33e7",
+          "mf045d9c",
+          "mf166f69",
+          "m041cec5"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q96d4871",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Who advised a long-term care facility after a resident care complaint?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mdaa06e7",
+          "m75e33e7",
+          "mf166f69",
+          "m3e47238",
+          "mf045d9c"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0a99e54",
+          "mf88d52d",
+          "md8f183f",
+          "me72afba",
+          "meec5fc7"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q9720101",
+      "overlap_at_5": 4,
+      "pool": "p09.json",
+      "question": "Which insurer matters require revising cyber policy wording for social-engineering losses and vendor outages?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0a99e54",
+          "me72afba",
+          "mf88d52d",
+          "md8f183f",
+          "mab087da"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "md151086",
+          "m0706c13",
+          "m7721987",
+          "madf6260",
+          "mf94514d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "q999e76c",
+      "overlap_at_5": 3,
+      "pool": "p10.json",
+      "question": "Has anyone handled group claims for unpaid work?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m0706c13",
+          "md151086",
+          "m2bd2423",
+          "m7721987",
+          "mff2bdc6"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m989d6fe",
+          "m5184dcb",
+          "mc42a53e",
+          "m44c5434",
+          "me9af323"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q99ee504",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Find a matter where replacement counsel took over an approaching civil trial.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5184dcb",
+          "mc42a53e",
+          "m44c5434",
+          "m989d6fe",
+          "me9af323"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m19d4bc0",
+          "mfba55f6",
+          "m23b246a",
+          "m47c88ff",
+          "m058bcb5"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q9bf58a2",
+      "overlap_at_5": 5,
+      "pool": "p03.json",
+      "question": "Who negotiated permission to use another company\u2019s intellectual property?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m19d4bc0",
+          "mfba55f6",
+          "m23b246a",
+          "m47c88ff",
+          "m058bcb5"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m4044c32",
+          "m225aa6c",
+          "m0a99e54",
+          "m1b76207",
+          "m19d4bc0"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q9cf6c59",
+      "overlap_at_5": 5,
+      "pool": "p02.json",
+      "question": "Who has defended banks against borrower claims over lending terms or charges?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m4044c32",
+          "m225aa6c",
+          "m0a99e54",
+          "m1b76207",
+          "m19d4bc0"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m871c14e",
+          "m38c93f1",
+          "meec5fc7",
+          "ma5d9955",
+          "m9f5cf60"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "q9cfdab5",
+      "overlap_at_5": 4,
+      "pool": "p02.json",
+      "question": "Find an insurer's suit to collect a retrospective premium adjustment from a policyholder.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m871c14e",
+          "m38c93f1",
+          "meec5fc7",
+          "m9f5cf60",
+          "ma21f32f"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m9b0157e",
+          "me59ffe7",
+          "m27af0ab",
+          "m44c5434"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa228a23",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Has anyone handled public school disputes?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m9b0157e",
+          "me59ffe7",
+          "m27af0ab",
+          "m44c5434"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9f811f8",
+          "m0706c13",
+          "mbe9890e",
+          "m50b2651",
+          "me538ea5"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa241f87",
+      "overlap_at_5": 5,
+      "pool": "p05.json",
+      "question": "Has anyone handled cyber incident preparedness advice?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9f811f8",
+          "m0706c13",
+          "m50b2651",
+          "mbe9890e",
+          "me538ea5"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7ee6326",
+          "m07378f8",
+          "m1b56ed8",
+          "mdaa06e7",
+          "m60c3e1a"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa39b684",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Who advised a county on a public program before a lawsuit was filed?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7ee6326",
+          "m1b56ed8",
+          "mdaa06e7",
+          "m07378f8",
+          "m60c3e1a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "uncertain",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "meca4211",
+          "m6720f1a",
+          "m34013e2",
+          "m5e26219",
+          "m017d7d8"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa4c04c4",
+      "overlap_at_5": 4,
+      "pool": "p12.json",
+      "question": "Find coordinated PFAS exposure litigation involving multiple plaintiffs and an industrial defendant.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "meca4211",
+          "m6720f1a",
+          "m34013e2",
+          "ma21f32f",
+          "m5e26219"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7b04167",
+          "md92a3cf",
+          "m0706c13",
+          "m50b2651",
+          "m33aeb32"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa5b0beb",
+      "overlap_at_5": 4,
+      "pool": "p11.json",
+      "question": "Has anyone handled claims arising from published content?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7b04167",
+          "md92a3cf",
+          "m0706c13",
+          "m33aeb32",
+          "m09b4019"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mb794910",
+          "mece8613",
+          "m058c89e",
+          "m0706c13",
+          "m23b246a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa5f850f",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Has anyone handled drafting advice on a noncompetition agreement?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mb794910",
+          "mece8613",
+          "m058c89e",
+          "m0706c13",
+          "m23b246a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m4eb8250",
+          "m0706c13",
+          "me51e285",
+          "m653efd2"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qa793bc9",
+      "overlap_at_5": 5,
+      "pool": "p04.json",
+      "question": "Has anyone handled preventive advice for real estate brokers?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m84a1d4e",
+          "m4eb8250",
+          "m0706c13",
+          "m653efd2",
+          "me51e285"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mfcbbb6f",
+          "m0790ba3",
+          "m135c436",
+          "md8f183f",
+          "m6d36b2b"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qab1f34d",
+      "overlap_at_5": 4,
+      "pool": "p09.json",
+      "question": "Find insurer-side coverage work on an inland-marine policy, not the insured's property-damage liability to a third party.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mfcbbb6f",
+          "md8f183f",
+          "m6d36b2b",
+          "m0790ba3",
+          "m47893c9"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5f36a8c",
+          "m27af0ab",
+          "m5f86db1",
+          "m0706c13",
+          "m1db70ce"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qab7665a",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Which university matters involve a Title IX investigation and alleged retaliation against a reporting student?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5f36a8c",
+          "m27af0ab",
+          "m5f86db1",
+          "m0706c13",
+          "m1db70ce"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m27af0ab",
+          "m466d429",
+          "me5f18c8",
+          "m0706c13",
+          "m5dde8e1"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb16abce",
+      "overlap_at_5": 4,
+      "pool": "p06.json",
+      "question": "Find an education-sector dispute where the institution is responding to an agency investigation rather than a private lawsuit.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m27af0ab",
+          "m466d429",
+          "me5f18c8",
+          "m38c93f1",
+          "m0706c13"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7269bee",
+          "m98322db",
+          "m2bd2423",
+          "m90ab934",
+          "md92a3cf"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb1838ab",
+      "overlap_at_5": 5,
+      "pool": "p03.json",
+      "question": "Find a hospital's defense of a claim arising from its credentialing or governance decision.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m7269bee",
+          "m98322db",
+          "m90ab934",
+          "md92a3cf",
+          "m2bd2423"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6497919",
+          "m0706c13",
+          "m27af0ab",
+          "m9b0157e",
+          "m0a6778a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb46d586",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Find a school district defense in a student civil-rights lawsuit over discipline.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6497919",
+          "m0706c13",
+          "m27af0ab",
+          "m9b0157e",
+          "m0a6778a"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9ebcd4a",
+          "mbe9890e",
+          "m0706c13",
+          "me00c0d6",
+          "m9f811f8"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb4f7e65",
+      "overlap_at_5": 5,
+      "pool": "p05.json",
+      "question": "Has anyone handled privacy compliance work before a breach?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9ebcd4a",
+          "m0706c13",
+          "me00c0d6",
+          "mbe9890e",
+          "m9f811f8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "yes",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m224352e",
+          "m1031dc0",
+          "m3326336",
+          "m5e26219",
+          "mf1793c9"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb55bddd",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Who defended a device maker against a product injury claim?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m224352e",
+          "m3326336",
+          "m1031dc0",
+          "m5e26219",
+          "m881033f"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me5ad8ff",
+          "m5051ee4",
+          "ma533d04",
+          "m5af43e5",
+          "mece8613"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb5a5238",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Who represented a participant seeking benefits under an employer plan?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me5ad8ff",
+          "m5051ee4",
+          "ma533d04",
+          "m5af43e5",
+          "mece8613"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mfd0b631",
+          "mf2ba7c7",
+          "m0706c13",
+          "m9f5cf60",
+          "m50b2651"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb712ee6",
+      "overlap_at_5": 3,
+      "pool": "p10.json",
+      "question": "Has anyone handled organizational defense of sexual misconduct claims?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mfd0b631",
+          "mf2ba7c7",
+          "m0706c13",
+          "meb7530d",
+          "m4743a87"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3e47238",
+          "m75e33e7",
+          "mf045d9c",
+          "m0706c13",
+          "mdaa06e7"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb7211eb",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Has anyone handled long-term care claims?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3e47238",
+          "m0706c13",
+          "m75e33e7",
+          "mf045d9c",
+          "m1b76207"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mc42a53e",
+          "m989d6fe",
+          "mfe7aa80",
+          "m44c5434",
+          "mff2bdc6"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qb858c99",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Which clients needed trial counsel after lead counsel withdrew on the eve of jury selection?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mc42a53e",
+          "m989d6fe",
+          "mfe7aa80",
+          "m44c5434",
+          "mff2bdc6"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m59a7824",
+          "m4044c32",
+          "m881033f",
+          "m017d7d8",
+          "m6b36075"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qbaadb8b",
+      "overlap_at_5": 5,
+      "pool": "p03.json",
+      "question": "Find a post-acquisition commercial suit alleging a portfolio company manipulated earn-out accounting.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 0,
+        "hit5_upper": 1,
+        "ids": [
+          "m59a7824",
+          "m4044c32",
+          "m881033f",
+          "m017d7d8",
+          "m6b36075"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m5051ee4",
+          "me0fd16c",
+          "mc42a53e",
+          "m09b4019",
+          "mbee5cba"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qbe87039",
+      "overlap_at_5": 5,
+      "pool": "p06.json",
+      "question": "Which fair-housing matters challenge a landlord's blanket criminal-record screening policy in tenant selection?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m5051ee4",
+          "me0fd16c",
+          "mc42a53e",
+          "m09b4019",
+          "mbee5cba"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9145dd3",
+          "m96ef0ba",
+          "m4743a87",
+          "m679aaba",
+          "m881033f"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qbf48405",
+      "overlap_at_5": 4,
+      "pool": "p03.json",
+      "question": "Find a shareholder suit alleging directors breached fiduciary duties in approving a merger.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9145dd3",
+          "m96ef0ba",
+          "m4743a87",
+          "m881033f",
+          "mc0de495"
+        ],
+        "labels": [
+          "yes",
+          "uncertain",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m302be7a",
+          "m0a2757a",
+          "m2badce8",
+          "m7b04167",
+          "m976aa09"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qc59529d",
+      "overlap_at_5": 4,
+      "pool": "p11.json",
+      "question": "Who defended an accounting firm against a claim arising from an audit?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m302be7a",
+          "m0a2757a",
+          "m7b04167",
+          "m2badce8",
+          "m89e90e3"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m15b2612",
+          "md8f183f",
+          "m0706c13",
+          "mdc5d658",
+          "md676911"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "yes"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qc7f90db",
+      "overlap_at_5": 3,
+      "pool": "p05.json",
+      "question": "Has anyone handled actual data breach response?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m15b2612",
+          "md8f183f",
+          "m0706c13",
+          "m203a614",
+          "m87f48f7"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "yes"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m15b2612",
+          "md8f183f",
+          "md676911",
+          "m9f811f8",
+          "me5f18c8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qc9b6ecf",
+      "overlap_at_5": 4,
+      "pool": "p05.json",
+      "question": "Find a regulator investigation into a technology provider's security practices despite no reported breach.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m15b2612",
+          "md8f183f",
+          "md676911",
+          "m9f811f8",
+          "m679aaba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m77c6d50",
+          "m1863c70",
+          "m96ef0ba",
+          "m81612fb",
+          "me5f18c8"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qc9d2bc2",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Find a putative consumer class action challenging a company's uniform subscription-renewal practices.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m1863c70",
+          "m77c6d50",
+          "m96ef0ba",
+          "m81612fb",
+          "me5f18c8"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "ma344531",
+          "m1cb2cf7",
+          "mc003e5a",
+          "m8c8240d",
+          "m646b720"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "qcde3247",
+      "overlap_at_5": 4,
+      "pool": "p04.json",
+      "question": "Find a design-professional claim where the asserted error is in the plans, not the contractor's execution.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m1cb2cf7",
+          "mc003e5a",
+          "m8c8240d",
+          "m646b720",
+          "m73b9d0d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me36981a",
+          "mab087da",
+          "mfcbbb6f",
+          "md8f183f",
+          "m0790ba3"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qceba15f",
+      "overlap_at_5": 4,
+      "pool": "p03.json",
+      "question": "Who advised an insured buyer on giving notice under a warranty policy after closing?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "me36981a",
+          "mab087da",
+          "mfcbbb6f",
+          "md8f183f",
+          "m59a7824"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "mf94514d",
+          "ma020aed",
+          "mda73d48",
+          "m7721987",
+          "m7ee6326"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qcf15dec",
+      "overlap_at_5": 3,
+      "pool": "p06.json",
+      "question": "Find an accommodation dispute brought by an employee, not a property owner's public-access claim.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "mda73d48",
+          "m7ee6326",
+          "m84a8ffe",
+          "m084fc29",
+          "mf94514d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m19d4bc0",
+          "m73b9d0d",
+          "m225aa6c",
+          "mf94514d",
+          "me00c0d6"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "qd449d82",
+      "overlap_at_5": 4,
+      "pool": "p02.json",
+      "question": "Who defended a financial services company against a customer fee claim?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m73b9d0d",
+          "mf94514d",
+          "me00c0d6",
+          "m19d4bc0",
+          "m302be7a"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b2980d",
+          "m017d7d8",
+          "m50383ba",
+          "me9adb11",
+          "m3192dbb"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qd8b2e43",
+      "overlap_at_5": 5,
+      "pool": "p12.json",
+      "question": "Which matters defend a transportation company after a multi-vehicle highway crash caused permanent traumatic injuries?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b2980d",
+          "m017d7d8",
+          "m50383ba",
+          "m3192dbb",
+          "me9adb11"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m44c5434",
+          "m3178fb0",
+          "m3192dbb",
+          "ma307548",
+          "m5184dcb"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qd97a087",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Find an engagement limited to trial advocacy, distinct from ongoing appellate representation.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m44c5434",
+          "m3178fb0",
+          "m3192dbb",
+          "ma307548",
+          "m5184dcb"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf9a227b",
+          "m7b204a7",
+          "madf6260",
+          "m1e619f5",
+          "md151086"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qdc1f524",
+      "overlap_at_5": 4,
+      "pool": "p01.json",
+      "question": "Which class matters allege a multi-state employer misclassified workers and denied overtime under a common policy?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf9a227b",
+          "m1e619f5",
+          "m7b204a7",
+          "madf6260",
+          "m6529a20"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf051c43",
+          "m0706c13",
+          "mb4e628d",
+          "me51e285",
+          "m5497f3c"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qdc50e0f",
+      "overlap_at_5": 5,
+      "pool": "p04.json",
+      "question": "Has anyone handled association advice before litigation?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mf051c43",
+          "m0706c13",
+          "mb4e628d",
+          "me51e285",
+          "m5497f3c"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m203a614",
+          "m87f48f7",
+          "mdaa06e7",
+          "m6529a20",
+          "m1d20925"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "qdfe555e",
+      "overlap_at_5": 3,
+      "pool": "p05.json",
+      "question": "Find a data incident case where plaintiffs filed suit, not a pre-suit response or notification project.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "mdaa06e7",
+          "m1d20925",
+          "m203a614",
+          "m50b2651",
+          "mc003e5a"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6b36075",
+          "mece8613",
+          "mf94514d",
+          "ma1d592a",
+          "m2badce8"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qe026810",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Who defended a former employee against an employer\u2019s noncompete enforcement claim?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6b36075",
+          "mf94514d",
+          "mece8613",
+          "ma1d592a",
+          "m2badce8"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1b76207",
+          "m0706c13",
+          "mf7d7e47",
+          "me00c0d6",
+          "m50b2651"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qe1fefa1",
+      "overlap_at_5": 5,
+      "pool": "p04.json",
+      "question": "Has anyone handled claims against homeowners associations?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1b76207",
+          "m0706c13",
+          "mf7d7e47",
+          "me00c0d6",
+          "m50b2651"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1db70ce",
+          "m653efd2",
+          "m788d2d7",
+          "m0706c13",
+          "m2cff243"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qe262049",
+      "overlap_at_5": 4,
+      "pool": "p10.json",
+      "question": "Has anyone handled workplace disability accommodation advice?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1db70ce",
+          "m653efd2",
+          "m0706c13",
+          "m788d2d7",
+          "mbee5cba"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b0157e",
+          "mca25b93",
+          "m73b9d0d",
+          "m8c8240d",
+          "mbe052ca"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qea5ff74",
+      "overlap_at_5": 5,
+      "pool": "p04.json",
+      "question": "Find an architect's professional-liability claim over code-required fire separations in a public-school design.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m9b0157e",
+          "mca25b93",
+          "m73b9d0d",
+          "m8c8240d",
+          "mbe052ca"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m47893c9",
+          "m09b4019",
+          "mbac6b9d",
+          "mf2ba7c7",
+          "me72afba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qea72787",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Find an insurer's excess-exposure dispute after it rejected a within-limits settlement demand despite clear liability.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m47893c9",
+          "m09b4019",
+          "mbac6b9d",
+          "mf2ba7c7",
+          "me72afba"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m084fc29",
+          "mf7a7870",
+          "ma307548",
+          "m7b04167",
+          "me00c0d6"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qebdcd75",
+      "overlap_at_5": 5,
+      "pool": "p07.json",
+      "question": "Find a regulatory environmental matter about cleanup obligations, not a bodily-injury tort claim.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m084fc29",
+          "mf7a7870",
+          "ma307548",
+          "m7b04167",
+          "me00c0d6"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m8184ec0",
+          "m5e997fe",
+          "m5f86db1",
+          "m38c93f1",
+          "m47c88ff"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qed0a118",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Who represented a newsroom responding to a subpoena for reporting materials?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "m8184ec0",
+          "m5e997fe",
+          "m5f86db1",
+          "m38c93f1",
+          "m47c88ff"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m5dd3358",
+          "m0706c13",
+          "mf7d7e47",
+          "me00c0d6",
+          "m73b9d0d"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qef50d70",
+      "overlap_at_5": 5,
+      "pool": "p11.json",
+      "question": "Has anyone handled claims against lawyers for professional mistakes?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "m5dd3358",
+          "mf7d7e47",
+          "me00c0d6",
+          "m73b9d0d"
+        ],
+        "labels": [
+          "no",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m251221c",
+          "m3178fb0",
+          "mdaa06e7",
+          "m1b56ed8",
+          "me00c0d6"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qef5af30",
+      "overlap_at_5": 5,
+      "pool": "p01.json",
+      "question": "Which matters involve merits-stage amicus briefing before the U.S. Supreme Court after a circuit split?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m251221c",
+          "m3178fb0",
+          "mdaa06e7",
+          "m1b56ed8",
+          "me00c0d6"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3326336",
+          "m224352e",
+          "mdaa06e7",
+          "m170f831",
+          "m5184dcb"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qef7c748",
+      "overlap_at_5": 4,
+      "pool": "p08.json",
+      "question": "Who advised a medical device sponsor about clinical trial consent?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m3326336",
+          "m224352e",
+          "mdaa06e7",
+          "m5184dcb",
+          "m1b76207"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "madf6260",
+          "md151086",
+          "mf7d7e47",
+          "m7721987",
+          "mf94514d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qf0c3405",
+      "overlap_at_5": 5,
+      "pool": "p10.json",
+      "question": "Who advised an employer on classifying workers for overtime purposes?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 0,
+        "hit5_upper": 0,
+        "ids": [
+          "madf6260",
+          "mf7d7e47",
+          "md151086",
+          "m7721987",
+          "mf94514d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.0,
+        "p5_upper": 0.0,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6529a20",
+          "m1e619f5",
+          "m1863c70",
+          "mb994152",
+          "mbe9890e"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.6,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "qf397e85",
+      "overlap_at_5": 2,
+      "pool": "p05.json",
+      "question": "Find defense of a consumer privacy class action after a company's data practices were challenged.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6529a20",
+          "m1e619f5",
+          "m96ef0ba",
+          "m81612fb",
+          "m1cb2cf7"
+        ],
+        "labels": [
+          "yes",
+          "yes",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "mff2bdc6",
+          "m1d20925",
+          "m500ea33",
+          "m6ae5a8e",
+          "m646b720"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qf3fa6c7",
+      "overlap_at_5": 4,
+      "pool": "p04.json",
+      "question": "Who defended a contractor accused of deficient construction work?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m1d20925",
+          "mff2bdc6",
+          "m6ae5a8e",
+          "m500ea33",
+          "m4eb8250"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0a2757a",
+          "m302be7a",
+          "mbf505f9",
+          "m2badce8",
+          "m976aa09"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qf5fc974",
+      "overlap_at_5": 4,
+      "pool": "p11.json",
+      "question": "Who advised an accounting firm responding to a regulator\u2019s inquiry?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0a2757a",
+          "mbf505f9",
+          "m302be7a",
+          "m8c8240d",
+          "m2badce8"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m170f831",
+          "mdaa06e7",
+          "ma307548",
+          "m2bd2423",
+          "m5497f3c"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qf9a3773",
+      "overlap_at_5": 3,
+      "pool": "p08.json",
+      "question": "Who advised a healthcare operator about its management responsibilities?",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m170f831",
+          "ma307548",
+          "mdaa06e7",
+          "m788d2d7",
+          "mbf505f9"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0cf722a",
+          "m203a614",
+          "md972d2e",
+          "m87f48f7",
+          "m5f36a8c"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qfa81c38",
+      "overlap_at_5": 5,
+      "pool": "p05.json",
+      "question": "Who coordinated investigation of unauthorized access to employee records?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0cf722a",
+          "m203a614",
+          "md972d2e",
+          "m87f48f7",
+          "m5f36a8c"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "md8f183f",
+          "me36981a",
+          "m6d36b2b",
+          "m47893c9",
+          "meca04a4"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "yes",
+          "no",
+          "uncertain"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.6,
+        "unassessed": 0,
+        "uncertain": 2
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qfc3cb5d",
+      "overlap_at_5": 3,
+      "pool": "p09.json",
+      "question": "Find work advising an insurer on a coverage dispute, not defending the insured's underlying tort case.",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "md8f183f",
+          "me36981a",
+          "me72afba",
+          "m6d36b2b",
+          "m1cb2cf7"
+        ],
+        "labels": [
+          "uncertain",
+          "no",
+          "no",
+          "yes",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 1
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m73b9d0d",
+          "m0706c13",
+          "m37d24b1",
+          "ma5d9955",
+          "mf2ba7c7"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "yes",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.4,
+        "p5_upper": 0.4,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.2,
+      "id": "qfcd354e",
+      "overlap_at_5": 4,
+      "pool": "p11.json",
+      "question": "Has anyone handled accountant liability claims?",
+      "text": {
+        "hit1_lower": 0,
+        "hit1_upper": 0,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m0706c13",
+          "ma5d9955",
+          "mf2ba7c7",
+          "m1cb2cf7",
+          "m73b9d0d"
+        ],
+        "labels": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "yes"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "assisted": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6d36b2b",
+          "m4743a87",
+          "m017d7d8",
+          "m4044c32",
+          "m871c14e"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      },
+      "delta_confirmed_p5": 0.0,
+      "id": "qff1c845",
+      "overlap_at_5": 5,
+      "pool": "p09.json",
+      "question": "Find a carrier's dispute over its duty to defend an insured in an underlying injury suit.",
+      "text": {
+        "hit1_lower": 1,
+        "hit1_upper": 1,
+        "hit5_lower": 1,
+        "hit5_upper": 1,
+        "ids": [
+          "m6d36b2b",
+          "m017d7d8",
+          "m4044c32",
+          "m871c14e",
+          "m4743a87"
+        ],
+        "labels": [
+          "yes",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "p5_lower": 0.2,
+        "p5_upper": 0.2,
+        "unassessed": 0,
+        "uncertain": 0
+      }
+    }
+  ],
+  "source_hashes": {
+    "extra-judgments\\p01.json": "b6969b8d8788c045117de90c2da21ae2e0a664ad4ceaecdab4039e44c293f26f",
+    "extra-judgments\\p02.json": "62cbb9b6fcac15c872f376ee7abd420d6d6385e24766860e343c1668c2dfea1b",
+    "extra-judgments\\p03.json": "7b3f054bd949ed9035563c0d46655690476ab4e165fc6181ec29a957b8a80b52",
+    "extra-judgments\\p04.json": "205ba5f0bf81498853500a6db668049c79f497b023459d7a259f344a0631c94e",
+    "extra-judgments\\p05.json": "9ddbd06c5534a9a043846ed8886fed3c0b5ea487b219fa7ca6b06b90170ae709",
+    "extra-judgments\\p06.json": "d5773c40fcb009a5dc7574c18bc3204b90f7ddbc1e98100c47e27a41eb2a67db",
+    "extra-judgments\\p07.json": "210d36fea663594e9654a4f5b16ea4e3ff108a75d3559795eba4fa7855f52f42",
+    "extra-judgments\\p08.json": "6e818e67240ddb7751f2b751f42bb8f7332c6f40402cfa7a6b99db46836a4323",
+    "extra-judgments\\p09.json": "d0c7af3a6705b03823881b666b9f66a9dc6fce0b0eb4affd56cb680a7dec27ff",
+    "extra-judgments\\p10.json": "ce7a185b27e26143d11e9dd02cde4269b6b746daef53097a4ea68879d6b0dc67",
+    "extra-judgments\\p11.json": "bbfe87d3b332e0ae6cca286de1b6eab90e448615a96b0c21d05eb81d4a19b1c3",
+    "extra-judgments\\p12.json": "bd552a11fc915ff56ed1a7765d02469478edbb315c0069ebcb18066de6dafc84",
+    "extra-judgments\\p13.json": "2adde4e68047dc24005cfcecc326f8c531c3c7c4c169a5f0320213bfe21020ec",
+    "extra-pools\\p01.json": "9fd0280294431f7566db9f62e950bf09f8052f71b6a31344777caae8c96f52a5",
+    "extra-pools\\p02.json": "82f90ef386e1f9edd432a649c110729fa6147a91c5f4607230d36dab72223774",
+    "extra-pools\\p03.json": "3b5bf5937e3caadcd387c2fb11b990548be7ddbce82fddc3ae70040a00b40ce5",
+    "extra-pools\\p04.json": "8749de7f7be2e402bea350ee0f3984b2bbcea35d7bbbe876dd4f80894267861d",
+    "extra-pools\\p05.json": "400fef0f788c4767beaff46a4671c29151d5dcffe0f4a572bbd0c3b9f8fb5a40",
+    "extra-pools\\p06.json": "55f7439ca2f2a54c1c865e44d6dd279c8a655796dac0129f9c2934c4c6e263da",
+    "extra-pools\\p07.json": "56954746dad6a70f126128ae0101523a251a66c1ccdada585091b2721e4fabcb",
+    "extra-pools\\p08.json": "ce8d6fdf133151601ec1e6af5c7b1a331a964992319ac138282052848d0dac09",
+    "extra-pools\\p09.json": "ac0501bbfe30c02b354b94332036cd190e289954c8052db030d666943c23d495",
+    "extra-pools\\p10.json": "d5ee5e66d377fec041920a2f62a3fbbc4cad5aa33304d1998e8374ec0fcf3345",
+    "extra-pools\\p11.json": "1031d8fabe139bd257aa9fdd5f087df47c101b9d843e1b5137b86c03d186ca1d",
+    "extra-pools\\p12.json": "a78eacbcf43dfe0ad48dc142e251af59a6f8e0e4d82b49efcd49321cc11d5217",
+    "extra-pools\\p13.json": "61f8ecf8fe73aeade9c318ac9629ca7e2894792d793fbdd18ac99715d8366aee",
+    "judgments\\p01.json": "59bbb54b92945bafe6d0a2f450a2a7d63c1a3faa224974e7cd1158f949783619",
+    "judgments\\p02.json": "b62510c4121ee73b3c1019b66a6de15d2873a977b1644634536f3b5c17988c55",
+    "judgments\\p03.json": "3575741a1e89c4cb139d764832f03d6340e05275116e9e149cbfad489d715a25",
+    "judgments\\p04.json": "b5d9aab8787275b5fe18b3b2c2b92c012fba142ec214a06fb5970def6941b15b",
+    "judgments\\p05.json": "c45235599a2a91a67e2c6ce0bf89dd7e560a79f7b1ed14b47d2e09027e325967",
+    "judgments\\p06.json": "f4ae9827d548f567148361f76a2272e44ac638c7f13bff256f0dcf7c167e083e",
+    "judgments\\p07.json": "66af9a90062fd11d24a6ab89772979bda160e10106905209b2849b85aa0ac7f5",
+    "judgments\\p08.json": "4cf2ddce0a3c06bfd4992ffb5edc418a80628871371277280c41146b866334ec",
+    "judgments\\p09.json": "d36d175cba04e365872fac51f3b55e1a3e919dd3b2c958729f38b8d5eaae7436",
+    "judgments\\p10.json": "aeee4ce3e47954993d2a1c45e8836e8a131943c591a54dd68bbf522e93535890",
+    "judgments\\p11.json": "578c06d3f4bb9ea6c7f954700885cfe75c1ac520a5140adbc4f6f9a7247dcb35",
+    "judgments\\p12.json": "559f4fdb882c6bdb8745733e12d0da661b4b3fd6b99d42effaf745cfb079d9a9",
+    "judgments\\p13.json": "6c2a415a2d97a67041656a9732c6aca46f2b67930d4a20b4251a06ea30572dba",
+    "pools\\p01.json": "c4519320c3e0896e7820c5c89d1e3ad485df9dd90c88c8e518ab9be586d15d80",
+    "pools\\p02.json": "476752bf10b7ea8f8255705ad9a194df18bb1948b32b8c684577506dc06d56a7",
+    "pools\\p03.json": "d4fd153a0d70ce08590342ac51179f4ce004050b8dd72f7f9c38a42f2061a109",
+    "pools\\p04.json": "3fb51de7ed800255b7c52a16ee969c29141c491d1dd7db6db4784f468ec29065",
+    "pools\\p05.json": "9fa1d0e582f079e27e5f9f9e640ec5b2244a4c888d817af7e9be04c49ecc09ad",
+    "pools\\p06.json": "81f988c77e352218dd798b9bfabbe3907ff7f87b9fede09a6139b25b2c29e7bb",
+    "pools\\p07.json": "8f7e3682046713a01fa4eeaff966698487460d2e4ad7e9a2088667674ccc019b",
+    "pools\\p08.json": "b906a84be936e2b23300ded60678025f8331f6774d6ccc6a4a92c0ad48c25c36",
+    "pools\\p09.json": "136393e2173763a84ecd5e6f93b242ee43407aab8fea6a9b13d142de2725389c",
+    "pools\\p10.json": "513304c2acd2b4cb0f1d534ea7e9d5179c85f005066eaaaff680458d6e7dc315",
+    "pools\\p11.json": "a1cdf8fe2e9685d1bf2ea013916921a825c0a5ea569d21816f923a8c97fb8520",
+    "pools\\p12.json": "911b08f5649c089d3298619a155d25227eb6476aeba057b7b55f4f349236d800",
+    "pools\\p13.json": "863f2f52699d259d86a2d75a5ca9d702fdae2207b140e2a81095327e56840a7a",
+    "quality\\adjudication.json": "86f94e8c17e8d14ea89618757a9636a39135e5a9495cd25ed83d344e57edcfe1",
+    "retrieval.json": "7afb6d54e62f7776967ceb25cc7fe8a3aab26e6c41a3c457e1f423cc58a076c0"
+  },
+  "summary": {
+    "assisted": {
+      "hit1_lower": 0.6122448979591837,
+      "hit1_upper": 0.6666666666666666,
+      "hit5_lower": 0.8707482993197279,
+      "hit5_upper": 0.9115646258503401,
+      "p5_lower": 0.21768707482993196,
+      "p5_upper": 0.2476190476190476,
+      "unassessed_positions": 0,
+      "uncertain_positions": 22
+    },
+    "text": {
+      "hit1_lower": 0.5578231292517006,
+      "hit1_upper": 0.6190476190476191,
+      "hit5_lower": 0.8231292517006803,
+      "hit5_upper": 0.8707482993197279,
+      "p5_lower": 0.19863945578231296,
+      "p5_upper": 0.22585034013605443,
+      "unassessed_positions": 0,
+      "uncertain_positions": 20
+    }
+  }
+}

@@ -1,0 +1,914 @@
+{
+  "scope": "50 states, DC and five inhabited territories; examples, not a complete roster or case-specific jurisdiction. Source status reflects cited source; current applicability must be checked.",
+  "counts": {
+    "intermediate": 40,
+    "local": 43,
+    "affirmative_no_separate_intermediate": 0,
+    "both_verified": 34,
+    "partial_or_unresolved": 22
+  },
+  "rows": [
+    {
+      "jurisdiction": "AL",
+      "intermediate": {
+        "name": "Court of Civil Appeals",
+        "status": "verified example",
+        "source": "https://judicial.alabama.gov/appellate/civilappeals",
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "note": "intermediate supported; local unresolved"
+    },
+    {
+      "jurisdiction": "AK",
+      "intermediate": {
+        "name": "Court of Appeals (criminal and specified matters)",
+        "status": "verified example",
+        "source": "https://courts.alaska.gov/main/ctinfo.htm",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "District Court",
+        "status": "verified example",
+        "source": "https://courts.alaska.gov/main/ctinfo.htm",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "AZ",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.azcourts.gov/guidetoazcourts/HowArizonaCourtsareOrganized.aspx",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "Justice and Municipal Courts",
+        "status": "verified example",
+        "source": "https://www.azcourts.gov/guidetoazcourts/HowArizonaCourtsareOrganized.aspx",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "AR",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://arcourts.gov/sites/default/files/Arkansas-Court-Structure.pdf",
+        "qualification": "source-supported; chart as of 2025"
+      },
+      "local": {
+        "name": "State District Courts",
+        "status": "verified example",
+        "source": "https://arcourts.gov/sites/default/files/Arkansas-Court-Structure.pdf",
+        "qualification": "source-supported; chart as of 2025"
+      },
+      "note": "source-supported; chart as of 2025"
+    },
+    {
+      "jurisdiction": "CA",
+      "intermediate": {
+        "name": "Courts of Appeal",
+        "status": "verified example",
+        "source": "https://selfhelp.courts.ca.gov/appeals/which-court",
+        "qualification": "source-supported division; not separate trial court"
+      },
+      "local": {
+        "name": "Superior Court appellate division",
+        "status": "verified example",
+        "source": "https://selfhelp.courts.ca.gov/appeals/which-court",
+        "qualification": "source-supported division; not separate trial court"
+      },
+      "note": "source-supported division; not separate trial court"
+    },
+    {
+      "jurisdiction": "CO",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courts.state.co.us/Courts/County/Index.cfm?County_ID=20",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "County and Water Courts",
+        "status": "verified example",
+        "source": "https://www.courts.state.co.us/Courts/County/Index.cfm?County_ID=20",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "CT",
+      "intermediate": {
+        "name": "Appellate Court",
+        "status": "verified example",
+        "source": "https://www.cga.ct.gov/CURRENT/PUB/chap_882.htm",
+        "qualification": "Section 51-197a; subject to statutory exceptions."
+      },
+      "local": {
+        "name": "Probate Courts",
+        "status": "verified example",
+        "source": "https://www.ctprobate.gov/trusts-estates",
+        "qualification": "Specialized probate jurisdiction."
+      },
+      "note": "Primary legislature and probate sources checked 2026-11-25."
+    },
+    {
+      "jurisdiction": "DE",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "source-supported; appellate function of trial court, not claim of separate intermediate court"
+      },
+      "local": {
+        "name": "Justice of the Peace Court; Court of Common Pleas; Family Court",
+        "status": "verified example",
+        "source": "https://courts.delaware.gov/overview.aspx",
+        "qualification": "source-supported; appellate function of trial court, not claim of separate intermediate court"
+      },
+      "note": "Trial court has a specified appellate function; existence of a separate intermediate court remains unresolved. Superior Court hears specified lower-court appeals"
+    },
+    {
+      "jurisdiction": "FL",
+      "intermediate": {
+        "name": "District Courts of Appeal",
+        "status": "verified example",
+        "source": "https://www.flcourts.gov/Courts-System/court-structure",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "County Courts",
+        "status": "verified example",
+        "source": "https://www.flcourts.gov/Courts-System/court-structure",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "GA",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "State, juvenile, probate, magistrate and municipal courts",
+        "status": "verified example",
+        "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "HI",
+      "intermediate": {
+        "name": "Intermediate Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courts.state.hi.us/courts/court_structure",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "Family and District Courts",
+        "status": "verified example",
+        "source": "https://www.courts.state.hi.us/courts/court_structure",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "ID",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://isc.idaho.gov/about-the-courts",
+        "qualification": "source-supported; magistrate is a division"
+      },
+      "local": {
+        "name": "Magistrate division of District Courts",
+        "status": "verified example",
+        "source": "https://isc.idaho.gov/about-the-courts",
+        "qualification": "source-supported; magistrate is a division"
+      },
+      "note": "source-supported; magistrate is a division"
+    },
+    {
+      "jurisdiction": "IL",
+      "intermediate": {
+        "name": "Appellate Court",
+        "status": "verified example",
+        "source": "https://www.illinoiscourts.gov/courts/appellate-court/",
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "note": "intermediate supported; local unresolved"
+    },
+    {
+      "jurisdiction": "IN",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.in.gov/courts/about/",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "City and Town Courts",
+        "status": "verified example",
+        "source": "https://www.in.gov/courts/about/",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "IA",
+      "intermediate": {
+        "name": "Court of Appeals; cases transferred by Supreme Court",
+        "status": "verified example",
+        "source": "https://www.iowacourts.gov/iowa-courts",
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "note": "intermediate supported; local unresolved"
+    },
+    {
+      "jurisdiction": "KS",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://kscourts.gov/About-the-Courts",
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "note": "intermediate supported; local unresolved"
+    },
+    {
+      "jurisdiction": "KY",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.kycourts.gov/Courts/Pages/default.aspx/1000",
+        "qualification": "source-supported; Family Court is a division"
+      },
+      "local": {
+        "name": "District Court; Family Court division of Circuit Court",
+        "status": "verified example",
+        "source": "https://www.kycourts.gov/Courts/Pages/default.aspx/1000",
+        "qualification": "source-supported; Family Court is a division"
+      },
+      "note": "source-supported; Family Court is a division"
+    },
+    {
+      "jurisdiction": "LA",
+      "intermediate": {
+        "name": "Courts of Appeal",
+        "status": "verified example",
+        "source": "https://www.lasc.org/community_outreach/documents/Activity_Book.pdf",
+        "qualification": "source-supported examples; document may age"
+      },
+      "local": {
+        "name": "City, parish, family or juvenile courts",
+        "status": "verified example",
+        "source": "https://www.lasc.org/community_outreach/documents/Activity_Book.pdf",
+        "qualification": "source-supported examples; document may age"
+      },
+      "note": "source-supported examples; document may age"
+    },
+    {
+      "jurisdiction": "ME",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "source-supported specific appellate function; no separate intermediate level inferred"
+      },
+      "local": {
+        "name": "District Court",
+        "status": "verified example",
+        "source": "https://www.courts.maine.gov/help/appeals.html",
+        "qualification": "source-supported specific appellate function; no separate intermediate level inferred"
+      },
+      "note": "Trial court has a specified appellate function; existence of a separate intermediate court remains unresolved. Superior Court hears specified small claims and eviction appeals"
+    },
+    {
+      "jurisdiction": "MD",
+      "intermediate": {
+        "name": "Appellate Court of Maryland",
+        "status": "verified example",
+        "source": "https://www.mdcourts.gov/courts/about",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "District Court; Orphans' Court",
+        "status": "verified example",
+        "source": "https://www.mdcourts.gov/courts/about",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "MA",
+      "intermediate": {
+        "name": "Appeals Court",
+        "status": "verified example",
+        "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+        "qualification": "source-supported; departments of Trial Court"
+      },
+      "local": {
+        "name": "Boston Municipal and District Court departments; Housing Court",
+        "status": "verified example",
+        "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+        "qualification": "source-supported; departments of Trial Court"
+      },
+      "note": "source-supported; departments of Trial Court"
+    },
+    {
+      "jurisdiction": "MI",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courts.michigan.gov/courts",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "District and Probate Courts; Court of Claims",
+        "status": "verified example",
+        "source": "https://www.courts.michigan.gov/courts",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "MN",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://mncourts.gov/about-the-courts",
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "intermediate supported; local unresolved"
+      },
+      "note": "intermediate supported; local unresolved"
+    },
+    {
+      "jurisdiction": "MS",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://courts.ms.gov/aboutcourts/aboutthecourts.php",
+        "qualification": "source-supported"
+      },
+      "local": {
+        "name": "County, Justice and Municipal Courts",
+        "status": "verified example",
+        "source": "https://courts.ms.gov/aboutcourts/aboutthecourts.php",
+        "qualification": "source-supported"
+      },
+      "note": "source-supported"
+    },
+    {
+      "jurisdiction": "MO",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courts.mo.gov/file/13th%20circuit%20Local%20Court%20Rules%20-01-01-09.pdf",
+        "qualification": "specific local circuit example; historical rules require current verification"
+      },
+      "local": {
+        "name": "Municipal divisions of Circuit Court",
+        "status": "verified example",
+        "source": "https://www.courts.mo.gov/file/13th%20circuit%20Local%20Court%20Rules%20-01-01-09.pdf",
+        "qualification": "specific local circuit example; historical rules require current verification"
+      },
+      "note": "specific local circuit example; historical rules require current verification"
+    },
+    {
+      "jurisdiction": "MT",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "Justice, City and Municipal Courts",
+        "status": "verified example",
+        "source": "https://courts.mt.gov/courts/lcourt/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NE",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://supremecourt.nebraska.gov/courts/court-appeals",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "County and Juvenile Courts",
+        "status": "verified example",
+        "source": "https://supremecourt.nebraska.gov/courts/district-court",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NV",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://nvcourts.gov/find_a_court/district_courts",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NH",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "Circuit Court, District Division",
+        "status": "verified example",
+        "source": "https://www.courts.nh.gov/our-courts/superior-court",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NJ",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NM",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://nmcourts.gov/about-the-courts/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "Magistrate Courts",
+        "status": "verified example",
+        "source": "https://coa.nmcourts.gov/about/our-courts/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NY",
+      "intermediate": {
+        "name": "Supreme Court, Appellate Division; Appellate Term in First and Second Departments",
+        "status": "verified example",
+        "source": "https://www.nycourts.gov/courts/10th-jd-suffolk/structure-courts",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "NYC Civil and Criminal Courts; District, City, Town and Village Courts",
+        "status": "verified example",
+        "source": "https://www.nycourts.gov/courts/10th-jd-suffolk/structure-courts",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "NC",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.nccourts.gov/help-topics/criminal-law/criminal-cases",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "District Court; magistrates hear specified small-claims matters",
+        "status": "verified example",
+        "source": "https://www.nccourts.gov/courts/district-court",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "ND",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "Municipal Courts; municipal ordinance matters",
+        "status": "verified example",
+        "source": "https://www.ndcourts.gov/other-courts/municipal-courts",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "OH",
+      "intermediate": {
+        "name": "Courts of Appeals",
+        "status": "verified example",
+        "source": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "Municipal and County Courts; Court of Claims is specialized",
+        "status": "verified example",
+        "source": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "OK",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "OR",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courts.oregon.gov/courts/pages/default.aspx",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "County, Municipal and Justice Courts",
+        "status": "verified example",
+        "source": "https://www.courts.oregon.gov/courts/pages/other-courts.aspx",
+        "qualification": "Local courts outside state-funded system."
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "PA",
+      "intermediate": {
+        "name": "Superior and Commonwealth Courts",
+        "status": "verified example",
+        "source": "https://www.pacourts.us/courts",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "Magisterial district and municipal courts",
+        "status": "verified example",
+        "source": "https://www.pacourts.us/courts",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "RI",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "District Court",
+        "status": "verified example",
+        "source": "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "SC",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.sccourts.org/courts/court-of-appeals/",
+        "qualification": "Official court identifies intermediate role."
+      },
+      "local": {
+        "name": "Magistrate Courts",
+        "status": "verified example",
+        "source": "https://www.sccourts.org/courts/trial-courts/magistrate-court/",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "SD",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "Magistrate Courts",
+        "status": "verified example",
+        "source": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "TN",
+      "intermediate": {
+        "name": "Court of Appeals (civil)",
+        "status": "verified example",
+        "source": "https://old.tncourts.gov/courts/court-appeals",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "General Sessions Court",
+        "status": "verified example",
+        "source": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "TX",
+      "intermediate": {
+        "name": "Courts of Appeals including the Fifteenth Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.txcourts.gov/about-texas-courts/courts-of-appeals/",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "Justice Courts",
+        "status": "verified example",
+        "source": "https://www.txcourts.gov/media/1459447/court-structure-chart-september-2024.pdf",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "UT",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.utcourts.gov/en/self-help/case-categories/appeals.html",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "Justice Courts",
+        "status": "verified example",
+        "source": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "VT",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "VA",
+      "intermediate": {
+        "name": "Court of Appeals of Virginia",
+        "status": "verified example",
+        "source": "https://vacourts.gov/",
+        "qualification": "Official judicial system overview."
+      },
+      "local": {
+        "name": "General District Courts",
+        "status": "verified example",
+        "source": "https://www.vacourts.gov/courts/gd/home",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "WA",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courts.wa.gov/self-help/appeals/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "District and Municipal Courts",
+        "status": "verified example",
+        "source": "https://www.courts.wa.gov/self-help/appeals/",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "WV",
+      "intermediate": {
+        "name": "Intermediate Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/about-the-court",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "Magistrate Courts",
+        "status": "verified example",
+        "source": "https://www.courtswv.gov/info-for/public",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "WI",
+      "intermediate": {
+        "name": "Court of Appeals",
+        "status": "verified example",
+        "source": "https://www.wicourts.gov/courts/overview/overview.htm",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "local": {
+        "name": "Municipal Courts; ordinance violations",
+        "status": "verified example",
+        "source": "https://www.wicourts.gov/courts/municipal/function.htm",
+        "qualification": "official page checked via web reader in this batch, 2026-11-25"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "WY",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "local": {
+        "name": "Circuit Courts",
+        "status": "verified example",
+        "source": "https://www.courts.state.wy.us/about-the-courts/",
+        "qualification": "prior saved research; not freshly checked in this batch"
+      },
+      "note": "Selected court-type examples only; do not infer case jurisdiction or a complete roster."
+    },
+    {
+      "jurisdiction": "AS",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "note": "Local jurisdiction evidence identifies apex and general trial courts, but this pass does not establish a distinct intermediate or limited/local example. See jurisdiction evidence; no absence inferred.",
+      "context_source": "https://www.justice.gov/jmd/ls/state/american-samoa"
+    },
+    {
+      "jurisdiction": "GU",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "note": "Local jurisdiction evidence identifies apex and general trial courts, but this pass does not establish a distinct intermediate or limited/local example. See jurisdiction evidence; no absence inferred.",
+      "context_source": "https://justiceweb.guamcourts.org/"
+    },
+    {
+      "jurisdiction": "MP",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "note": "Local jurisdiction evidence identifies apex and general trial courts, but this pass does not establish a distinct intermediate or limited/local example. See jurisdiction evidence; no absence inferred.",
+      "context_source": "https://cnmilaw.org/pdf/courtrules/R05.pdf"
+    },
+    {
+      "jurisdiction": "PR",
+      "intermediate": {
+        "name": "Tribunal de Apelaciones",
+        "status": "verified example",
+        "source": "https://poderjudicial.pr/tribunal-apelaciones/",
+        "qualification": "Official intermediate forum."
+      },
+      "local": {
+        "name": "Salas Municipales of Tribunal de Primera Instancia",
+        "status": "verified example",
+        "source": "https://poderjudicial.pr/tribunal-de-primera-instancia/",
+        "qualification": "Municipal sections of trial court; not separate court level."
+      },
+      "note": "Local court structure; federal courts are separate. Unresolved means not checked, not absent.",
+      "context_source": "https://www.pr.gov/gobierno-2/gobierno"
+    },
+    {
+      "jurisdiction": "VI",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "local": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "note": "Local jurisdiction evidence identifies apex and general trial courts, but this pass does not establish a distinct intermediate or limited/local example. See jurisdiction evidence; no absence inferred.",
+      "context_source": "https://superior.vicourts.org/office_of_the_clerk/civil_division/civil_division_f_a_qs"
+    },
+    {
+      "jurisdiction": "DC",
+      "intermediate": {
+        "name": null,
+        "status": "unresolved",
+        "source": null,
+        "qualification": null
+      },
+      "local": {
+        "name": "Small Claims Branch of Superior Court",
+        "status": "verified example",
+        "source": "https://www.dccourts.gov/superior-court/superior-court-divisions/civil-division/small-claims",
+        "qualification": "Branch of Superior Court, not separate court."
+      },
+      "note": "Local court structure; federal courts are separate. Unresolved means not checked, not absent.",
+      "context_source": "https://oca.dc.gov/page/dc-government-organization"
+    }
+  ]
+}

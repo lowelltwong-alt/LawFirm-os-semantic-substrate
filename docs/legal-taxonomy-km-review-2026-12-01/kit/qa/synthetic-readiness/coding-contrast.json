@@ -1,0 +1,9 @@
+{
+  "records": [
+    {"id":"SX1","passage":"A hotel faced a slip-and-fall claim. Its liability insurer signed a retention letter hiring counsel to defend the hotel. In a separate order on the policyholder's suit, the court declared a duty to defend and expressly reserved indemnity for later decision."},
+    {"id":"SX2","passage":"The retailer chose and hired its own defense lawyer in a premises-injury action. The insurer reimbursed invoices but expressly did not retain that lawyer. The appellate court affirmed dismissal of the premises claim. The opinion says nothing about indemnity."},
+    {"id":"SX3","passage":"After an underlying vehicle collision suit, a policyholder sought reimbursement under its policy. The court expressly decided that the insurer had no duty to indemnify the policyholder for the loss. The decision did not identify who retained defense counsel."}
+  ],
+  "fields_to_code":["defense_counsel_retained_by_carrier","indemnity_obligation_decided"],
+  "scope":"Deliberate contrasts written after the six public passages. The text is fictional. The field about indemnity asks whether it was decided."
+}

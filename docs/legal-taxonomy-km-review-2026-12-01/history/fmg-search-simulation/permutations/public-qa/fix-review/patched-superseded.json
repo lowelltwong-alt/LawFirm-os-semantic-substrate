@@ -1,0 +1,754 @@
+{
+  "bundle": {
+    "version": "draft-1",
+    "synthetic": true,
+    "matters": [
+      {
+        "id": "collision",
+        "incident": "synthetic-collision",
+        "label": "Synthetic comparison cases"
+      }
+    ],
+    "parties": [
+      {
+        "id": "our-firm",
+        "kind": "law-firm"
+      },
+      {
+        "id": "outside-firm",
+        "kind": "law-firm"
+      },
+      {
+        "id": "broker",
+        "kind": "organization"
+      },
+      {
+        "id": "carrier",
+        "kind": "organization"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "actual-letter",
+        "kind": "engagement-letter",
+        "date": "2026-01-10",
+        "description": "Signed engagement identifies our-firm defending broker in actual-broker and actual-trial."
+      },
+      {
+        "id": "co-letter",
+        "kind": "engagement-letter",
+        "date": "2026-01-10",
+        "description": "For this synthetic fixture our firm represents both companies in co-client-trial. The claim is directed at only one of them."
+      },
+      {
+        "id": "payer-letter",
+        "kind": "engagement-letter",
+        "date": "2026-01-10",
+        "description": "Our firm represents the motor carrier in payer-trial."
+      },
+      {
+        "id": "invoice",
+        "kind": "invoice",
+        "date": "2026-01-10",
+        "description": "The freight broker pays the defense invoice on behalf of the carrier."
+      },
+      {
+        "id": "first-letter",
+        "kind": "engagement-letter",
+        "date": "2026-01-10",
+        "description": "Our firm's engagement to act for the broker covers first-trial."
+      },
+      {
+        "id": "shared-letter",
+        "kind": "engagement-letter",
+        "date": "2026-01-10",
+        "description": "Our firm's engagement a represents the broker. Engagement b is a separately scoped engagement on the same matter and proceeding."
+      },
+      {
+        "id": "other-letter",
+        "kind": "engagement-letter",
+        "date": "2026-01-10",
+        "description": "Outside firm represents the broker. Our firm represents the carrier in the same proceeding."
+      },
+      {
+        "id": "actual-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "Opposing counsel filed complaint in actual-trial expressly alleging negligent freight carrier selection against broker."
+      },
+      {
+        "id": "co-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "Alleges negligent freight carrier selection against the carrier alone. The motor carrier allegedly selected a subcontract carrier."
+      },
+      {
+        "id": "payer-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "Alleges negligent freight carrier selection against the broker."
+      },
+      {
+        "id": "first-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "Names the broker as a defendant in first-trial."
+      },
+      {
+        "id": "second-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "Alleges negligent freight carrier selection against the broker in second-trial."
+      },
+      {
+        "id": "shared-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "As tracked in engagement b, a claim against the broker is filed in the shared proceeding."
+      },
+      {
+        "id": "other-pleading",
+        "kind": "pleading",
+        "date": "2026-01-10",
+        "description": "Alleges negligent freight carrier selection against the broker."
+      },
+      {
+        "id": "late-confirmation",
+        "kind": "pleading",
+        "date": "2026-05-01",
+        "description": "A later pleading supplies the first support for this version of the allegation."
+      }
+    ],
+    "engagements": [
+      {
+        "id": "actual-broker",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      },
+      {
+        "id": "co-clients",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      },
+      {
+        "id": "payer-only",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      },
+      {
+        "id": "cross-proceeding",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      },
+      {
+        "id": "cross-engagement-a",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      },
+      {
+        "id": "cross-engagement-b",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      },
+      {
+        "id": "other-firm",
+        "matter": "collision",
+        "service": "underlying-defense",
+        "period": {
+          "from": "2026-01-02"
+        }
+      }
+    ],
+    "proceedings": [
+      {
+        "id": "actual-trial",
+        "matter": "collision",
+        "engagements": [
+          "actual-broker"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      },
+      {
+        "id": "co-client-trial",
+        "matter": "collision",
+        "engagements": [
+          "co-clients"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      },
+      {
+        "id": "payer-trial",
+        "matter": "collision",
+        "engagements": [
+          "payer-only"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      },
+      {
+        "id": "first-trial",
+        "matter": "collision",
+        "engagements": [
+          "cross-proceeding"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      },
+      {
+        "id": "second-trial",
+        "matter": "collision",
+        "engagements": [
+          "cross-proceeding"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      },
+      {
+        "id": "shared-trial",
+        "matter": "collision",
+        "engagements": [
+          "cross-engagement-a",
+          "cross-engagement-b"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      },
+      {
+        "id": "other-firm-trial",
+        "matter": "collision",
+        "engagements": [
+          "other-firm"
+        ],
+        "forum": "state-trial",
+        "stage": "trial"
+      }
+    ],
+    "policies": [],
+    "roles": [
+      {
+        "engagement": "actual-broker",
+        "party": "our-firm",
+        "evidence": "actual-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "actual-broker",
+        "party": "broker",
+        "evidence": "actual-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "actual-broker",
+        "party": "broker",
+        "evidence": "actual-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "actual-trial"
+      },
+      {
+        "engagement": "co-clients",
+        "party": "our-firm",
+        "evidence": "co-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "co-clients",
+        "party": "broker",
+        "evidence": "co-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "co-clients",
+        "party": "carrier",
+        "evidence": "co-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "co-clients",
+        "party": "broker",
+        "evidence": "co-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "co-client-trial"
+      },
+      {
+        "engagement": "co-clients",
+        "party": "carrier",
+        "evidence": "co-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "co-client-trial"
+      },
+      {
+        "engagement": "payer-only",
+        "party": "our-firm",
+        "evidence": "payer-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "payer-only",
+        "party": "carrier",
+        "evidence": "payer-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "payer-only",
+        "party": "broker",
+        "evidence": "invoice",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "payer"
+      },
+      {
+        "engagement": "payer-only",
+        "party": "broker",
+        "evidence": "payer-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "payer-trial"
+      },
+      {
+        "engagement": "payer-only",
+        "party": "carrier",
+        "evidence": "payer-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "payer-trial"
+      },
+      {
+        "engagement": "cross-proceeding",
+        "party": "our-firm",
+        "evidence": "first-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "cross-proceeding",
+        "party": "broker",
+        "evidence": "first-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "cross-proceeding",
+        "party": "broker",
+        "evidence": "first-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "first-trial"
+      },
+      {
+        "engagement": "cross-proceeding",
+        "party": "broker",
+        "evidence": "second-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "second-trial"
+      },
+      {
+        "engagement": "cross-engagement-a",
+        "party": "our-firm",
+        "evidence": "shared-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "cross-engagement-a",
+        "party": "broker",
+        "evidence": "shared-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "cross-engagement-a",
+        "party": "broker",
+        "evidence": "shared-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "shared-trial"
+      },
+      {
+        "engagement": "cross-engagement-b",
+        "party": "broker",
+        "evidence": "shared-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "shared-trial"
+      },
+      {
+        "engagement": "other-firm",
+        "party": "our-firm",
+        "evidence": "other-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "other-firm",
+        "party": "outside-firm",
+        "evidence": "other-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "counsel"
+      },
+      {
+        "engagement": "other-firm",
+        "party": "broker",
+        "evidence": "other-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "other-firm",
+        "party": "carrier",
+        "evidence": "other-letter",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "client"
+      },
+      {
+        "engagement": "other-firm",
+        "party": "broker",
+        "evidence": "other-pleading",
+        "period": {
+          "from": "2026-01-02"
+        },
+        "state": "affirmed",
+        "role": "defendant",
+        "proceeding": "other-firm-trial"
+      }
+    ],
+    "coverage": [],
+    "filing": []
+  },
+  "representations": [
+    {
+      "engagement": "actual-broker",
+      "party": "broker",
+      "evidence": "actual-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "actual-trial",
+      "firm": "our-firm",
+      "client_subtype": "freight-broker"
+    },
+    {
+      "engagement": "co-clients",
+      "party": "broker",
+      "evidence": "co-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "co-client-trial",
+      "firm": "our-firm",
+      "client_subtype": "freight-broker"
+    },
+    {
+      "engagement": "co-clients",
+      "party": "carrier",
+      "evidence": "co-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "co-client-trial",
+      "firm": "our-firm",
+      "client_subtype": "motor-carrier"
+    },
+    {
+      "engagement": "payer-only",
+      "party": "carrier",
+      "evidence": "payer-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "payer-trial",
+      "firm": "our-firm",
+      "client_subtype": "motor-carrier"
+    },
+    {
+      "engagement": "cross-proceeding",
+      "party": "broker",
+      "evidence": "first-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "first-trial",
+      "firm": "our-firm",
+      "client_subtype": "freight-broker"
+    },
+    {
+      "engagement": "cross-engagement-a",
+      "party": "broker",
+      "evidence": "shared-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "shared-trial",
+      "firm": "our-firm",
+      "client_subtype": "freight-broker"
+    },
+    {
+      "engagement": "other-firm",
+      "party": "broker",
+      "evidence": "other-letter",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "other-firm-trial",
+      "firm": "outside-firm",
+      "client_subtype": "freight-broker"
+    }
+  ],
+  "assertions": [
+    {
+      "engagement": "actual-broker",
+      "party": "broker",
+      "evidence": "actual-pleading",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "actual-trial",
+      "issue": "issue-negligent-carrier-selection"
+    },
+    {
+      "engagement": "co-clients",
+      "party": "carrier",
+      "evidence": "co-pleading",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "co-client-trial",
+      "issue": "issue-negligent-carrier-selection"
+    },
+    {
+      "engagement": "payer-only",
+      "party": "broker",
+      "evidence": "payer-pleading",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "payer-trial",
+      "issue": "issue-negligent-carrier-selection"
+    },
+    {
+      "engagement": "cross-proceeding",
+      "party": "broker",
+      "evidence": "second-pleading",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "second-trial",
+      "issue": "issue-negligent-carrier-selection"
+    },
+    {
+      "engagement": "cross-engagement-b",
+      "party": "broker",
+      "evidence": "shared-pleading",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "shared-trial",
+      "issue": "issue-negligent-carrier-selection"
+    },
+    {
+      "engagement": "other-firm",
+      "party": "broker",
+      "evidence": "other-pleading",
+      "period": {
+        "from": "2026-01-02"
+      },
+      "state": "affirmed",
+      "proceeding": "other-firm-trial",
+      "issue": "issue-negligent-carrier-selection"
+    }
+  ],
+  "queries": [
+    {
+      "id": "our-broker-defense",
+      "firm": "our-firm",
+      "client_subtype": "freight-broker",
+      "issue": "issue-negligent-carrier-selection",
+      "as_of": "2026-04-01"
+    }
+  ],
+  "proof_mode": "scoped-v1",
+  "proof": [
+    {
+      "evidence": "actual-letter",
+      "engagement": "actual-broker",
+      "proceeding": "actual-trial",
+      "party": "broker",
+      "firm": "our-firm",
+      "purpose": "representation",
+      "authenticity": "verified",
+      "status": "current",
+      "reviewed_on": "2026-01-10",
+      "reviewer": "reviewer-1",
+      "effective_from": "2026-01-02"
+    },
+    {
+      "evidence": "actual-pleading",
+      "engagement": "actual-broker",
+      "proceeding": "actual-trial",
+      "party": "broker",
+      "firm": "our-firm",
+      "purpose": "assertion",
+      "authenticity": "verified",
+      "status": "superseded",
+      "reviewed_on": "2026-01-10",
+      "reviewer": "reviewer-1",
+      "issue": "issue-negligent-carrier-selection",
+      "effective_from": "2026-01-02"
+    },
+    {
+      "evidence": "actual-letter",
+      "engagement": "actual-broker",
+      "proceeding": "actual-trial",
+      "party": "broker",
+      "firm": "our-firm",
+      "purpose": "client",
+      "authenticity": "verified",
+      "status": "current",
+      "reviewed_on": "2026-01-10",
+      "reviewer": "reviewer-1",
+      "effective_from": "2026-01-02"
+    },
+    {
+      "evidence": "actual-letter",
+      "engagement": "actual-broker",
+      "proceeding": "actual-trial",
+      "party": "broker",
+      "firm": "our-firm",
+      "purpose": "counsel",
+      "authenticity": "verified",
+      "status": "current",
+      "reviewed_on": "2026-01-10",
+      "reviewer": "reviewer-1",
+      "effective_from": "2026-01-02"
+    },
+    {
+      "evidence": "actual-pleading",
+      "engagement": "actual-broker",
+      "proceeding": "actual-trial",
+      "party": "broker",
+      "firm": "our-firm",
+      "purpose": "litigation-role",
+      "authenticity": "verified",
+      "status": "current",
+      "reviewed_on": "2026-01-10",
+      "reviewer": "reviewer-1",
+      "effective_from": "2026-01-02"
+    }
+  ]
+}

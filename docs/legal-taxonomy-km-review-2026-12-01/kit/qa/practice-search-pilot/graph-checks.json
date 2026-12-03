@@ -1,0 +1,32 @@
+{
+  "actual_graph": {
+    "baseline_shacl": true,
+    "decision_order_document_predicates_present": false,
+    "irrelevant_span_offsets_and_source_hash_match": true,
+    "orphan_rejected": true,
+    "turtle_and_jsonld_roundtrip": true,
+    "valid_irrelevant_span_still_conforms": true,
+    "wrong_client_still_conforms": true,
+    "wrong_proceeding_still_conforms": true
+  },
+  "actual_search": {
+    "selected": [
+      "transcript"
+    ],
+    "wrong_role_and_proceeding_excluded": true
+  },
+  "inputs_sha256": {
+    "evidence_search.py": "cbd7ef2511705c28898016059501fe0cc7cc0ca9e3bef51a03506b8356c2c7e8",
+    "graph_challenges.py": "3ce8aa42b3dffe992f60dfe84714aaecb72aa7c6d903230133954d5ee2c2cf7b",
+    "owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+    "search_graph.py": "720919cd087097769653b21c817c0190bca43f17fd33be06ccd5f54156d8cc08",
+    "verify_search_graph.py": "b46096552395db89c184dd85f0fa39c7cacc5fe4a2dcc4eaa6b50c15d2892557"
+  },
+  "interpretation": "SHACL proves limited graph structure, not role, proceeding, entailment, source authenticity, or cross-document decision attribution. Search exclusion depends on supplied reviewed fields. Exact quotation does not prove relevance.",
+  "proposed_join_only": {
+    "matching_document_proceeding_decision": true,
+    "note": "hand-authored rows, not implemented graph join or evidence of semantic truth",
+    "unrelated_order_rejected": true
+  },
+  "scope": "synthetic only; independently authored, no heldout; actual projection versus separate proposed join"
+}

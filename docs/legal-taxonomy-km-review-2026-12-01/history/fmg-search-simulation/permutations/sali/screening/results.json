@@ -1,0 +1,3694 @@
+{
+  "all_inputs_unresolved_for_mapping": 124,
+  "input_sha256": "0e2f934107416fdce6585ef89708e8f0f12c4b5912160c238c32ad908c3bdea0",
+  "ontology_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "records": [
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:01",
+      "kind": "practice_group",
+      "label": "Appellate Advocacy",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Appellate Advocacy"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Appellate Advocacy Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Appellate Advocacy Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:02",
+      "kind": "practice_group",
+      "label": "Banking & Financial Services",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Banking & Financial Services"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Banking & Financial Services Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Banking & Financial Services Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:03",
+      "kind": "practice_group",
+      "label": "Commercial Litigation / Directors & Officers",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Commercial Litigation / Directors & Officers"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Commercial Litigation / Directors & Officers Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Commercial Litigation / Directors & Officers Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:04",
+      "kind": "practice_group",
+      "label": "Construction & Design",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Construction & Design"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Construction & Design Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Construction & Design Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:05",
+      "kind": "practice_group",
+      "label": "Data Security, Privacy & Technology",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Data Security, Privacy & Technology"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Data Security, Privacy & Technology Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Data Security, Privacy & Technology Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:06",
+      "kind": "practice_group",
+      "label": "Government",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Government"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Government Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Government Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:07",
+      "kind": "practice_group",
+      "label": "Government Relations – Freeman Mathis Decisions",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Government Relations – Freeman Mathis Decisions"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Government Relations – Freeman Mathis Decisions Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Government Relations – Freeman Mathis Decisions Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:08",
+      "kind": "practice_group",
+      "label": "Healthcare",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Healthcare"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Healthcare Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Healthcare Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:09",
+      "kind": "practice_group",
+      "label": "Insurance Coverage & Extra-Contractual Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Insurance Coverage & Extra-Contractual Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Insurance Coverage & Extra-Contractual Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Insurance Coverage & Extra-Contractual Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH",
+          "label": "Labor and Employment Law",
+          "matched_by": "controlled_suffix_law",
+          "search_term": "Labor & Employment Law",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:10",
+      "kind": "practice_group",
+      "label": "Labor & Employment",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Labor & Employment"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Labor & Employment Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Labor & Employment Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:11",
+      "kind": "practice_group",
+      "label": "On-Call / Trial Advocacy",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "On-Call / Trial Advocacy"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "On-Call / Trial Advocacy Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "On-Call / Trial Advocacy Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:12",
+      "kind": "practice_group",
+      "label": "Professional Liability / E&O",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Professional Liability / E&O"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Professional Liability / E&O Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Professional Liability / E&O Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:13",
+      "kind": "practice_group",
+      "label": "Tort & Catastrophic Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Tort & Catastrophic Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Tort & Catastrophic Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Tort & Catastrophic Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:14",
+      "kind": "practice_group",
+      "label": "Accountants Professional Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Accountants Professional Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Accountants Professional Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Accountants Professional Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:15",
+      "kind": "practice_group",
+      "label": "ADA & Accessibility",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "ADA & Accessibility"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "ADA & Accessibility Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "ADA & Accessibility Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:16",
+      "kind": "practice_group",
+      "label": "Aging Services & Long-Term Care",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Aging Services & Long-Term Care"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Aging Services & Long-Term Care Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Aging Services & Long-Term Care Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:17",
+      "kind": "practice_group",
+      "label": "Architects & Engineers Design Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Architects & Engineers Design Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Architects & Engineers Design Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Architects & Engineers Design Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R9qjABGONgw3rbekxhtcxZh",
+              "labels": [
+                "Transportation Law"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RCnw2ZeEawTxZRwdLRF8Oai",
+          "label": "Aviation Law",
+          "matched_by": "controlled_suffix_law",
+          "search_term": "Aviation Law",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:18",
+      "kind": "practice_group",
+      "label": "Aviation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Aviation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Aviation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Aviation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+              "labels": [
+                "Litigation Claims"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+              "labels": [
+                "Litigation Claims"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RCg7sZurj0WriXwfKokeRyD",
+          "label": "Class Action",
+          "matched_by": "normalized_label",
+          "search_term": "Class Action",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+              "labels": [
+                "Objectives"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:19",
+      "kind": "practice_group",
+      "label": "Class Action",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 1,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Class Action"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Class Action Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Class Action Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:20",
+      "kind": "practice_group",
+      "label": "Compliance & Cyber Risk Management",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Compliance & Cyber Risk Management"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Compliance & Cyber Risk Management Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Compliance & Cyber Risk Management Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:21",
+      "kind": "practice_group",
+      "label": "Cyber Risk Insurance Coverage",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Cyber Risk Insurance Coverage"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Cyber Risk Insurance Coverage Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Cyber Risk Insurance Coverage Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:22",
+      "kind": "practice_group",
+      "label": "Data Breach & Incident Response",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Data Breach & Incident Response"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Data Breach & Incident Response Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Data Breach & Incident Response Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:23",
+      "kind": "practice_group",
+      "label": "Data Breach & Privacy",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Data Breach & Privacy"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Data Breach & Privacy Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Data Breach & Privacy Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:24",
+      "kind": "practice_group",
+      "label": "eDiscovery & Records Management",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "eDiscovery & Records Management"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "eDiscovery & Records Management Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "eDiscovery & Records Management Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RD13zMDizrkliKHQU6IzISt",
+          "label": "Education Law",
+          "matched_by": "controlled_suffix_law",
+          "search_term": "Education Law",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:25",
+      "kind": "practice_group",
+      "label": "Education",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Education"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Education Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Education Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:26",
+      "kind": "practice_group",
+      "label": "Employer Restrictive Covenants",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Employer Restrictive Covenants"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Employer Restrictive Covenants Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Employer Restrictive Covenants Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:27",
+      "kind": "practice_group",
+      "label": "Environment",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Environment"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Environment Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Environment Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:28",
+      "kind": "practice_group",
+      "label": "ERISA & Employee Benefits",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "ERISA & Employee Benefits"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "ERISA & Employee Benefits Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "ERISA & Employee Benefits Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:29",
+      "kind": "practice_group",
+      "label": "Fair Housing",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Fair Housing"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Fair Housing Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Fair Housing Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:30",
+      "kind": "practice_group",
+      "label": "Financial Services",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Financial Services"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Financial Services Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Financial Services Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:31",
+      "kind": "practice_group",
+      "label": "Healthcare Management Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Healthcare Management Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Healthcare Management Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Healthcare Management Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:32",
+      "kind": "practice_group",
+      "label": "Homeowners Associations (HOA)",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Homeowners Associations (HOA)"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Homeowners Associations (HOA) Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Homeowners Associations (HOA) Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:33",
+      "kind": "practice_group",
+      "label": "Insurance Premium & Deductible Collection",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Insurance Premium & Deductible Collection"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Insurance Premium & Deductible Collection Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Insurance Premium & Deductible Collection Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RDdMucRftztKt4Ag7WzUxX",
+          "label": "Intellectual Property Law",
+          "matched_by": "controlled_suffix_law",
+          "search_term": "Intellectual Property Law",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:34",
+      "kind": "practice_group",
+      "label": "Intellectual Property",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Intellectual Property"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Intellectual Property Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Intellectual Property Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:35",
+      "kind": "practice_group",
+      "label": "Lawyers Professional Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Lawyers Professional Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Lawyers Professional Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Lawyers Professional Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:36",
+      "kind": "practice_group",
+      "label": "Life Sciences",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Life Sciences"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Life Sciences Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Life Sciences Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:37",
+      "kind": "practice_group",
+      "label": "Mass Tort Litigation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Mass Tort Litigation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Mass Tort Litigation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Mass Tort Litigation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:38",
+      "kind": "practice_group",
+      "label": "Media",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Media"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Media Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Media Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8nVhrBlasGIc7jxw1D0vbm",
+              "labels": [
+                "Medical Malpractice Claims"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF",
+              "labels": [
+                "Medical Malpractice"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/R8alUnZrt8GVEzHYhh1KTva",
+              "labels": [
+                "Personal Injury Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+              "labels": [
+                "Civil Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/R8nVhrBlasGIc7jxw1D0vbm",
+              "labels": [
+                "Medical Malpractice Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+              "labels": [
+                "Litigation Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RCfunX4u69LUQ3gbhckE0oI",
+              "labels": [
+                "Negligence Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RDqSn32zsjxExcBFzIYxT2D",
+              "labels": [
+                "Tort Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RGm7jrTspmRi606c5XWZ1z",
+              "labels": [
+                "Malpractice Claims"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF",
+          "label": "Medical Malpractice",
+          "matched_by": "normalized_label",
+          "search_term": "Medical Malpractice",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+              "labels": [
+                "Objectives"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:39",
+      "kind": "practice_group",
+      "label": "Medical Malpractice",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 1,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Medical Malpractice"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Medical Malpractice Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Medical Malpractice Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:40",
+      "kind": "practice_group",
+      "label": "Products Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Products Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Products Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Products Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:41",
+      "kind": "practice_group",
+      "label": "Property Insurance Coverage",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Property Insurance Coverage"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Property Insurance Coverage Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Property Insurance Coverage Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:42",
+      "kind": "practice_group",
+      "label": "Real Estate Professional Liability",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Real Estate Professional Liability"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Real Estate Professional Liability Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Real Estate Professional Liability Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:43",
+      "kind": "practice_group",
+      "label": "Retail, Hospitality & Beverage",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Retail, Hospitality & Beverage"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Retail, Hospitality & Beverage Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Retail, Hospitality & Beverage Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:44",
+      "kind": "practice_group",
+      "label": "Sexual Misconduct & Human Trafficking",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Sexual Misconduct & Human Trafficking"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Sexual Misconduct & Human Trafficking Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Sexual Misconduct & Human Trafficking Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:45",
+      "kind": "practice_group",
+      "label": "Tech E&O Litigation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Tech E&O Litigation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Tech E&O Litigation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Tech E&O Litigation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:46",
+      "kind": "practice_group",
+      "label": "Transactional Risks / Representations & Warranties",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Transactional Risks / Representations & Warranties"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Transactional Risks / Representations & Warranties Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Transactional Risks / Representations & Warranties Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R9qjABGONgw3rbekxhtcxZh",
+          "label": "Transportation Law",
+          "matched_by": "controlled_suffix_law",
+          "search_term": "Transportation Law",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:47",
+      "kind": "practice_group",
+      "label": "Transportation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Transportation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Transportation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Transportation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH",
+              "labels": [
+                "Labor and Employment Law"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R88iESKPlMDuSSfwDVX9scA",
+          "label": "Wage and Hour Law",
+          "matched_by": "controlled_suffix_law",
+          "search_term": "Wage & Hour Law",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr",
+              "labels": [
+                "Area of Law"
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "group:48",
+      "kind": "practice_group",
+      "label": "Wage & Hour",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Wage & Hour"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Wage & Hour Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Wage & Hour Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "id": "group:49",
+      "kind": "practice_group",
+      "label": "Workplace Health & Safety",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Workplace Health & Safety"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Workplace Health & Safety Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Workplace Health & Safety Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+              "labels": [
+                "Federal Agencies (Rulemaking and Administrative Functions)"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+              "labels": [
+                "Federal Agencies (Rulemaking and Administrative Functions)"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+              "labels": [
+                "Governmental Body"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R4CAf320CDa7318Ab70EF72f",
+          "label": "U.S. Equal Employment Opportunity Commission",
+          "matched_by": "controlled_expansion",
+          "search_term": "U.S. Equal Employment Opportunity Commission",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+              "labels": [
+                "Governmental Body"
+              ]
+            }
+          ]
+        }
+      ],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F01",
+      "kind": "agency_family",
+      "label": "EEOC and state/local FEPAs",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "EEOC and state/local FEPAs"
+        },
+        {
+          "method": "controlled_expansion",
+          "term": "U.S. Equal Employment Opportunity Commission"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "EEOC and state/local FEPAs Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "EEOC and state/local FEPAs Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F01",
+      "id": "item:F01:01",
+      "kind": "family_item",
+      "label": "charge",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "charge"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "charge Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "charge Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F01",
+      "id": "item:F01:02",
+      "kind": "family_item",
+      "label": "position statement",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "position statement"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "position statement Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "position statement Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F01",
+      "id": "item:F01:03",
+      "kind": "family_item",
+      "label": "right-to-sue notice",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "right-to-sue notice"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "right-to-sue notice Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "right-to-sue notice Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+              "labels": [
+                "Federal Agencies (Rulemaking and Administrative Functions)"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+              "labels": [
+                "Federal Agencies (Rulemaking and Administrative Functions)"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+              "labels": [
+                "Governmental Body"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RFBFa05A797a0E88e0a5F580",
+          "label": "National Labor Relations Board",
+          "matched_by": "controlled_expansion",
+          "search_term": "National Labor Relations Board",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+              "labels": [
+                "Governmental Body"
+              ]
+            }
+          ]
+        }
+      ],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F02",
+      "kind": "agency_family",
+      "label": "NLRB",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "NLRB"
+        },
+        {
+          "method": "controlled_expansion",
+          "term": "National Labor Relations Board"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "NLRB Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "NLRB Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F02",
+      "id": "item:F02:01",
+      "kind": "family_item",
+      "label": "unfair labor practice charge",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "unfair labor practice charge"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "unfair labor practice charge Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "unfair labor practice charge Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F02",
+      "id": "item:F02:02",
+      "kind": "family_item",
+      "label": "agency complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "agency complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "agency complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "agency complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F03",
+      "kind": "agency_family",
+      "label": "OSHA, OSHRC, state and territorial plans",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "OSHA, OSHRC, state and territorial plans"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "OSHA, OSHRC, state and territorial plans Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "OSHA, OSHRC, state and territorial plans Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F03",
+      "id": "item:F03:01",
+      "kind": "family_item",
+      "label": "inspection",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "inspection"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "inspection Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "inspection Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+              "labels": [
+                "Trial Court Practice Documents"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+              "labels": [
+                "Trial Court Practice Documents"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+              "labels": [
+                "Document Types"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+              "labels": [
+                "Document / Artifact"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+              "labels": [
+                "Litigation Document"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RqMjkNJ0fgxLg2NEgI3BrJ",
+          "label": "Citation",
+          "matched_by": "normalized_label",
+          "search_term": "citation",
+          "topmost_named_ancestors": []
+        }
+      ],
+      "family_id": "F03",
+      "id": "item:F03:02",
+      "kind": "family_item",
+      "label": "citation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 1,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "citation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "citation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "citation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F03",
+      "id": "item:F03:03",
+      "kind": "family_item",
+      "label": "contest",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "contest"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "contest Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "contest Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F03",
+      "id": "item:F03:04",
+      "kind": "family_item",
+      "label": "administrative hearing",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "administrative hearing"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "administrative hearing Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "administrative hearing Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F04",
+      "kind": "agency_family",
+      "label": "State workers compensation boards",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "State workers compensation boards"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "State workers compensation boards Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "State workers compensation boards Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F04",
+      "id": "item:F04:01",
+      "kind": "family_item",
+      "label": "benefit claim",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "benefit claim"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "benefit claim Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "benefit claim Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F04",
+      "id": "item:F04:02",
+      "kind": "family_item",
+      "label": "board decision",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "board decision"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "board decision Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "board decision Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F05",
+      "kind": "agency_family",
+      "label": "Insurance regulators and NAIC",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Insurance regulators and NAIC"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Insurance regulators and NAIC Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Insurance regulators and NAIC Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F05",
+      "id": "item:F05:01",
+      "kind": "family_item",
+      "label": "regulator complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "regulator complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "regulator complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "regulator complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F05",
+      "id": "item:F05:02",
+      "kind": "family_item",
+      "label": "policy claim",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "policy claim"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "policy claim Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "policy claim Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F05",
+      "id": "item:F05:03",
+      "kind": "family_item",
+      "label": "model law",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "model law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "model law Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F06",
+      "kind": "agency_family",
+      "label": "SEC and FINRA",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "SEC and FINRA"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "SEC and FINRA Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "SEC and FINRA Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F06",
+      "id": "item:F06:01",
+      "kind": "family_item",
+      "label": "investor complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "investor complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "investor complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "investor complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F06",
+      "id": "item:F06:02",
+      "kind": "family_item",
+      "label": "arbitration demand",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "arbitration demand"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "arbitration demand Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "arbitration demand Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F07",
+      "kind": "agency_family",
+      "label": "Construction and design licensing authorities",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Construction and design licensing authorities"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Construction and design licensing authorities Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Construction and design licensing authorities Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F07",
+      "id": "item:F07:01",
+      "kind": "family_item",
+      "label": "contractor complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "contractor complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "contractor complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "contractor complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F07",
+      "id": "item:F07:02",
+      "kind": "family_item",
+      "label": "license inquiry",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "license inquiry"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "license inquiry Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "license inquiry Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F08",
+      "kind": "agency_family",
+      "label": "EPA and state environmental agencies",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "EPA and state environmental agencies"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "EPA and state environmental agencies Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "EPA and state environmental agencies Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F08",
+      "id": "item:F08:01",
+      "kind": "family_item",
+      "label": "PRP notice",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "PRP notice"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "PRP notice Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "PRP notice Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F08",
+      "id": "item:F08:02",
+      "kind": "family_item",
+      "label": "cleanup order",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "cleanup order"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "cleanup order Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "cleanup order Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F09",
+      "kind": "agency_family",
+      "label": "Professional licensing authorities",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Professional licensing authorities"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Professional licensing authorities Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Professional licensing authorities Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F09",
+      "id": "item:F09:01",
+      "kind": "family_item",
+      "label": "license complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "license complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "license complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "license complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+              "labels": [
+                "Dispute Proceeding Type"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG",
+              "labels": [
+                "Investigation Practice"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+              "labels": [
+                "Dispute Proceeding Type"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG",
+          "label": "Investigation Practice",
+          "matched_by": "controlled_suffix_practice",
+          "search_term": "investigation Practice",
+          "topmost_named_ancestors": []
+        }
+      ],
+      "family_id": "F09",
+      "id": "item:F09:02",
+      "kind": "family_item",
+      "label": "investigation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "investigation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "investigation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "investigation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F10",
+      "kind": "agency_family",
+      "label": "Education civil-rights agencies",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Education civil-rights agencies"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Education civil-rights agencies Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Education civil-rights agencies Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F10",
+      "id": "item:F10:01",
+      "kind": "family_item",
+      "label": "OCR complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "OCR complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "OCR complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "OCR complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F10",
+      "id": "item:F10:02",
+      "kind": "family_item",
+      "label": "opening letter",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "opening letter"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "opening letter Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "opening letter Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F11",
+      "kind": "agency_family",
+      "label": "HUD and state/local fair housing partners",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "HUD and state/local fair housing partners"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "HUD and state/local fair housing partners Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "HUD and state/local fair housing partners Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F11",
+      "id": "item:F11:01",
+      "kind": "family_item",
+      "label": "housing complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "housing complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "housing complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "housing complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F11",
+      "id": "item:F11:02",
+      "kind": "family_item",
+      "label": "referral",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "referral"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "referral Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "referral Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F11",
+      "id": "item:F11:03",
+      "kind": "family_item",
+      "label": "conciliation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "conciliation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "conciliation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "conciliation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F12",
+      "kind": "agency_family",
+      "label": "Government and legislatures",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Government and legislatures"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Government and legislatures Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Government and legislatures Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F12",
+      "id": "item:F12:01",
+      "kind": "family_item",
+      "label": "bill",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "bill"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "bill Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "bill Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F12",
+      "id": "item:F12:02",
+      "kind": "family_item",
+      "label": "hearing notice",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "hearing notice"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "hearing notice Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "hearing notice Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F12",
+      "id": "item:F12:03",
+      "kind": "family_item",
+      "label": "procurement request",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "procurement request"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "procurement request Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "procurement request Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F13",
+      "kind": "agency_family",
+      "label": "Internal response and claims handling",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Internal response and claims handling"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Internal response and claims handling Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Internal response and claims handling Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F13",
+      "id": "item:F13:01",
+      "kind": "family_item",
+      "label": "incident report",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "incident report"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "incident report Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "incident report Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F13",
+      "id": "item:F13:02",
+      "kind": "family_item",
+      "label": "notification",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "notification"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "notification Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "notification Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F13",
+      "id": "item:F13:03",
+      "kind": "family_item",
+      "label": "insurance tender",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "insurance tender"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "insurance tender Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "insurance tender Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F13",
+      "id": "item:F13:04",
+      "kind": "family_item",
+      "label": "demand",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "demand"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "demand Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "demand Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F14",
+      "kind": "agency_family",
+      "label": "AAA",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "AAA"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "AAA Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "AAA Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F14",
+      "id": "item:F14:01",
+      "kind": "family_item",
+      "label": "arbitration demand",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "arbitration demand"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "arbitration demand Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "arbitration demand Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F14",
+      "id": "item:F14:02",
+      "kind": "family_item",
+      "label": "award",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "award"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "award Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "award Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F15",
+      "kind": "agency_family",
+      "label": "ICDR",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "ICDR"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "ICDR Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "ICDR Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F15",
+      "id": "item:F15:01",
+      "kind": "family_item",
+      "label": "international arbitration request",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "international arbitration request"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "international arbitration request Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "international arbitration request Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F15",
+      "id": "item:F15:02",
+      "kind": "family_item",
+      "label": "procedural order",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "procedural order"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "procedural order Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "procedural order Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo",
+              "labels": [
+                "Alternative Dispute Resolution (ADR) Venues"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo",
+              "labels": [
+                "Alternative Dispute Resolution (ADR) Venues"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+              "labels": [
+                "Dispute Venue"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+              "labels": [
+                "Forums and Venues"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/RDtgiank9cPXBJiBHgaT4AT",
+          "label": "Judicial Arbitration and Mediation Services (JAMS)",
+          "matched_by": "controlled_expansion",
+          "search_term": "Judicial Arbitration and Mediation Services (JAMS)",
+          "topmost_named_ancestors": []
+        }
+      ],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F16",
+      "kind": "agency_family",
+      "label": "JAMS",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "JAMS"
+        },
+        {
+          "method": "controlled_expansion",
+          "term": "Judicial Arbitration and Mediation Services (JAMS)"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "JAMS Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "JAMS Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F16",
+      "id": "item:F16:01",
+      "kind": "family_item",
+      "label": "mediation submission",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "mediation submission"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "mediation submission Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "mediation submission Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F16",
+      "id": "item:F16:02",
+      "kind": "family_item",
+      "label": "arbitration demand",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "arbitration demand"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "arbitration demand Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "arbitration demand Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F17",
+      "kind": "agency_family",
+      "label": "Federal and state wage agencies",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Federal and state wage agencies"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Federal and state wage agencies Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Federal and state wage agencies Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F17",
+      "id": "item:F17:01",
+      "kind": "family_item",
+      "label": "wage complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "wage complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "wage complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "wage complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F17",
+      "id": "item:F17:02",
+      "kind": "family_item",
+      "label": "payroll request",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "payroll request"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "payroll request Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "payroll request Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F18",
+      "kind": "agency_family",
+      "label": "FTC and privacy regulators",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "FTC and privacy regulators"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "FTC and privacy regulators Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "FTC and privacy regulators Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F18",
+      "id": "item:F18:01",
+      "kind": "family_item",
+      "label": "breach notice",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "breach notice"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "breach notice Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "breach notice Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F18",
+      "id": "item:F18:02",
+      "kind": "family_item",
+      "label": "inquiry",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "inquiry"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "inquiry Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "inquiry Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F19",
+      "kind": "agency_family",
+      "label": "Transportation safety agencies",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Transportation safety agencies"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Transportation safety agencies Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Transportation safety agencies Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F19",
+      "id": "item:F19:01",
+      "kind": "family_item",
+      "label": "accident report",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "accident report"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "accident report Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "accident report Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+              "labels": [
+                "Dispute Proceeding Type"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG",
+              "labels": [
+                "Investigation Practice"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+              "labels": [
+                "Dispute Proceeding Type"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG",
+          "label": "Investigation Practice",
+          "matched_by": "controlled_suffix_practice",
+          "search_term": "investigation Practice",
+          "topmost_named_ancestors": []
+        }
+      ],
+      "family_id": "F19",
+      "id": "item:F19:02",
+      "kind": "family_item",
+      "label": "investigation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "investigation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "investigation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "investigation Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F20",
+      "kind": "agency_family",
+      "label": "Employee benefit plan administrators",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "Employee benefit plan administrators"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "Employee benefit plan administrators Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "Employee benefit plan administrators Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F20",
+      "id": "item:F20:01",
+      "kind": "family_item",
+      "label": "benefit claim",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "benefit claim"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "benefit claim Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "benefit claim Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/R8C54zmV0Z524i5HvGoq7p9",
+              "labels": [
+                "Responses to Claims"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R8C54zmV0Z524i5HvGoq7p9",
+              "labels": [
+                "Responses to Claims"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+              "labels": [
+                "Litigation Claims"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R8yJfwvqppJTqLzdc8w30WI",
+          "label": "Denial",
+          "matched_by": "normalized_label",
+          "search_term": "denial",
+          "topmost_named_ancestors": [
+            {
+              "iri": "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+              "labels": [
+                "Objectives"
+              ]
+            }
+          ]
+        }
+      ],
+      "family_id": "F20",
+      "id": "item:F20:02",
+      "kind": "family_item",
+      "label": "denial",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 1,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "denial"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "denial Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "denial Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F20",
+      "id": "item:F20:03",
+      "kind": "family_item",
+      "label": "plan appeal",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "plan appeal"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "plan appeal Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "plan appeal Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": true,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F21",
+      "kind": "agency_family",
+      "label": "USPTO Patent Trial and Appeal Board",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "USPTO Patent Trial and Appeal Board"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "USPTO Patent Trial and Appeal Board Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "USPTO Patent Trial and Appeal Board Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F21",
+      "id": "item:F21:01",
+      "kind": "family_item",
+      "label": "PTAB petition",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "PTAB petition"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "PTAB petition Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "PTAB petition Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F21",
+      "id": "item:F21:02",
+      "kind": "family_item",
+      "label": "decision",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "decision"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "decision Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "decision Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "composite_lexical_flag": false,
+      "family_scope": "retain family scope; do not replace with any one candidate entity",
+      "id": "family:F22",
+      "kind": "agency_family",
+      "label": "HHS healthcare privacy authorities",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "HHS healthcare privacy authorities"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "HHS healthcare privacy authorities Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "HHS healthcare privacy authorities Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 0,
+      "candidates": [],
+      "family_id": "F22",
+      "id": "item:F22:01",
+      "kind": "family_item",
+      "label": "HIPAA complaint",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "no_candidate",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "HIPAA complaint"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "HIPAA complaint Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "HIPAA complaint Practice"
+        }
+      ]
+    },
+    {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "asserted_parents": [
+            {
+              "iri": "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+              "labels": [
+                "Dispute Proceeding Type"
+              ]
+            }
+          ],
+          "facet_evidence": [
+            {
+              "iri": "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG",
+              "labels": [
+                "Investigation Practice"
+              ]
+            },
+            {
+              "iri": "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+              "labels": [
+                "Dispute Proceeding Type"
+              ]
+            }
+          ],
+          "facet_note": "Inspect asserted parents and topmost ancestors; lexical candidates are not typed mappings.",
+          "iri": "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG",
+          "label": "Investigation Practice",
+          "matched_by": "controlled_suffix_practice",
+          "search_term": "investigation Practice",
+          "topmost_named_ancestors": []
+        }
+      ],
+      "family_id": "F22",
+      "id": "item:F22:02",
+      "kind": "family_item",
+      "label": "investigation",
+      "mapping_approved": false,
+      "normalized_label_candidate_count": 0,
+      "screening_status": "single_candidate_review",
+      "searched_terms": [
+        {
+          "method": "normalized_label",
+          "term": "investigation"
+        },
+        {
+          "method": "controlled_suffix_law",
+          "term": "investigation Law"
+        },
+        {
+          "method": "controlled_suffix_practice",
+          "term": "investigation Practice"
+        }
+      ]
+    }
+  ],
+  "scope": "Asserted named owl:Class labels and named rdfs:subClassOf edges; bounded exact-normalized terms only. Not a crosswalk.",
+  "summary": {
+    "agency_family": {
+      "ambiguous": 0,
+      "inputs": 22,
+      "no_candidate": 19,
+      "with_candidates": 3
+    },
+    "family_item": {
+      "ambiguous": 0,
+      "inputs": 53,
+      "no_candidate": 48,
+      "with_candidates": 5
+    },
+    "practice_group": {
+      "ambiguous": 0,
+      "inputs": 49,
+      "no_candidate": 41,
+      "with_candidates": 8
+    }
+  }
+}

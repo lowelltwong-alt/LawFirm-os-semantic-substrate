@@ -1,0 +1,196 @@
+{
+  "version": "0.3.0-preview",
+  "baseline": "b8e0f8fd16e85823bd786bbcbff4532d3943ee87",
+  "release": "v2.0.0",
+  "source_commit": "3f14749f5f24b207d6e8314443f02f6409ae8547",
+  "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "status": "draft",
+  "authority": "new synthetic search keys only; existing local IDs remain readable",
+  "decisions": [
+    {
+      "legacy_id": "practice-tort",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R7MK1XmyjtYxZKg8Iw4ZN4K",
+        "http://lmss.sali.org/RDqSn32zsjxExcBFzIYxT2D"
+      ],
+      "evidence": "Separate tort area of law, asserted tort claim, and the litigation service. An area tag alone does not establish litigation."
+    },
+    {
+      "legacy_id": "practice-premises",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RDSBerlLWg1ntpLqDQn1eVn",
+        "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5"
+      ],
+      "evidence": "The premises branch is a claim facet and negligent security is more specific. A general premises practice tag supplies neither a specific allegation nor defense posture."
+    },
+    {
+      "legacy_id": "practice-insurance",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC"
+      ],
+      "evidence": "Use Insurance Law for the legal topic where evidenced. The legacy practice label alone cannot identify an insurer client, engagement service, or underlying defense."
+    },
+    {
+      "legacy_id": "practice-coverage",
+      "mode": "extension",
+      "sali_candidates": [
+        "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC",
+        "http://lmss.sali.org/R9q0hyYnNxQC475BKXOxjbm"
+      ],
+      "evidence": "Keep the draft cross-engagement search for work determining whether a policy responds. It spans advice and litigation. The reviewed area and claims tags cannot express that service rollup by themselves."
+    },
+    {
+      "legacy_id": "practice-property",
+      "mode": "extension",
+      "sali_candidates": [
+        "http://lmss.sali.org/RDFhkhLQDtnN9dqbZSYSlpC"
+      ],
+      "evidence": "Keep the draft filter for coverage work on property insurance. The reviewed law tag includes nonproperty lines. Verify whether combinations in a newer released vocabulary can replace this filter."
+    },
+    {
+      "legacy_id": "practice-employment",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH"
+      ],
+      "evidence": "A strong area-of-law candidate. Check labor relations and advisory scope before redirecting the legacy mixed practice tag."
+    },
+    {
+      "legacy_id": "practice-privacy",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R8hJCf4Ih6iuFXsxeK7e6zU"
+      ],
+      "evidence": "SALI describes personally identifiable information storage and use. Confirm the scope of the legacy privacy label and keep security and industry distinct."
+    },
+    {
+      "legacy_id": "practice-appellate",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RBKT1I6J8ce2Gs6xwwFcUTr"
+      ],
+      "evidence": "The SALI service describes appeals before a court of law. The legacy wording also admits appellate forums that may be administrative."
+    },
+    {
+      "legacy_id": "practice-transport",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R9qjABGONgw3rbekxhtcxZh"
+      ],
+      "evidence": "Transportation Law includes work beyond liability, such as infrastructure and regulatory matters. Review claims and legal services separately."
+    },
+    {
+      "legacy_id": "practice-products",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RBId9f3jW4zEqooPvShqi6Q",
+        "http://lmss.sali.org/R7MsH9WtTPf14W1GB1m8zrB"
+      ],
+      "evidence": "Product Liability Law and Product Liability Claims are separate facets. Use claim tags only when allegations are evidenced."
+    },
+    {
+      "legacy_id": "practice-professional",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RGm7jrTspmRi606c5XWZ1z"
+      ],
+      "evidence": "A malpractice claim is narrower than work about professional standards and responsibility."
+    },
+    {
+      "legacy_id": "practice-construction",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R7o4TiXsYQ6vV6MrJMTfnS7",
+        "http://lmss.sali.org/R36wLJ9yrSSbgRsE4xKJGM"
+      ],
+      "evidence": "The local label mixes transactional design work and litigation. The area and claim terms support distinct assignments."
+    },
+    {
+      "legacy_id": "practice-healthcare",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/Rd6ivGOMbi4Slsu4ynPmMX",
+        "http://lmss.sali.org/RCidddiy9X9fqxmBCyYguuE"
+      ],
+      "evidence": "Health Law and claims are distinct from healthcare as an industry. The legacy tag mixes subject and institutional context."
+    },
+    {
+      "legacy_id": "practice-government",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R9Ssnolzs98skM2RcQkIjkY",
+        "http://lmss.sali.org/RBREngQZS9QIgeWCOMPBLIo"
+      ],
+      "evidence": "A governmental entity is a party type and governmental tort liability is a claim category. Review both facets before replacing the broad practice tag."
+    },
+    {
+      "legacy_id": "practice-commercial",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RqNYDJtQ1pAsGPKZNEUlET",
+        "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co"
+      ],
+      "evidence": "Commercial and Trade Law includes nondispute work. Litigation Practice spans many noncommercial matters. Test an evidenced combination before replacing the local rollup."
+    },
+    {
+      "legacy_id": "practice-cyber",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R7853Mll9OjFtCT4tq2VxvV",
+        "http://lmss.sali.org/RDdGnNOWg4a966477kSTb42"
+      ],
+      "evidence": "Cybersecurity Law is broader than a cybersecurity negligence allegation. Security advice and privacy work may overlap without equating them."
+    },
+    {
+      "legacy_id": "issue-negligence",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R7nqxxlAfhYqqSA2UQ5UxpX"
+      ],
+      "evidence": "SALI places this term in a claims branch. The local issue also includes questions for review before any claim has been asserted."
+    },
+    {
+      "legacy_id": "issue-med-mal",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF"
+      ],
+      "evidence": "A strong claims candidate. Validate whether legacy theory tags establish the claim status and the applicable professional duty before migration."
+    },
+    {
+      "legacy_id": "issue-duty-defend",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RBluMnjS1pikwQisQrzYrOn"
+      ],
+      "evidence": "Use the SALI claims term when evidence supports an asserted claim. Coverage advice, policy positions, adjudicated outcomes, and indemnity occupy separate evidence fields."
+    },
+    {
+      "legacy_id": "work-deposition",
+      "mode": "direct",
+      "sali_candidates": [
+        "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8"
+      ],
+      "evidence": "These definitions identify the deposition event. Preserve the separate transcript document tag."
+    },
+    {
+      "legacy_id": "document-deposition",
+      "mode": "direct",
+      "sali_candidates": [
+        "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB"
+      ],
+      "evidence": "Use the document ID for written deposition testimony. A logged event, billing entry, recording, or exhibit cannot establish the transcript tag."
+    },
+    {
+      "legacy_id": "work-acquisition-dd",
+      "mode": "review",
+      "sali_candidates": [
+        "http://lmss.sali.org/RXAOdy7NJAxWjMtDJP9Bw6"
+      ],
+      "evidence": "The source event sits under Mergers and Acquisitions. Confirm the acquisition boundary for the older tag and keep generic due diligence ambiguous."
+    }
+  ]
+}

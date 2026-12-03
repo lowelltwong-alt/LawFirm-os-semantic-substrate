@@ -1,0 +1,56 @@
+import json,hashlib
+from pathlib import Path
+p=Path('fmg-search-simulation/experience-search/blind')
+base=[
+('R01','premises','slip-fall','F1','active','defended','claim','normal'),
+('R02','premises','slip-fall','F1','completed','defended','claim','normal'),
+('R03','premises','slip-fall','F1','active','defended','claim','co-client-other'),
+('R04','premises','slip-fall','F1','active','defended','claim','payer-only'),
+('R05','premises','slip-fall','F1','active','defended','claim','future-known'),
+('R06','premises','slip-fall','F1','active','defended','claim','disputed'),
+('R07','premises','slip-fall','F1','active','defended','claim','non-overlap'),
+('R08','premises','slip-fall','F1','active','defended','counterclaim','normal'),
+('R09','premises','slip-fall','F1','active','asserted','counterclaim','normal'),
+('R10','employment','harassment','F1','active','defended','claim','normal'),
+('R11','employment','harassment','F1','completed','defended','claim','normal'),
+('R12','employment','harassment','F1','active','defended','counterclaim','normal'),
+('R13','employment','harassment','F1','active','asserted','counterclaim','normal'),
+('R14','transport','carrier-selection','F1','active','defended','claim','normal'),
+('R15','transport','carrier-selection','F1','completed','defended','claim','normal'),
+('R16','transport','carrier-selection','F2','active','defended','claim','normal'),
+('R17','employment','harassment','F1','active','defended','claim','cross-proceeding'),
+('R18','transport','carrier-selection','F1','active','defended','claim','disputed'),
+('R19','premises','slip-fall','F2','active','defended','claim','normal'),
+('R20','employment','harassment','F1','active','defended','claim','co-client-same')]
+records=[]
+for rid,practice,issue,firm,state,direction,kind,scenario in base:
+ client='C'+rid[1:];other='O'+rid[1:];case='M'+rid[1:];eng='E'+rid[1:];proc='P'+rid[1:];letter='L'+rid[1:];plead='D'+rid[1:]
+ start='2023-01-01' if state=='completed' else '2025-01-01'; end='2024-01-01' if state=='completed' else None
+ assertion_start='2023-03-01' if state=='completed' else '2025-02-01';assertion_end='2023-12-01' if state=='completed' else None
+ rep_end=end
+ if scenario=='non-overlap':rep_end='2025-02-01';assertion_start='2025-02-01'
+ target=other if scenario=='co-client-other' else client
+ r={'id':rid,'matter_id':case,'practice':practice,'parties':[{'id':firm,'type':'firm'},{'id':client,'type':'organization'},{'id':other,'type':'organization'}],
+ 'engagement':{'id':eng,'matter_id':case,'firm_id':firm,'start':start,'end_exclusive':end},
+ 'proceedings':[{'id':proc,'matter_id':case,'engagement_id':eng}],
+ 'representation':{'firm_id':firm,'client_id':client,'engagement_id':eng,'proceeding_id':proc,'relationship':'payer' if scenario=='payer-only' else 'client','start':start,'end_exclusive':rep_end,'state':'disputed' if scenario=='disputed' else 'affirmed','evidence_id':letter},
+ 'allegation':{'id':'A'+rid[1:],'engagement_id':eng,'proceeding_id':('P17-alt' if scenario=='cross-proceeding' else proc),'target_party_id':target,'issue':issue,'direction':direction,'claim_type':kind,'start':assertion_start,'end_exclusive':assertion_end,'state':'affirmed','evidence_id':plead},
+ 'evidence':[{'id':letter,'kind':'engagement-record','known_on':start},{'id':plead,'kind':'pleading','known_on':'2025-08-01' if scenario=='future-known' else assertion_start}],
+ 'description':f'Synthetic {practice} matter {case}: {firm} has a {state} engagement; the {kind} concerning {issue} is {direction} for its named target. Fixture facts and IDs control scope.'}
+ if scenario=='cross-proceeding':r['proceedings'].append({'id':'P17-alt','matter_id':case,'engagement_id':eng})
+ if scenario in ('co-client-other','co-client-same'):r['co_client']={'firm_id':firm,'client_id':other,'engagement_id':eng,'proceeding_id':proc}
+ records.append(r)
+queries=[
+{'id':'Q01','question':'Find F1 slip-and-fall defense experience, including completed engagements.','firm_id':'F1','practice':'premises','issue':'slip-fall','direction':'defended','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q02','question':'Find F1 completed slip-and-fall defense engagements.','firm_id':'F1','practice':'premises','issue':'slip-fall','direction':'defended','engagement_state':'completed','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q03','question':'Find F1 active slip-and-fall defense engagements.','firm_id':'F1','practice':'premises','issue':'slip-fall','direction':'defended','engagement_state':'active','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q04','question':'Find F1 slip-and-fall counterclaims defended.','firm_id':'F1','practice':'premises','issue':'slip-fall','direction':'defended','claim_type':'counterclaim','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q05','question':'Find F1 slip-and-fall counterclaims asserted on a client’s behalf.','firm_id':'F1','practice':'premises','issue':'slip-fall','direction':'asserted','claim_type':'counterclaim','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q06','question':'Find F1 harassment defense experience, including completed engagements.','firm_id':'F1','practice':'employment','issue':'harassment','direction':'defended','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q07','question':'Find F1 completed harassment defense engagements.','firm_id':'F1','practice':'employment','issue':'harassment','direction':'defended','engagement_state':'completed','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q08','question':'Find F1 carrier-selection defense experience, including completed engagements.','firm_id':'F1','practice':'transport','issue':'carrier-selection','direction':'defended','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q09','question':'Find F2 slip-and-fall defense experience.','firm_id':'F2','practice':'premises','issue':'slip-fall','direction':'defended','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q10','question':'Find F2 carrier-selection defense experience.','firm_id':'F2','practice':'transport','issue':'carrier-selection','direction':'defended','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'},
+{'id':'Q11','question':'Find F1 slip-and-fall defense experience known by September 2025.','firm_id':'F1','practice':'premises','issue':'slip-fall','direction':'defended','engagement_state':'any','as_of':'2025-09-01','known_by':'2025-09-01'},
+{'id':'Q12','question':'Find F1 harassment counterclaims defended.','firm_id':'F1','practice':'employment','issue':'harassment','direction':'defended','claim_type':'counterclaim','engagement_state':'any','as_of':'2025-06-30','known_by':'2025-06-30'}]
+(p/'input.json').write_text(json.dumps({'schema_version':'blind-v1','records':records,'queries':queries},indent=2,ensure_ascii=False)+'\n',encoding='utf-8')

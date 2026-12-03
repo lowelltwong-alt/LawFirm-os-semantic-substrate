@@ -1,0 +1,16 @@
+test_all_sections_and_terms_accounted_for (optional_depth.test_depth.DepthOptionTests.test_all_sections_and_terms_accounted_for) ... ok
+test_cannot_overwrite_existing_term (optional_depth.test_depth.DepthOptionTests.test_cannot_overwrite_existing_term) ... ok
+test_cross_facet_broader_rejected (optional_depth.test_depth.DepthOptionTests.test_cross_facet_broader_rejected) ... ok
+test_crosswalk_targets_explicit_vocabulary_revision (optional_depth.test_depth.DepthOptionTests.test_crosswalk_targets_explicit_vocabulary_revision) ... ok
+test_development_expectations_and_full_term_exercise (optional_depth.test_depth.DepthOptionTests.test_development_expectations_and_full_term_exercise) ... ok
+test_empty_or_unknown_query_never_broadens_search (optional_depth.test_depth.DepthOptionTests.test_empty_or_unknown_query_never_broadens_search) ... ok
+test_issue_mapping_and_role_query_compose (optional_depth.test_depth.DepthOptionTests.test_issue_mapping_and_role_query_compose) ... ok
+test_rejects_wrong_predecessor (optional_depth.test_depth.DepthOptionTests.test_rejects_wrong_predecessor) ... ok
+test_toggle_preserves_base_records_and_order (optional_depth.test_depth.DepthOptionTests.test_toggle_preserves_base_records_and_order) ... ok
+test_unknown_source_rejected (optional_depth.test_depth.DepthOptionTests.test_unknown_source_rejected) ... ok
+test_unknown_source_retained_only_in_diagnostic (optional_depth.test_depth.DepthOptionTests.test_unknown_source_retained_only_in_diagnostic) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.295s
+
+OK

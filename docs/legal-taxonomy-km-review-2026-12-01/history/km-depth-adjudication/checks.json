@@ -1,0 +1,250 @@
+{
+  "mode": "Decision prototype using author-provided synthetic tags. No fresh labeler measured.",
+  "base_terms": 22,
+  "current_preview_terms": 47,
+  "shortlist_terms": 53,
+  "development_query_expectations_matched": 25,
+  "claude_seal_verified": "2026-11-25T16:15:53+00:00",
+  "targeted_replay": {
+    "preview": {
+      "Q04": {
+        "expressible": true,
+        "hits": [
+          "t-carrier-hire",
+          "t-entrust",
+          "t-mixed-broker",
+          "t-mixed-carrier",
+          "t-retention"
+        ],
+        "missed": [],
+        "false_inclusions": [
+          "t-broker-sel",
+          "t-carrier-paid",
+          "t-shipper",
+          "t-shuttle",
+          "t-vicarious"
+        ],
+        "unknown_returned": []
+      },
+      "Q08": {
+        "expressible": true,
+        "hits": [
+          "p-fire-mixed",
+          "p-security",
+          "p-slip",
+          "p-traffick-mixed"
+        ],
+        "missed": [],
+        "false_inclusions": [
+          "p-water"
+        ],
+        "unknown_returned": [
+          "c-missing"
+        ]
+      },
+      "Q15": {
+        "expressible": true,
+        "hits": [
+          "c-limits"
+        ],
+        "missed": [],
+        "false_inclusions": [
+          "c-delay"
+        ],
+        "unknown_returned": []
+      },
+      "Q16": {
+        "expressible": true,
+        "hits": [
+          "c-delay",
+          "c-limits"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q18": {
+        "expressible": false,
+        "hits": [],
+        "missed": [
+          "c-producer"
+        ],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q21": {
+        "expressible": false,
+        "hits": [],
+        "missed": [
+          "g-compliance"
+        ],
+        "false_inclusions": [],
+        "unknown_returned": []
+      }
+    },
+    "shortlist": {
+      "Q04": {
+        "expressible": true,
+        "hits": [
+          "t-carrier-hire",
+          "t-entrust",
+          "t-mixed-broker",
+          "t-mixed-carrier",
+          "t-retention"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q08": {
+        "expressible": true,
+        "hits": [
+          "p-security",
+          "p-slip",
+          "p-traffick-mixed"
+        ],
+        "missed": [
+          "p-fire-mixed"
+        ],
+        "false_inclusions": [],
+        "unknown_returned": [
+          "c-missing"
+        ]
+      },
+      "Q15": {
+        "expressible": true,
+        "hits": [
+          "c-limits"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q16": {
+        "expressible": true,
+        "hits": [
+          "c-delay",
+          "c-limits"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q18": {
+        "expressible": true,
+        "hits": [
+          "c-producer"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q21": {
+        "expressible": true,
+        "hits": [
+          "g-compliance"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      }
+    },
+    "proposal": {
+      "Q04": {
+        "expressible": true,
+        "hits": [
+          "t-carrier-hire",
+          "t-entrust",
+          "t-mixed-broker",
+          "t-mixed-carrier",
+          "t-retention"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q08": {
+        "expressible": true,
+        "hits": [
+          "p-security",
+          "p-slip",
+          "p-traffick-mixed"
+        ],
+        "missed": [
+          "p-fire-mixed"
+        ],
+        "false_inclusions": [],
+        "unknown_returned": [
+          "c-missing"
+        ]
+      },
+      "Q15": {
+        "expressible": true,
+        "hits": [
+          "c-limits"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q16": {
+        "expressible": true,
+        "hits": [
+          "c-delay",
+          "c-limits"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q18": {
+        "expressible": true,
+        "hits": [
+          "c-producer"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      },
+      "Q21": {
+        "expressible": true,
+        "hits": [
+          "g-compliance"
+        ],
+        "missed": [],
+        "false_inclusions": [],
+        "unknown_returned": []
+      }
+    }
+  },
+  "role_counterexample": {
+    "query": {
+      "client_subtype": "freight-broker",
+      "asserted_against_client": "issue-negligent-carrier-selection"
+    },
+    "facts": {
+      "roles_known": true,
+      "clients": [
+        {
+          "party": "b",
+          "kind": "organization",
+          "subtype": "freight-broker"
+        },
+        {
+          "party": "m",
+          "kind": "organization",
+          "subtype": "motor-carrier"
+        }
+      ],
+      "assertions": [
+        {
+          "party": "m",
+          "issue": "issue-negligent-carrier-selection",
+          "against": "client"
+        }
+      ]
+    },
+    "claude_filter_result": true,
+    "same_party_expected": false
+  }
+}

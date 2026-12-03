@@ -1,0 +1,1122 @@
+{
+  "code_sha256": "365e9bd807aaaac5e2e5b2054d2eb54ac7ed5258aaf2b710a5219f7536dbafa7",
+  "diagnostic": {
+    "cases": 90,
+    "mapped_cases": 0,
+    "nonempty": {
+      "lexical": 120,
+      "sali_only": 0,
+      "sali_with_context": 0
+    },
+    "queries": 120,
+    "query_decisions": {
+      "lexical": {
+        "candidates": 120
+      },
+      "sali_only": {
+        "no supported SALI phrase": 115,
+        "no-supported-match": 5
+      },
+      "sali_with_context": {
+        "named proceeding is unavailable in this evidence view": 2,
+        "no supported SALI phrase": 115,
+        "no-supported-match": 3
+      }
+    },
+    "unresolved_tag_count": 180
+  },
+  "evidence_code_sha256": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+  "inputs_sha256": "0b6dd37fc2ae189e75e209c00b066c35ada5fa6e7b8b45f2e8ca6d019d6a4aef",
+  "lexicon_sha256": "1f4be211536c5824e96c66e229e53f46d8216025581bcee3d9eaa4ea9bc0d7af",
+  "methods": {
+    "lexical": {
+      "antitrust-q1": [
+        "antitrust-a",
+        "antitrust-b",
+        "antitrust-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "antitrust-q2": [
+        "antitrust-c",
+        "antitrust-a",
+        "antitrust-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "antitrust-q3": [
+        "antitrust-a",
+        "antitrust-b",
+        "antitrust-c",
+        "defamation-c",
+        "securities-c"
+      ],
+      "antitrust-q4": [
+        "antitrust-c",
+        "trademark-c",
+        "tax-c",
+        "bankruptcy-c",
+        "patent-c"
+      ],
+      "bankruptcy-q1": [
+        "bankruptcy-a",
+        "bankruptcy-b",
+        "bankruptcy-c",
+        "realestate-a",
+        "realestate-b"
+      ],
+      "bankruptcy-q2": [
+        "bankruptcy-a",
+        "bankruptcy-c",
+        "bankruptcy-b",
+        "realestate-a",
+        "realestate-c"
+      ],
+      "bankruptcy-q3": [
+        "bankruptcy-a",
+        "bankruptcy-b",
+        "bankruptcy-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "bankruptcy-q4": [
+        "bankruptcy-c",
+        "bankruptcy-a",
+        "antitrust-c",
+        "patent-c",
+        "privacy-c"
+      ],
+      "construction-q1": [
+        "construction-a",
+        "construction-b",
+        "construction-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "construction-q2": [
+        "construction-a",
+        "construction-c",
+        "construction-b",
+        "patent-a",
+        "patent-b"
+      ],
+      "construction-q3": [
+        "construction-a",
+        "construction-b",
+        "construction-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "construction-q4": [
+        "construction-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c",
+        "employment-c"
+      ],
+      "copyright-q1": [
+        "copyright-a",
+        "copyright-b",
+        "copyright-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "copyright-q2": [
+        "copyright-c",
+        "copyright-a",
+        "copyright-b",
+        "patent-a",
+        "patent-c"
+      ],
+      "copyright-q3": [
+        "copyright-a",
+        "copyright-b",
+        "copyright-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "copyright-q4": [
+        "copyright-c",
+        "defamation-c",
+        "environment-c",
+        "education-c",
+        "merger-c"
+      ],
+      "defamation-q1": [
+        "defamation-a",
+        "defamation-b",
+        "defamation-c",
+        "finance-a",
+        "environment-a"
+      ],
+      "defamation-q2": [
+        "defamation-a",
+        "defamation-c",
+        "defamation-b",
+        "copyright-c",
+        "antitrust-c"
+      ],
+      "defamation-q3": [
+        "defamation-a",
+        "defamation-b",
+        "defamation-c",
+        "securities-a",
+        "securities-b"
+      ],
+      "defamation-q4": [
+        "defamation-c",
+        "securities-c",
+        "defamation-a",
+        "environment-c",
+        "copyright-c"
+      ],
+      "education-q1": [
+        "education-a",
+        "education-b",
+        "education-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "education-q2": [
+        "education-c",
+        "education-a",
+        "education-b",
+        "trust-a",
+        "trust-c"
+      ],
+      "education-q3": [
+        "education-a",
+        "education-b",
+        "education-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "education-q4": [
+        "education-c",
+        "finance-c",
+        "immigration-c",
+        "defamation-c",
+        "environment-c"
+      ],
+      "employment-q1": [
+        "employment-a",
+        "employment-b",
+        "employment-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "employment-q2": [
+        "employment-a",
+        "employment-c",
+        "employment-b",
+        "education-c",
+        "trust-a"
+      ],
+      "employment-q3": [
+        "employment-a",
+        "employment-b",
+        "employment-c",
+        "antitrust-a",
+        "defamation-c"
+      ],
+      "employment-q4": [
+        "employment-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c",
+        "construction-c"
+      ],
+      "energy-q1": [
+        "energy-a",
+        "energy-b",
+        "energy-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "energy-q2": [
+        "energy-c",
+        "energy-a",
+        "energy-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "energy-q3": [
+        "energy-a",
+        "energy-b",
+        "energy-c",
+        "environment-a",
+        "environment-b"
+      ],
+      "energy-q4": [
+        "energy-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c",
+        "construction-c"
+      ],
+      "environment-q1": [
+        "environment-a",
+        "environment-b",
+        "environment-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "environment-q2": [
+        "environment-c",
+        "environment-a",
+        "environment-b",
+        "energy-a",
+        "energy-b"
+      ],
+      "environment-q3": [
+        "environment-a",
+        "environment-b",
+        "environment-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "environment-q4": [
+        "environment-c",
+        "trademark-c",
+        "trust-c",
+        "construction-c",
+        "employment-c"
+      ],
+      "family-q1": [
+        "family-a",
+        "family-b",
+        "family-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "family-q2": [
+        "family-a",
+        "family-b",
+        "family-c",
+        "education-c",
+        "trust-a"
+      ],
+      "family-q3": [
+        "family-a",
+        "family-b",
+        "family-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "family-q4": [
+        "family-c",
+        "immigration-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c"
+      ],
+      "finance-q1": [
+        "finance-a",
+        "finance-b",
+        "finance-c",
+        "venture-a",
+        "venture-b"
+      ],
+      "finance-q2": [
+        "finance-a",
+        "finance-b",
+        "finance-c",
+        "venture-a",
+        "venture-b"
+      ],
+      "finance-q3": [
+        "finance-a",
+        "finance-b",
+        "venture-a",
+        "venture-b",
+        "finance-c"
+      ],
+      "finance-q4": [
+        "finance-c",
+        "education-c",
+        "immigration-c",
+        "finance-a",
+        "defamation-c"
+      ],
+      "franchise-q1": [
+        "franchise-a",
+        "franchise-b",
+        "franchise-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "franchise-q2": [
+        "franchise-a",
+        "franchise-b",
+        "franchise-c",
+        "education-c",
+        "trust-a"
+      ],
+      "franchise-q3": [
+        "franchise-a",
+        "franchise-b",
+        "franchise-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "franchise-q4": [
+        "franchise-c",
+        "patent-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c"
+      ],
+      "health-q1": [
+        "health-a",
+        "health-b",
+        "health-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "health-q2": [
+        "health-a",
+        "health-c",
+        "health-b",
+        "trade-a",
+        "trade-c"
+      ],
+      "health-q3": [
+        "health-a",
+        "health-b",
+        "health-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "health-q4": [
+        "health-c",
+        "maritime-c",
+        "privacy-c",
+        "environment-c",
+        "trademark-c"
+      ],
+      "immigration-q1": [
+        "immigration-a",
+        "immigration-b",
+        "immigration-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "immigration-q2": [
+        "immigration-a",
+        "immigration-b",
+        "immigration-c",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "immigration-q3": [
+        "immigration-a",
+        "immigration-b",
+        "immigration-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "immigration-q4": [
+        "immigration-c",
+        "realestate-c",
+        "family-c",
+        "education-c",
+        "finance-c"
+      ],
+      "insurance-q1": [
+        "insurance-a",
+        "insurance-b",
+        "insurance-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "insurance-q2": [
+        "insurance-a",
+        "insurance-c",
+        "insurance-b",
+        "education-c",
+        "trust-a"
+      ],
+      "insurance-q3": [
+        "insurance-a",
+        "insurance-b",
+        "insurance-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "insurance-q4": [
+        "insurance-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c",
+        "construction-c"
+      ],
+      "labor-q1": [
+        "labor-a",
+        "labor-b",
+        "labor-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "labor-q2": [
+        "labor-c",
+        "labor-a",
+        "labor-b",
+        "education-c",
+        "trust-a"
+      ],
+      "labor-q3": [
+        "labor-a",
+        "labor-b",
+        "labor-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "labor-q4": [
+        "labor-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c",
+        "education-c"
+      ],
+      "maritime-q1": [
+        "maritime-a",
+        "maritime-b",
+        "maritime-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "maritime-q2": [
+        "maritime-a",
+        "maritime-c",
+        "maritime-b",
+        "education-c",
+        "trust-a"
+      ],
+      "maritime-q3": [
+        "maritime-a",
+        "maritime-b",
+        "maritime-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "maritime-q4": [
+        "maritime-c",
+        "health-c",
+        "privacy-c",
+        "environment-c",
+        "trademark-c"
+      ],
+      "merger-q1": [
+        "merger-a",
+        "merger-b",
+        "merger-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "merger-q2": [
+        "merger-c",
+        "merger-a",
+        "merger-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "merger-q3": [
+        "merger-a",
+        "merger-b",
+        "merger-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "merger-q4": [
+        "merger-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c",
+        "education-c"
+      ],
+      "patent-q1": [
+        "patent-a",
+        "patent-b",
+        "patent-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "patent-q2": [
+        "patent-a",
+        "patent-c",
+        "patent-b",
+        "copyright-c",
+        "copyright-a"
+      ],
+      "patent-q3": [
+        "patent-a",
+        "patent-b",
+        "patent-c",
+        "construction-a",
+        "construction-c"
+      ],
+      "patent-q4": [
+        "patent-c",
+        "franchise-c",
+        "patent-a",
+        "antitrust-c",
+        "bankruptcy-c"
+      ],
+      "privacy-q1": [
+        "privacy-a",
+        "privacy-b",
+        "privacy-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "privacy-q2": [
+        "privacy-a",
+        "privacy-b",
+        "privacy-c",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "privacy-q3": [
+        "privacy-a",
+        "privacy-b",
+        "privacy-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "privacy-q4": [
+        "privacy-c",
+        "health-c",
+        "maritime-c",
+        "antitrust-c",
+        "bankruptcy-c"
+      ],
+      "product-q1": [
+        "product-a",
+        "product-b",
+        "product-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "product-q2": [
+        "product-c",
+        "product-a",
+        "product-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "product-q3": [
+        "product-a",
+        "product-b",
+        "product-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "product-q4": [
+        "product-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c",
+        "education-c"
+      ],
+      "realestate-q1": [
+        "realestate-a",
+        "realestate-b",
+        "realestate-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "realestate-q2": [
+        "realestate-a",
+        "realestate-c",
+        "realestate-b",
+        "bankruptcy-a",
+        "bankruptcy-c"
+      ],
+      "realestate-q3": [
+        "realestate-a",
+        "realestate-b",
+        "realestate-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "realestate-q4": [
+        "realestate-c",
+        "immigration-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c"
+      ],
+      "sanctions-q1": [
+        "sanctions-a",
+        "sanctions-b",
+        "sanctions-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "sanctions-q2": [
+        "sanctions-c",
+        "sanctions-a",
+        "sanctions-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "sanctions-q3": [
+        "sanctions-a",
+        "sanctions-b",
+        "sanctions-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "sanctions-q4": [
+        "sanctions-c",
+        "telecom-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c"
+      ],
+      "securities-q1": [
+        "securities-a",
+        "securities-b",
+        "securities-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "securities-q2": [
+        "securities-c",
+        "securities-a",
+        "securities-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "securities-q3": [
+        "securities-a",
+        "securities-b",
+        "securities-c",
+        "defamation-a",
+        "defamation-b"
+      ],
+      "securities-q4": [
+        "securities-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c",
+        "education-c"
+      ],
+      "tax-q1": [
+        "tax-a",
+        "tax-b",
+        "tax-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "tax-q2": [
+        "tax-a",
+        "tax-c",
+        "tax-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "tax-q3": [
+        "tax-a",
+        "tax-b",
+        "tax-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "tax-q4": [
+        "tax-c",
+        "trademark-c",
+        "antitrust-c",
+        "environment-c",
+        "trust-c"
+      ],
+      "telecom-q1": [
+        "telecom-a",
+        "telecom-b",
+        "telecom-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "telecom-q2": [
+        "telecom-c",
+        "telecom-a",
+        "telecom-b",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "telecom-q3": [
+        "telecom-a",
+        "telecom-b",
+        "telecom-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "telecom-q4": [
+        "telecom-c",
+        "sanctions-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c"
+      ],
+      "trade-q1": [
+        "trade-a",
+        "trade-b",
+        "trade-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "trade-q2": [
+        "trade-a",
+        "trade-c",
+        "trade-b",
+        "health-a",
+        "health-c"
+      ],
+      "trade-q3": [
+        "trade-a",
+        "trade-b",
+        "trade-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "trade-q4": [
+        "trade-c",
+        "environment-c",
+        "trademark-c",
+        "trust-c",
+        "construction-c"
+      ],
+      "trademark-q1": [
+        "trademark-a",
+        "trademark-b",
+        "trademark-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "trademark-q2": [
+        "trademark-a",
+        "trademark-b",
+        "trademark-c",
+        "defamation-a",
+        "defamation-c"
+      ],
+      "trademark-q3": [
+        "trademark-a",
+        "trademark-b",
+        "trademark-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "trademark-q4": [
+        "trademark-c",
+        "tax-c",
+        "antitrust-c",
+        "environment-c",
+        "trust-c"
+      ],
+      "trust-q1": [
+        "trust-a",
+        "trust-b",
+        "trust-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "trust-q2": [
+        "trust-a",
+        "trust-b",
+        "trust-c",
+        "education-c",
+        "education-a"
+      ],
+      "trust-q3": [
+        "trust-a",
+        "trust-b",
+        "trust-c",
+        "antitrust-a",
+        "antitrust-b"
+      ],
+      "trust-q4": [
+        "trust-c",
+        "environment-c",
+        "trademark-c",
+        "construction-c",
+        "employment-c"
+      ],
+      "venture-q1": [
+        "venture-a",
+        "venture-b",
+        "venture-c",
+        "defamation-a",
+        "finance-a"
+      ],
+      "venture-q2": [
+        "venture-a",
+        "venture-b",
+        "venture-c",
+        "finance-a",
+        "finance-b"
+      ],
+      "venture-q3": [
+        "venture-a",
+        "venture-b",
+        "venture-c",
+        "finance-a",
+        "finance-b"
+      ],
+      "venture-q4": [
+        "venture-c",
+        "defamation-c",
+        "environment-c",
+        "copyright-c",
+        "education-c"
+      ]
+    },
+    "sali_only": {
+      "antitrust-q1": [],
+      "antitrust-q2": [],
+      "antitrust-q3": [],
+      "antitrust-q4": [],
+      "bankruptcy-q1": [],
+      "bankruptcy-q2": [],
+      "bankruptcy-q3": [],
+      "bankruptcy-q4": [],
+      "construction-q1": [],
+      "construction-q2": [],
+      "construction-q3": [],
+      "construction-q4": [],
+      "copyright-q1": [],
+      "copyright-q2": [],
+      "copyright-q3": [],
+      "copyright-q4": [],
+      "defamation-q1": [],
+      "defamation-q2": [],
+      "defamation-q3": [],
+      "defamation-q4": [],
+      "education-q1": [],
+      "education-q2": [],
+      "education-q3": [],
+      "education-q4": [],
+      "employment-q1": [],
+      "employment-q2": [],
+      "employment-q3": [],
+      "employment-q4": [],
+      "energy-q1": [],
+      "energy-q2": [],
+      "energy-q3": [],
+      "energy-q4": [],
+      "environment-q1": [],
+      "environment-q2": [],
+      "environment-q3": [],
+      "environment-q4": [],
+      "family-q1": [],
+      "family-q2": [],
+      "family-q3": [],
+      "family-q4": [],
+      "finance-q1": [],
+      "finance-q2": [],
+      "finance-q3": [],
+      "finance-q4": [],
+      "franchise-q1": [],
+      "franchise-q2": [],
+      "franchise-q3": [],
+      "franchise-q4": [],
+      "health-q1": [],
+      "health-q2": [],
+      "health-q3": [],
+      "health-q4": [],
+      "immigration-q1": [],
+      "immigration-q2": [],
+      "immigration-q3": [],
+      "immigration-q4": [],
+      "insurance-q1": [],
+      "insurance-q2": [],
+      "insurance-q3": [],
+      "insurance-q4": [],
+      "labor-q1": [],
+      "labor-q2": [],
+      "labor-q3": [],
+      "labor-q4": [],
+      "maritime-q1": [],
+      "maritime-q2": [],
+      "maritime-q3": [],
+      "maritime-q4": [],
+      "merger-q1": [],
+      "merger-q2": [],
+      "merger-q3": [],
+      "merger-q4": [],
+      "patent-q1": [],
+      "patent-q2": [],
+      "patent-q3": [],
+      "patent-q4": [],
+      "privacy-q1": [],
+      "privacy-q2": [],
+      "privacy-q3": [],
+      "privacy-q4": [],
+      "product-q1": [],
+      "product-q2": [],
+      "product-q3": [],
+      "product-q4": [],
+      "realestate-q1": [],
+      "realestate-q2": [],
+      "realestate-q3": [],
+      "realestate-q4": [],
+      "sanctions-q1": [],
+      "sanctions-q2": [],
+      "sanctions-q3": [],
+      "sanctions-q4": [],
+      "securities-q1": [],
+      "securities-q2": [],
+      "securities-q3": [],
+      "securities-q4": [],
+      "tax-q1": [],
+      "tax-q2": [],
+      "tax-q3": [],
+      "tax-q4": [],
+      "telecom-q1": [],
+      "telecom-q2": [],
+      "telecom-q3": [],
+      "telecom-q4": [],
+      "trade-q1": [],
+      "trade-q2": [],
+      "trade-q3": [],
+      "trade-q4": [],
+      "trademark-q1": [],
+      "trademark-q2": [],
+      "trademark-q3": [],
+      "trademark-q4": [],
+      "trust-q1": [],
+      "trust-q2": [],
+      "trust-q3": [],
+      "trust-q4": [],
+      "venture-q1": [],
+      "venture-q2": [],
+      "venture-q3": [],
+      "venture-q4": []
+    },
+    "sali_with_context": {
+      "antitrust-q1": [],
+      "antitrust-q2": [],
+      "antitrust-q3": [],
+      "antitrust-q4": [],
+      "bankruptcy-q1": [],
+      "bankruptcy-q2": [],
+      "bankruptcy-q3": [],
+      "bankruptcy-q4": [],
+      "construction-q1": [],
+      "construction-q2": [],
+      "construction-q3": [],
+      "construction-q4": [],
+      "copyright-q1": [],
+      "copyright-q2": [],
+      "copyright-q3": [],
+      "copyright-q4": [],
+      "defamation-q1": [],
+      "defamation-q2": [],
+      "defamation-q3": [],
+      "defamation-q4": [],
+      "education-q1": [],
+      "education-q2": [],
+      "education-q3": [],
+      "education-q4": [],
+      "employment-q1": [],
+      "employment-q2": [],
+      "employment-q3": [],
+      "employment-q4": [],
+      "energy-q1": [],
+      "energy-q2": [],
+      "energy-q3": [],
+      "energy-q4": [],
+      "environment-q1": [],
+      "environment-q2": [],
+      "environment-q3": [],
+      "environment-q4": [],
+      "family-q1": [],
+      "family-q2": [],
+      "family-q3": [],
+      "family-q4": [],
+      "finance-q1": [],
+      "finance-q2": [],
+      "finance-q3": [],
+      "finance-q4": [],
+      "franchise-q1": [],
+      "franchise-q2": [],
+      "franchise-q3": [],
+      "franchise-q4": [],
+      "health-q1": [],
+      "health-q2": [],
+      "health-q3": [],
+      "health-q4": [],
+      "immigration-q1": [],
+      "immigration-q2": [],
+      "immigration-q3": [],
+      "immigration-q4": [],
+      "insurance-q1": [],
+      "insurance-q2": [],
+      "insurance-q3": [],
+      "insurance-q4": [],
+      "labor-q1": [],
+      "labor-q2": [],
+      "labor-q3": [],
+      "labor-q4": [],
+      "maritime-q1": [],
+      "maritime-q2": [],
+      "maritime-q3": [],
+      "maritime-q4": [],
+      "merger-q1": [],
+      "merger-q2": [],
+      "merger-q3": [],
+      "merger-q4": [],
+      "patent-q1": [],
+      "patent-q2": [],
+      "patent-q3": [],
+      "patent-q4": [],
+      "privacy-q1": [],
+      "privacy-q2": [],
+      "privacy-q3": [],
+      "privacy-q4": [],
+      "product-q1": [],
+      "product-q2": [],
+      "product-q3": [],
+      "product-q4": [],
+      "realestate-q1": [],
+      "realestate-q2": [],
+      "realestate-q3": [],
+      "realestate-q4": [],
+      "sanctions-q1": [],
+      "sanctions-q2": [],
+      "sanctions-q3": [],
+      "sanctions-q4": [],
+      "securities-q1": [],
+      "securities-q2": [],
+      "securities-q3": [],
+      "securities-q4": [],
+      "tax-q1": [],
+      "tax-q2": [],
+      "tax-q3": [],
+      "tax-q4": [],
+      "telecom-q1": [],
+      "telecom-q2": [],
+      "telecom-q3": [],
+      "telecom-q4": [],
+      "trade-q1": [],
+      "trade-q2": [],
+      "trade-q3": [],
+      "trade-q4": [],
+      "trademark-q1": [],
+      "trademark-q2": [],
+      "trademark-q3": [],
+      "trademark-q4": [],
+      "trust-q1": [],
+      "trust-q2": [],
+      "trust-q3": [],
+      "trust-q4": [],
+      "venture-q1": [],
+      "venture-q2": [],
+      "venture-q3": [],
+      "venture-q4": []
+    }
+  },
+  "runner_sha256": "fc27c0cc94ed9de6dadeecad90e8aee53b488ac47d3a3a0a88c28d66bba45791",
+  "sali_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "scope": "independent synthetic corpus; judgments are supplied to a different process"
+}

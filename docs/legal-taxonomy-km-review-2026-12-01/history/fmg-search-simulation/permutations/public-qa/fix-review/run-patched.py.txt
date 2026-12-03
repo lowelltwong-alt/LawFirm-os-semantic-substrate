@@ -1,0 +1,11 @@
+import subprocess,json,sys,copy
+from pathlib import Path
+root=Path.cwd();p=root/'fmg-search-simulation/permutations/public-qa/fix-review';cand=root/'fmg-search-simulation/permutations/public-qa/fix-candidate';out={}
+names=['F01-no-proof','F01-attested','F08-attested','F09-attested','F11-attested','contested','superseded','conflict','future-review','F12b-attested','F06past-later-known','F06past-before-end-known','ended-and-known','future-dispute-before-known','future-assertion-correction','past-later-known-superseded']
+for name in names:
+ x=json.loads((p/('candidate-'+name+'.json')).read_text())
+ for a in x.get('proof',[]): a['effective_from']='2026-03-01' if a['purpose'].startswith('end-') else '2026-01-02'
+ if name=='past-later-known-superseded':
+  a=next(a for a in x['proof'] if a['purpose']=='representation');a['status']='current';a['effective_until']='2026-03-01';b=copy.deepcopy(a);b['status']='superseded';b['effective_from']='2026-03-01';b.pop('effective_until');b['reviewed_on']='2026-02-20';x['proof'].append(b)
+ f=p/('patched-'+name+'.json');f.write_text(json.dumps(x,indent=2)+'\n');z=subprocess.run([sys.executable,'-B','-m','optional_depth.option','--depth','--role-search',str(f)],cwd=cand,text=True,capture_output=True);o=json.loads(z.stdout) if z.returncode==0 else None;out[name]={'exit':z.returncode,'output':o,'stderr':z.stderr[-1000:]};print(name,z.returncode,'accepted' if o and o['our-broker-defense'] else 'withheld',z.stderr[-150:] if z.returncode else '')
+(p/'candidate-patched-results.json').write_text(json.dumps(out,indent=2)+'\n',encoding='utf-8')

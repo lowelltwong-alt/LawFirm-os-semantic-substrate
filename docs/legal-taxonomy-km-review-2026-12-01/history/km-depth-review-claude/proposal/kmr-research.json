@@ -1,0 +1,295 @@
+{
+  "observed_on": "2026-11-25",
+  "directory": "https://www.fmglaw.com/service-areas/",
+  "use": "Public source observations motivate internal proposals. Section routes are suggested review destinations. No firm codes, staffing, legal equivalences or approvals are asserted.",
+  "sources": {
+    "depth-appeal": {
+      "title": "Appellate Advocacy",
+      "url": "https://www.fmglaw.com/practices/appellate-advocacy/",
+      "observation": "Describes briefs, oral advocacy and cross-practice appeals.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-bank": {
+      "title": "Banking & Financial Services",
+      "url": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+      "observation": "Distinguishes arbitration, litigation and counseling involving financial services professionals.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-commercial": {
+      "title": "Commercial Litigation / Directors & Officers",
+      "url": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+      "observation": "Identifies commercial disputes and gives a contract nonpayment example.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page lists derivative actions, False Claims Act qui tam suits, restrictive covenants, class actions."
+    },
+    "depth-build": {
+      "title": "Construction & Design",
+      "url": "https://www.fmglaw.com/practices/construction-and-design-law/",
+      "observation": "Distinguishes design and construction defects and identifies contract preparation and payment work.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-cyber": {
+      "title": "Data Security, Privacy & Technology",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+      "observation": "Provides a section route for information security, privacy and technology work.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-gov": {
+      "title": "Government",
+      "url": "https://www.fmglaw.com/practices/government-law/",
+      "observation": "Describes public-entity litigation including immunity issues.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page lists qualified immunity, ante litem notice, open records, excessive force, sovereign immunity."
+    },
+    "depth-policy": {
+      "title": "Government Relations – Freeman Mathis Decisions",
+      "url": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+      "observation": "Describes policy change analysis and economic development strategy.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page: legislative and executive relationships and tracking of policy changes; drafting and testimony not mentioned; economic development team."
+    },
+    "depth-health": {
+      "title": "Healthcare",
+      "url": "https://www.fmglaw.com/practices/healthcare/",
+      "observation": "Identifies credentialing, professional licensing, provider disputes and professional negligence.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page lists medical malpractice, long-term care, False Claims Act and anti-kickback, licensing and staff proceedings, payor disputes."
+    },
+    "depth-coverage": {
+      "title": "Insurance Coverage & Extra-Contractual Liability",
+      "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+      "observation": "Places coverage counseling and insurer bad-faith litigation in the same public section.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability."
+    },
+    "depth-labor": {
+      "title": "Labor & Employment",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+      "observation": "Provides the public employment section route, including wage and hour work.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page lists Title VII, ADEA, ADA, FMLA, harassment, retaliation, wage and hour, NLRB, workers' compensation."
+    },
+    "depth-trial": {
+      "title": "On-Call / Trial Advocacy",
+      "url": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+      "observation": "Describes takeover by trial counsel approaching trial and trial preparation roundtables.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-eo": {
+      "title": "Professional Liability / E&O",
+      "url": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+      "observation": "Describes professional liability and an alleged legal malpractice example.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-tort": {
+      "title": "Tort & Catastrophic Liability",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+      "observation": "Provides public liability practice context including transport and premises matters.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Section page lists premises and negligent-security claims, slip-and-fall claims, dram shop and trucking defense (via fetch summary of a long page)."
+    },
+    "depth-selection": {
+      "title": "Freight broker liability",
+      "url": "https://www.fmglaw.com/business-litigation/a-new-look-at-freight-broker-liability/",
+      "observation": "Discusses allegations about a broker selecting a road carrier.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Article dated 2026-09-01: broker negligent-hiring (carrier selection) claims, FAAAA preemption and its safety exception, passive-shipper duty."
+    },
+    "depth-driver": {
+      "title": "Defense of trucking claims",
+      "url": "https://www.fmglaw.com/news/a-double-edged-sword-the-defense-of-trucking-claims-in-the-aftermath-of-the-eld-mandate/",
+      "observation": "Discusses motor-carrier review of drivers and negligent hiring allegations.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Article dated 2017-11-08: negligent hiring, retention or supervision, and entrustment claims against motor carriers; ELD data as evidence."
+    },
+    "depth-property": {
+      "title": "Property Insurance Coverage",
+      "url": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+      "observation": "Identifies interruption of operations, cause of loss and policy exclusions as separate coverage questions.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)",
+      "reviewer_observation": "Subpage: first-party property, business interruption, covered cause of loss, bad faith; appraisal not mentioned."
+    },
+    "depth-notice": {
+      "title": "Data Breach & Incident Response",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+      "observation": "Distinguishes investigation, notification, regulatory response and remediation.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-covenant": {
+      "title": "Employer Restrictive Covenants",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+      "observation": "Describes enforceability and employee mobility counseling.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-wage": {
+      "title": "Wage & Hour",
+      "url": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+      "observation": "Identifies wage-and-hour practice and FLSA matters.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "depth-premises": {
+      "title": "Public profile of Amy Dessel",
+      "url": "https://www.fmglaw.com/lawyers/amy-dessel/",
+      "observation": "Lists negligent security and slip-and-fall work as examples within premises liability.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Codex (original)"
+    },
+    "kmr-retail": {
+      "title": "Retail, Hospitality & Beverage",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+      "observation": "Lists dram shop and liquor liability work and hotel clients; does not name slip-and-fall or negligent security.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Claude review"
+    },
+    "kmr-trafficking": {
+      "title": "Sexual Misconduct & Human Trafficking",
+      "url": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+      "observation": "Names human trafficking in the title only; body cites no statute and does not mention hotels. Weak definitional source.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Claude review"
+    },
+    "kmr-compliance": {
+      "title": "Compliance & Cyber Risk Management",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+      "observation": "Describes privacy and security policies, training, incident response plans and tabletop exercises.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Claude review"
+    },
+    "kmr-privacy-lit": {
+      "title": "Data Breach & Privacy",
+      "url": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+      "observation": "Describes data breach class actions and pixel, session-replay and wiretap claims.",
+      "accessed_on": "2026-11-25",
+      "observation_by": "Claude review"
+    }
+  },
+  "section_routes": [
+    {
+      "section_source": "depth-appeal",
+      "concepts": [
+        "document-appellate-brief",
+        "work-appellate-argument"
+      ]
+    },
+    {
+      "section_source": "depth-bank",
+      "concepts": [
+        "practice-securities-arbitration"
+      ]
+    },
+    {
+      "section_source": "depth-commercial",
+      "concepts": [
+        "issue-breach-contract",
+        "issue-false-claims-act"
+      ]
+    },
+    {
+      "section_source": "depth-build",
+      "concepts": [
+        "issue-design-defect",
+        "issue-construction-workmanship",
+        "work-construction-contract-drafting"
+      ]
+    },
+    {
+      "section_source": "depth-cyber",
+      "concepts": [
+        "work-breach-notification",
+        "work-incident-investigation",
+        "work-compliance-program",
+        "issue-tracking-technology-privacy"
+      ]
+    },
+    {
+      "section_source": "depth-gov",
+      "concepts": [
+        "issue-qualified-immunity",
+        "issue-sovereign-immunity"
+      ]
+    },
+    {
+      "section_source": "depth-policy",
+      "concepts": [
+        "work-policy-monitoring",
+        "work-economic-development",
+        "work-policy-advocacy"
+      ]
+    },
+    {
+      "section_source": "depth-health",
+      "concepts": [
+        "issue-clinical-credentialing",
+        "issue-professional-licensure",
+        "issue-false-claims-act"
+      ]
+    },
+    {
+      "section_source": "depth-coverage",
+      "concepts": [
+        "issue-business-interruption",
+        "issue-property-causation",
+        "issue-policy-exclusion",
+        "issue-claims-handling-bad-faith",
+        "issue-duty-indemnify",
+        "issue-failure-to-settle",
+        "issue-insurance-producer-liability"
+      ]
+    },
+    {
+      "section_source": "depth-labor",
+      "concepts": [
+        "issue-wage-hour",
+        "issue-employment-restriction",
+        "issue-employment-discrimination",
+        "issue-employment-retaliation"
+      ]
+    },
+    {
+      "section_source": "depth-trial",
+      "concepts": [
+        "work-trial-takeover"
+      ]
+    },
+    {
+      "section_source": "depth-eo",
+      "concepts": [
+        "issue-legal-malpractice",
+        "issue-design-defect"
+      ]
+    },
+    {
+      "section_source": "depth-tort",
+      "concepts": [
+        "issue-negligent-carrier-selection",
+        "issue-negligent-driver-hiring",
+        "issue-premises-security",
+        "issue-negligent-retention-supervision",
+        "issue-negligent-entrustment",
+        "issue-motor-carrier-preemption",
+        "issue-premises-condition",
+        "issue-dram-shop",
+        "issue-trafficking-liability"
+      ]
+    }
+  ]
+}

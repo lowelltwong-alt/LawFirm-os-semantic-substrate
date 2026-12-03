@@ -1,0 +1,43 @@
+"""Minimal reproducers on Codex's own role-search.example.json. Run from the slice root:
+python -B <this file> .   (the argument is the directory containing interop.py)"""
+import copy
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(sys.argv[1]).resolve()))
+from engagement import read_bundle  # noqa: E402
+from interop import Vocabulary  # noqa: E402
+from optional_depth.option import HERE, load_vocabulary  # noqa: E402
+from optional_depth.role_search import search  # noqa: E402
+
+MODEL = Vocabulary(load_vocabulary(True))
+BASE = read_bundle(HERE / "role-search.example.json")
+
+
+def hits(packet, query="our-broker-defense"):
+    return [(m["engagement"], m["proceeding"], m["party"]) for m in search(MODEL, packet)[query]]
+
+
+# A. Concluded engagement disappears at a later as_of.
+p = copy.deepcopy(BASE)
+for row in p["bundle"]["engagements"] + p["bundle"]["roles"] + p["representations"] + p["assertions"]:
+    if row.get("engagement", row.get("id")) == "actual-broker":
+        row["period"]["until"] = "2026-03-01"
+print("A concluded, as_of 2026-04-01:", hits(p))
+p["queries"][0]["as_of"] = "2026-02-01"
+print("A concluded, as_of 2026-02-01:", hits(p))
+
+# B. A defendant that also files a counterclaim is withheld.
+p = copy.deepcopy(BASE)
+p["bundle"]["evidence"].append({"id": "counterclaim", "kind": "pleading", "date": "2026-01-10",
+                                "description": "broker counterclaims against plaintiff"})
+p["bundle"]["roles"].append({"engagement": "actual-broker", "party": "broker", "evidence": "counterclaim",
+                             "period": {"from": "2026-01-02"}, "state": "affirmed", "role": "plaintiff",
+                             "proceeding": "actual-trial"})
+print("B counterclaim:", hits(p))
+
+# C. An assertion can cite a pleading from a different engagement and still match.
+p = copy.deepcopy(BASE)
+p["assertions"][0]["evidence"] = "other-pleading"
+r = search(MODEL, p)["our-broker-defense"]
+print("C cross-wired pleading:", [(m["engagement"], m["assertion_evidence"]) for m in r])

@@ -1,0 +1,174 @@
+{
+  "evaluation": "synthetic, preassigned terms; author-written development queries",
+  "base_version": "0.1.1",
+  "option_version": "0.1.1+depth.3",
+  "records": 13,
+  "queries": 8,
+  "comparable_queries": 6,
+  "passed": 8,
+  "results": [
+    {
+      "query": "retention",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-retention-supervision"
+      ],
+      "expected": [
+        "driver-retention"
+      ],
+      "actual": [
+        "driver-retention"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-transport"
+      ],
+      "broad_actual": [
+        "broker-selection",
+        "driver-hire",
+        "driver-retention",
+        "loaned-truck",
+        "vicarious"
+      ]
+    },
+    {
+      "query": "entrustment",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-entrustment"
+      ],
+      "expected": [
+        "loaned-truck"
+      ],
+      "actual": [
+        "loaned-truck"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-transport"
+      ],
+      "broad_actual": [
+        "broker-selection",
+        "driver-hire",
+        "driver-retention",
+        "loaned-truck",
+        "vicarious"
+      ]
+    },
+    {
+      "query": "premises-condition",
+      "terms": [
+        "practice-premises",
+        "issue-premises-condition"
+      ],
+      "expected": [
+        "walkway"
+      ],
+      "actual": [
+        "walkway"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-premises"
+      ],
+      "broad_actual": [
+        "fire-generic",
+        "walkway",
+        "wall-damage"
+      ]
+    },
+    {
+      "query": "failure-to-settle",
+      "terms": [
+        "issue-failure-to-settle"
+      ],
+      "expected": [
+        "outside-limits"
+      ],
+      "actual": [
+        "outside-limits"
+      ],
+      "passed": true
+    },
+    {
+      "query": "broader-bad-faith",
+      "terms": [
+        "issue-claims-handling-bad-faith"
+      ],
+      "expected": [
+        "delay-only",
+        "outside-limits"
+      ],
+      "actual": [
+        "delay-only",
+        "outside-limits"
+      ],
+      "passed": true
+    },
+    {
+      "query": "producer-liability",
+      "terms": [
+        "issue-insurance-producer-liability"
+      ],
+      "expected": [
+        "broker-procurement"
+      ],
+      "actual": [
+        "broker-procurement"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-professional"
+      ],
+      "broad_actual": [
+        "broker-procurement"
+      ]
+    },
+    {
+      "query": "compliance-program",
+      "terms": [
+        "work-compliance-program"
+      ],
+      "expected": [
+        "preparedness"
+      ],
+      "actual": [
+        "preparedness"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-cyber"
+      ],
+      "broad_actual": [
+        "incident-forensics",
+        "preparedness"
+      ]
+    },
+    {
+      "query": "broad-premises-review",
+      "terms": [
+        "practice-premises",
+        "issue-negligence"
+      ],
+      "expected": [
+        "fire-generic",
+        "walkway",
+        "wall-damage"
+      ],
+      "actual": [
+        "fire-generic",
+        "walkway",
+        "wall-damage"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-premises",
+        "issue-negligence"
+      ],
+      "broad_actual": [
+        "fire-generic",
+        "wall-damage"
+      ]
+    }
+  ]
+}

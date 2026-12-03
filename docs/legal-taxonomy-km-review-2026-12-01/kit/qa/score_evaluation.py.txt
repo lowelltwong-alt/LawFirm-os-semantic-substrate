@@ -1,0 +1,101 @@
+"""Score a sealed, partially judged evaluation pool without treating unknowns as negatives."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ARMS = ('lexical', 'sali_only', 'sali_with_context')
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+def rate(a, b):
+    return a / b if b else None
+
+def main():
+    parser = argparse.ArgumentParser()
+    for name in ('inputs', 'judgments', 'predictions', 'expected-inputs-sha256',
+                 'expected-judgments-sha256', 'expected-predictions-sha256', 'output'):
+        parser.add_argument('--' + name, required=True)
+    args = parser.parse_args()
+    paths = [Path(args.inputs), Path(args.judgments), Path(args.predictions)]
+    expected = [args.expected_inputs_sha256, args.expected_judgments_sha256, args.expected_predictions_sha256]
+    if any(len(x) != 64 or any(c not in '0123456789abcdef' for c in x) for x in expected):
+        raise ValueError('Expected hashes must be lowercase SHA-256 hex')
+    raw = [p.read_bytes() for p in paths]
+    actual = [sha(x) for x in raw]
+    if actual != expected:
+        raise ValueError('Input, judgment, or prediction hash mismatch')
+    inputs, judgments, predictions = [json.loads(x) for x in raw]
+    cases, queries = inputs['cases'], inputs['queries']
+    case_map = {c['id']: c for c in cases}
+    query_map = {q['id']: q for q in queries}
+    if len(case_map) != len(cases) or len(query_map) != len(queries):
+        raise ValueError('Duplicate case or query IDs')
+    labels = judgments['queries']
+    if set(labels) != set(query_map) or set(predictions['methods']) != set(ARMS):
+        raise ValueError('Judgment query or method set mismatch')
+    if predictions.get('inputs_sha256') != actual[0]:
+        raise ValueError('Prediction input digest mismatch')
+    for field in ('code_sha256', 'lexicon_sha256'):
+        value = predictions.get(field)
+        if not isinstance(value, str) or len(value) != 64 or any(c not in '0123456789abcdef' for c in value):
+            raise ValueError('Invalid prediction provenance: ' + field)
+    pools = {}
+    cross_family = 0
+    for qid, label in labels.items():
+        if set(label) != {'relevant', 'nonrelevant', 'uncertain'}:
+            raise ValueError('Invalid label classes')
+        groups = []
+        for key in ('relevant', 'nonrelevant', 'uncertain'):
+            values = label[key]
+            if not isinstance(values, list) or len(values) != len(set(values)) or not set(values) <= set(case_map):
+                raise ValueError('Invalid label IDs')
+            groups.append(set(values))
+        if sum(map(len, groups)) != len(set.union(*groups)):
+            raise ValueError('Overlapping label classes')
+        pools[qid] = groups
+        cross_family += sum(case_map[c].get('family') != query_map[qid].get('family') for c in set.union(*groups))
+    results = {}
+    for arm in ARMS:
+        ranks = predictions['methods'][arm]
+        if set(ranks) != set(query_map):
+            raise ValueError('Prediction query count or IDs mismatch for ' + arm)
+        counts = dict(relevant=0, nonrelevant=0, uncertain=0, unjudged=0, predictions=0, empty_queries=0,
+                      relevant_pool=sum(len(x[0]) for x in pools.values()), queries_with_unjudged=0)
+        by_rank = [dict(rank=i, relevant=0, nonrelevant=0, uncertain=0, unjudged=0) for i in range(1, 6)]
+        for qid, hits in ranks.items():
+            if not isinstance(hits, list) or len(hits) > 5 or any(not isinstance(x, str) for x in hits) or len(hits) != len(set(hits)) or not set(hits) <= set(case_map):
+                raise ValueError('Invalid ranked predictions for ' + arm + '/' + qid)
+            counts['empty_queries'] += not hits
+            counts['predictions'] += len(hits)
+            any_unknown = False
+            for index, hit in enumerate(hits):
+                rel, non, uncertain = pools[qid]
+                category = 'relevant' if hit in rel else 'nonrelevant' if hit in non else 'uncertain' if hit in uncertain else 'unjudged'
+                counts[category] += 1
+                by_rank[index][category] += 1
+                any_unknown |= category == 'unjudged'
+            counts['queries_with_unjudged'] += any_unknown
+        counts['judged_recall_micro'] = rate(counts['relevant'], counts['relevant_pool'])
+        counts['judged_only_precision_micro'] = rate(counts['relevant'], counts['relevant'] + counts['nonrelevant'])
+        results[arm] = dict(counts=counts, ranked_counts=by_rank)
+    comparisons = {}
+    baseline = results['lexical']['counts']
+    for arm in ARMS[1:]:
+        current = results[arm]['counts']
+        fewer = current['nonrelevant'] < baseline['nonrelevant']
+        comparisons[arm] = dict(fewer_known_wrong_hits_than_lexical=fewer,
+            could_reflect_more_empty_queries=fewer and current['empty_queries'] > baseline['empty_queries'],
+            could_reflect_fewer_predictions=fewer and current['predictions'] < baseline['predictions'],
+            could_reflect_lower_judged_recall=fewer and current['judged_recall_micro'] is not None and baseline['judged_recall_micro'] is not None and current['judged_recall_micro'] < baseline['judged_recall_micro'])
+    output = dict(digests=dict(inputs_sha256=actual[0], judgments_sha256=actual[1], predictions_sha256=actual[2],
+                               code_sha256=predictions['code_sha256'], lexicon_sha256=predictions['lexicon_sha256']),
+                  counts=dict(cases=len(cases), queries=len(queries), labeled_pairs=sum(sum(map(len, x)) for x in pools.values()), cross_family_labeled_pairs=cross_family),
+                  limitations='Recall is relative to labeled relevant pairs only. Precision excludes uncertain and unjudged results. Labels may be confined to a query family; cross-family unjudged hits cannot be treated as wrong. No universal P@5 is claimed. Empty-query and output counts describe abstention separately. Comparisons are descriptive, not causal.',
+                  methods=results, comparison_to_lexical=comparisons)
+    Path(args.output).write_text(json.dumps(output, indent=2) + '\n', encoding='utf-8')
+    print('Wrote', args.output)
+
+if __name__ == '__main__':
+    main()

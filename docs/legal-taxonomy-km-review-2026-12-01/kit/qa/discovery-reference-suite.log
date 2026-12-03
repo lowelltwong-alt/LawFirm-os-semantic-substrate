@@ -1,0 +1,222 @@
+<user-directory>\AppData\Roaming\Python\Python312\site-packages\rdflib\plugins\parsers\jsonld.py:159: DeprecationWarning: ConjunctiveGraph is deprecated, use Dataset instead.
+  conj_sink = ConjunctiveGraph(store=sink.store, identifier=sink.identifier)
+----------------------------------------------------------------------
+Ran 110 tests in 24.099s
+
+OK
+{
+  "default_profile": "sali",
+  "SALI_default": {
+    "indexed_labeled_classes": 10480,
+    "profile": "sali",
+    "release": "v2.0.0",
+    "searches": [
+      {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "matches": [
+          {
+            "engagement": "notice-advice",
+            "evidence": [
+              "privacy-letter"
+            ],
+            "facet": "area-of-law",
+            "id": "retailer-privacy-advice",
+            "proceeding": null,
+            "source": "explicit-sali-assignment"
+          }
+        ],
+        "pending_review": [],
+        "status": "matched",
+        "term": {
+          "id": "http://lmss.sali.org/R8hJCf4Ih6iuFXsxeK7e6zU",
+          "label": "Privacy Law",
+          "parents": [
+            "http://lmss.sali.org/R7kUD6H5adQ83mCKuHjT5JD"
+          ],
+          "release": "v2.0.0"
+        }
+      },
+      {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "matches": [
+          {
+            "engagement": "underlying-defense",
+            "evidence": [
+              "a-transcript"
+            ],
+            "facet": "document",
+            "id": "a-transcript",
+            "proceeding": null,
+            "revision": "2026-11-demo",
+            "source": "explicit-source-code"
+          }
+        ],
+        "pending_review": [],
+        "status": "matched",
+        "term": {
+          "id": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "label": "Deposition Transcript",
+          "parents": [
+            "http://lmss.sali.org/RCn0LN18AxXoXv6siHJN9XM"
+          ],
+          "release": "v2.0.0"
+        }
+      },
+      {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "matches": [
+          {
+            "engagement": "underlying-defense",
+            "evidence": [
+              "defense-letter",
+              "appeal-docket"
+            ],
+            "facet": "service",
+            "id": "hotel-appellate-work",
+            "proceeding": "tort-appeal",
+            "source": "explicit-sali-assignment"
+          }
+        ],
+        "pending_review": [],
+        "status": "matched",
+        "term": {
+          "id": "http://lmss.sali.org/RBKT1I6J8ce2Gs6xwwFcUTr",
+          "label": "Appellate Practice",
+          "parents": [
+            "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co"
+          ],
+          "release": "v2.0.0"
+        }
+      },
+      {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "matches": [
+          {
+            "engagement": "coverage-declaration",
+            "evidence": [
+              "coverage-letter",
+              "declaratory-docket"
+            ],
+            "facet": "claim",
+            "id": "carrier-defense-obligation",
+            "proceeding": "coverage-trial",
+            "source": "explicit-sali-assignment"
+          }
+        ],
+        "pending_review": [],
+        "status": "matched",
+        "term": {
+          "id": "http://lmss.sali.org/RBluMnjS1pikwQisQrzYrOn",
+          "label": "Duty to Defend",
+          "parents": [
+            "http://lmss.sali.org/R9q0hyYnNxQC475BKXOxjbm"
+          ],
+          "release": "v2.0.0"
+        }
+      },
+      {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "matches": [
+          {
+            "engagement": "coverage-declaration",
+            "evidence": [
+              "a-deposition"
+            ],
+            "facet": "work-event",
+            "id": "a-deposition",
+            "proceeding": null,
+            "revision": "2026-11-demo",
+            "source": "explicit-source-code"
+          }
+        ],
+        "pending_review": [],
+        "status": "matched",
+        "term": {
+          "id": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "label": "Deposition",
+          "parents": [
+            "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW"
+          ],
+          "release": "v2.0.0"
+        }
+      },
+      {
+        "as_of": "2026-06-20",
+        "known_by": "2026-06-20",
+        "matches": [
+          {
+            "engagement": "underlying-defense",
+            "evidence": [
+              "defense-letter",
+              "trial-pleading"
+            ],
+            "facet": "claim",
+            "id": "hotel-negligent-security",
+            "proceeding": "tort-trial",
+            "source": "explicit-sali-assignment"
+          }
+        ],
+        "pending_review": [],
+        "status": "matched",
+        "term": {
+          "id": "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5",
+          "label": "Negligent Security on Property",
+          "parents": [
+            "http://lmss.sali.org/RCfunX4u69LUQ3gbhckE0oI",
+            "http://lmss.sali.org/RDSBerlLWg1ntpLqDQn1eVn"
+          ],
+          "release": "v2.0.0"
+        }
+      }
+    ],
+    "source_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+  },
+  "sali": {
+    "release": "v2.0.0",
+    "commit": "3f14749f5f24b207d6e8314443f02f6409ae8547",
+    "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+  },
+  "search": {
+    "premises": [
+      "underlying-defense"
+    ],
+    "tort_with_narrower_practices": [
+      "underlying-defense"
+    ],
+    "insurance_with_narrower_practices": [
+      "coverage-declaration",
+      "first-party-advice"
+    ],
+    "deposition_document": [
+      "underlying-defense"
+    ],
+    "deposition_event": [
+      "coverage-declaration"
+    ],
+    "our_firm_insurer_representation": [
+      "first-party-advice"
+    ]
+  },
+  "reverse": {
+    "unique_event": {
+      "status": "exact-round-trip",
+      "candidates": [
+        "WORK-DEP"
+      ]
+    },
+    "transcript_with_local_alternative": {
+      "status": "needs-review",
+      "candidates": [
+        "DOC-17",
+        "DOC-ALT"
+      ]
+    }
+  },
+  "verified_external_identifiers_and_named_parents": 10,
+  "sali_semantic_matches": "proposed; identifier verification only"
+}

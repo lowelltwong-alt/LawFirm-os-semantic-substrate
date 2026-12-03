@@ -1,0 +1,141 @@
+diff --git a/reference/evidence_search.py b/reference/evidence_search.py
+index c6c999a..80bc7ee 100644
+--- a/reference/evidence_search.py
++++ b/reference/evidence_search.py
+@@ -16,6 +16,31 @@ WORDS = re.compile(r"[^\W_]+", re.UNICODE)
+ REPRESENTATION = re.compile(r"\b(?:represent(?:s|ed|ing)?|representation|defend(?:s|ed|ing)?|counsel\s+for|on\s+behalf\s+of)\b")
+ UNSUPPORTED = re.compile(r"\b(?:without|except|excluding|exclude|unless|neither|never|not|won|wins?|successful|paid|payer|funded|indemnified|indemnity)\b")
+ EXPLICIT_SCOPE = re.compile(r"\bin\s+(?:the\s+)?(?:[\w-]+\s+){1,8}(?:proceeding|arbitration|trial|appeal|court|litigation|dispute)\b", re.IGNORECASE)
++FILING_ACTION = re.compile(r"\b(?:filed|filing|lodged|entered|commenced|initiated)\b", re.I)
++DATE_CUE = re.compile(r"\b(?:date|dated|before|after|during|between|since|prior|earlier|later|on|by|in)\b[^.;?]*\b(?:\d{4}|january|february|march|april|may|june|july|august|september|october|november|december)\b|\b(?:filing|filed|entry)\s+date\b", re.I)
++PLACE_CUE = re.compile(r"\b(?:in|at|with|venue|jurisdiction|court|location|forum)\b", re.I)
++MOTION = re.compile(r"\bmotions?\b", re.I)
++OUTCOME = re.compile(r"\b(?:grant(?:ed|ing)?|den(?:ied|ying)|reject(?:ed|ion)?|dismiss(?:ed|al)?|award(?:ed)?|succeed(?:ed)?|prevail(?:ed)?|fail(?:ed)?|overrul(?:ed|ing)|sustain(?:ed)?|win|wins|winning|won)\b", re.I)
++
++
++def role_name_spans(question, pair):
++    """Locate one directionally explicit role clause using the parser's token rules."""
++    matches = list(WORDS.finditer(question))
++    tokens = tuple(m.group().casefold() for m in matches)
++    firm, client = pair
++    patterns = [(firm + (verb,) + client, len(firm), 1) for verb in
++                ('represented', 'represents', 'representing', 'defended', 'defend', 'represent')]
++    patterns += [(firm + ('on', 'behalf', 'of') + client, len(firm), 3),
++                 (firm + ('counsel', 'for') + client, len(firm), 2),
++                 (client + ('represented', 'by') + firm, len(client), 2)]
++    found = []
++    for pattern, first_len, cue_len in patterns:
++        for i in range(len(tokens) - len(pattern) + 1):
++            if tokens[i:i + len(pattern)] == pattern:
++                second = i + first_len + cue_len
++                found.append(((matches[i].start(), matches[i + first_len - 1].end()),
++                              (matches[second].start(), matches[i + len(pattern) - 1].end())))
++    return found[0] if len(found) == 1 else None
+ 
+ 
+ def words(text):
+@@ -238,9 +263,6 @@ class EvidenceSearch:
+         rows = visible_rows
+         pair = None
+         context = mode == "sali_with_context"
+-        if context and UNSUPPORTED.search(question.casefold()):
+-            result["reason"] = "question asks for a constraint outside the verified scope"
+-            return result
+         if context or any(value is not None for value in (firm, client, proceeding)):
+             pair, error = self._requested_pair(question, rows, firm, client)
+             if error:
+@@ -259,6 +281,30 @@ class EvidenceSearch:
+             if not proceeding and EXPLICIT_SCOPE.search(question):
+                 result["reason"] = "named proceeding is unavailable in this evidence view"
+                 return result
++        if context:
++            # Mask only the two occurrences in one proven directionally explicit
++            # role clause, never another occurrence of the same name.
++            guard_question = question
++            if pair and REPRESENTATION.search(question.casefold()):
++                spans = role_name_spans(question, pair)
++                if spans is None:
++                    result["reason"] = "representation name spans are ambiguous"
++                    return result
++                for start, end in sorted(spans, reverse=True):
++                    guard_question = guard_question[:start] + (' ' * (end - start)) + guard_question[end:]
++            for clause in re.split(r"[.;?]", guard_question):
++                if FILING_ACTION.search(clause) and DATE_CUE.search(clause):
++                    result["reason"] = "filing date or entry date is outside the verified scope"
++                    return result
++                if FILING_ACTION.search(clause) and PLACE_CUE.search(clause):
++                    result["reason"] = "filing jurisdiction or location is outside the verified scope"
++                    return result
++                if MOTION.search(clause) and OUTCOME.search(clause):
++                    result["reason"] = "motion outcome is outside the verified scope"
++                    return result
++            if UNSUPPORTED.search(guard_question.casefold()):
++                result["reason"] = "question asks for a constraint outside the verified scope"
++                return result
+         if pair:
+             result["requested_representation"] = {"firm": " ".join(pair[0]), "client": " ".join(pair[1])}
+         rows = self._scope_rows(rows, pair, proceeding)
+diff --git a/reference/test_evidence_search.py b/reference/test_evidence_search.py
+index 82980f2..9d12b32 100644
+--- a/reference/test_evidence_search.py
++++ b/reference/test_evidence_search.py
+@@ -92,6 +92,59 @@ class EvidenceSearchTests(unittest.TestCase):
+         self.assertEqual([{"facet": "subject", "label": "fluid control pump"}], outcome["requested_facts"])
+         self.assertEqual([], outcome["matches"])
+ 
++    def test_filing_and_motion_constraints_defer_without_broadening(self):
++        positive = self.search("Find a deposition transcript")
++        self.assertEqual("evidence-backed-fixture-match", positive["status"])
++        self.assertEqual(["test-transcript"], [r["id"] for r in positive["matches"]])
++        for question, reason in (
++            ("Find a deposition transcript filed in Georgia", "filing jurisdiction"),
++            ("Find a deposition transcript lodged with the court in Georgia", "filing jurisdiction"),
++            ("Find a deposition transcript filed after 2020", "filing date"),
++            ("Find a deposition transcript entered in 2019", "filing date"),
++            ("Find a deposition transcript with a filing date before 2022", "filing date"),
++            ("Find a deposition transcript where the motion was granted", "motion outcome"),
++            ("Find a deposition transcript where the judge rejected the motion", "motion outcome"),
++            ("Find a deposition transcript with a denied motion", "motion outcome"),
++        ):
++            with self.subTest(question=question):
++                out = self.search(question)
++                self.assertEqual("unavailable", out["status"])
++                self.assertIn(reason, out["reason"])
++                self.assertEqual([], out["matches"])
++        for question in ("Find a deposition transcript in the case", "Find a deposition transcript in the file"):
++            self.assertEqual(["test-transcript"], [r["id"] for r in self.search(question)["matches"]])
++
++    def test_indemnity_in_verified_party_name_is_not_an_indemnity_fact(self):
++        row = record("insurer", "Tort Trial", "affirmed")
++        row["text"] = row["text"].replace("Client Shore", "Delta Indemnity")
++        row["representation"][0]["client"] = "Delta Indemnity"
++        row["representation"][0]["quote"] = "Firm Atlas linked to Delta Indemnity"
++        engine = EvidenceSearch(self.owl, [row])
++        def query(q):
++            return engine.search(q, as_of="2026-06-20", known_by="2026-06-20")
++        plain = "Find a deposition transcript where Firm Atlas represented Delta Indemnity"
++        self.assertEqual(["insurer"], [r["id"] for r in query(plain)["matches"]])
++        for q in (plain + " and indemnity was paid", plain + " involving indemnity",
++                  "Find a deposition transcript involving indemnity"):
++            with self.subTest(question=q):
++                self.assertEqual("unavailable", query(q)["status"])
++                self.assertEqual([], query(q)["matches"])
++        row["text"] = row["text"].replace("Delta Indemnity", "Indemnity")
++        row["representation"][0]["client"] = "Indemnity"
++        row["representation"][0]["quote"] = "Firm Atlas linked to Indemnity"
++        engine = EvidenceSearch(self.owl, [row])
++        self.assertEqual(["insurer"], [r["id"] for r in query(
++            "Find a deposition transcript where firm ATLAS represented INDEMNITY")["matches"]])
++        self.assertEqual("unavailable", query(
++            "Find a deposition transcript where Atlas represented Indemnity involving indemnity")["status"])
++        self.assertEqual("unavailable", query(
++            "Find a deposition transcript where Firm Atlas represented Indemnity involving indemnity")["status"])
++        self.assertEqual("unavailable", query(
++            "Find a deposition transcript where Firm Atlas represented Unknown Indemnity")["status"])
++        row["access"] = "restricted"
++        engine = EvidenceSearch(self.owl, [row])
++        self.assertEqual([], query("Find a deposition transcript where Firm Atlas represented Indemnity")["matches"])
++
+     def test_payer_and_wrong_scope_are_withheld(self):
+         out = self.search("Find a deposition where Firm Atlas represented Client Shore in Coverage Trial.")
+         self.assertEqual([], out["matches"])

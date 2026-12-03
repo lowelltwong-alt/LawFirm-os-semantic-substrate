@@ -1,0 +1,76 @@
+"""Run the candidate's keyword ranker on official documents and on reviewer paraphrases.
+
+The public texts stay in memory. Only URLs, input fingerprints and ranked IDs are saved.
+This exercises the existing keyword baseline; it does not assign client roles or prove answers.
+"""
+from hashlib import sha256
+from io import BytesIO
+import json
+from pathlib import Path
+import sys
+from urllib.request import urlopen
+
+from pypdf import PdfReader
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1] / "reference"))
+from evidence_search import EvidenceSearch
+
+
+def digest(data):
+    return sha256(data).hexdigest()
+
+
+def fetch_public(record):
+    with urlopen(record["url"], timeout=30) as response:
+        data = response.read(16 * 1024 * 1024 + 1)
+        media = response.headers.get_content_type()
+    if len(data) > 16 * 1024 * 1024:
+        raise ValueError("official document exceeds the size limit")
+    if media != "application/pdf" or not data.startswith(b"%PDF-"):
+        raise ValueError(f"unexpected official source type {media}")
+    if digest(data) != record["sha256"]:
+        raise ValueError("court PDF differs from the reviewed edition")
+    text = "\n".join(page.extract_text() or "" for page in PdfReader(BytesIO(data)).pages)
+    if not text.strip():
+        raise ValueError("empty extraction")
+    return text, {"url": record["url"], "media": media, "bytes_sha256": digest(data),
+                  "extracted_text_sha256": digest(text.encode("utf-8"))}
+
+
+def trial(tasks, corpus):
+    output = []
+    for task in tasks:
+        ranked = [d["id"] for d in EvidenceSearch._lexical(task["query"], corpus)]
+        output.append({"id": task["id"], "query": task["query"], "expected_usable": task["usable"],
+                       "ranked_ids": ranked, "first_is_usable": bool(set(ranked[:1]) & set(task["usable"])),
+                       "displayed_with_no_usable_answer": not task["usable"] and bool(ranked)})
+    return output
+
+
+def main():
+    packet = HERE / "public-coverage-review.json"
+    review = json.loads(packet.read_text(encoding="utf-8-sig"))
+    source_manifest = HERE / "inputs" / "manifest.json"
+    question_path = HERE / "federal-questions.json"
+    sources = json.loads(source_manifest.read_text(encoding="utf-8-sig"))["sources"]
+    metadata, full_text = {}, []
+    for row in sources:
+        text, meta = fetch_public(row)
+        metadata[row["id"]] = meta
+        full_text.append({"id": row["id"], "text": text})
+    receipt = {"kind": "two separate two-document development panels, independently prewritten queries",
+               "scope": "candidate BM25 keyword baseline; a lead does not verify the requested proposition",
+               "source_limit": "A first attempt to retrieve the mixed federal/New York pair by script received HTTP 403. That pair is evaluated on reviewer paraphrases only. The full-text panel uses the previously pinned Texas and New York federal PDFs.",
+               "input_sha256": digest(packet.read_bytes()), "ranker_sha256": digest(
+                   (HERE.parents[1] / "reference" / "evidence_search.py").read_bytes()),
+               "federal_questions_sha256": digest(question_path.read_bytes()), "documents": metadata,
+               "full_text_federal": trial(json.loads(question_path.read_text(encoding="utf-8-sig")), full_text),
+               "coverage_paraphrases": trial(review["expected_before_retrieval"], review["records"])}
+    (HERE / "public-search-results.json").write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+    for name in ("full_text_federal", "coverage_paraphrases"):
+        print(name, [(r["id"], r["ranked_ids"][:1], r["first_is_usable"]) for r in receipt[name]])
+
+
+if __name__ == "__main__":
+    main()

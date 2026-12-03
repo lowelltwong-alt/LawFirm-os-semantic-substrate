@@ -1,0 +1,952 @@
+[
+  {
+    "state": "AL",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": null,
+      "source": null
+    },
+    "notes": "The official Judiciary home identifies its appellate courts and library rules, but the retrievable official material used here did not establish a trial-court name/function. Trial court role left unverified.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "AK",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Court",
+      "source": "https://www.courts.alaska.gov/main/ctinfo.htm",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.courts.alaska.gov/main/ctinfo.htm"
+    },
+    "notes": "Official court-system page identifies the Supreme Court as highest and Superior/District Courts as trial courts; Superior Court is general jurisdiction and District Court is limited jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "AZ",
+    "intermediate_appellate": {
+      "name": "Court of Appeals",
+      "source": "https://www.azcourts.gov/GuidetoAZCourts/HowArizonaCourtsareOrganized",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": "Justice Courts; Municipal Courts",
+      "source": "https://www.azcourts.gov/GuidetoAZCourts/TodaysCourtSystemHasThreeLevels",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.azcourts.gov/GuidetoAZCourts/TodaysCourtSystemHasThreeLevels"
+    },
+    "notes": "Judicial Branch chart includes Justice and Municipal Courts; its three-level guide describes Superior Court as general-jurisdiction trial court and Justice/Municipal as limited jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "AR",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Courts",
+      "source": "https://arcourts.gov/courts/circuit-courts",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://arcourts.gov/courts/circuit-courts"
+    },
+    "notes": "Circuit Courts are general-jurisdiction trial courts with civil, criminal, probate, domestic-relations, and juvenile divisions; official court structure also lists district courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "CA",
+    "intermediate_appellate": {
+      "name": "Courts of Appeal",
+      "source": "https://courts.ca.gov/courts/courts-appeal",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Superior Courts",
+      "source": "https://supreme.courts.ca.gov/about-court/court-and-judicial-branch/california-courts-overview"
+    },
+    "notes": "Statewide overview calls the Supreme Court highest and identifies 58 county Superior Courts as trial courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "CO",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "County Courts",
+      "source": "https://www.coloradojudicial.gov/trial-courts-county",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "District Court",
+      "source": "https://www.coloradojudicial.gov/trial-courts-county"
+    },
+    "notes": "Official trial-courts directory identifies district and county courts; District Court is the general civil trial forum, with county courts also handling limited civil matters.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "CT",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": null,
+      "source": null
+    },
+    "notes": "Connecticut Judicial Branch court-structure pages were blocked from retrieval in this research pass; court names/roles are left unverified rather than inferred from partial e-services references.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "DE",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Justice of the Peace Court",
+      "source": "https://courts.delaware.gov/overview.aspx",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://courts.delaware.gov/overview.aspx"
+    },
+    "notes": "Official overview identifies Supreme Court as apex, Superior Court as general-jurisdiction trial court, and Justice of the Peace Court as entry-level with limited civil jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "FL",
+    "intermediate_appellate": {
+      "name": "District Courts of Appeal",
+      "source": "https://www.flcourts.gov/Courts-System/court-structure",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": "County Courts",
+      "source": "https://www.flcourts.gov/Courts-System/court-structure",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://www.flcourts.gov/florida-courts"
+    },
+    "notes": "Official structure page identifies the Supreme Court as highest; Circuit Courts are general-jurisdiction trial courts and County Courts are limited-jurisdiction trial courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "GA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "State, Juvenile, Probate, Magistrate and Municipal Courts",
+      "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Courts",
+      "source": "https://georgiacourts.gov/a2j/self-help-resources/navigating-the-courts/"
+    },
+    "notes": "Judicial Branch identifies Superior Court among trial-level classes; other current classes named include State, Juvenile, Probate, Magistrate, and Municipal Courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "HI",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Courts; Family Courts",
+      "source": "https://www.courts.state.hi.us/courts/court_structure",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://www.courts.state.hi.us/courts/court_structure"
+    },
+    "notes": "Judiciary structure page lists Supreme, Circuit, Family, and District Courts; Circuit Courts exercise general jurisdiction, with district courts limited jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "ID",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Magistrate divisions of District Courts",
+      "source": "https://isc.idaho.gov/about-the-courts",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "District Courts and magistrate divisions",
+      "source": "https://isc.idaho.gov/about-the-courts"
+    },
+    "notes": "Official overview identifies the Supreme Court as highest and district courts/magistrate divisions as the trial level.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "IL",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://www.illinoiscourts.gov/public/how-cases-proceed-through-the-courts/"
+    },
+    "notes": "Illinois Courts identifies the Supreme Court as highest; Circuit Courts exercise original jurisdiction and are the trial courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "IN",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "City and Town Courts",
+      "source": "https://www.in.gov/courts/about/",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit, Superior, and local city/town courts",
+      "source": "https://www.in.gov/courts/about/"
+    },
+    "notes": "Judiciary says trial courts include circuit, superior, and local city/town courts; Supreme Court page identifies its highest appellate role.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "IA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Iowa District Court",
+      "source": "https://www.iowacourts.gov/iowa-courts/district-court"
+    },
+    "notes": "Official court pages state cases begin in District Court, the trial court of general jurisdiction, and appeals proceed to the appellate courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "KS",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://kscourts.gov/About-the-Courts/District-Courts"
+    },
+    "notes": "Judicial Branch identifies Supreme Court as highest and district courts as trial courts with general original jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "KY",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Court; Family Court division",
+      "source": "https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Court",
+      "source": "https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx"
+    },
+    "notes": "Official Court of Justice overview calls Supreme Court court of last resort and Circuit Court general jurisdiction; District Court is limited and Family Court a Circuit Court division.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "LA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://www.louisiana.gov/government/judicial-branch/"
+    },
+    "notes": "The state identifies 43 district courts and separate family/juvenile courts; jurisdiction and local rules vary by court.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "ME",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Court",
+      "source": "https://www.courts.maine.gov/courts/superior/index.html",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.courts.maine.gov/courts/superior/index.html"
+    },
+    "notes": "Superior Court is the general-jurisdiction trial court and Maine's jury-trial court; District Court also hears civil matters but is nonjury.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MD",
+    "intermediate_appellate": {
+      "name": "Appellate Court of Maryland",
+      "source": "https://www.mdcourts.gov/courts/about",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": "District Court; Orphans’ Court",
+      "source": "https://www.mdcourts.gov/courts/about",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://www.mdcourts.gov/courts/about"
+    },
+    "notes": "Maryland has two trial levels: circuit courts generally handle major civil cases and jury trials; District Court has limited civil jurisdiction and no jury trials.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts"
+    },
+    "notes": "Superior Court is one of seven Trial Court departments; its civil jurisdiction includes cases over $25,000 and equitable relief.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MI",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Court; Probate Court",
+      "source": "https://www.courts.michigan.gov/courts",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://www.courts.michigan.gov/courts"
+    },
+    "notes": "The statewide court roster distinguishes circuit, district, and probate trial courts; circuit courts are the general-jurisdiction trial level. Local court rules may vary.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MN",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://mncourts.gov/about-the-courts/fast-facts"
+    },
+    "notes": "Minnesota district courts are the trial courts, organized into judicial districts and county locations; local administration can vary.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MS",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "County Courts",
+      "source": "https://courts.ms.gov/trialcourts/circuitcourt/circuitcourt.php",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://courts.ms.gov/trialcourts/circuitcourt/circuitcourt.php"
+    },
+    "notes": "Circuit Courts hear civil lawsuits and felonies and review specified lower-court matters; county and circuit court responsibilities differ.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MO",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Associate Circuit and Municipal divisions of Circuit Court",
+      "source": "https://www.courts.mo.gov/page.jsp?id=103114",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Courts",
+      "source": "https://www.courts.mo.gov/page.jsp?id=103114"
+    },
+    "notes": "Missouri has three court levels; cases begin in circuit courts, whose divisions include associate circuit, civil, family, juvenile, probate, and municipal matters.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "MT",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://www.courts.mt.gov/Courts/"
+    },
+    "notes": "District Courts are general-jurisdiction courts spread across 22 judicial districts, some encompassing multiple counties; local rules differ.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NE",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "County and Juvenile Courts",
+      "source": "https://supremecourt.nebraska.gov/courts/district-court",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://supremecourt.nebraska.gov/courts/district-court"
+    },
+    "notes": "District Courts are general-jurisdiction trial courts and also hear appeals from county and juvenile courts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NV",
+    "intermediate_appellate": {
+      "name": "Court of Appeals",
+      "source": "https://nvcourts.gov/find_a_court/district_courts",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://nvcourts.gov/find_a_court/district_courts"
+    },
+    "notes": "Nevada also has an intermediate Court of Appeals; the Supreme Court may assign a portion of appeals to it. District Courts exercise general jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NH",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Circuit Court, District Division",
+      "source": "https://www.courts.nh.gov/our-courts/superior-court",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.courts.nh.gov/our-courts/superior-court"
+    },
+    "notes": "Superior Court is the statewide general-jurisdiction court and conducts jury trials; Circuit Court District Division handles other civil matters including specified money-damages claims.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NJ",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.njcourts.gov/sites/default/files/forms/12246_guide_judicial_process.pdf"
+    },
+    "notes": "The Superior Court is the trial court and includes Law Division Civil, Chancery, and other divisions; venue and division matter.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NM",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://firstdistrict.nmcourts.gov/"
+    },
+    "notes": "District courts are general-jurisdiction trial courts; civil appeals commonly proceed first to the Court of Appeals, so an appeal reference alone does not identify Supreme Court review.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NY",
+    "intermediate_appellate": {
+      "name": "Supreme Court, Appellate Division; Appellate Term in First and Second Departments",
+      "source": "https://www.nycourts.gov/courts/10th-jd-suffolk/structure-courts",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": "NYC Civil and Criminal Courts; District, City, Town and Village Courts",
+      "source": "https://www.nycourts.gov/courts/10th-jd-suffolk/structure-courts",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Supreme Court (statewide trial court)",
+      "source": "https://www.nycourts.gov/courts/8th-judicial-district/court-structure"
+    },
+    "notes": "Despite its name, Supreme Court is a trial court; county/local courts have different jurisdiction. Court of Appeals is the apex and most cases reach it after intermediate review and leave requirements.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "NC",
+    "intermediate_appellate": {
+      "name": "Court of Appeals",
+      "source": "https://www.nccourts.gov/help-topics/criminal-law/criminal-cases",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": "District Court; magistrates hear specified small-claims matters",
+      "source": "https://www.nccourts.gov/courts/district-court",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Superior Courts",
+      "source": "https://www.nccourts.gov/courts/superior-court"
+    },
+    "notes": "Superior Court is a trial-level court; District Court and small-claims magistrate matters are distinct. Superior Court's civil docket includes cases above the stated monetary threshold and specified categories.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "ND",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Courts",
+      "source": "https://www.ndcourts.gov/about-us"
+    },
+    "notes": "The state identifies District Court as its sole general-jurisdiction trial court; Supreme Court is appellate. A district-court reference is not necessarily a trial if the court is reviewing a lower-court matter.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "OH",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Court of Claims (specialized state claims)",
+      "source": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Court of Claims",
+      "source": "https://www.supremecourt.ohio.gov/courts/judicial-system/judicial-system-structure/"
+    },
+    "notes": "Specialized court hears civil actions against Ohio and its agencies.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "OK",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "District Court",
+      "source": "https://efile.oscn.net/docs/eFiling%20User%20Guide%20-%20Filer%20Interface.pdf"
+    },
+    "notes": "District courts accept civil case filings; county must be established separately.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "OR",
+    "intermediate_appellate": {
+      "name": "Court of Appeals",
+      "source": "https://www.courts.oregon.gov/courts/pages/default.aspx",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Circuit Court",
+      "source": "https://www.courts.oregon.gov/about/Documents/StateCourtsOverview.pdf"
+    },
+    "notes": "Circuit courts are trial courts handling civil and criminal matters, with tax cases excepted.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "PA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Court of Common Pleas",
+      "source": "https://www.pacourts.us/courts"
+    },
+    "notes": "Common Pleas courts are trial courts in judicial districts largely following county lines.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "RI",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "District Court",
+      "source": "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "District Court",
+      "source": "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx"
+    },
+    "notes": "District Court hears both civil and criminal matters.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "SC",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Magistrate Courts",
+      "source": "https://www.sccourts.org/courts/trial-courts/magistrate-court/",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Magistrate Court",
+      "source": "https://www.sccourts.org/courts/trial-courts/magistrate-court/"
+    },
+    "notes": "Magistrates have limited civil jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "SD",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Magistrate Courts",
+      "source": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Magistrate Court",
+      "source": "https://ujs.sd.gov/self-help/understanding-the-courts/court-structure/"
+    },
+    "notes": "Magistrate courts assist circuit courts and hear minor civil and small claims matters.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "TN",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "General Sessions Court",
+      "source": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "General Sessions Court",
+      "source": "https://tncourts.gov/sites/default/files/cantrellkopn.pdf"
+    },
+    "notes": "An official opinion identifies a civil warrant initiated in general sessions court.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "TX",
+    "intermediate_appellate": {
+      "name": "Courts of Appeals including the Fifteenth Court of Appeals",
+      "source": "https://www.txcourts.gov/about-texas-courts/courts-of-appeals/",
+      "status": "source-supported example"
+    },
+    "limited_local_special": {
+      "name": "Justice Courts",
+      "source": "https://www.txcourts.gov/media/1459447/court-structure-chart-september-2024.pdf",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Justice Court",
+      "source": "https://www.txcourts.gov/media/1459447/court-structure-chart-september-2024.pdf"
+    },
+    "notes": "Justice courts have limited jurisdiction; actual scope depends on law and case facts.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "UT",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Justice Courts",
+      "source": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Justice Court",
+      "source": "https://www.utcourts.gov/en/self-help/legal-help/procedures/filing.html"
+    },
+    "notes": "Justice court handles small claims with a stated Cache County exception.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "VT",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Superior Court Civil Division",
+      "source": "https://www.vermontjudiciary.org/media/19068"
+    },
+    "notes": "A civil division of the Vermont Superior Court; identify the unit from the underlying record.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "VA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "General District Courts",
+      "source": "https://www.vacourts.gov/courts/gd/home",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "General District Court",
+      "source": "https://www.vacourts.gov/courts/gd/home"
+    },
+    "notes": "General district courts hear specified civil disputes and sit in each city and county.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "WA",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Superior Court",
+      "source": "https://www.courts.wa.gov/newsinfo/resources/?fa=newsinfo_jury.termguide"
+    },
+    "notes": "Superior court is a state trial court of general jurisdiction.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "WV",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Magistrate Courts",
+      "source": "https://www.courtswv.gov/info-for/public",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Magistrate Court",
+      "source": "https://www.courtswv.gov/info-for/public"
+    },
+    "notes": "Magistrate courts have limited jurisdiction and hear specified civil cases.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "WI",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "general_trial": {
+      "name": "Circuit Court",
+      "source": "https://www.wicourts.gov/courts/overview/overview.htm"
+    },
+    "notes": "Circuit courts handle trial-level matters; consult the case to identify the county.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  },
+  {
+    "state": "WY",
+    "intermediate_appellate": {
+      "name": null,
+      "source": null,
+      "status": "unresolved; no absence inferred"
+    },
+    "limited_local_special": {
+      "name": "Circuit Courts",
+      "source": "https://www.courts.state.wy.us/about-the-courts/",
+      "status": "source-supported example"
+    },
+    "general_trial": {
+      "name": "Circuit Court",
+      "source": "https://www.courts.state.wy.us/about-the-courts/"
+    },
+    "notes": "Circuit courts hear limited civil and small claims matters.",
+    "source_scope": "Existing official state-source research plus selected current judiciary pages; examples, not a complete roster. Accessed 2026-11-25."
+  }
+]

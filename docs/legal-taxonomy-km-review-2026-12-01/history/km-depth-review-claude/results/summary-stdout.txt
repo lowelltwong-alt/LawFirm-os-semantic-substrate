@@ -1,0 +1,31 @@
+== tags-only/all-three-express queries: Q01,Q02,Q03,Q04,Q05,Q07,Q08,Q09,Q10,Q13,Q30
+   base/supplied-gold         hits  45/46  FI  83 exact  3/11 P 0.352 R 0.978
+   base/blind-base            hits  42/46  FI  67 exact  1/11 P 0.385 R 0.913
+   preview/supplied-gold      hits  44/46  FI  10 exact  5/11 P 0.815 R 0.957
+   preview/blind-preview      hits  41/46  FI  10 exact  4/11 P 0.804 R 0.891
+   proposal/supplied-gold     hits  43/46  FI   4 exact  6/11 P 0.915 R 0.935
+   proposal/blind-proposal    hits  38/46  FI   3 exact  3/11 P 0.927 R 0.826
+== tags-only/preview-and-proposal-express queries: Q01,Q02,Q03,Q04,Q05,Q07,Q08,Q09,Q10,Q13,Q15,Q16,Q19,Q20,Q23,Q26,Q29,Q30
+   preview/supplied-gold      hits  55/57  FI  14 exact  9/18 P 0.797 R 0.965
+   preview/blind-preview      hits  50/57  FI  12 exact  9/18 P 0.806 R 0.877
+   proposal/supplied-gold     hits  54/57  FI   4 exact 13/18 P 0.931 R 0.947
+   proposal/blind-proposal    hits  49/57  FI   3 exact 10/18 P 0.942 R 0.86
+== proposed-schema/all-three-express queries: Q01,Q02,Q03,Q04,Q05,Q07,Q08,Q09,Q10,Q13,Q14,Q30
+   base/supplied-gold         hits  48/48  FI  54 exact  6/12 P 0.471 R 1.0
+   base/blind-base            hits  45/48  FI  42 exact  4/12 P 0.517 R 0.938
+   preview/supplied-gold      hits  47/48  FI   6 exact  9/12 P 0.887 R 0.979
+   preview/blind-preview      hits  44/48  FI   5 exact  8/12 P 0.898 R 0.917
+   proposal/supplied-gold     hits  46/48  FI   0 exact 10/12 P 1.0 R 0.958
+   proposal/blind-proposal    hits  41/48  FI   0 exact  6/12 P 1.0 R 0.854
+== proposed-schema/preview-and-proposal-express queries: Q01,Q02,Q03,Q04,Q05,Q07,Q08,Q09,Q10,Q13,Q14,Q15,Q16,Q19,Q20,Q23,Q26,Q29,Q30
+   preview/supplied-gold      hits  58/59  FI  10 exact 13/19 P 0.853 R 0.983
+   preview/blind-preview      hits  53/59  FI   7 exact 13/19 P 0.883 R 0.898
+   proposal/supplied-gold     hits  57/59  FI   0 exact 17/19 P 1.0 R 0.966
+   proposal/blind-proposal    hits  52/59  FI   0 exact 13/19 P 1.0 R 0.881
+== by contrast (proposed-schema): expressible, hits/relevant, FI
+   base/supplied-gold        broad-recall:1q 10/10 FI0 control:1q 1/4 FI0 coverage-depth:0q 0/5 FI0 gap-fill:0q 0/6 FI0 nonlitigation:0q 0/1 FI0 payer-vs-clien:2q 10/10 FI0 policy-vs-moni:0q 0/5 FI0 premises-vs-pr:3q 10/13 FI17 selection-vs-h:5q 17/18 FI37
+   base/blind-base           broad-recall:1q 9/10 FI0 control:1q 1/4 FI0 coverage-depth:0q 0/5 FI0 gap-fill:0q 0/6 FI0 nonlitigation:0q 0/1 FI0 payer-vs-clien:2q 10/10 FI0 policy-vs-moni:0q 0/5 FI0 premises-vs-pr:3q 8/13 FI13 selection-vs-h:5q 17/18 FI29
+   preview/supplied-gold     broad-recall:1q 10/10 FI0 control:4q 4/4 FI0 coverage-depth:2q 3/5 FI1 gap-fill:0q 0/6 FI0 nonlitigation:0q 0/1 FI0 payer-vs-clien:2q 10/10 FI0 policy-vs-moni:2q 5/5 FI3 premises-vs-pr:3q 10/13 FI1 selection-vs-h:5q 16/18 FI5
+   preview/blind-preview     broad-recall:1q 10/10 FI0 control:4q 4/4 FI0 coverage-depth:2q 3/5 FI1 gap-fill:0q 0/6 FI0 nonlitigation:0q 0/1 FI0 payer-vs-clien:2q 10/10 FI0 policy-vs-moni:2q 3/5 FI1 premises-vs-pr:3q 7/13 FI0 selection-vs-h:5q 16/18 FI5
+   proposal/supplied-gold    broad-recall:1q 10/10 FI0 control:4q 4/4 FI0 coverage-depth:4q 5/5 FI0 gap-fill:5q 6/6 FI0 nonlitigation:1q 1/1 FI0 payer-vs-clien:2q 10/10 FI0 policy-vs-moni:2q 5/5 FI0 premises-vs-pr:5q 12/13 FI0 selection-vs-h:6q 17/18 FI0
+   proposal/blind-proposal   broad-recall:1q 9/10 FI0 control:4q 4/4 FI0 coverage-depth:4q 5/5 FI0 gap-fill:5q 6/6 FI0 nonlitigation:1q 1/1 FI0 payer-vs-clien:2q 10/10 FI0 policy-vs-moni:2q 5/5 FI0 premises-vs-pr:5q 11/13 FI0 selection-vs-h:6q 14/18 FI0

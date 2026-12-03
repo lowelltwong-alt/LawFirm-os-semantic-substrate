@@ -1,0 +1,104 @@
+"""Independent synthetic falsification of existing graph checks; no runtime changes."""
+from copy import deepcopy
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+from pyshacl import validate
+from rdflib import Graph, RDF
+from rdflib.compare import isomorphic
+from rdflib.namespace import PROV
+
+ROOT = Path(__file__).resolve().parents[2]
+WORKSPACE = ROOT.parent
+sys.path.insert(0, str(ROOT / 'reference'))
+sys.path.insert(0, str(ROOT / 'qa'))
+from evidence_search import EvidenceSearch
+from evidence_anchors import anchor_text
+from search_graph import EX, project, ref
+from verify_search_graph import SHAPES
+
+OWL = WORKSPACE / 'sali-v2.0.0-LMSS.owl'
+OUT = Path(__file__).with_name('graph-checks.json')
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+def doc(id, proceeding, firm, client, role, extra):
+    text = f'Deposition Transcript. {firm} represented {client}. {extra}'
+    return {'id': id, 'engagement': 'hotel-defense', 'proceeding': proceeding,
+            'effective': '2026-06-01', 'observed': '2026-06-05', 'text': text,
+            'tags': [{'facet': 'document', 'label': 'Deposition Transcript', 'quote': 'Deposition Transcript'}],
+            'representation': [{'firm': firm, 'client': client, 'status': role,
+                                'quote': f'{firm} represented {client}'}]}
+
+def conforms(g):
+    return bool(validate(g, shacl_graph=Graph().parse(data=SHAPES, format='turtle'), inference='none')[0])
+
+def main():
+    cases = [doc('transcript', 'Tort Trial', 'Firm Atlas', 'Client Shore', 'affirmed', 'The judge denied the motion.'),
+             doc('other-proceeding', 'Coverage Trial', 'Firm Atlas', 'Client Shore', 'affirmed', 'The court entered an unrelated order.'),
+             doc('wrong-role', 'Tort Trial', 'Firm Atlas', 'Client Shore', 'denied', 'A separate filing was recorded.')]
+    cases[2]['engagement'] = 'other-defense'
+    engine = EvidenceSearch(OWL, cases)
+    query = 'Find a deposition transcript in Tort Trial where Firm Atlas represented Client Shore.'
+    report = engine.search(query, as_of='2026-06-20', known_by='2026-06-20')
+    assert [x['id'] for x in report['matches']] == ['transcript'], report
+    g = project(report)
+    assert conforms(g)
+    assert all(isomorphic(g, Graph().parse(data=g.serialize(format=f), format=f)) for f in ('turtle', 'json-ld'))
+    orphan = deepcopy(g)
+    span = next(orphan.subjects(RDF.type, EX.SourceSpan))
+    orphan.remove((span, PROV.wasDerivedFrom, None))
+    assert not conforms(orphan)
+
+    # Mutate actual projected triples, leaving all provenance paths intact.
+    bad_role = deepcopy(g)
+    role = next(bad_role.subjects(RDF.type, EX.Representation))
+    bad_role.set((role, EX.client, ref('party', 'Wrong Client')))
+    bad_proceeding = deepcopy(g)
+    result = next(bad_proceeding.subjects(RDF.type, EX.ScopedResult))
+    bad_proceeding.set((result, EX.proceeding, ref('proceeding', 'hotel-defense', 'Coverage Trial')))
+    assert conforms(bad_role) and conforms(bad_proceeding)
+    assert (role, EX.client, ref('party', 'client shore')) not in bad_role
+    assert (result, EX.proceeding, ref('proceeding', 'hotel-defense', 'Tort Trial')) not in bad_proceeding
+
+    # Real source bytes and exact offsets, but unrelated to the assigned transcript type.
+    wrong = deepcopy(report)
+    irrelevant = anchor_text(source_id='transcript', text=cases[0]['text'], quote='The judge denied the motion')
+    wrong['matches'][0]['terms'][0]['evidence'] = [irrelevant]
+    wrong_graph = project(wrong)
+    assert conforms(wrong_graph)
+    assert cases[0]['text'][irrelevant['start']:irrelevant['end']] == 'The judge denied the motion'
+    assert irrelevant['source_sha256'] == sha256(cases[0]['text'].encode()).hexdigest()
+
+    # Existing projection has no decision, order, or document-to-decision predicate.
+    # A tiny proposed join below is a separate test over synthetic rows, not a graph feature.
+    predicates = {str(p) for _, p, _ in g}
+    assert not any(any(x in p.lower() for x in ('decision', 'order', 'document')) for p in predicates)
+    proposed_rows = [{'document': 'transcript', 'proceeding': 'Tort Trial', 'decision': 'denied'},
+                     {'document': 'other-order', 'proceeding': 'Coverage Trial', 'decision': 'granted'}]
+    def proposed_join(document, proceeding, decision):
+        return any(r == {'document': document, 'proceeding': proceeding, 'decision': decision} for r in proposed_rows)
+    assert proposed_join('transcript', 'Tort Trial', 'denied')
+    assert not proposed_join('transcript', 'Tort Trial', 'granted')
+    checks = {
+      'scope': 'synthetic only; independently authored, no heldout; actual projection versus separate proposed join',
+      'inputs_sha256': {'owl': digest(OWL), 'evidence_search.py': digest(ROOT/'reference/evidence_search.py'),
+                        'search_graph.py': digest(ROOT/'reference/search_graph.py'),
+                        'verify_search_graph.py': digest(ROOT/'qa/verify_search_graph.py'),
+                        'graph_challenges.py': digest(Path(__file__))},
+      'actual_search': {'selected': [x['id'] for x in report['matches']], 'wrong_role_and_proceeding_excluded': True},
+      'actual_graph': {'baseline_shacl': True, 'turtle_and_jsonld_roundtrip': True, 'orphan_rejected': True,
+        'wrong_client_still_conforms': True, 'wrong_proceeding_still_conforms': True,
+        'valid_irrelevant_span_still_conforms': True, 'irrelevant_span_offsets_and_source_hash_match': True,
+        'decision_order_document_predicates_present': False},
+      'proposed_join_only': {'matching_document_proceeding_decision': True, 'unrelated_order_rejected': True,
+        'note': 'hand-authored rows, not implemented graph join or evidence of semantic truth'},
+      'interpretation': 'SHACL proves limited graph structure, not role, proceeding, entailment, source authenticity, or cross-document decision attribution. Search exclusion depends on supplied reviewed fields. Exact quotation does not prove relevance.'}
+    OUT.write_text(json.dumps(checks, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+    print(json.dumps(checks, indent=2, sort_keys=True))
+
+if __name__ == '__main__':
+    main()

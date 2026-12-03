@@ -1,0 +1,61 @@
+import sys, copy
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'reference'))
+from matter_proof import MatterProof
+from proof_graph import project, validate_graph, EX, _node
+from rdflib import URIRef
+
+def req(t='motion_outcome', resource='motion-A', value='granted'):
+    return dict(type=t, subject='client-A', resource=resource, key='outcome', value=value)
+def row(f, id='src', version='v1'):
+    q='client-A motion-A outcome granted denied motion-B client-B'
+    fact={**f, 'status':'affirmed','review':'reviewed','source_version':version,'quote':q,'surfaces':{k:str(f[k]) for k in ('subject','resource','key','value')}}
+    return dict(id=id,version=version,text=q,engagement='eng',proceeding='proc',effective='2020-01-01',observed='2020-01-01',until=None,access='public-synthetic',review='reviewed',synthetic=True,assertions=[fact])
+def run(cases, rs=None, op='AND'):
+    rs=rs or [req()]
+    request=dict(engagement='eng',proceeding='proc',as_of='2021-01-01',known_by='2021-01-01',requirements=dict(op=op,subject='client-A',requirements=rs))
+    result=MatterProof(cases).verify('eng','proc',request['requirements'],as_of=request['as_of'],known_by=request['known_by'])
+    try: valid=validate_graph(project(result),cases,request,result)
+    except Exception as e: valid=type(e).__name__+': '+str(e)
+    return result['status'],valid,result,request
+
+a=row(req()); print('baseline',run([a])[:2])
+for name, key, val in [('access','access','restricted'),('review','review','unreviewed'),('synthetic','synthetic',False),('effective','effective','2022-01-01'),('observed','observed','2022-01-01'),('expired','until','2021-01-01'),('version','version','v2'),('scope','proceeding','other')]:
+    b=copy.deepcopy(a); b[key]=val; print(name,run([b])[:2])
+for name,key,val in [('quote','quote','missing'),('identity','subject','client-B'),('resource','resource','motion-B'),('outcome','value','denied'),('status','status','invalid')]:
+    b=copy.deepcopy(a); b['assertions'][0][key]=val; print(name,run([b])[:2])
+b=row(req(value='denied'),id='other'); print('opposing motion values',run([a,b])[:2])
+c=row(req(t='document')); d=row(req(t='document',value='denied'),id='other'); print('opposing document values',run([c,d],[req(t='document')])[:2])
+# Both resources use matching structured requirements, but quotation is wholly unrelated to them.
+r1=req(); r2=req(t='document',resource='motion-B',value='denied'); b=row(r2,id='unrelated'); print('compound distinct resources',run([a,b],[r1,r2])[:2])
+# A reviewed assertion may point fields to arbitrary surface words, rather than a canonical-to-surface mapping.
+b=copy.deepcopy(a); b['text']='client-B motion-B outcome denied'; b['assertions'][0]['quote']=b['text']; b['assertions'][0]['surfaces']={'subject':'client-B','resource':'motion-B','key':'outcome','value':'denied'}; print('wrong identity and outcome surfaces',run([b])[:2])
+status, valid, result, request = run([a]); g=project(result)
+for pred, new in [(EX.source,'wrong-source'),(EX.sourceVersion,'wrong-version')]:
+    h=copy.deepcopy(g); triple=next(h.triples((None,pred,None))); h.remove(triple); h.add((triple[0],pred,_node('source' if pred==EX.source else 'sourceVersion',new))); print('graph mutation',str(pred),validate_graph(h,[a],request,result))
+try: MatterProof([a]).verify('eng','proc',{'op':'OR','subject':'client-A','requirements':[]},as_of='2021-01-01',known_by='2021-01-01')
+except Exception as e: print('empty OR',type(e).__name__)
+b=copy.deepcopy(a); b['assertions']=None; print('invalid assertions shape',run([b])[:2])
+from matter_discovery import discover
+
+def make_fact(t, subject, resource, key, value, version='v1'):
+    f={'type':t,'subject':subject,'resource':resource,'key':key,'value':value}
+    quote=' | '.join((subject,resource,key,value))
+    f.update(status='affirmed',review='reviewed',source_version=version,quote=quote,surfaces={k:f[k] for k in ('subject','resource','key','value')})
+    return f, quote
+
+def make_row(num, *specs):
+    records=[make_fact(*x) for x in specs]
+    return dict(id='discovery-'+str(num),version='v1',text='\n'.join(q for _,q in records),engagement='eng',proceeding='proc',effective='2020-01-01',observed='2020-01-01',access='public-synthetic',review='reviewed',synthetic=True,assertions=[f for f,_ in records])
+
+lawyer='lawyer-1'
+base=make_row(1,('role',lawyer,'firm-A','works-for','firm-A'),('role',lawyer,lawyer,'display','Alice'),('lawyer_work',lawyer,'motion-A','worked','yes'),('motion_outcome',lawyer,'motion-B','outcome','granted'))
+request={'firm':'firm-A','as_of':'2021-01-01','known_by':'2021-01-01','criteria':[{'type':'lawyer_work','resource':'$motion','key':'worked','value':'yes'},{'type':'motion_outcome','resource':'$motion','key':'outcome','value':'granted'}]}
+print('discovery different motions',len(discover([base],request)['matches']))
+same=make_row(2,('motion_outcome',lawyer,'motion-A','outcome','granted'))
+print('discovery joined motion',len(discover([base,same],request)['matches']))
+wrong_firm=copy.deepcopy(request); wrong_firm['firm']='firm-B'; print('discovery wrong firm',len(discover([base,same],wrong_firm)['matches']))
+conflict=make_row(3,('motion_outcome',lawyer,'motion-A','outcome','denied')); print('discovery conflicting outcome',len(discover([base,same,conflict],request)['matches']))
+other_name=make_row(4,('role',lawyer,lawyer,'display','Bob')); print('discovery conflicting displays',[(m['subject'],m['display']) for m in discover([base,same,other_name],request)['matches']])
+single_doc={**req(t='document'), 'cardinality':'single'}
+print('single-valued document conflict',run([c,d],[single_doc])[:2])

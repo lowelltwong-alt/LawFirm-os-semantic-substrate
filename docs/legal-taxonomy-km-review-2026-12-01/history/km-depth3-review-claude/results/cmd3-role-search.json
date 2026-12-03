@@ -1,0 +1,70 @@
+{
+  "our-broker-defense": [
+    {
+      "engagement": "actual-broker",
+      "proceeding": "actual-trial",
+      "party": "broker",
+      "representation_evidence": [
+        "actual-letter"
+      ],
+      "assertion_evidence": [
+        "actual-pleading"
+      ],
+      "client_evidence": [
+        "actual-letter"
+      ],
+      "counsel_evidence": [
+        "actual-letter"
+      ],
+      "litigation_role_evidence": [
+        "actual-pleading"
+      ]
+    }
+  ],
+  "our-carrier-defense": [
+    {
+      "engagement": "co-clients",
+      "proceeding": "co-client-trial",
+      "party": "carrier",
+      "representation_evidence": [
+        "co-letter"
+      ],
+      "assertion_evidence": [
+        "co-pleading"
+      ],
+      "client_evidence": [
+        "co-letter"
+      ],
+      "counsel_evidence": [
+        "co-letter"
+      ],
+      "litigation_role_evidence": [
+        "co-pleading"
+      ]
+    }
+  ],
+  "outside-broker-defense": [
+    {
+      "engagement": "other-firm",
+      "proceeding": "other-firm-trial",
+      "party": "broker",
+      "representation_evidence": [
+        "other-letter"
+      ],
+      "assertion_evidence": [
+        "other-pleading"
+      ],
+      "client_evidence": [
+        "other-letter"
+      ],
+      "counsel_evidence": [
+        "other-letter"
+      ],
+      "litigation_role_evidence": [
+        "other-pleading"
+      ]
+    }
+  ],
+  "second-trial-only": [],
+  "historical-view": []
+}

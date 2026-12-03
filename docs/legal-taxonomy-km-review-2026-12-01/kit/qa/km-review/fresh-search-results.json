@@ -1,0 +1,63 @@
+{
+  "completed_utc": "2026-12-01T21:22:02.272376+00:00",
+  "source_lock": {
+    "prepared_utc": "2026-12-01T21:20:15.847168+00:00",
+    "sha256": {
+      "practice-a.json": "64598f595360bc66b4eff35bca9ba0a9f174cbe43e0dac5cc4ee8e33e5222ae4",
+      "practice-b.json": "6dae11bf792696040793faa658e7633de009e1c9913b055d6fb13e45f15d59a4",
+      "blind-passages.json": "b22499b34db899370504a29c565afad183a5dbd922d28c105285bfaaba8f28e9",
+      "coding-rubric.json": "89f006b7c94605266ab0cfa765b1635d67b1e59dd0783b5c3bb9e2e50b9d867d"
+    },
+    "ranker_sha256": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8"
+  },
+  "coding_sha256": "5ba8b8cb8bf0a3b256a111b6bdc6e3bd9bce5485bf38540099c21e33df328547",
+  "method": "Public-document BM25 baseline and an experimental explicit practice filter on that same ranking. Reader-assigned practice labels, independent of the questions and expected answers. No-answer judgments pertain to this eight-document corpus. Results are leads.",
+  "harness_sha256": "e27317031446ec211ea922a2caf7c704514b13df1a994bc6749a305999e0e583",
+  "documents": {
+    "A1": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-0_22-cv-60962/pdf/USCOURTS-flsd-0_22-cv-60962-0.pdf",
+      "bytes_sha256": "4297832ad06c4875c39e3b6a75a1434d0a401714d86d954d4f5b7384086ce804",
+      "extracted_text_sha256": "bca84466c7ce5485a40a998538a6ead4a595e1ddf1c9bac364112adc72a369cb",
+      "pages_read": 14
+    },
+    "A2": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-1_23-cv-20329/pdf/USCOURTS-flsd-1_23-cv-20329-0.pdf",
+      "bytes_sha256": "e6d7cb1a2c3d018bd44e4a06c8f7576e0ae04dface2454b5019ccc2be47a7891",
+      "extracted_text_sha256": "7d4573db9695194f97e9d31b96f417f2e3da571f7f6cbde10d2638a2a2c20fd6",
+      "pages_read": 14
+    },
+    "A3": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf",
+      "bytes_sha256": "b8e7007c6a0543f03f3ae533761ed30bee14a3f39cac7977dae7d7da22358e88",
+      "extracted_text_sha256": "825eeb5e72faaa30a05ac60e11e416a6cb0e38c0a9a02b090a813e2f7ce33fc9",
+      "pages_read": 17
+    },
+    "A4": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-1.pdf",
+      "bytes_sha256": "a7ae0ffe1404339360931a211870cab1d4dce9eb7621adbfc128099644761bf0",
+      "extracted_text_sha256": "a19521d28d19c7d7937612cb1413504254e0f7fd03a96c7ed3d1193e7bbc3be8",
+      "pages_read": 9
+    },
+    "B1": {
+      "url": "https://www.supremecourt.gov/opinions/23pdf/22-193_q86b.pdf",
+      "bytes_sha256": "b18f30d5d27ef0cd38dab6ce6804f98e5d040a5eb96bc14b9be7c38d0d00a4fe",
+      "extracted_text_sha256": "172c53a974c53b5a1d8bbb45920f74e16a5fa566d7fa3ce634cd910bf4fac218",
+      "pages_read": 22
+    },
+    "B2": {
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-548/pdf/USREPORTS-548-53.pdf",
+      "bytes_sha256": "e6e87e7145ce1ba890d3329fa5ebc266a08ddfe8c7667caea6d4aa086e66bc43",
+      "extracted_text_sha256": "08f35e31c986ac6f4d2f532d5992405a1b430b8786bf83a2e247f34c5f7cc89b",
+      "pages_read": 28
+    }
+  },
+  "fetch_failures": {
+    "B3": "HTTPError: HTTP Error 403: Forbidden",
+    "B4": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "by_method": {
+    "keyword": {},
+    "practice_then_keyword": {}
+  },
+  "tasks": {}
+}

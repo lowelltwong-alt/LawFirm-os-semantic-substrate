@@ -1,0 +1,73 @@
+"""Run native opt-in tag retrieval and two frozen experimental rankings on the mixed corpus."""
+from collections import Counter
+import math
+import re
+import sys
+from prepare import HERE, digest, read, save
+
+SLICE = HERE.parent / "taxonomy-depth-3-preview/examples/slices/04-legal-taxonomy-reference"
+sys.path.insert(0, str(SLICE))
+from interop import Vocabulary
+from optional_depth.option import load_vocabulary, retrieve
+
+STOP = set("a an the of for with on to at from who we in by did was were matter matters case cases find any where which our has have that and or as is us me what had when involving experience looking prior show".split())
+
+
+def words(s):
+    return [w for w in re.findall("[a-z0-9]+",s.lower()) if w not in STOP]
+
+
+def run(records, questions, tags, translations):
+    model = Vocabulary(load_vocabulary(True))
+    assert model.version == "0.1.1+depth.3" and len(model.concepts)==53
+    if records.keys()!=tags.keys() or questions.keys()!=translations.keys():
+        raise ValueError("blind handoff IDs do not match")
+    active = {i for i,c in model.concepts.items() if c["status"]=="active"}
+    labeled=[dict(id=i,terms=ids) for i,ids in tags.items()]
+    for row in labeled:
+        assert isinstance(row["terms"],list) and set(row["terms"])<=active
+    clauses=[]
+    for q, ors in translations.items():
+        assert isinstance(ors,list)
+        for j, clause in enumerate(ors):
+            assert isinstance(clause,list) and clause and set(clause)<=active
+            clauses.append(dict(id=f"{q}-{j}",terms=clause))
+    hits,unknown=retrieve(model,labeled,clauses)
+    if unknown:
+        raise ValueError(unknown)
+    bags={i:Counter(words(s)) for i,s in records.items()}
+    n=len(bags)
+    df=Counter(w for bag in bags.values() for w in bag)
+    lengths={i:sum(b.values()) for i,b in bags.items()}
+    mean=sum(lengths.values())/n
+    out={}
+    for q,s in questions.items():
+        tagged=set().union(*(set(hits[f"{q}-{j}"]) for j in range(len(translations[q]))))
+        scores={}
+        for i,b in bags.items():
+            score=0
+            for w in sorted(set(words(s)) & b.keys()):
+                idf=math.log(1+(n-df[w]+0.5)/(df[w]+0.5))
+                score+=idf*b[w]*2.2/(b[w]+1.2*(0.25+0.75*lengths[i]/mean))
+            if score>0:
+                scores[i]=score
+        lexical=sorted(scores,key=lambda i:(-scores[i],i))
+        assisted=sorted(scores,key=lambda i:(-scores[i]*(1.5 if i in tagged else 1.0),i))
+        out[q]=dict(tags=sorted(tagged),text=lexical[:5],assisted=assisted[:5])
+    return out
+
+
+def search():
+    for name,h in read(HERE/"source-lock.json").items():
+        assert digest(HERE/name)==h, name
+    files=["blind/records.json","blind/questions.json","record-tags.json","translations.json"]
+    inputs=[read(HERE/f) for f in files]
+    result=run(*inputs)
+    assert result==run(*(dict(reversed(list(d.items()))) for d in inputs))
+    save(HERE/"retrieval.json",result)
+    save(HERE/"retrieval-lock.json",{f:digest(HERE/f) for f in files+["search.py","retrieval.json"]})
+    print("Executed",len(result),"searches over",len(inputs[0]),"matters; reverse-order replay matched.")
+
+
+if __name__=="__main__":
+    search()

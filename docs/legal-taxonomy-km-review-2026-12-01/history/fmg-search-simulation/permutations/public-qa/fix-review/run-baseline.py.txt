@@ -1,0 +1,8 @@
+import subprocess,sys,json,hashlib
+from pathlib import Path
+root=Path.cwd(); folder=root/'fmg-search-simulation/permutations/public-qa/fix-review';base=root/'taxonomy-depth-3-preview/examples/slices/04-legal-taxonomy-reference'; out={}
+for f in sorted(folder.glob('F*.json')):
+ p=subprocess.run([sys.executable,'-B','-m','optional_depth.option','--depth','--role-search',str(f)],cwd=base,text=True,capture_output=True)
+ out[f.stem]={'exit':p.returncode,'stdout':json.loads(p.stdout) if p.returncode==0 else None,'stderr':p.stderr[-2000:]}
+ print(f.stem,p.returncode,[(r['engagement'],r['party']) for r in out[f.stem]['stdout'].get('our-broker-defense',[])] if p.returncode==0 else p.stderr[-200:])
+(folder/'baseline-results.json').write_text(json.dumps(out,indent=2)+'\n',encoding='utf-8')

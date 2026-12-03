@@ -1,0 +1,80 @@
+{
+  "instruction": "From the given file only, for North Quay Law's role on the named client's named issue, propose direction=defend|assert|unknown and assignment_state=active|ended|unknown at 2024-04-01. Code assignment_state only for that exact directed litigation assignment. Undated defense activity gives no current status; an explicit recent continuing assignment without contrary evidence can support active. Each non-unknown value must cite every necessary source sentence ID. Also give brief rationale for unknowns. This exercise does not authenticate sources.",
+  "cases": [
+    {
+      "id": "A",
+      "client": "Delta Engineering",
+      "issue": "negligent field inspection",
+      "passages": {
+        "A1": "The owner sued Delta Engineering for negligent field inspection after a façade failed.",
+        "A2": "Delta engaged North Quay Law to answer that count. The engagement is dated February 1, 2021.",
+        "A3": "In June, North Quay also filed Delta’s counterclaim for unpaid fees.",
+        "A4": "North Quay’s closing letter ended its assignment on November 15, 2021."
+      }
+    },
+    {
+      "id": "B",
+      "client": "Bay Haul",
+      "issue": "negligent freight selection",
+      "passages": {
+        "B1": "Bay Haul engaged North Quay Law to recover unpaid freight charges.",
+        "B2": "On March 3, 2023, the shipper served a counterclaim alleging negligent freight selection by Bay Haul. North Quay accepted Bay Haul’s instructions to defend it.",
+        "B3": "North Quay’s March 20, 2024 status letter says its defense assignment continues."
+      }
+    },
+    {
+      "id": "C",
+      "client": "Pine Carriers",
+      "issue": "negligent driver retention",
+      "passages": {
+        "C1": "The pleading asserted negligent driver retention against Pine Carriers. North Quay Law appeared only for the co-defendant driver.",
+        "C2": "The insurer paid North Quay’s bill for representing the driver. Pine’s own attorneys are not identified."
+      }
+    },
+    {
+      "id": "D",
+      "client": "Prairie Underwriters",
+      "issue": "failure to defend",
+      "passages": {
+        "D1": "Current desk instruction dated April 1, 2024: North Quay Law advises Prairie Underwriters on a reservation of rights.",
+        "D2": "North Quay summarized a hypothetical count for failure to defend. The file has no filed or served count and no instruction to litigate it."
+      }
+    },
+    {
+      "id": "E",
+      "client": "Market Square",
+      "issue": "negligent security",
+      "passages": {
+        "E1": "North Quay Law answered a negligent-security claim on behalf of Market Square.",
+        "E2": "The parties have a draft settlement agreement. The last report records neither an executed release nor an end to North Quay’s assignment."
+      }
+    },
+    {
+      "id": "F",
+      "client": "Cypress Build",
+      "issue": "breach of warranty",
+      "passages": {
+        "F1": "Cypress Build’s signed instructions retained North Quay Law to pursue a breach-of-warranty count against the equipment supplier.",
+        "F2": "North Quay separately defended Cypress on a delay counterclaim. Its August 2022 closing memorandum expressly closed both assignments."
+      }
+    },
+    {
+      "id": "G",
+      "client": "Willow Health",
+      "issue": "wage discrimination",
+      "passages": {
+        "G1": "A court complaint alleged wage discrimination against Willow Health.",
+        "G2": "The packet includes a proposed, unsigned North Quay Law representation letter. Willow’s prior counsel filed the answer."
+      }
+    },
+    {
+      "id": "H",
+      "client": "Coral Foods",
+      "issue": "defective packaging",
+      "passages": {
+        "H1": "Coral Foods gave North Quay Law written authority to defend it against the customer’s defective-packaging claim.",
+        "H2": "A February 20, 2024 email reimbursed a defense invoice. It did not identify the payor or say whether the assignment remained open."
+      }
+    }
+  ]
+}

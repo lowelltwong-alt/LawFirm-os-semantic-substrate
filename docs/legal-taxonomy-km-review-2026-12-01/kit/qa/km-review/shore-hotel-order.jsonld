@@ -1,0 +1,540 @@
+[
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/1122d41bc257380faac928d66f059c7e4961198c11e5922924f04a7047c45e77",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:ProofRequirement"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/cee846ba1ac3308fda3a649f63f4c1a2c975f5619f8cf89f6d08dbeedca26009"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/415c7231a8051fa52173a8cb2b2b00288d849a5c821e3b905dcbaa37e807aa9e"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:position": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "3"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/3967492dfcdea5045dbda1df8e71b283a4f35f32c669af5b3053d3c2f2622a22"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:status": [
+      {
+        "@value": "evidenced"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/64ac8e615520cd1ae43ab0d47cfc9e750a82d13f9c47d468dab7cd8c982b7859"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/8fa526cb1209042065ed57cb1fa1d2105bd7b497b8d958317b1aecd11a329aae"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/6bd29a3d25d88bb40b371cc421f15b57e7ac1d07645c7d402f2cda926eae417e",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:ProofRequirement"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/f593a98598244921c731245b770a2599d2c36944556e0131f22f295969485757"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:position": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/398754bf50664b1a797f7bd86082cfb48ea519d40cb1a6a20576a878377895b9"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:status": [
+      {
+        "@value": "evidenced"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/c25cde02d6ee63d482c818cc0bb16245d243e9b723726f5e15d28681e4ba550f"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/bf536e9cab4899475dbceeb15af1358edb6b22a1c66141be3ddb49acc63f10ca"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/839a881a814221bac3bac49ef728fcaaf3aefaff6d0249623f4360680e85def2",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:ProofRequirement"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/0e6f1d23b208e96e6c12752cadb8662c695ee263b82eba2a850a18e28c5906d6"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/403b8c7cfec849d83e6306684146a6754eb475715c05f4ab6ee92f4b9770d2e3"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:position": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/3967492dfcdea5045dbda1df8e71b283a4f35f32c669af5b3053d3c2f2622a22"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:status": [
+      {
+        "@value": "evidenced"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/64ac8e615520cd1ae43ab0d47cfc9e750a82d13f9c47d468dab7cd8c982b7859"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/cc2d25e764c2c147753304327bcd54f112a73de8b6c38914880ca371549d7ba7"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/b465e6b306e4de6b103229e890a15d311ace63ab2a5fc0f0336f6c43c0cea4f5",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:ProofRequirement"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/29d6619c69fa7962f8a57052b2f6bd526d9703a034f870110ba1204e478c7a88"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/87f6f530a84a94dad106c34ea0e32208c98ec6b5699bcfef9750e2b1f8ffca02"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/a73a8cac6bcd526c34dc154740cb0deecbd6f78424c90dc0ca5dbd2675d4be2d"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:position": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/8fa526cb1209042065ed57cb1fa1d2105bd7b497b8d958317b1aecd11a329aae"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:status": [
+      {
+        "@value": "evidenced"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/8eb661d2386a2686c3aa98291d5e973fd2a9a15efdb2384a0e17bfa7d2b1a7e4"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/7804505e6feac9b3e30791072377734b126341f90bb02189ac74445370c84052"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/result/8d7bc21f9da6b9ae376539beb2ae57da53f8826c42d64da700fd8f829bfd2745",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:ProofResult"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:as_of": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-06-20"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:engagement": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/engagement/c0d2a193a0199ad487c08b37b999dd8f9f8169b59d1cce021cb12f637fbedb48"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:known_by": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-06-20"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:op": [
+      {
+        "@value": "AND"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:proceeding": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/proceeding/c90c0c9f71271532f990980daf94c8cbddee7e8a90405dc57e6c13bf5368595d"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:requirement": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/1122d41bc257380faac928d66f059c7e4961198c11e5922924f04a7047c45e77"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/6bd29a3d25d88bb40b371cc421f15b57e7ac1d07645c7d402f2cda926eae417e"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/839a881a814221bac3bac49ef728fcaaf3aefaff6d0249623f4360680e85def2"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/requirement/b465e6b306e4de6b103229e890a15d311ace63ab2a5fc0f0336f6c43c0cea4f5"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:status": [
+      {
+        "@value": "verified"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/0e6f1d23b208e96e6c12752cadb8662c695ee263b82eba2a850a18e28c5906d6",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:EvidenceSpan"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertionStatus": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/assertionStatus/ece8132a2faa7100d2339f8046f0a83af5c0c5686f59c57d607d79275f01adf5"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/403b8c7cfec849d83e6306684146a6754eb475715c05f4ab6ee92f4b9770d2e3"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/3967492dfcdea5045dbda1df8e71b283a4f35f32c669af5b3053d3c2f2622a22"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/64ac8e615520cd1ae43ab0d47cfc9e750a82d13f9c47d468dab7cd8c982b7859"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/cc2d25e764c2c147753304327bcd54f112a73de8b6c38914880ca371549d7ba7"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:source": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/source/c5ae31793a7a6dac38a2b169ba3afe1c7e74138afaa121d6bd88caacf9033ccc"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:sourceVersion": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/sourceVersion/161078e42e8fef3ba4b9c984035baa2e431a50b31a18ac95614cc6820394af13"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:spanId": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/spanId/76916032dfab8932c58607cc5c1084b77c3ebdd31e45c78227787ec70812b616"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/29d6619c69fa7962f8a57052b2f6bd526d9703a034f870110ba1204e478c7a88",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:EvidenceSpan"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertionStatus": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/assertionStatus/ece8132a2faa7100d2339f8046f0a83af5c0c5686f59c57d607d79275f01adf5"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/a73a8cac6bcd526c34dc154740cb0deecbd6f78424c90dc0ca5dbd2675d4be2d"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/8fa526cb1209042065ed57cb1fa1d2105bd7b497b8d958317b1aecd11a329aae"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/8eb661d2386a2686c3aa98291d5e973fd2a9a15efdb2384a0e17bfa7d2b1a7e4"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/7804505e6feac9b3e30791072377734b126341f90bb02189ac74445370c84052"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:source": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/source/f2ff62850242eeb597dfad3f76973a228326b66e534cf7962e059e0d256d9440"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:sourceVersion": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/sourceVersion/161078e42e8fef3ba4b9c984035baa2e431a50b31a18ac95614cc6820394af13"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:spanId": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/spanId/38674e3f03c0e66fc12d92d5baa090e0623e8a76fd9a3621a19c64b066c8600c"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/87f6f530a84a94dad106c34ea0e32208c98ec6b5699bcfef9750e2b1f8ffca02",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:EvidenceSpan"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertionStatus": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/assertionStatus/ece8132a2faa7100d2339f8046f0a83af5c0c5686f59c57d607d79275f01adf5"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/a73a8cac6bcd526c34dc154740cb0deecbd6f78424c90dc0ca5dbd2675d4be2d"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/8fa526cb1209042065ed57cb1fa1d2105bd7b497b8d958317b1aecd11a329aae"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/8eb661d2386a2686c3aa98291d5e973fd2a9a15efdb2384a0e17bfa7d2b1a7e4"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/7804505e6feac9b3e30791072377734b126341f90bb02189ac74445370c84052"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:source": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/source/c5ae31793a7a6dac38a2b169ba3afe1c7e74138afaa121d6bd88caacf9033ccc"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:sourceVersion": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/sourceVersion/161078e42e8fef3ba4b9c984035baa2e431a50b31a18ac95614cc6820394af13"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:spanId": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/spanId/76916032dfab8932c58607cc5c1084b77c3ebdd31e45c78227787ec70812b616"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/cee846ba1ac3308fda3a649f63f4c1a2c975f5619f8cf89f6d08dbeedca26009",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:EvidenceSpan"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertionStatus": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/assertionStatus/ece8132a2faa7100d2339f8046f0a83af5c0c5686f59c57d607d79275f01adf5"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/415c7231a8051fa52173a8cb2b2b00288d849a5c821e3b905dcbaa37e807aa9e"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/3967492dfcdea5045dbda1df8e71b283a4f35f32c669af5b3053d3c2f2622a22"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/64ac8e615520cd1ae43ab0d47cfc9e750a82d13f9c47d468dab7cd8c982b7859"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/8fa526cb1209042065ed57cb1fa1d2105bd7b497b8d958317b1aecd11a329aae"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:source": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/source/c5ae31793a7a6dac38a2b169ba3afe1c7e74138afaa121d6bd88caacf9033ccc"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:sourceVersion": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/sourceVersion/161078e42e8fef3ba4b9c984035baa2e431a50b31a18ac95614cc6820394af13"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:spanId": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/spanId/76916032dfab8932c58607cc5c1084b77c3ebdd31e45c78227787ec70812b616"
+      }
+    ]
+  },
+  {
+    "@id": "urn:lawfirm-os:example:legal-search:v1:proof/span/f593a98598244921c731245b770a2599d2c36944556e0131f22f295969485757",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:EvidenceSpan"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertionStatus": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/assertionStatus/ece8132a2faa7100d2339f8046f0a83af5c0c5686f59c57d607d79275f01adf5"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_key": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/key/e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_resource": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/resource/398754bf50664b1a797f7bd86082cfb48ea519d40cb1a6a20576a878377895b9"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_subject": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/subject/4056bb9f48cd532fb50923e7fc515ac9914e4ebc57b1c646e9b47afe280e76c2"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_type": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/type/c25cde02d6ee63d482c818cc0bb16245d243e9b723726f5e15d28681e4ba550f"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:assertion_value": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/value/bf536e9cab4899475dbceeb15af1358edb6b22a1c66141be3ddb49acc63f10ca"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:source": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/source/84b9f5854b7a16a0b78eea95e0bb8e2c0f50c4c5d5e945fbee21775b368b9714"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:sourceVersion": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/sourceVersion/161078e42e8fef3ba4b9c984035baa2e431a50b31a18ac95614cc6820394af13"
+      }
+    ],
+    "urn:lawfirm-os:example:legal-search:v1:spanId": [
+      {
+        "@id": "urn:lawfirm-os:example:legal-search:v1:proof/spanId/888ab81dd92a2f998e1e26aef6bc48b3dbaaa2e57b53b61367301175222e86bb"
+      }
+    ]
+  }
+]

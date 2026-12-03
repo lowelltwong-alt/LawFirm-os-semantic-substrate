@@ -1,0 +1,138 @@
+"""Verify pinned exception sources and the deterministic human-readable rendering."""
+import argparse
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+LEDGER = HERE / 'exception-evidence.json'
+CARDS = HERE / 'EXCEPTION-SOURCES.md'
+
+
+def require(condition, explanation):
+    if not condition:
+        raise ValueError(explanation)
+
+
+def value(obj):
+    if isinstance(obj, str):
+        return obj.strip()
+    if obj is None or obj == {} or obj == []:
+        return ''
+    return json.dumps(obj, ensure_ascii=False, sort_keys=True)
+
+
+def local_file(root, rel, identifier):
+    rel = Path(rel)
+    path = (root / rel).resolve()
+    require(not rel.is_absolute() and path.is_relative_to(root.resolve()) and path.is_file(),
+            f'{identifier}: inaccessible local material {rel}')
+    return path
+
+
+def digest(path):
+    with path.open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+def verify(ledger, root=ROOT):
+    require(isinstance(ledger.get('entries'), list) and ledger['entries'], 'empty exception register')
+    seen = set()
+    files = {}
+    references = upstream = anchored = snapshots = 0
+    for entry in ledger['entries']:
+        identifier = entry['id']
+        require(re.fullmatch(r'LF-EX-[0-9]{3}', identifier) and identifier not in seen, str(identifier))
+        seen.add(identifier)
+        for key in ('title','kind','observed_on','question','observed','required','disposition','blast_radius',
+                    'residual','owner_role','recheck','human_approval','access','replay','provenance_note'):
+            require(value(entry.get(key)), f'{identifier} missing {key}')
+        require(entry.get('artifacts'), f'{identifier} missing primary material')
+        for source in entry['artifacts']:
+            require(value(source.get('path')) and value(source.get('pinpoint')), f'{identifier}: incomplete local locator')
+            path = local_file(root, source['path'], identifier)
+            if path not in files:
+                files[path] = digest(path)
+            require(files[path] == source.get('sha256'), f'{identifier}: changed bytes at {source["path"]}')
+            require(path.stat().st_size == source.get('bytes'), f'{identifier}: changed size at {source["path"]}')
+            if marker := source.get('text_anchor'):
+                require(marker in path.read_text(encoding='utf-8-sig'), f'{identifier}: missing text anchor {marker}')
+                anchored += 1
+            references += 1
+        require(isinstance(entry.get('upstream'), list), f'{identifier}: missing upstream list')
+        for source in entry['upstream']:
+            for key in ('authority','url','edition','pinpoint','accessed_on','retention'):
+                require(value(source.get(key)), f'{identifier}: missing upstream {key}')
+            require(source['url'].startswith('https://'), f'{identifier}: invalid upstream link')
+            if 'raw_sha256' in source:
+                require(re.fullmatch(r'[0-9a-f]{64}', source['raw_sha256']) is not None, f'{identifier}: bad remote digest')
+            if 'local_snapshot_path' in source:
+                require(value(source['local_snapshot_path']), f'{identifier}: empty local snapshot path')
+                require(source.get('raw_sha256'), f'{identifier}: local snapshot needs raw_sha256')
+                path = local_file(root, source['local_snapshot_path'], identifier)
+                require(digest(path) == source['raw_sha256'], f'{identifier}: changed upstream snapshot bytes')
+                snapshots += 1
+            upstream += 1
+    return {'entries':len(seen),'references':references,'files':len(files),'anchors':anchored,'upstream':upstream,'snapshots':snapshots}
+
+
+def markdown(ledger, root=ROOT, cards=CARDS):
+    lines = ['# Exception source cards', '',
+             'Read the original source alongside the saved test. A matching fingerprint identifies the '
+             'recorded bytes. The approval and provenance fields describe who interpreted them.', '']
+    def field(label, content):
+        lines.extend([f'**{label}**  ', value(content), ''])
+    for e in ledger['entries']:
+        lines += [f'<a id="{e["id"].lower()}"></a>', f'## {e["id"]} — {e["title"]}','']
+        for label,key in [('Observed on','observed_on'),('Kind','kind'),('Question','question'),('Observed','observed'),('Required','required'),
+                          ('Affected searches','blast_radius'),('Disposition','disposition'),
+                          ('Review status','human_approval'),('Proposed reviewer','owner_role'),('Reopen when','recheck'),
+                          ('How to reproduce','replay'),('What remains unknown','residual'),('Evidence provenance','provenance_note'),
+                          ('Access','access')]:
+            field(label,e.get(key,''))
+        lines += ['**External sources**','']
+        if not e.get('upstream'):
+            lines += ['This record originates in the local or supplied QA material linked below.','']
+        for s in e.get('upstream',[]):
+            lines += [f'- [{s["authority"]}]({s["url"]}) · {s["edition"]}. '
+                      f'{s["pinpoint"].rstrip(".")}. Accessed {s["accessed_on"]}. {s["retention"].rstrip(".")}.']
+            if s.get('raw_sha256'):
+                lines += [f'  Source SHA-256 `{s["raw_sha256"]}`.']
+            if s.get('local_snapshot_path'):
+                rel=os.path.relpath(root / s['local_snapshot_path'], cards.parent).replace('\\','/')
+                lines += [f'  [Retained snapshot]({quote(rel, safe="/._-~")}).']
+        lines += ['', '**Local QA and supporting artifacts**','']
+        for s in e['artifacts']:
+            rel=os.path.relpath(root / s['path'], cards.parent).replace('\\','/')
+            lines += [f'- [{Path(s["path"]).name}]({quote(rel, safe="/._-~")}) · '
+                      f'{s["pinpoint"].rstrip(".")}. SHA-256 `{s["sha256"]}`.']
+        lines += ['']
+    return '\n'.join(lines)+'\n'
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--render',action='store_true',help='Write deterministic cards after verifying sources')
+    args=parser.parse_args()
+    ledger=json.loads(LEDGER.read_text(encoding='utf-8-sig'))
+    stats=verify(ledger)
+    rendered=markdown(ledger)
+    if args.render:
+        CARDS.write_text(rendered,encoding='utf-8',newline='\n')
+    else:
+        require(CARDS.is_file() and CARDS.read_text(encoding='utf-8') == rendered,
+                'EXCEPTION-SOURCES.md missing or differs; inspect ledger then run --render')
+    print(f"{stats['entries']} exception IDs; {stats['references']} local references; {stats['files']} distinct files; "
+          f"{stats['anchors']} text anchors; {stats['upstream']} upstream descriptions; {stats['snapshots']} upstream snapshots.")
+    print('Local hashes, locators and rendering verified. External URLs were not refetched.')
+
+
+if __name__ == '__main__':
+    main()
+
+
+

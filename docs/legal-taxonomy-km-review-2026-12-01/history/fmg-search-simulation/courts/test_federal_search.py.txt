@@ -1,0 +1,94 @@
+"""Synthetic named-court postfilter test against the native depth-3 retriever.
+
+Court labels are explicit fixture facts, not jurisdiction predictions or extracted text.
+"""
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+BASE = ROOT / 'taxonomy-depth-3-preview/examples/slices/04-legal-taxonomy-reference'
+sys.path.insert(0, str(BASE))
+from interop import Vocabulary
+from optional_depth.option import load_vocabulary, retrieve
+
+roster = json.loads((HERE / 'federal-roster.json').read_text(encoding='utf-8'))
+special = json.loads((HERE / 'federal-special.json').read_text(encoding='utf-8'))['entries']
+names = {r['court'] for r in roster}
+assert len(names) == len(roster)
+assert any(x['name'] == 'U.S. Tax Court' for x in special)
+assert any(x['name'] == 'U.S. Court of Appeals for Veterans Claims' for x in special)
+
+district = 'United States District Court for the Northern District of Alabama'
+bankruptcy = 'United States Bankruptcy Court for the Northern District of Alabama'
+first = 'United States Court of Appeals for the First Circuit'
+bap = 'United States Bankruptcy Appellate Panel for the First Circuit'
+ark = 'United States Bankruptcy Court for the Eastern and Western Districts of Arkansas'
+guam = 'District Court of Guam'
+tax = 'United States Tax Court'
+claims = 'United States Court of Federal Claims'
+veterans = 'United States Court of Appeals for Veterans Claims'
+assert {district, bankruptcy, first, bap, ark, guam, tax, claims, veterans} <= names
+term = 'issue-premises-condition'
+other = 'issue-breach-contract'
+def proceeding(court, issue=term):
+    return {'court': court, 'issue': issue}
+def record(id, proceedings, description):
+    return {'id': id, 'terms': [term], 'proceedings': proceedings, 'description': description}
+
+rows = [
+    record('al-district', [proceeding(district)], 'Named federal district court heard the claim.'),
+    record('al-bankruptcy', [proceeding(bankruptcy)], 'Named bankruptcy court heard the claim.'),
+    record('al-law-only', [], 'Alabama law applies; a court is not named.'),
+    record('split-proceedings', [proceeding(district, other), proceeding(bankruptcy)], 'District court heard a different issue; bankruptcy court heard this issue.'),
+    record('candidate-only', [proceeding(bankruptcy)], 'District court mentioned as a possible forum; bankruptcy court actually heard the claim.'),
+    record('first-appeals', [proceeding(first)], 'First Circuit Court of Appeals heard the appeal.'),
+    record('first-bap', [proceeding(bap)], 'First Circuit Bankruptcy Appellate Panel heard the appeal.'),
+    record('ark-joint', [proceeding(ark)], 'Joint Eastern and Western Arkansas bankruptcy court heard the matter.'),
+    record('guam-federal', [proceeding(guam)], 'Federal District Court of Guam heard the matter.'),
+    record('guam-local', [proceeding('Superior Court of Guam')], 'Local Superior Court of Guam heard the matter.'),
+    record('tax-court', [proceeding(tax)], 'United States Tax Court heard the matter.'),
+    record('irs', [proceeding('Internal Revenue Service')], 'IRS administrative office handled the matter.'),
+    record('claims-court', [proceeding(claims)], 'Court of Federal Claims heard the matter.'),
+    record('veterans-court', [proceeding(veterans)], 'Court of Appeals for Veterans Claims heard the matter.'),
+    record('veterans-board', [proceeding('Board of Veterans Appeals')], 'VA administrative board heard the matter.'),
+    record('unknown', [proceeding(None)], 'Federal court mentioned without a specific court.'),
+]
+targets = {'district': district, 'bankruptcy': bankruptcy, 'appeals': first, 'bap': bap,
+           'arkansas': ark, 'guam': guam, 'tax': tax, 'claims': claims, 'veterans': veterans}
+expected = {'district': {'al-district'}, 'bankruptcy': {'al-bankruptcy', 'split-proceedings', 'candidate-only'},
+            'appeals': {'first-appeals'}, 'bap': {'first-bap'}, 'arkansas': {'ark-joint'},
+            'guam': {'guam-federal'}, 'tax': {'tax-court'}, 'claims': {'claims-court'},
+            'veterans': {'veterans-court'}}
+queries = [{'id': key, 'terms': [term]} for key in targets]
+model = Vocabulary(load_vocabulary(True))
+def run(rs, qs):
+    native, unmapped = retrieve(model, rs, qs)
+    assert not unmapped
+    byid = {r['id']: r for r in rs}
+    filtered = {q['id']: sorted(id for id in native[q['id']]
+               if any(p['court'] == targets[q['id']] and p['issue'] == term
+                      for p in byid[id]['proceedings'])) for q in qs}
+    return native, filtered
+
+native, actual = run(rows, queries)
+_, reversed_result = run(list(reversed(rows)), list(reversed(queries)))
+errors = {key: {'missing': sorted(expected[key] - set(actual[key])),
+                'unexpected': sorted(set(actual[key]) - expected[key])}
+          for key in targets if set(actual[key]) != expected[key]}
+result = {'test': 'synthetic exact named-court same-proceeding postfilter over native issue retrieval',
+          'records': len(rows), 'queries': len(queries),
+          'native_candidate_counts': {q['id']: len(native[q['id']]) for q in queries},
+          'expected': {k: sorted(v) for k, v in expected.items()}, 'actual': actual,
+          'failed_queries': len(errors), 'errors': errors,
+          'reverse_order_invariant': actual == reversed_result,
+          'limitations': ['Synthetic court and proceeding facts are supplied, not extracted or verified from real cases.',
+            'The named-court exact-match postfilter is a test fixture, not a feature demonstrated in the native retriever.',
+            'Candidate generation tests only a generic issue tag; it does not resolve court names, legal jurisdiction, case status, or aliases.',
+            'All fixtures share a generic issue to test filtering; apparent subject and tribunal combinations are synthetic, not jurisdiction assertions.',
+            'Roster membership is not a comprehensive current-status audit; non-roster agency and local-court labels are explicit false friends.']}
+(HERE / 'federal-test-results.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
+print(json.dumps(result, indent=2))
+if errors or actual != reversed_result:
+    raise SystemExit(1)

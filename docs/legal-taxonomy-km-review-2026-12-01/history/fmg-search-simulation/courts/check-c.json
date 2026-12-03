@@ -1,0 +1,219 @@
+[
+  {
+    "state": "OH",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Judicial System Structure, Supreme Court of Ohio section: state court of last resort.",
+      "trial": "Judicial System Structure, Court of Claims; court's Claims vs. the State confirms civil claims against Ohio and state agencies within its jurisdiction.",
+      "doc": "Moore v. Mt. Carmel Health Sys., 2020-Ohio-4113, applies Civ.R. 3(A) filing plus timely service; a complaint is neither proof of service nor liability."
+    },
+    "corrections": {
+      "doc_url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2020/2020-Ohio-4113.pdf",
+      "trial_url": "https://ohiocourtofclaims.gov/claims-vs-the-state/case-timelines/"
+    }
+  },
+  {
+    "state": "OK",
+    "apex_status": "partial",
+    "trial_status": "supported",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "Justice biography confirms the name but not civil apex or separate criminal court. Oklahoma's judicial structure gives the Court of Criminal Appeals final criminal jurisdiction.",
+      "trial": "OSCN eFiling User Guide, initiating a case, pp. 18–19: District Court and location must be chosen; its civil filing workflow does not establish county venue.",
+      "doc": "Clerk fee table names the filing; OSCN Supreme Court Rule 1.178(b)–(c) confirms that the Supreme Court reviews the Court of Civil Appeals decision and grant is separate. The clerk label is directional shorthand."
+    },
+    "corrections": {
+      "apex": "Oklahoma Supreme Court (civil apex)",
+      "apex_url": "https://www.oksenate.gov/education/senate-artwork/court-criminal-appeals",
+      "doc": "Petition for certiorari to the Oklahoma Supreme Court to review a Court of Civil Appeals decision",
+      "doc_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=471063"
+    }
+  },
+  {
+    "state": "OR",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Oregon State Courts Overview p. 1 identifies Supreme Court as highest.",
+      "trial": "Same overview p. 1 identifies circuit courts as state trial courts for civil and criminal cases, tax matters excepted.",
+      "doc": "OJD File a Case, How to File a Case: first circuit filing usually called a complaint or petition; filing supplies no finding on the allegations."
+    }
+  },
+  {
+    "state": "PA",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "UJS Learn links Courts; Courts overview identifies Supreme Court as the highest arbiter.",
+      "trial": "UJS Courts of Common Pleas and Judicial Districts: trial courts in judicial districts, with multi-county exceptions visible in the county–district table.",
+      "doc": "Published 231 Pa. Code Rule 1007(1) directly names a praecipe for writ of summons as a commencement option. The cited attachment discusses related amendments and is weaker than the operative rule."
+    },
+    "corrections": {
+      "apex_url": "https://www.pacourts.us/courts",
+      "trial_url": "https://www.pacourts.us/courts/courts-of-common-pleas/",
+      "doc_url": "https://www.pacodeandbulletin.gov/secure/pacode/data/231/chapter1000/s1007.html"
+    }
+  },
+  {
+    "state": "RI",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "Rhode Island Judiciary Supreme Court overview identifies it as state court of last resort.",
+      "trial": "District Court welcome identifies both civil and criminal matters; the row does not presume particular subject-matter jurisdiction.",
+      "doc": "General Information on Civil Matters, Filing a Complaint, specifies filing the complaint, paying fee, and delivering complaint and summons for service. The row omits those additional steps."
+    },
+    "corrections": {
+      "doc_meaning": "The District Court describes commencement by filing the complaint, paying the prescribed fee, and delivering the complaint and summons to an officer for service. The complaint alone does not establish service or liability."
+    }
+  },
+  {
+    "state": "SC",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Supreme Court page, Jurisdiction, identifies the state's highest court.",
+      "trial": "Magistrate Court page describes limited civil jurisdiction and identifies examples and statutory boundaries.",
+      "doc": "Rules of Magistrates Court Rule 6(a), (d) and (k): issuance and service are separate steps; summons and complaint are served together and issuance supplies no judgment."
+    }
+  },
+  {
+    "state": "SD",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "UJS Court Structure, Supreme Court section: highest state court.",
+      "trial": "UJS Court Structure, Magistrate Courts section: assists circuit courts and hears minor civil and small claims matters.",
+      "doc": "UJS Starting a Court Action, civil steps: file summons and complaint, then demonstrate proper service. Default judgment is a separate possible outcome."
+    }
+  },
+  {
+    "state": "TN",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Tennessee Administrative Office of the Courts, Supreme Court overview: court of last resort for civil and criminal cases.",
+      "trial": "Cantrell v. Tolley, Tennessee Court of Appeals, describes the civil warrant filed in General Sessions and the ensuing appeal; this is an example, not a universal jurisdiction statement.",
+      "doc": "Cantrell v. Tolley distinguishes an initiating civil warrant from the later General Sessions judgment and subsequent appeal."
+    },
+    "corrections": {
+      "apex_url": "https://old.tncourts.gov/courts/supreme-court"
+    }
+  },
+  {
+    "state": "TX",
+    "apex_status": "partial",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "2025 Judicial System pamphlet p. 9 assigns final civil and juvenile appellate jurisdiction to the Supreme Court; Court of Criminal Appeals is the criminal apex.",
+      "trial": "September 2024 Court Structure Chart, Justice Courts panel, specifies limited civil and criminal matters.",
+      "doc": "Supreme Court Self-Help, Filing a Petition for Review, provides request templates. Supreme Court Practice Before the Court distinguishes filing from the Court deciding whether to grant review."
+    },
+    "corrections": {
+      "apex": "Supreme Court of Texas (civil and juvenile apex)",
+      "doc_url": "https://txcourts.gov/supreme/practice-before-the-court/"
+    }
+  },
+  {
+    "state": "UT",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "An Overview of the Utah Supreme Court calls it the court of last resort.",
+      "trial": "Utah Courts Filing, Where to File, specifies justice court for small claims with a Cache County exception. Venue remains a separate issue.",
+      "doc": "Same Where to File section calls a complaint or petition an initial filing and separately addresses jurisdiction and venue. Starting a case supplies no merits finding."
+    }
+  },
+  {
+    "state": "VT",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Vermont Supreme Court page describes the Superior Court as under the Supreme Court; court structure identifies the state's apex.",
+      "trial": "Cited civil-division opinion identifies a specific Superior Court unit. Civil Division page confirms trial-level civil matters and links the county units.",
+      "doc": "Cited Superior Court civil decision p. 3 discusses a Rule 12(b)(6) motion and the failure-to-state-a-claim standard. The motion is a request, distinct from the ruling."
+    },
+    "corrections": {
+      "trial_url": "https://www.vermontjudiciary.org/civil"
+    }
+  },
+  {
+    "state": "VA",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "In Open Court, Supreme Court of Virginia identifies the Commonwealth's highest court.",
+      "trial": "General District Court, Court Information, confirms a court in each city and county and lists specified civil jurisdiction.",
+      "doc": "Small Claims Court Procedures p. 1, Filing Suit, identifies DC-402 Warrant in Debt for a money claim in the small claims division; the form initiates a claim and is neither an arrest warrant nor a judgment."
+    }
+  },
+  {
+    "state": "WA",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "partial",
+    "evidence": {
+      "apex": "Washington Supreme Court welcome names the state's highest court.",
+      "trial": "Washington Courts Superior Courts jury guide identifies superior courts as general-jurisdiction trial courts.",
+      "doc": "Official forms index lists separate civil case information cover sheets for Superior Court and Courts of Limited Jurisdiction, and flags King County's local form. The label alone does not distinguish the forum; either cover sheet supplies no adjudication."
+    },
+    "corrections": {
+      "trial_url": "https://www.courts.wa.gov/newsinfo/resources/index.cfm?altMenu=Citi&fa=newsinfo_jury.display&fileID=superior&folderID=jury_guide",
+      "doc": "Superior Court case information cover sheet — civil cases",
+      "doc_url": "https://www.courts.wa.gov/Forms/?fa=forms.contribute&formID=59"
+    }
+  },
+  {
+    "state": "WV",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "About the Court explicitly calls the Supreme Court of Appeals the state's highest court.",
+      "trial": "Judiciary Information for the Public, Magistrate Courts, describes limited jurisdiction including specified civil cases.",
+      "doc": "Judiciary SCA-M207 catalog entry and PDF identify a magistrate civil complaint presenting a litigant's allegations, not a finding."
+    }
+  },
+  {
+    "state": "WI",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Wisconsin Court System Supreme Court identifies the state's highest court.",
+      "trial": "Wisconsin Court System Circuit Courts page identifies state trial courts and county circuit organization; county needs identification from case records.",
+      "doc": "SC-500 form description states it starts a small claims action; the summons and complaint alone do not establish service or judgment."
+    },
+    "corrections": {
+      "trial_url": "https://www.wicourts.gov/courts/circuit/"
+    }
+  },
+  {
+    "state": "WY",
+    "apex_status": "supported",
+    "trial_status": "supported",
+    "doc_status": "supported",
+    "evidence": {
+      "apex": "Wyoming Judicial Branch About the Courts identifies the Supreme Court of Wyoming as highest and final on state law.",
+      "trial": "Same About the Courts section distinguishes limited circuit civil and small claims jurisdiction from district courts' general jurisdiction.",
+      "doc": "Judicial Branch Self-Help, Small Claims forms, lists SC 01 affidavit separately from SC 02 summons and SC 03 return of service. An affidavit supplies a claim statement rather than a judgment."
+    },
+    "corrections": {
+      "apex_url": "https://www.wyocourts.gov/about-the-courts/",
+      "trial_url": "https://www.wyocourts.gov/about-the-courts/",
+      "doc_url": "https://www.wyocourts.gov/self-help/"
+    }
+  }
+]

@@ -1,0 +1,235 @@
+{
+  "run_finished_utc": "2026-12-01T21:16:29.916826+00:00",
+  "scope": "Local offline reference code and synthetic fixtures, tested in Windows Python 3.12.10",
+  "ontology_file": "sali-v2.0.0-LMSS.owl",
+  "ontology_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "checks": {
+    "reference_suite": {
+      "cwd": ".",
+      "command": [
+        "python",
+        "-B",
+        "reference/verify_review.py",
+        "--sali-owl",
+        "../sali-v2.0.0-LMSS.owl"
+      ],
+      "exit_code": 0,
+      "tests_run": 110,
+      "test_outcome": "OK",
+      "pin_reported": {
+        "release": "v2.0.0",
+        "commit": "3f14749f5f24b207d6e8314443f02f6409ae8547",
+        "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+      },
+      "stdout_sha256": "f91ce0f641e9226271ef1545c5f865e42be1ede1db438c90bfd77be82fd72354",
+      "stderr_sha256": "7c4d44fefe8f773a139fc7d3f611a0bdcee81f651639205e2121e791f00b2ace"
+    },
+    "knowledge_graph": {
+      "cwd": ".",
+      "command": [
+        "python",
+        "-B",
+        "qa/verify_case_graph.py",
+        "--sali-owl",
+        "../sali-v2.0.0-LMSS.owl"
+      ],
+      "exit_code": 0,
+      "result": {
+        "triples": 148,
+        "assignments": 6,
+        "turtle_roundtrip": true,
+        "json_ld_roundtrip": true,
+        "shacl_clean": true,
+        "shacl_missing_provenance_rejected": true,
+        "missing_source_fingerprint_rejected": true,
+        "sparql_hotel_transcript_match": true,
+        "sparql_payer_excluded": true,
+        "known_by_cutoff_preserved": true,
+        "unobserved_graph_memberships_withheld": true,
+        "scope": "synthetic graph projection only"
+      },
+      "stdout_sha256": "27c9c61330b1e3e6904513099d1fac727fc8a86e2c9d775f3848ad3db9b855b4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_spans": {
+      "cwd": ".",
+      "command": [
+        "python",
+        "-B",
+        "qa/verify_search_graph.py",
+        "--sali-owl",
+        "../sali-v2.0.0-LMSS.owl"
+      ],
+      "exit_code": 0,
+      "result": {
+        "roundtrips": [
+          "turtle",
+          "json-ld"
+        ],
+        "shacl_clean": true,
+        "orphan_span_rejected": true,
+        "two_anchored_spans": true,
+        "fact_export_without_fabricated_sali_iri": true,
+        "full_source_text_excluded": true,
+        "earlier_snapshot_withheld": true
+      },
+      "stdout_sha256": "f899a5c7cd93837de877d7fd25f4422332824851b06dc2b831fe70a05c7dc1e5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "proof_graph_and_handoff": {
+      "cwd": "reference",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "test_proof_graph",
+        "test_ai_handoff",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 15,
+      "test_outcome": "OK",
+      "test_cases": [
+        "test_duplicate_cardinality_and_bound_discovery",
+        "test_malformed_assertions_are_ignored",
+        "test_opposing_outcomes_preserve_parity_and_assertion_values",
+        "test_order_citation_requires_same_span_outcome_and_rejects_conflict",
+        "test_other_motion_does_not_inherit_order_link",
+        "test_parity_and_roundtrip",
+        "test_restricted_rows_excluded",
+        "test_semantic_mutations_rejected",
+        "test_source_and_result_tampering_rejected",
+        "test_bundled_and_explicit_requests_with_bom",
+        "test_bad_digest",
+        "test_current_authority_and_versions",
+        "test_forgery_and_unselected",
+        "test_replay_and_citation",
+        "test_secondary_proof_and_representation_dependencies"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3054ca8482c63d67b14897ba5e62d9dae2d63499c78bb979da857c8b053b1f87"
+    },
+    "offline_ai_demo": {
+      "cwd": ".",
+      "command": [
+        "python",
+        "-B",
+        "reference/demo_discovery.py",
+        "--sali-owl",
+        "../sali-v2.0.0-LMSS.owl"
+      ],
+      "exit_code": 0,
+      "result": {
+        "scope": "offline synthetic, no vendor tenant",
+        "people": [
+          {
+            "name": "Maya Chen",
+            "id": "lawyer-maya",
+            "engagement": "eng-northstar",
+            "proceeding": "trial",
+            "status": "verified"
+          }
+        ],
+        "ranked_leads": [
+          "order-source",
+          "motion-source"
+        ],
+        "graph_agrees_with_source": true,
+        "jsonl_replay_identical": true,
+        "current_revocation_checked": true,
+        "secondary_source_revocation_checked": true,
+        "secondary_source": "motion-source",
+        "generated_statement_status": "unverified",
+        "citation": {
+          "source": {
+            "id": "order-source",
+            "locator": "urn:example:source:order-source",
+            "namespace": "lawfirm-example",
+            "sha256": "b3c7b711257596ddf2bcca128a65b871a2610758fa94782a4f7b66b3d9fbc3bd",
+            "version": "v1"
+          },
+          "start": 0,
+          "end": 98,
+          "quote_sha256": "b3c7b711257596ddf2bcca128a65b871a2610758fa94782a4f7b66b3d9fbc3bd",
+          "status": "source-text-only"
+        },
+        "checked_requirements": 4,
+        "proof_status": "verified"
+      },
+      "stdout_sha256": "d7f8de5d48fe760c5adcc5a642fdcda94b3d334ae77e54daf22e4e924a218606",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "proof_cli_roundtrips": {
+      "commands": [
+        {
+          "command": [
+            "python",
+            "-B",
+            "reference/proof_graph.py",
+            "--cases",
+            "reference/matter-proof-example.json",
+            "--format",
+            "turtle"
+          ],
+          "exit_code": 0,
+          "triples": 104
+        },
+        {
+          "command": [
+            "python",
+            "-B",
+            "reference/proof_graph.py",
+            "--cases",
+            "reference/matter-proof-example.json",
+            "--format",
+            "json-ld"
+          ],
+          "exit_code": 0,
+          "triples": 104
+        }
+      ],
+      "cwd": ".",
+      "rdf_isomorphic": true
+    }
+  },
+  "standards": {
+    "RDF and SPARQL": "RDF triples represent scoped evidence; a SPARQL query retrieves the represented client in the sample and excludes the payer.",
+    "OWL": "The code reads the pinned SALI RDF/XML OWL artifact and checks specific official IRIs, labels and named parents. No general-purpose OWL reasoner was evaluated.",
+    "SKOS": "The upstream artifact includes SKOS definition annotations; internal mapping proposals are JSON relationships. These runs do not certify SKOS conformance or semantic equivalence.",
+    "PROV-O": "The graphs use PROV Entity and wasDerivedFrom for evidence provenance.",
+    "SHACL": "The source and engagement graph harnesses apply defined shapes without inference and reject selected invalid graphs. The scoped proof graph separately checks source parity in Python.",
+    "Turtle and JSON-LD": "RDF exchange serializations tested for round-trip preservation. JSONL is a separate line-delimited format for the AI source handoff."
+  },
+  "trust_boundaries": [
+    "Caller supplies reviewed legal meaning, identity mapping, authenticated sources, current permissions and clock.",
+    "The AI sample runs offline; no live CoCounsel, DeepJudge or LLM extraction test, confidential-client deployment or production graph store was exercised.",
+    "The handoff's generated claim remains unverified. Already exported data needs its own access controls."
+  ],
+  "evidence_paths": [
+    "reference/sali-alignment.proposed.json",
+    "qa/discovery-lmss-inventory.json",
+    "reference/case_graph.py",
+    "reference/search_graph.py",
+    "reference/proof_graph.py",
+    "reference/ai_handoff.py",
+    "reference/test_ai_handoff.py",
+    "reference/test_proof_graph.py",
+    "reference/demo_discovery.py",
+    "qa/verify_case_graph.py",
+    "qa/verify_search_graph.py"
+  ],
+  "sha256_by_file": {
+    "reference/sali-alignment.proposed.json": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+    "qa/discovery-lmss-inventory.json": "59cfaa2577644e474bf3a0f98840b188f6e3ae47795cbe45ea7ecbfd51379725",
+    "reference/case_graph.py": "6d3cacf9b00288f57bacf199e05a563ae2614c2be227001ab5984e20e97bab7d",
+    "reference/search_graph.py": "720919cd087097769653b21c817c0190bca43f17fd33be06ccd5f54156d8cc08",
+    "reference/proof_graph.py": "c36fe592e0c52104b0144d69e72cf6aad6cb591ff9ed6646ee896a34982e2f87",
+    "reference/ai_handoff.py": "7be5ccc02c7aee6b117acd6ff6c3cb26b14e6c14a8196a2779753bed12f2a4ef",
+    "reference/test_ai_handoff.py": "2efc027f54b6fc53fcaed39e2d9d6f4c74da73e7a8d474e1aa87f951e5697295",
+    "reference/test_proof_graph.py": "e5455ae340eb1f7ae600b687612ca055ae6364ab76840a31e02511e0b8cad6dd",
+    "reference/demo_discovery.py": "182832a7dbbfa7913e573425159bcf155aafe750b7b1161015b0256115abcbff",
+    "qa/verify_case_graph.py": "06c96faf01bcff2d0601601bdb88168e7906a2c8e3760519b3d56cd6c1fb1b84",
+    "qa/verify_search_graph.py": "b46096552395db89c184dd85f0fa39c7cacc5fe4a2dcc4eaa6b50c15d2892557"
+  }
+}

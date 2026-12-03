@@ -1,0 +1,209 @@
+"""Extract and verify the named court graph in the pinned SALI snapshot."""
+from collections import defaultdict
+from hashlib import sha256
+from pathlib import Path
+import argparse
+import json
+import re
+import xml.etree.ElementTree as ET
+
+HERE = Path(__file__).resolve().parent
+PIN = "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+BASE = "http://lmss.sali.org/"
+US, STATE, DC, FEDERAL, TERRITORY = (
+    BASE + id_ for id_ in (
+        "R211876CC3565144782A52d8", "R1F4dbe4CD17b3B2a7f15b97",
+        "R16E44cA98bb827F808ADdfd", "RO1j8FWXas50yVNMQcEmtu", "RyItksdT5vInqyBuoGgoDr",
+    )
+)
+NS = {
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+}
+ABOUT = "{" + NS["rdf"] + "}about"
+RESOURCE = "{" + NS["rdf"] + "}resource"
+STATES = """
+Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|
+Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|
+Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|
+New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|
+South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|
+Wisconsin|Wyoming
+""".replace("\n", "").split("|")
+HISTORIC_HINTS = re.compile(r"\b(former|historical|abolished|obsolete|defunct|superseded)\b", re.I)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def values(node, path):
+    return sorted({child.text.strip() for child in node.findall(path, NS) if child.text and child.text.strip()})
+
+
+def refs(node, path):
+    return sorted({child.get(RESOURCE) for child in node.findall(path, NS) if child.get(RESOURCE)})
+
+
+def parse(source):
+    data = source.read_bytes()
+    require(sha256(data).hexdigest() == PIN, "SALI source checksum mismatch")
+    graph = ET.fromstring(data)
+    classes, individuals, children = {}, {}, defaultdict(set)
+    for kind, table, predicate in (
+        ("Class", classes, "rdfs:subClassOf"), ("NamedIndividual", individuals, "rdf:type"),
+    ):
+        for node in graph.findall(f"owl:{kind}", NS):
+            iri = node.get(ABOUT)
+            if not iri:
+                continue
+            require(iri not in table, f"Duplicate {kind} IRI: {iri}")
+            relationships = refs(node, predicate)
+            table[iri] = {
+                "id": iri.rsplit("/", 1)[-1], "iri": iri,
+                "labels": values(node, "rdfs:label"), "owl_kind": kind,
+                "parents" if kind == "Class" else "types": relationships,
+                "deprecated": values(node, "owl:deprecated"),
+            }
+            if kind == "Class":
+                for parent in relationships:
+                    children[parent].add(iri)
+    return classes, individuals, children
+
+
+def closure(roots, children):
+    complete, visiting = set(), set()
+
+    def visit(iri):
+        require(iri not in visiting, f"Subclass cycle: {iri}")
+        if iri in complete:
+            return
+        visiting.add(iri)
+        for child in children[iri]:
+            visit(child)
+        visiting.remove(iri)
+        complete.add(iri)
+
+    for root in roots:
+        visit(root)
+    return complete
+
+
+def short_label(label, jurisdiction):
+    """A diagnostic normalization only. It never changes identity or membership."""
+    if label.casefold().startswith(jurisdiction.casefold() + " "):
+        label = label[len(jurisdiction) + 1:]
+    return " ".join(re.findall(r"\w+", label.casefold()))
+
+
+def inventory(source):
+    classes, individuals, children = parse(source)
+    require(STATE in children[US] and FEDERAL in children[US] and TERRITORY in children[US],
+            "Unexpected U.S. courts branch structure")
+    require(DC in children[STATE], "District of Columbia branch not under U.S. State Courts")
+    direct = children[STATE]
+    all_us = closure([US], children)
+    require(all(p in classes for iri in all_us for p in classes[iri]["parents"]),
+            "Unknown named parent in court graph")
+    require(all(classes[iri]["labels"] for iri in all_us), "Unlabeled class in court graph")
+    require(len({classes[iri]["id"] for iri in all_us}) == len(all_us), "Colliding class ID")
+
+    def branch(roots):
+        rows = closure(roots, children)
+        instances = sorted(iri for iri, row in individuals.items() if rows.intersection(row["types"]))
+        return {
+            "roots": sorted(roots), "class_count": len(rows), "descendant_count": len(rows - set(roots)),
+            "parent_class_count": sum(bool(children[iri]) for iri in rows),
+            "terminal_class_count": sum(not children[iri] for iri in rows),
+            "class_iris": sorted(rows), "named_individual_count": len(instances), "named_individual_iris": instances,
+        }
+
+    states = {}
+    missing_candidates = {}
+    short_names = defaultdict(lambda: defaultdict(set))
+    for name in STATES:
+        roots = {iri for iri in direct if f"{name} State Courts" in classes[iri]["labels"]}
+        states[name] = branch(roots)
+        if not roots:
+            # Class name hints may belong to other court branches or non-court classes.
+            # Retain them explicitly as unverified hints; do not assign them to a state branch.
+            pattern = re.compile(rf"^{re.escape(name)}\b.*\bcourts?\b", re.I)
+            missing_candidates[name] = sorted(
+                iri for iri, row in classes.items() if any(pattern.search(label) for label in row["labels"])
+            )
+        for iri in states[name]["class_iris"]:
+            if iri not in roots:
+                for label in classes[iri]["labels"]:
+                    short_names[short_label(label, name)][name].add(iri)
+    assigned = {iri for item in states.values() for iri in item["roots"]}
+    state_memberships = defaultdict(list)
+    for name, item in states.items():
+        for iri in item["class_iris"]:
+            state_memberships[iri].append(name)
+    unassigned_state_classes = closure([STATE], children) - {STATE} - closure([DC], children) - state_memberships.keys()
+    require(set(STATES) == set(states) and len(states) == 50 and len(assigned) <= 50, "State rubric invalid")
+    ambiguous = {
+        short: {name: sorted(iris) for name, iris in sorted(owners.items())}
+        for short, owners in sorted(short_names.items()) if short and len(owners) > 1
+    }
+    require("supreme court" in ambiguous and {"Alabama", "Alaska"} <= ambiguous["supreme court"].keys(),
+            "Fixture check failed for cross-state Supreme Court short label")
+    require(all(iri in all_us for item in ambiguous.values() for iris in item.values() for iri in iris),
+            "Ambiguity entry points outside the inventory")
+    named = {iri: row for iri, row in individuals.items() if all_us.intersection(row["types"])}
+    require(all(t in classes for row in named.values() for t in row["types"]),
+            "Unknown named individual type in court graph")
+    require(not all_us.intersection(named), "Class and individual IRI collide in court graph")
+    return {
+        "source": {"version": "v2.0.0", "filename": source.name, "sha256": PIN},
+        "scope": (
+            "Asserted named owl:Class / rdfs:subClassOf edges and explicit rdf:type references; "
+            "excludes anonymous restrictions and inferred RDF relationships. Counts describe this snapshot only."
+        ),
+        "row_classification": (
+            "A class with asserted subclasses is a parent in this graph; a terminal class is not necessarily a venue. "
+            "Named venues can appear as classes. Actual OWL NamedIndividuals are listed separately."
+        ),
+        "us_courts": branch([US]), "state_branch": branch([STATE]), "states": states,
+        "missing_state_roots": sorted(missing_candidates), "missing_state_label_hints": missing_candidates,
+        "unassigned_direct_state_children": sorted(direct - assigned - {DC}),
+        "unassigned_state_classes_excluding_dc": sorted(unassigned_state_classes),
+        "multi_state_class_memberships": {iri: names for iri, names in sorted(state_memberships.items()) if len(names) > 1},
+        "district_of_columbia": branch([DC]), "federal": branch([FEDERAL]), "territories": branch([TERRITORY]),
+        "cross_state_short_labels": ambiguous,
+        "historical_label_candidates": sorted(
+            iri for iri in all_us if any(HISTORIC_HINTS.search(label) for label in classes[iri]["labels"])
+            or "Alabama Court of Appeals" in classes[iri]["labels"]
+        ),
+        "historical_hint_limits": (
+            "Label cues and coexistence of a generic Alabama appellate label with civil and criminal court labels "
+            "merit review. The graph does not establish whether a court is active, retired, renamed or duplicated."
+        ),
+        "classes": {iri: {**classes[iri], "has_asserted_subclasses": bool(children[iri])} for iri in sorted(all_us)},
+        "named_individuals": dict(sorted(named.items())),
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, default=HERE.parent / "sali-v2.0.0-LMSS.owl")
+    parser.add_argument("--output", type=Path, default=HERE / "sali-inventory.json")
+    parser.add_argument("--check", action="store_true", help="Compare deterministic extraction with existing ledger.")
+    args = parser.parse_args()
+    result = inventory(args.source)
+    encoded = (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    if args.check:
+        require(args.output.read_bytes() == encoded, "Ledger differs from pinned extraction")
+    else:
+        args.output.write_bytes(encoded)
+    print("Structural checks passed.")
+    print("States with roots:", 50 - len(result["missing_state_roots"]))
+    print("States with no root:", ", ".join(result["missing_state_roots"]))
+    print("Classes:", len(result["classes"]), "| OWL named individuals:", len(result["named_individuals"]),
+          "| Ambiguous cross-state short labels:", len(result["cross_state_short_labels"]))
+
+
+if __name__ == "__main__":
+    main()

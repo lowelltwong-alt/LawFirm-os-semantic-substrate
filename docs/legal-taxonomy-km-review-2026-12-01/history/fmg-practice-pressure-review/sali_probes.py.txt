@@ -1,0 +1,55 @@
+"""Three synthetic calibration pairs using identifiers read directly from pinned LMSS."""
+import hashlib
+import json
+from pathlib import Path
+import xml.etree.ElementTree as ET
+from pressure_test import run_terms, Vocabulary, load_vocabulary
+
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE.parent / "sali-v2.0.0-LMSS.owl"
+EXPECTED_HASH = "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+NS = dict(owl="http://www.w3.org/2002/07/owl#", rdfs="http://www.w3.org/2000/01/rdf-schema#",
+          rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#")
+PAIRS = [
+    ("Find an appellate amicus brief.", "document-appellate-brief", "document", "Amicus Brief",
+     "Counsel filed a friend-of-the-court brief on appeal for an association.",
+     "Counsel filed the appellant's opening brief on appeal for the named party."),
+    ("Find an accountant malpractice allegation.", "practice-professional", "issue", "Accountant Malpractice",
+     "A complaint alleges that an accountant negligently audited the client's inventory.",
+     "A complaint alleges that a lawyer negligently prepared a will. An accountant is only a witness."),
+    ("Find a class certification event in a commercial dispute.", "practice-commercial", "event", "Class Action Certification Event",
+     "In a fee dispute the court entered an order granting class certification.",
+     "The complaint in a fee dispute proposed a class. The record contains only that complaint.")
+]
+
+
+def main():
+    if hashlib.sha256(SOURCE.read_bytes()).hexdigest() != EXPECTED_HASH:
+        raise ValueError("unexpected LMSS revision")
+    tree = ET.parse(SOURCE)
+    vocab = Vocabulary(load_vocabulary(True))
+    results = []
+    for question, local_term, facet, label, pos, neg in PAIRS:
+        nodes = [n for n in tree.findall("owl:Class", NS) if n.findtext("rdfs:label", "", NS) == label
+                 and n.findtext("owl:deprecated", "", NS).lower() not in ("true","1")]
+        if len(nodes) != 1:
+            raise ValueError(f"ambiguous class label: {label}")
+        iri = nodes[0].attrib["{" + NS["rdf"] + "}about"]
+        records = [dict(id="p", text=pos, terms=[local_term], observations=[dict(facet=facet, iri=iri)]),
+                   dict(id="n", text=neg, terms=[local_term], observations=[])]
+        coarse = run_terms(vocab, records, [[local_term]])
+        richer = sorted(r["id"] for r in records if r["id"] in coarse
+                        and {"facet": facet, "iri": iri} in r["observations"])
+        if coarse != {"p","n"} or richer != ["p"]:
+            raise ValueError(f"unexpected calibration contrast for {label}")
+        results.append(dict(question=question, source_label=label, source_iri=iri, records=records,
+                            depth3_proxy=sorted(coarse), with_preassigned_sali_observation=richer, expected=["p"]))
+    result = dict(source_revision="SALI LMSS v2.0.0", sha256=EXPECTED_HASH,
+                  method="Author-assigned structured observations. Calibration only. No crosswalk approval or raw text extraction.",
+                  results=results)
+    (HERE / "sali-probe-results.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(results)} / {len(PAIRS)} calibration pairs separated using source-derived identifiers")
+
+
+if __name__ == "__main__":
+    main()

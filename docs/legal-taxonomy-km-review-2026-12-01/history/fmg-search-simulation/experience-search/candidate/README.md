@@ -1,0 +1,21 @@
+# Local experience-search review candidate
+
+This is a synthetic, local-only proposal. It preserves the copied active-only `optional_depth.role_search.search` interface and adds a separate executable entry point. Nothing here promotes a vocabulary, authenticates a document, changes the source preview, or establishes legal authority.
+
+From this directory run:
+
+```text
+python -B -m optional_depth.experience_search optional_depth/experience.example.json
+```
+
+The example supplies fictional records, scoped human attestations, one historical claim, and queries for any experience and for a separately attested completed engagement. `EXAMPLE-OUTPUT.json` records the run. The complete input contract is `optional_depth/experience.schema.json`; the example is a runnable reference. Programmatic callers use `experience_search(model, data)`; the CLI uses the built-in vocabulary or an explicit `vocabulary` object validated by the existing `Vocabulary` class and returns its ID and version. Query issue IDs must be active issue concepts. External input vocabulary remains a candidate and is not promoted automatically.
+
+Each query requires a firm, issue, `direction` (`asserted` or `defended`), inclusive `from`, exclusive `until`, and independent `known_by`. Optional fields select a claim kind or exact proceeding. A subtype is optional: when present, the existing subtype representation is required; when absent, provide explicit `generic_representations` without inventing a subtype. The same engagement, proceeding, firm and represented party must have overlapping representation, client, counsel and claim evidence, as well as applicable scoped proof. Claim ID and kind, exact claimant/respondent, firm, issue and direction are bound in `claim_proof`. Respondent is the defended party and claimant is the asserting party, independently of a party's global plaintiff/defendant labels. Results give one actual witness date within the window, claim ID, scope and source IDs. The engine checks the window start and all relevant effective boundaries, which is sufficient for piecewise-constant date intervals; it does not infer an unobserved work date from source labels.
+
+Only witness dates at or before `known_by` count as experience. A window straddling that cutoff may return an earlier witness; a wholly future window returns none. Source and review dates must be known by the cutoff; retrospectively learned evidence may support an earlier effective witness if the supplied review and effective intervals support it. This is an as-known historical view, not proof that the knowledge was available on the witness date. Future status anchors are rejected. A source's authenticity, scope, and historical effective interval are human assertions, not independently verified by this program. False or mistaken attestations can produce false results.
+
+`engagement_status` defaults to `any`. For `active` or `completed`, provide `status_as_of` no later than `known_by`, scoped `status_records` and `status_proof`. The anchor is separate from the historical experience witness. The named supporting source and its attestation must be known, current, authentic and effective at the anchor. Returned `status_evidence` includes the relevant source ID, including a closing source for a completed status. Disputed, conflicting or unproven status abstains. A used termination of a previous status requires its own `end-status` proof; a bare end date cannot establish closure. Later unknown records do not rewrite an earlier as-known view.
+
+The pinned bundle's evidence kind schema is unchanged. Records described only as generic engagement records cannot be silently treated as engagement letters or client confirmations; absent supported, attributable evidence the engine abstains. Proof and status records must be populated from actual review, not manufactured from a desired result. No result is an automated human promotion.
+
+`BASELINE-TESTS.txt` and `EXISTING-TESTS.txt` use identical old suites and the locally pinned v2.0.0 OWL; `EXPERIENCE-TESTS.txt` records the new regression suite. The source patch candidate and preview were not edited. `CANDIDATE-SHA256.txt` pins the new code, schema, sample and tests for independent replay. Source dates, class and term semantics, and contested/superseded status still require independent review.

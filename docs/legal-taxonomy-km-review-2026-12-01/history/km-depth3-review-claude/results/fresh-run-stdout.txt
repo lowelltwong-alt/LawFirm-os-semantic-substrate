@@ -1,0 +1,36 @@
+r1-positive | [('e1', 'p1', 'brk-1')] | pred True | req True | ev True
+r7a-broad-query-issue | [] | pred True | req judgment | ev 
+r7b-broad-assertion | [] | pred True | req True | ev 
+r2-co-client | [('e2', 'p2', 'brk-2')] | pred True | req True | ev 
+r3a-payer-only | [] | pred True | req True | ev 
+r3b-client-not-payer | [('e3', 'p3', 'mc-1')] | pred True | req True | ev 
+r3c-insurer-payer-row | ValueError:transportation client subtype requires an organization: ins-1 | pred True | req judgment | ev 
+r4b-disputed-other-proceeding | [('e4', 'p4', 'brk-1')] | pred True | req True | ev 
+r4c-disputed-other-subtype | [('e4', 'p4', 'brk-1')] | pred True | req True | ev 
+r4c-control-disputed-subtype-query | [] | pred None | req None | ev 
+r4a-disputed-same-scope | [] | pred True | req True | ev 
+r4d-two-affirmed-subtypes | [('e4d', 'p4d', 'brk-1')] | pred True | req judgment | ev 
+r4d-control-freight-broker | [('e4d', 'p4d', 'brk-1')] | pred None | req None | ev 
+r5a-superseded-now | [('e5', 'p5', 'brk-2')] | pred True | req True | ev 
+r5b-superseded-before | [('e5', 'p5', 'brk-1')] | pred True | req True | ev 
+r5c-superseded-known-by | [('e5', 'p5', 'brk-1')] | pred True | req True | ev 
+r5d-end-evidence-invoice | ValueError:unsupported end_evidence for e5/brk-1: e5-amended | pred True | req True | ev 
+r6a-concluded-engagement | [] | pred True | req False | ev 
+r6b-concluded-engagement-in-window | [('e6', 'p6', 'brk-1')] | pred True | req True | ev 
+r8-appeal | [] | pred True | req judgment | ev 
+r9-counterclaim | [] | pred True | req False | ev 
+r10-person-carrier | ValueError:transportation client subtype requires an organization: owner-op | pred True | req judgment | ev 
+r11-cross-wired-pleading | [('e11', 'p11', 'brk-1')] | pred True | req judgment | ev 
+r12a-other-counsel-correct | [] | pred True | req True | ev 
+r12b-other-counsel-miswired | [('e12', 'p12', 'brk-1')] | pred True | req judgment | ev 
+r13-different-proceeding | [] | pred True | req True | ev 
+r14a-extra-field | ValueError:role-search schema: representations.0: Unevaluated properties are not allowed ('issue' was unexpected) | pred True | req True | ev 
+r14b-superseded-state | ValueError:role-search schema: assertions.0.state: 'superseded' is not one of ['affirmed', 'disputed'] | pred True | req True | ev 
+r14c-duplicate-query | ValueError:duplicate id: r14c-duplicate-query | pred True | req True | ev 
+q-ret False ['r-loader-mislabel'] pred True broad ['e-broad', 'r-dispatch-broad']
+q-ent False ['e-lessor'] pred True broad ['e-broad', 'r-dispatch-broad']
+q-prem False ['p-death', 'p-lock-mislabel'] pred True broad ['p-broad']
+q-fts False ['s-excess', 's-offer-mislabel'] pred True broad ['s-excess', 's-negligent']
+q-bad-faith False ['s-excess', 's-offer-mislabel'] pred True broad None
+q-prod False ['b-cargo-procure', 'b-verify-mislabel'] pred True broad ['b-cargo-procure', 's-excess', 's-negligent']
+q-comp False ['c-dot-mislabel', 'c-policy'] pred True broad None

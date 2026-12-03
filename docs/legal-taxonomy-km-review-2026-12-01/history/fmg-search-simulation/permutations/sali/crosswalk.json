@@ -1,0 +1,263 @@
+{
+  "source_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "direction": "SALI target relative to source concept",
+  "approval": "none; all candidate",
+  "mappings": [
+    {
+      "source_concept": "contact physical address",
+      "sali_label": "Contact Physical Address",
+      "sali_iri": "http://lmss.sali.org/Ri4VCm5wJTuwU7RBeBEFfi",
+      "relation": "exact",
+      "status": "candidate",
+      "note": "Address data, not jurisdiction.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R8QBuMoK1uPFeLW0sg40CdA",
+          "labels": [
+            "Contact Information"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "county in a contact address",
+      "sali_label": "Contact County",
+      "sali_iri": "http://lmss.sali.org/Rhoynp2M8yyCiYOwZftuwL",
+      "relation": "exact",
+      "status": "candidate",
+      "note": "A field, not a county authority or county identifier.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R8QBuMoK1uPFeLW0sg40CdA",
+          "labels": [
+            "Contact Information"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "Georgia state location",
+      "sali_label": "Georgia",
+      "sali_iri": "http://lmss.sali.org/RAD96249CAf2aFD75588D09d",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Review state/country ambiguity and intended geographic role.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R1E70ce4D699e90144cB32b8",
+          "labels": [
+            "United States of America (the) (Location)"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "Puerto Rico location",
+      "sali_label": "Puerto Rico",
+      "sali_iri": "http://lmss.sali.org/R8D9fd68A609348F1fc22360",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Place label does not establish court authority.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/RE001ab376fa25C94f1244be",
+          "labels": [
+            "North America"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "Broward County court",
+      "sali_label": "Florida Circuit Court - Broward County (17th Circuit Court)",
+      "sali_iri": "http://lmss.sali.org/RDUw6Gmues6LVh20PiP901W",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Named forum candidate only; verify current designation and scope.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R3Q1HDu5jO8nvhdbr2Uj0c",
+          "labels": [
+            "Florida Circuit Court"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "municipal court type",
+      "sali_label": "Municipal Court",
+      "sali_iri": "http://lmss.sali.org/RDdLpxBmvfUPIxQmbfouL2U",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Forum type, not a particular city or named court.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R9sbuHkJC9aqDlHAgw58VSB",
+          "labels": [
+            "Court Forum Jurisdiction Types"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "Arkansas workers compensation commission",
+      "sali_label": "Arkansas Workers' Compensation Commission",
+      "sali_iri": "http://lmss.sali.org/R7FA9ffDA711797A217A7055",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Named organization candidate; verify current identity and function.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R8BE9acAFB67a3359dd185ff",
+          "labels": [
+            "Arkansas State Courts"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "workers compensation practice",
+      "sali_label": "Workers Compensation Law",
+      "sali_iri": "http://lmss.sali.org/RXglkHnO0P9PdVdDRHi9wJ",
+      "relation": "broad",
+      "status": "candidate",
+      "note": "Area of law, not a state agency or tribunal.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH",
+          "labels": [
+            "Labor and Employment Law"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "EEOC",
+      "sali_label": "U.S. Equal Employment Opportunity Commission",
+      "sali_iri": "http://lmss.sali.org/R4CAf320CDa7318Ab70EF72f",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Federal agency; does not identify an office or administrative decision.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+          "labels": [
+            "Federal Agencies (Rulemaking and Administrative Functions)"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "mediation forum",
+      "sali_label": "Mediation Forum",
+      "sali_iri": "http://lmss.sali.org/RIBFgpbQ38dlD4wCMRI9qP",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Forum category, not a specific provider.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI",
+          "labels": [
+            "Alternative Dispute Resolution (ADR) Forum"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "mediation practice",
+      "sali_label": "Mediation Practice",
+      "sali_iri": "http://lmss.sali.org/R9zgcjBBIdWMnwIR8nqsoS8",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Practice and forum are separate.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R85H4hDZWq92xwwBFP7WCtM",
+          "labels": [
+            "Alternative Dispute Resolution (ADR) Practice"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "JAMS provider",
+      "sali_label": "Judicial Arbitration and Mediation Services (JAMS)",
+      "sali_iri": "http://lmss.sali.org/RDtgiank9cPXBJiBHgaT4AT",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Provider candidate; distinguish from procedure and hearing location.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo",
+          "labels": [
+            "Alternative Dispute Resolution (ADR) Venues"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "mediation event",
+      "sali_label": "Mediation Forum",
+      "sali_iri": "http://lmss.sali.org/RIBFgpbQ38dlD4wCMRI9qP",
+      "relation": "related",
+      "status": "candidate",
+      "note": "A forum is related to, but is not, the event.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI",
+          "labels": [
+            "Alternative Dispute Resolution (ADR) Forum"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "arbitration award",
+      "sali_label": "Arbitration Award",
+      "sali_iri": "http://lmss.sali.org/RBey1qPhJGDlP3xszUL2JDF",
+      "relation": "close",
+      "status": "candidate",
+      "note": "Document/event concept, not an arbitral forum.",
+      "asserted_parents": [
+        {
+          "iri": "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp",
+          "labels": [
+            "Litigation Remedies, Relief, and Penalties"
+          ]
+        }
+      ]
+    },
+    {
+      "source_concept": "document",
+      "sali_label": "Document / Artifact",
+      "sali_iri": "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+      "relation": "broad",
+      "status": "candidate",
+      "note": "Artifact concept, not governing law or court.",
+      "asserted_parents": [
+        {
+          "iri": "http://www.w3.org/2002/07/owl#Thing",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "source_concept": "county address as legal jurisdiction",
+      "sali_label": null,
+      "sali_iri": null,
+      "relation": "no supported match",
+      "status": "candidate",
+      "note": "An address alone cannot establish jurisdiction.",
+      "asserted_parents": []
+    },
+    {
+      "source_concept": "unnamed local workers compensation office",
+      "sali_label": null,
+      "sali_iri": null,
+      "relation": "review",
+      "status": "candidate",
+      "note": "Requires state, office identity, function and current authority.",
+      "asserted_parents": []
+    }
+  ]
+}

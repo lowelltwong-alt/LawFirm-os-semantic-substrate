@@ -1,0 +1,21 @@
+import copy,json
+import repro_scope as f
+def run(x):return [h['claim_id'] for h in f.experience_search(f.model,x)['results']['q']]
+a=copy.deepcopy(f.d); active=run(a)
+dual=copy.deepcopy(a); role=copy.deepcopy(next(x for x in dual['packet']['bundle']['roles'] if x['engagement']=='actual-broker' and x['role']=='defendant'));role['role']='plaintiff';dual['packet']['bundle']['roles'].append(role)
+# Original allegation remains explicitly defended despite dual general role.
+counter=copy.deepcopy(a); counter['claims'][0]['claim_kind']='counterclaim';counter['claim_proof'][0]['claim_kind']='counterclaim'
+asserted=copy.deepcopy(a);asserted['claim_proof'][0]['direction']='asserted'
+# Close engagement and claims on Feb 15 with explicit same-scope source attestations.
+closed=copy.deepcopy(a); closed['packet']['bundle']['evidence'].append({'id':'end-letter','kind':'engagement-letter','date':'2026-02-15','description':'Synthetic engagement ended.'});closed['packet']['bundle']['evidence'].append({'id':'end-pleading','kind':'pleading','date':'2026-02-15','description':'Synthetic claim ended.'})
+for e in closed['packet']['bundle']['engagements']:
+ if e['id']=='actual-broker':e['period']['until']='2026-02-15'
+for coll in [closed['packet']['bundle']['roles'],closed['packet']['representations'],closed['packet']['assertions']]:
+ for x in coll:
+  if x['engagement']=='actual-broker':x['period']['until']='2026-02-15';x['end_evidence']='end-pleading' if x.get('role')=='defendant' or 'issue' in x else 'end-letter'
+closed['claims'][0]['period']['until']='2026-02-15';closed['claims'][0]['end_evidence']='end-pleading'
+closed['experience_queries'][0]['known_by']='2026-03-01';closed['experience_queries'][0]['until']='2026-03-02'
+try: hist=run(closed)
+except Exception as e: hist='ERROR '+str(e)
+print('NEW',json.dumps({'active':active,'dual_roles':run(dual),'counterclaim_defended':run(counter),'asserted_only':run(asserted),'closed_historical':hist}))
+

@@ -1,0 +1,283 @@
+{
+  "workload": "controls",
+  "protocol": 1,
+  "cutoffs": "2026-12-01",
+  "top_k": 5,
+  "record_count": 18,
+  "hashes": {
+    "control-review-input.json": "0f43c936f0bbefa2e850a74b4c84194fac85d49e6cca9b00d954544f3166ef50",
+    "evidence_search.py": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8",
+    "discovery_search.py": "3fa5aec76fa2a15d56a64dae0d84fa0f5be44859b9111359132b7aa6a254daf4",
+    "matter_proof.py": "00db7f1c7103c6a212b1db92699196500fe80bb1a6751833ab1ece444422537a",
+    "sali-search-lexicon.json": "0c86658b1997fad0b52856f4013a8c1c33736c56c26c0f14b9e95f1184725d37",
+    "evidence_anchors.py": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+    "interop.py": "885cfca7d171be3006da2da5feb9d133d6aecb337de9deec6e146a36cff6123f",
+    "interop.schema.json": "3c9020e15c16b205c7c062ce32be42a18a730743d2d1de9d7e42d75436d72a71",
+    "engagement.py": "376d7dfa5c867538abaa9b93db396e5634f74253776e39035e8cbe0bc615f0bd",
+    "engagement.schema.json": "3061d94e1b47f21caa76997ced2f2a80fc9eefe1a499b8cbf997e0c5114cd2cf",
+    "sali_first.py": "3db5cac71722767b6d26bfef89c5c89a4eb8e3f4390f5f3b245a910e6e5c7860",
+    "sali-first.profile.json": "60f66b501262600477195925b8e510a577e7d802c9f398daa18294f4b9bfbbf6",
+    "worked-matters.json": "d75ef6c397f5fb93f7c5403567c940066224dd95ca488dd851515d902ec97227",
+    "practice-vocabulary.json": "9b647917efda50ca5c751d4c177b91a0d33d21a829102c8b031e2fd406bbd453",
+    "fictional-firm-crosswalk.json": "d273cf4e486001ae642cfac499678251d42550c4f3a380202141bf5760d1cd9a",
+    "sali-alignment.proposed.json": "5109ef1abe56f85f5bdf37c77e4eb8684a726190f280a85661a925f67756eff9",
+    "sali-v2.0.0-LMSS.owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+    "evaluate_discovery.py": "2e02301f33e11610836e92ad4c12964ea167cbeb380aa00ff7fe181d74f2d033"
+  },
+  "rankings": {
+    "T01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-102",
+          "dev-103",
+          "dev-104",
+          "dev-116",
+          "dev-110"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "The free-text verifier cannot account for every qualifier. Supply explicit reviewed requirements.",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-102",
+          "dev-103",
+          "dev-104",
+          "dev-109",
+          "dev-108"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-107",
+          "dev-105",
+          "dev-106",
+          "dev-110",
+          "dev-104"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-105",
+          "dev-107",
+          "dev-106"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "L04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-110",
+          "dev-108",
+          "dev-109",
+          "dev-104",
+          "dev-102"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-110",
+          "dev-108",
+          "dev-109",
+          "dev-104",
+          "dev-103"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "C04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-113",
+          "dev-111",
+          "dev-112",
+          "dev-102",
+          "dev-117"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-113",
+          "dev-111",
+          "dev-112",
+          "dev-102"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "M02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-114",
+          "dev-116",
+          "dev-115",
+          "dev-107",
+          "dev-110"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-114",
+          "dev-116",
+          "dev-115"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "O04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-117",
+          "dev-119",
+          "dev-118",
+          "dev-103",
+          "dev-105"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "The free-text verifier cannot account for every qualifier. Supply explicit reviewed requirements.",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "dev-117",
+          "dev-119",
+          "dev-118",
+          "dev-105",
+          "dev-103"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    }
+  }
+}

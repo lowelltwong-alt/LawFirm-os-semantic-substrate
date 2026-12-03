@@ -1,0 +1,188 @@
+[
+  {
+    "state": "OH",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Industrial Commission Appeals Help distinguishes dispute hearings and ICON appeal; appeal initiation confers no award.",
+      "adr": "Supreme Court Settlement Week describes selected pending civil/domestic cases and assigned mediators; selection does not prove resolution."
+    }
+  },
+  {
+    "state": "OK",
+    "wc_status": "partial",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Legacy Employee FAQ is pre-Feb. 1, 2014. Current WCC Claims Files page dates WCC cases on/after Feb. 1, 2014; forms lists CC-Form 3 as claim and CC-Form 9 as Request for Hearing.",
+      "adr": "OSCN Early Settlement FAQ identifies AOC mediation, including small claims; participation does not show disposition."
+    },
+    "patch": {
+      "wc_body": "Oklahoma Workers' Compensation Commission (current administrative claims); Court of Existing Claims (legacy)",
+      "wc_step": "For WCC claims, CC-Form 3 is the employee claim notice and CC-Form 9 is a request for hearing. The legacy Court of Existing Claims uses its separate Form 9 trial request.",
+      "wc_limit": "WCC route covers the on/after February 1, 2014 injury-date cohort; verify legacy jurisdiction and the relevant claim date. Filing a claim or hearing request does not establish entitlement.",
+      "wc_url": "https://www.wcc.ok.gov/forms",
+      "wc_date_url": "https://www.wcc.ok.gov/legal/open-records-request",
+      "wc_legacy_url": "https://cec.ok.gov/employees_faq.htm"
+    }
+  },
+  {
+    "state": "OR",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Oregon WCB Hearings has Request a hearing for contested WC matters; denial/notice determines route.",
+      "adr": "OJD Arbitration states mandatory referral for qualifying civil cases and small claims exclusion; trial-de-novo review is distinct from award."
+    }
+  },
+  {
+    "state": "PA",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "PA DLI LIBC-100 says employer decides initially and denied claim can lead to claim petition for hearing before WC judge.",
+      "adr": "231 Pa. Code Rules 1301 and 1308 identify referral under local rule and appeal from award."
+    }
+  },
+  {
+    "state": "RI",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Workers Compensation Court FAQ says petition filing is followed by pretrial notice.",
+      "adr": "Superior Court Court-Annexed Arbitration identifies certified less-complex civil matters and separately describes hearing and award."
+    }
+  },
+  {
+    "state": "SC",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "WCC forms table distinguishes Form 50 hearing and no-hearing variants.",
+      "adr": "Court ADR Rule 3(a)–(c) covers circuit civil, specified notice-of-intent and contested domestic cases, with party alternatives and exemptions."
+    }
+  },
+  {
+    "state": "SD",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "DLR Petition for Hearing seeks an order awarding benefits; no award arises from the request.",
+      "adr": "South Dakota UJS Mediation self-help distinguishes voluntary resolution from court-ordered participation."
+    }
+  },
+  {
+    "state": "TN",
+    "wc_status": "supported",
+    "adr_status": "partial",
+    "evidence": {
+      "wc": "Bureau Court of WC Claims overview and forms identify judges, post-July 1 2014 regime and petition/hearing forms.",
+      "adr": "Tennessee AOC Rule 31 is the state court mediation authority; original direct fetch timed out. Avoid stating that referral itself proves settlement."
+    },
+    "patch": {
+      "adr_url": "https://old.tncourts.gov/courts/supreme-court/rules/supreme-court-rules/rule-31-alternative-dispute-resolution-mediation"
+    }
+  },
+  {
+    "state": "TX",
+    "wc_status": "supported",
+    "adr_status": "partial",
+    "evidence": {
+      "wc": "TDI About benefit review conferences expressly identifies DWC Form-045, informal review and possible contested case hearing.",
+      "adr": "Official Texas Rules & Standards lists Rules of Civil Procedure; original PDF fetch timed out and the anti-delay qualifier was not independently verified from the official source in this pass."
+    },
+    "patch": {
+      "wc_url": "https://www.tdi.texas.gov/wc/idr/brc.html",
+      "adr_url": "https://www.txcourts.gov/rules-forms/rules-standards",
+      "adr_limit": "A justice-court ADR referral does not establish settlement. Consult the operative rule and any separately applicable eviction procedures."
+    }
+  },
+  {
+    "state": "UT",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Adjudication Division Applications for Hearing Workers' Compensation Claim Denial expressly links claim denial to hearing application.",
+      "adr": "Utah Civil Actions ADR describes mediation and nonbinding arbitration under Rule 102 and separate reporting of disposition."
+    }
+  },
+  {
+    "state": "VT",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "VDOL official Workers' Compensation Rules effective July 1 2026 provide formal hearing procedure. Original contact link blocked in direct fetch.",
+      "adr": "Vermont Judiciary Civil Mediation describes most civil cases and waiver, with settlement voluntary."
+    },
+    "patch": {
+      "wc_url": "https://labor.vermont.gov/sites/labor/files/documents/WC/WCRules1-27ADOPTED-CLEANTEXT_Effective1July2026.pdf",
+      "adr_url": "https://www.vtcourts.gov/civil/civil-mediation"
+    }
+  },
+  {
+    "state": "VA",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Commission Claims and Hearings chart distinguishes worker claim/benefits and hearing request from employer report and later notice/award.",
+      "adr": "Virginia courts FAQ and Va. Code §8.01-576.5 describe court referral to orientation, opt-out and voluntary ADR afterward."
+    },
+    "patch": {
+      "adr_statute_url": "https://law.lis.virginia.gov/vacode/title8.01/chapter20.2/section8.01-576.5/"
+    }
+  },
+  {
+    "state": "WA",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Official BIIA Steps of the Appeal Process explains granting an appeal for hearing; merits still open. Alternate canonical host retrieved by index.",
+      "adr": "SCCAR Rules 1.2 and 2.1 identify applicable matters and transfer to court arbitration."
+    },
+    "patch": {
+      "wc_url": "https://biia.wa.gov/AppealSteps.html"
+    }
+  },
+  {
+    "state": "WV",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "Official W. Va. Code §23-5-1a specifies objection to Board of Review; §§23-5-8a/8b describe board process.",
+      "adr": "WV Trial Court Rule 25 mediation subsections cover court referral and its limits, including objection and no adjudicative authority."
+    },
+    "patch": {
+      "wc_url": "https://code.wvlegislature.gov/23-5-1a/"
+    }
+  },
+  {
+    "state": "WI",
+    "wc_status": "supported",
+    "adr_status": "supported",
+    "evidence": {
+      "wc": "DWD Injured Worker Files Application for a Hearing and Hearings are Scheduled sections state formal application and ALJ assignment.",
+      "adr": "Wisconsin Courts Family Court self-help describes mediation on court order or party request; referral is distinct from agreement."
+    }
+  },
+  {
+    "state": "WY",
+    "wc_status": "partial",
+    "adr_status": "partial",
+    "evidence": {
+      "wc": "Official Wyoming Legislature Title 27 §§27-14-601(k), -602(a)–(b), -616(b)(iv), (e) identifies Division written hearing request, OAH hearing examiners, and medical-panel referral for medically contested cases.",
+      "adr": "Wyoming Judicial Branch current Wyoming Rules of Civil Procedure Rule 40(b)(1)–(2), PDF pp.119–120, provides state civil nonbinding ADR and settlement conferences or mediation. Federal D. Wyo. Local Civil Rule 16.3 is a different authority."
+    },
+    "patch": {
+      "wc_body": "Wyoming Workers’ Safety and Compensation Division; OAH hearing examiner or Medical Commission hearing panel as allocated by statute",
+      "wc_step": "An eligible party disputes a final Division determination by filing a written hearing request with the Division under W.S. §27-14-601(k); the Division refers medically contested cases to a Medical Commission hearing panel under §27-14-616(b)(iv).",
+      "wc_limit": "OAH and medical panels have different assignments, and the applicable route depends on the disputed issue and statutory procedure. A request does not establish entitlement.",
+      "wc_url": "https://wyoleg.gov/statutes/compress/title27.pdf",
+      "wc_oah_url": "https://oah.wyo.gov/",
+      "adr_program": "Wyoming state-court nonbinding ADR under W.R.C.P. 40(b)",
+      "adr_kind": "settlement conference or mediation",
+      "adr_scope": "In state civil cases governed by W.R.C.P. 40(b), the court may assign a case and shall assign it when a party requests assignment for nonbinding ADR. Parties may agree on a neutral, or the court appoints one as the rule provides.",
+      "adr_limit": "Assignment and participation do not establish settlement. Federal D. Wyo. Local Civil Rule 16.3 is separate.",
+      "adr_url": "https://www.wyocourts.gov/app/uploads/2025/01/WY-Rules-of-Civ.-Procedure-Eff.-9-21-26.pdf?v=1786719300",
+      "adr_federal_url": "https://www.wyd.uscourts.gov/alternative-dispute-resolution"
+    }
+  }
+]

@@ -1,0 +1,4039 @@
+{
+ "r1": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e1-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e1-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e1-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e1-docket",
+     "kind": "court-docket",
+     "date": "2026-01-06",
+     "description": "synthetic court-docket"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e1",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p1",
+     "matter": "m1",
+     "engagements": [
+      "e1"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e1",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e1-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e1-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-docket",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r1-positive",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r7a-broad-query-issue",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligence",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r7b": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e1-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e1-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e1-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e1-docket",
+     "kind": "court-docket",
+     "date": "2026-01-06",
+     "description": "synthetic court-docket"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e1",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p1",
+     "matter": "m1",
+     "engagements": [
+      "e1"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e1",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e1-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e1-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-docket",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-complaint",
+    "issue": "issue-negligence"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r7b-broad-assertion",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r2": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e2-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e2-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e2",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p2",
+     "matter": "m1",
+     "engagements": [
+      "e2"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e2",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e2-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e2",
+     "party": "brk-2",
+     "role": "client",
+     "evidence": "e2-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e2",
+     "party": "brk-2",
+     "role": "defendant",
+     "evidence": "e2-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p2"
+    },
+    {
+     "engagement": "e2",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e2-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e2",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e2-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p2"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e2",
+    "proceeding": "p2",
+    "party": "brk-2",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e2-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e2",
+    "proceeding": "p2",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e2-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e2",
+    "proceeding": "p2",
+    "party": "brk-2",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e2-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e2",
+    "proceeding": "p2",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e2-complaint",
+    "issue": "issue-negligence"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r2-co-client",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r3": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e3-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e3-invoice",
+     "kind": "invoice",
+     "date": "2026-01-06",
+     "description": "synthetic invoice"
+    },
+    {
+     "id": "e3-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e3",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p3",
+     "matter": "m1",
+     "engagements": [
+      "e3"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e3",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e3-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e3",
+     "party": "mc-1",
+     "role": "client",
+     "evidence": "e3-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e3",
+     "party": "mc-1",
+     "role": "defendant",
+     "evidence": "e3-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p3"
+    },
+    {
+     "engagement": "e3",
+     "party": "parent-co",
+     "role": "payer",
+     "evidence": "e3-invoice",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e3",
+     "party": "parent-co",
+     "role": "defendant",
+     "evidence": "e3-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p3"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   },
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "parent-co",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "parent-co",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-complaint",
+    "issue": "issue-negligent-driver-hiring"
+   },
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-complaint",
+    "issue": "issue-negligent-retention-supervision"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r3a-payer-only",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier",
+    "issue": "issue-negligent-driver-hiring",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r3b-client-not-payer",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier",
+    "issue": "issue-negligent-retention-supervision",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r3c": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e3-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e3-invoice",
+     "kind": "invoice",
+     "date": "2026-01-06",
+     "description": "synthetic invoice"
+    },
+    {
+     "id": "e3-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e3",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p3",
+     "matter": "m1",
+     "engagements": [
+      "e3"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e3",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e3-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e3",
+     "party": "mc-1",
+     "role": "client",
+     "evidence": "e3-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e3",
+     "party": "mc-1",
+     "role": "defendant",
+     "evidence": "e3-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p3"
+    },
+    {
+     "engagement": "e3",
+     "party": "parent-co",
+     "role": "payer",
+     "evidence": "e3-invoice",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e3",
+     "party": "parent-co",
+     "role": "defendant",
+     "evidence": "e3-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p3"
+    },
+    {
+     "engagement": "e3",
+     "party": "ins-1",
+     "role": "payer",
+     "evidence": "e3-invoice",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   },
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "parent-co",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   },
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "ins-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "parent-co",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-complaint",
+    "issue": "issue-negligent-driver-hiring"
+   },
+   {
+    "engagement": "e3",
+    "proceeding": "p3",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e3-complaint",
+    "issue": "issue-negligent-retention-supervision"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r3c-insurer-payer-row",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier",
+    "issue": "issue-negligent-driver-hiring",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r4": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e4-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e4-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e4-amended",
+     "kind": "pleading",
+     "date": "2026-02-01",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e4-b-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e4",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p4",
+     "matter": "m1",
+     "engagements": [
+      "e4"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    },
+    {
+     "id": "p4b",
+     "matter": "m1",
+     "engagements": [
+      "e4"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e4",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e4-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e4",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e4-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e4",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e4-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p4"
+    },
+    {
+     "engagement": "e4",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e4-b-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p4b"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "disputed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e4",
+    "proceeding": "p4b",
+    "party": "brk-1",
+    "state": "disputed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-b-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r4b-disputed-other-proceeding",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r4c-disputed-other-subtype",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r4c-control-disputed-subtype-query",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r4a": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e4-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e4-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e4-amended",
+     "kind": "pleading",
+     "date": "2026-02-01",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e4-b-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e4",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p4",
+     "matter": "m1",
+     "engagements": [
+      "e4"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    },
+    {
+     "id": "p4b",
+     "matter": "m1",
+     "engagements": [
+      "e4"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e4",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e4-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e4",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e4-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e4",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e4-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p4"
+    },
+    {
+     "engagement": "e4",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e4-b-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p4b"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "disputed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e4",
+    "proceeding": "p4b",
+    "party": "brk-1",
+    "state": "disputed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-b-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e4",
+    "proceeding": "p4",
+    "party": "brk-1",
+    "state": "disputed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4-amended",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r4a-disputed-same-scope",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r4d": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e4d-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e4d-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e4d",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p4d",
+     "matter": "m1",
+     "engagements": [
+      "e4d"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e4d",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e4d-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e4d",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e4d-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e4d",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e4d-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p4d"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e4d",
+    "proceeding": "p4d",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4d-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e4d",
+    "proceeding": "p4d",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4d-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e4d",
+    "proceeding": "p4d",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e4d-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r4d-two-affirmed-subtypes",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r4d-control-freight-broker",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r5": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e5-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e5-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e5-amended",
+     "kind": "pleading",
+     "date": "2026-03-01",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e5",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p5",
+     "matter": "m1",
+     "engagements": [
+      "e5"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e5",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e5-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e5-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e5-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p5"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-2",
+     "role": "client",
+     "evidence": "e5-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-2",
+     "role": "defendant",
+     "evidence": "e5-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p5"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e5-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-2",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e5-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05",
+     "until": "2026-03-01"
+    },
+    "evidence": "e5-complaint",
+    "end_evidence": "e5-amended",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-2",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-03-01"
+    },
+    "evidence": "e5-amended",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r5a-superseded-now",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r5b-superseded-before",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-02-01"
+   },
+   {
+    "id": "r5c-superseded-known-by",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01",
+    "known_by": "2026-02-15"
+   }
+  ]
+ },
+ "r5d": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e5-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e5-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e5-amended",
+     "kind": "invoice",
+     "date": "2026-03-01",
+     "description": "synthetic invoice"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e5",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p5",
+     "matter": "m1",
+     "engagements": [
+      "e5"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e5",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e5-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e5-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e5-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p5"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-2",
+     "role": "client",
+     "evidence": "e5-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e5",
+     "party": "brk-2",
+     "role": "defendant",
+     "evidence": "e5-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p5"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e5-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-2",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e5-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05",
+     "until": "2026-03-01"
+    },
+    "evidence": "e5-complaint",
+    "end_evidence": "e5-amended",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e5",
+    "proceeding": "p5",
+    "party": "brk-2",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-03-01"
+    },
+    "evidence": "e5-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r5d-end-evidence-invoice",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r6": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e6-letter",
+     "kind": "engagement-letter",
+     "date": "2025-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e6-complaint",
+     "kind": "pleading",
+     "date": "2025-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e6",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2025-01-05",
+      "until": "2025-12-31"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p6",
+     "matter": "m1",
+     "engagements": [
+      "e6"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e6",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e6-letter",
+     "period": {
+      "from": "2025-01-05",
+      "until": "2025-12-31"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e6",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e6-letter",
+     "period": {
+      "from": "2025-01-05",
+      "until": "2025-12-31"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e6",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e6-complaint",
+     "period": {
+      "from": "2025-01-05",
+      "until": "2025-12-31"
+     },
+     "state": "affirmed",
+     "proceeding": "p6"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e6",
+    "proceeding": "p6",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2025-01-05",
+     "until": "2025-12-31"
+    },
+    "evidence": "e6-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e6",
+    "proceeding": "p6",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2025-01-05",
+     "until": "2025-12-31"
+    },
+    "evidence": "e6-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r6a-concluded-engagement",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r6b-concluded-engagement-in-window",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2025-06-01"
+   }
+  ]
+ },
+ "r8": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e8-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e8-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e8-notice",
+     "kind": "court-docket",
+     "date": "2026-01-06",
+     "description": "synthetic court-docket"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e8",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p8t",
+     "matter": "m1",
+     "engagements": [
+      "e8"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    },
+    {
+     "id": "p8a",
+     "matter": "m1",
+     "engagements": [
+      "e8"
+     ],
+     "stage": "appeal",
+     "forum": "state-appellate",
+     "prior": "p8t"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e8",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e8-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e8",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e8-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e8",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e8-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p8t"
+    },
+    {
+     "engagement": "e8",
+     "party": "brk-1",
+     "role": "appellee",
+     "evidence": "e8-notice",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p8a"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e8",
+    "proceeding": "p8a",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e8-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e8",
+    "proceeding": "p8a",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e8-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r8-appeal",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r9": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e9-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e9-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e9-counterclaim",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e9",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p9",
+     "matter": "m1",
+     "engagements": [
+      "e9"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e9",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e9-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e9",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e9-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e9",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e9-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p9"
+    },
+    {
+     "engagement": "e9",
+     "party": "brk-1",
+     "role": "plaintiff",
+     "evidence": "e9-counterclaim",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p9"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e9",
+    "proceeding": "p9",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e9-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e9",
+    "proceeding": "p9",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e9-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r9-counterclaim",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r10": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e10-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e10-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e10",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p10",
+     "matter": "m1",
+     "engagements": [
+      "e10"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e10",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e10-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e10",
+     "party": "owner-op",
+     "role": "client",
+     "evidence": "e10-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e10",
+     "party": "owner-op",
+     "role": "defendant",
+     "evidence": "e10-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p10"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e10",
+    "proceeding": "p10",
+    "party": "owner-op",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e10-letter",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e10",
+    "proceeding": "p10",
+    "party": "owner-op",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e10-complaint",
+    "issue": "issue-negligent-driver-hiring"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r10-person-carrier",
+    "firm": "firm-a",
+    "client_subtype": "motor-carrier",
+    "issue": "issue-negligent-driver-hiring",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r11": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e11-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e11-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e1-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "complaint filed in a different case (p1)"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e11",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p11",
+     "matter": "m1",
+     "engagements": [
+      "e11"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e11",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e11-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e11",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e11-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e11",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e11-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p11"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e11",
+    "proceeding": "p11",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e11-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e11",
+    "proceeding": "p11",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r11-cross-wired-pleading",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r12a": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e12-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e12-b-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e12-b-confirm",
+     "kind": "client-confirmation",
+     "date": "2026-01-06",
+     "description": "synthetic client-confirmation"
+    },
+    {
+     "id": "e12-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e12",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p12",
+     "matter": "m1",
+     "engagements": [
+      "e12"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e12",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e12-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e12-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e12-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p12"
+    },
+    {
+     "engagement": "e12",
+     "party": "firm-b",
+     "role": "counsel",
+     "evidence": "e12-b-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "mc-1",
+     "role": "client",
+     "evidence": "e12-b-confirm",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "mc-1",
+     "role": "defendant",
+     "evidence": "e12-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p12"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-b-confirm",
+    "firm": "firm-b",
+    "client_subtype": "motor-carrier"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-complaint",
+    "issue": "issue-negligent-driver-hiring"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r12a-other-counsel-correct",
+    "firm": "firm-b",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r12b": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e12-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e12-b-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e12-b-confirm",
+     "kind": "client-confirmation",
+     "date": "2026-01-06",
+     "description": "synthetic client-confirmation"
+    },
+    {
+     "id": "e12-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e12",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p12",
+     "matter": "m1",
+     "engagements": [
+      "e12"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e12",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e12-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e12-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e12-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p12"
+    },
+    {
+     "engagement": "e12",
+     "party": "firm-b",
+     "role": "counsel",
+     "evidence": "e12-b-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "mc-1",
+     "role": "client",
+     "evidence": "e12-b-confirm",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e12",
+     "party": "mc-1",
+     "role": "defendant",
+     "evidence": "e12-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p12"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   },
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-b-confirm",
+    "firm": "firm-b",
+    "client_subtype": "motor-carrier"
+   },
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-letter",
+    "firm": "firm-b",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   },
+   {
+    "engagement": "e12",
+    "proceeding": "p12",
+    "party": "mc-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e12-complaint",
+    "issue": "issue-negligent-driver-hiring"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r12b-other-counsel-miswired",
+    "firm": "firm-b",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r13": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e13-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e13-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e13",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p13a",
+     "matter": "m1",
+     "engagements": [
+      "e13"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    },
+    {
+     "id": "p13b",
+     "matter": "m1",
+     "engagements": [
+      "e13"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e13",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e13-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e13",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e13-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e13",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e13-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p13a"
+    },
+    {
+     "engagement": "e13",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e13-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p13b"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e13",
+    "proceeding": "p13a",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e13-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e13",
+    "proceeding": "p13b",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e13-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r13-different-proceeding",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r14a": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e1-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e1-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e1-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e1-docket",
+     "kind": "court-docket",
+     "date": "2026-01-06",
+     "description": "synthetic court-docket"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e1",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p1",
+     "matter": "m1",
+     "engagements": [
+      "e1"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e1",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e1-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e1-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-docket",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r14a-extra-field",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r14b": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e1-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e1-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e1-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e1-docket",
+     "kind": "court-docket",
+     "date": "2026-01-06",
+     "description": "synthetic court-docket"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e1",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p1",
+     "matter": "m1",
+     "engagements": [
+      "e1"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e1",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e1-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e1-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-docket",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "superseded",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r14b-superseded-state",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   }
+  ]
+ },
+ "r14c": {
+  "bundle": {
+   "version": "draft-1",
+   "synthetic": true,
+   "matters": [
+    {
+     "id": "m1",
+     "incident": "synthetic-fresh",
+     "label": "Fresh reviewer cases"
+    }
+   ],
+   "parties": [
+    {
+     "id": "firm-a",
+     "kind": "law-firm"
+    },
+    {
+     "id": "firm-b",
+     "kind": "law-firm"
+    },
+    {
+     "id": "brk-1",
+     "kind": "organization"
+    },
+    {
+     "id": "brk-2",
+     "kind": "organization"
+    },
+    {
+     "id": "mc-1",
+     "kind": "organization"
+    },
+    {
+     "id": "parent-co",
+     "kind": "organization"
+    },
+    {
+     "id": "ins-1",
+     "kind": "insurer"
+    },
+    {
+     "id": "owner-op",
+     "kind": "person"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e1-letter",
+     "kind": "engagement-letter",
+     "date": "2026-01-06",
+     "description": "synthetic engagement-letter"
+    },
+    {
+     "id": "e1-appear",
+     "kind": "appearance",
+     "date": "2026-01-06",
+     "description": "synthetic appearance"
+    },
+    {
+     "id": "e1-complaint",
+     "kind": "pleading",
+     "date": "2026-01-06",
+     "description": "synthetic pleading"
+    },
+    {
+     "id": "e1-docket",
+     "kind": "court-docket",
+     "date": "2026-01-06",
+     "description": "synthetic court-docket"
+    }
+   ],
+   "engagements": [
+    {
+     "id": "e1",
+     "matter": "m1",
+     "service": "underlying-defense",
+     "period": {
+      "from": "2026-01-05"
+     }
+    }
+   ],
+   "proceedings": [
+    {
+     "id": "p1",
+     "matter": "m1",
+     "engagements": [
+      "e1"
+     ],
+     "stage": "trial",
+     "forum": "state-trial"
+    }
+   ],
+   "roles": [
+    {
+     "engagement": "e1",
+     "party": "firm-a",
+     "role": "counsel",
+     "evidence": "e1-appear",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "client",
+     "evidence": "e1-letter",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-complaint",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    },
+    {
+     "engagement": "e1",
+     "party": "brk-1",
+     "role": "defendant",
+     "evidence": "e1-docket",
+     "period": {
+      "from": "2026-01-05"
+     },
+     "state": "affirmed",
+     "proceeding": "p1"
+    }
+   ],
+   "coverage": [],
+   "filing": [],
+   "policies": []
+  },
+  "representations": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-letter",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker"
+   }
+  ],
+  "assertions": [
+   {
+    "engagement": "e1",
+    "proceeding": "p1",
+    "party": "brk-1",
+    "state": "affirmed",
+    "period": {
+     "from": "2026-01-05"
+    },
+    "evidence": "e1-complaint",
+    "issue": "issue-negligent-carrier-selection"
+   }
+  ],
+  "queries": [
+   {
+    "id": "r14c-duplicate-query",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligent-carrier-selection",
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "r14c-duplicate-query",
+    "firm": "firm-a",
+    "client_subtype": "freight-broker",
+    "issue": "issue-negligence",
+    "as_of": "2026-04-01"
+   }
+  ]
+ }
+}

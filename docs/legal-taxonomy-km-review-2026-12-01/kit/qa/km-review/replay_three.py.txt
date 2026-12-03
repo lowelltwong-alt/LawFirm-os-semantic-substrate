@@ -1,0 +1,159 @@
+"""Replay the five checks for the three KM questions in an isolated copy.
+
+From the candidate root run:
+    python -B qa/km-review/replay_three.py --sali-owl /path/to/LMSS.owl
+
+Requires jsonschema, pypdf, and HTTPS access to the two pinned GovInfo PDFs.
+Prints the replay receipt on stdout. Exit 1 reports a failed check or changed output.
+The original candidate, frozen grades and comparison receipts are read-only.
+"""
+import argparse
+from datetime import datetime, timezone
+from hashlib import sha256
+from importlib.metadata import PackageNotFoundError, version
+import json
+import os
+from pathlib import Path
+from shutil import copy2
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+
+ROOT = Path(__file__).resolve().parents[2]
+QA = Path("qa/synthetic-readiness")
+TASKS = (
+    ("coding", "score_coding.py", "coding-results.json", True),
+    ("public", "public_search_probe.py", "public-search-results.json", True),
+    ("migration", "migration_rehearsal.py", "migration-results.json", False),
+    ("sali", "migration_sali_probe.py", "migration-sali-results.json", False),
+    ("split", "split_ruling_probe.py", "split-ruling-results.json", False),
+)
+QA_INPUTS = (
+    "coding-guide.json", "reader-a.json", "reader-b.json", "reader-a-contrast.json",
+    "reader-b-contrast.json", "coding-contrast.json", "coding-contrast-key.json",
+    "public-coverage-review.json", "federal-questions.json",
+    "inputs/provenance.json", "inputs/challenge.json", "inputs/manifest.json",
+)
+REFERENCE_INPUTS = (
+    "engagement.py", "engagement.schema.json", "evidence_anchors.py", "evidence_search.py",
+    "interop.py", "interop.schema.json", "matter_proof.py", "sali_first.py", "sali-first.profile.json",
+    "worked-matters.json", "practice-vocabulary.json", "fictional-firm-crosswalk.json",
+    "sali-alignment.proposed.json",
+)
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def fingerprint(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def stats(key, result):
+    if key == "coding":
+        return {name: {f: data[f] for f in ("records", "field_decisions", "agreed", "agreed_unknown_by_field",
+                                           "disagreements", "key_mismatches")}
+                for name, data in result.items() if name in {"public_paraphrases", "synthetic_contrasts"}}
+    if key == "public":
+        return {name: {
+            "questions": len(result[name]),
+            "answerable": sum(bool(q["expected_usable"]) for q in result[name]),
+            "first_usable": sum(q["first_is_usable"] for q in result[name]),
+            "unanswerable_but_returned_a_lead": sum(q["displayed_with_no_usable_answer"] for q in result[name]),
+        } for name in ("full_text_federal", "coverage_paraphrases")}
+    if key == "migration":
+        return {k: result[k] for k in ("distinct_code_strings", "dictionary_sizes", "assignments",
+                                       "derived_statuses_original", "withdrawal_changed_target_sets",
+                                       "projection_digests_before_withdrawn_restored")}
+    if key == "sali":
+        return {k: result[k] for k in ("tested_source_assignments", "admitted_proposals", "additional_rejection_checks")}
+    return {"checks_per_scenario": result["checks_per_scenario"], "scenarios": 2,
+            "answers_changed": result["answers_changed"]}
+
+
+def run_check(candidate, config, owl):
+    key, script, receipt, writes_file = config
+    args = [sys.executable, "-B", (QA / script).as_posix()]
+    display = ["python", *args[1:]]
+    if key == "sali":
+        args += ["--sali-owl", str(owl)]
+        display += ["--sali-owl", "../supplied/LMSS.owl"]
+    record = {"command_argv": display, "started_utc": now(), "working_directory": "isolated candidate copy",
+              "frozen_receipt": (QA / receipt).as_posix(), "passed": False}
+    env = os.environ.copy()
+    env.pop("PYTHONPATH", None)
+    try:
+        run = subprocess.run(args, cwd=candidate, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                             timeout=120, check=False)
+        record["exit_code"] = run.returncode
+        record["saved_sha256"] = fingerprint(ROOT / QA / receipt)
+        if run.returncode:
+            record["error"] = run.stderr.decode("utf-8", "replace")[-1500:]
+            return record
+        output = (candidate / QA / receipt).read_bytes() if writes_file else run.stdout
+        actual = json.loads(output.decode("utf-8-sig"))
+        expected = json.loads((ROOT / QA / receipt).read_bytes().decode("utf-8-sig"))
+        record.update(replay_sha256=sha256(output).hexdigest(), parsed_json_equal=(actual == expected),
+                      counts=stats(key, actual), passed=(actual == expected))
+        if key == "public":
+            record["documents"] = actual["documents"]
+        if key == "sali":
+            record["pin"] = actual["pin"]
+    except (OSError, ValueError, subprocess.TimeoutExpired) as error:
+        record["error"] = str(error)
+    finally:
+        record["finished_utc"] = now()
+    return record
+
+
+def replay(owl):
+    receipt = {"started_utc": now(), "scope": "Frozen coding, public retrieval, split-ruling evidence, and fictional migration with SALI proposals.",
+               "driver_sha256": fingerprint(Path(__file__)), "copied_inputs_sha256": {}, "checks": {},
+               "external_dependencies": "Separately supplied pinned LMSS v2.0.0 OWL, Python with jsonschema and pypdf, and HTTPS access to two official GovInfo PDFs. No sibling checkout is required.",
+               "limits": ["Reader votes and the synthetic contrast key were rescored; these are not newly recruited readers or attorney adjudication.",
+                          "The public search check ranks two federal PDFs and two reviewer paraphrases in separate development panels.",
+                          "The split-ruling proof relies on reviewed synthetic assertions. The migration covers a fictional codebook and proposed external concepts."]}
+    packages = {}
+    for package in ("jsonschema", "pypdf"):
+        try:
+            packages[package] = version(package)
+        except PackageNotFoundError:
+            packages[package] = None
+    receipt["runtime"] = {"python": sys.version, **packages}
+    with TemporaryDirectory(prefix="km-replay-") as temp:
+        top = Path(temp)
+        candidate = top / "candidate"
+        files = [QA / t[1] for t in TASKS] + [QA / n for n in QA_INPUTS]
+        files += [Path("reference") / f for f in REFERENCE_INPUTS]
+        for rel in files:
+            dest = candidate / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            copy2(ROOT / rel, dest)
+            receipt["copied_inputs_sha256"][rel.as_posix()] = fingerprint(dest)
+        provenance = json.loads((candidate / QA / "inputs/provenance.json").read_text(encoding="utf-8"))
+        for name, source in provenance["inputs"].items():
+            if fingerprint(candidate / QA / "inputs" / name) != source["sha256"]:
+                raise ValueError(f"packaged public input digest differs: {name}")
+        supplied = top / "supplied" / "LMSS.owl"
+        supplied.parent.mkdir()
+        copy2(owl, supplied)
+        receipt["supplied_owl_sha256"] = fingerprint(supplied)
+        receipt["isolation"] = "Only listed package inputs and the supplied OWL were staged. Previously saved outputs remained outside the temporary tree."
+        for config in TASKS:
+            receipt["checks"][config[0]] = run_check(candidate, config, supplied)
+    receipt["all_passed"] = all(r["passed"] for r in receipt["checks"].values())
+    receipt["finished_utc"] = now()
+    return receipt
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    try:
+        result = replay(parser.parse_args().sali_owl.resolve())
+    except (OSError, ValueError) as error:
+        result = {"finished_utc": now(), "all_passed": False, "setup_error": str(error)}
+    print(json.dumps(result, indent=2))
+    raise SystemExit(0 if result["all_passed"] else 1)

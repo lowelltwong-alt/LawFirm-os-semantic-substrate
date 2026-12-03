@@ -1,0 +1,34 @@
+{
+  "Q1": {
+    "supported": [
+      "R8Q2"
+    ],
+    "explanation": "Insurer denial and declaratory duty-to-defend ruling; indemnity is not determined in this excerpt. P3D5 involves insurer disclosure in compensation, not a duty-to-defend coverage determination."
+  },
+  "Q2": {
+    "supported": [
+      "K4M7"
+    ],
+    "explanation": "Passage expressly says counsel appeared for defendants; insurer engagement is unknown. Other passages do not themselves establish counsel appearances, though the full opinions may."
+  },
+  "Q3": {
+    "supported": [
+      "K4M7",
+      "T9B3",
+      "V2J8"
+    ],
+    "explanation": "Motor collision, premises injury and medical malpractice claims are torts; absence of an established insurance dispute in the passages is not proof no insurance exists."
+  },
+  "Q4": {
+    "supported": [
+      "P3D5"
+    ],
+    "explanation": "Agency reconsideration addresses disclosure and returns matter; it is not a new benefits award."
+  },
+  "Q5": {
+    "supported": [
+      "H6N1"
+    ],
+    "explanation": "Commercial nondelivery and refund contract claim; not a coverage ruling."
+  }
+}

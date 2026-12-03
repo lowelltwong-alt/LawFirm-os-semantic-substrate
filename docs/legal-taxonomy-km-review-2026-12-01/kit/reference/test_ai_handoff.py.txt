@@ -1,0 +1,76 @@
+import copy
+import unittest
+from ai_handoff import HandoffSession, digest, from_jsonl, generated_text, retrieve, to_jsonl
+
+NOW = '2026-01-01'
+def source(id='one', **changes):
+    row = {'namespace': 'fixture', 'id': id, 'version': '1', 'locator': 'fixture://' + id,
+           'text': 'A fictional deposition occurred.', 'access': 'authorized', 'state': 'active',
+           'effective': '2024-01-01', 'observed': '2024-01-02', 'until': None,
+           'permission_from': '2025-01-01', 'permission_until': '2027-01-01'}
+    row.update(changes); row['sha256'] = digest(row['text']); return row
+
+def result():
+    return {'status': 'candidates', 'mode': 'discovery', 'as_of': '2024-12-31', 'known_by': '2024-12-31',
+            'scope': {'proceeding': 'Example'}, 'matches': [{'id': 'one', 'score': 1.25,
+            'secret_text': 'DO NOT EXPORT', 'typed_proof': {'status': 'verified', 'engagement': 'e',
+            'proceeding': 'p', 'op': 'AND', 'subject': 's', 'requirements': [{'requirement':
+            {'type': 'document', 'subject': 's', 'resource': 'r', 'key': 'k', 'value': 'v', 'secret': 'DO NOT EXPORT'},
+            'status': 'evidenced', 'evidence': []}]}}], 'secret': 'DO NOT EXPORT'}
+
+class HandoffTests(unittest.TestCase):
+    def setUp(self):
+        self.src = source(); self.session = HandoffSession('Exact query?', result(), [self.src], 'fixture', now=NOW)
+        self.h = self.session.export([self.src], now=NOW); self.identity = self.h['hits'][0]['source']
+    def test_replay_and_citation(self):
+        replay = from_jsonl(to_jsonl(self.h)); self.assertEqual(self.h, replay)
+        self.assertNotIn('DO NOT EXPORT', str(replay)); self.assertEqual(replay['hits'][0]['status'], 'lead')
+        self.assertEqual(replay['hits'][0]['result']['typed_proof']['status'], 'verified')
+        one = self.session.select(self.h, [self.identity], [self.src], now=NOW)
+        two = self.session.select(replay, [self.identity], [self.src], now=NOW)
+        a = self.session.cite(one, self.identity, 2, 11, [self.src], now=NOW)
+        b = self.session.cite(two, self.identity, 2, 11, [self.src], now=NOW)
+        self.assertEqual(a, b); self.assertNotIn('quote', a)
+        self.assertEqual(generated_text('claim', [a])['status'], 'unverified')
+    def test_forgery_and_unselected(self):
+        forged = copy.deepcopy(self.h); forged['query'] = 'changed'
+        with self.assertRaises(ValueError): self.session.select(forged, [self.identity], [self.src], now=NOW)
+        with self.assertRaises(ValueError): self.session.cite(object(), self.identity, 0, 1, [self.src], now=NOW)
+        empty = self.session.select(self.h, [], [self.src], now=NOW)
+        with self.assertRaises(ValueError): self.session.cite(empty, self.identity, 0, 1, [self.src], now=NOW)
+    def test_current_authority_and_versions(self):
+        handle = self.session.select(self.h, [self.identity], [self.src], now=NOW)
+        for change in ({'access':'restricted'}, {'state':'revoked'}, {'state':'superseded'}, {'version':'2'},
+                       {'text':'new version'}, {'permission_until':NOW}, {'permission_from':'2027-01-01'},
+                       {'until':'2024-12-31'}):
+            with self.subTest(change=change):
+                current = source(**change)
+                with self.assertRaises(ValueError): self.session.select(self.h, [self.identity], [current], now=NOW)
+                with self.assertRaises(ValueError): self.session.cite(handle, self.identity, 0, 1, [current], now=NOW)
+    def test_secondary_proof_and_representation_dependencies(self):
+        from evidence_anchors import anchor_text
+        secondary = source('two')
+        anchor = anchor_text(source_id='two', text=secondary['text'], quote='fictional')
+        r = result()
+        r['matches'][0]['representation_evidence'] = [anchor]
+        r['matches'][0]['typed_proof']['requirements'][0]['evidence'] = [
+            {'source_id': 'two', 'source_version': '1', 'anchor': anchor, 'assertion': {}, 'assertion_status': 'affirmed'}]
+        session = HandoffSession('query', r, [self.src, secondary], 'fixture', now=NOW)
+        handoff = session.export([self.src, secondary], now=NOW)
+        identity = handoff['hits'][0]['source']
+        handle = session.select(handoff, [identity], [self.src, secondary], now=NOW)
+        for change in ({'state': 'revoked'}, {'version': '2'}, {'permission_until': NOW}, {'text': 'different bytes'}):
+            with self.subTest(change=change):
+                changed = source('two', **change)
+                with self.assertRaises(ValueError): session.export([self.src, changed], now=NOW)
+                with self.assertRaises(ValueError): session.select(handoff, [identity], [self.src, changed], now=NOW)
+                with self.assertRaises(ValueError): session.cite(handle, identity, 0, 1, [self.src, changed], now=NOW)
+        forged = copy.deepcopy(r)
+        forged['matches'][0]['representation_evidence'][0]['span_id'] = 'forged'
+        with self.assertRaises(ValueError): HandoffSession('query', forged, [self.src, secondary], 'fixture', now=NOW)
+
+    def test_bad_digest(self):
+        bad = source(); bad['text'] += 'x'
+        with self.assertRaises(ValueError): retrieve('q', result(), [bad], 'fixture', now=NOW)
+
+if __name__ == '__main__': unittest.main()

@@ -1,0 +1,44 @@
+import copy
+import json
+from pathlib import Path
+import unittest
+from matter_discovery import discover
+from matter_proof import MatterProof
+
+FIXTURE = json.loads(Path(__file__).with_name('matter-discovery-example.json').read_text(encoding='utf-8'))
+
+class DiscoveryTests(unittest.TestCase):
+    def setUp(self):
+        self.cases = copy.deepcopy(FIXTURE['cases'])
+        self.request = copy.deepcopy(FIXTURE['request'])
+
+    def test_discovery_with_scoped_reviewed_identity(self):
+        matches = discover(self.cases, self.request)['matches']
+        self.assertEqual([(m['subject'], m['display']) for m in matches], [('lawyer-maya', 'Maya Chen')])
+        self.assertEqual(matches[0]['bindings']['$client'], 'client-northstar')
+        self.assertTrue(all(r['evidence'] for r in matches[0]['proof']['requirements']))
+        self.request['firm'] = 'unknown-firm'
+        self.assertEqual(discover(self.cases, self.request)['matches'], [])
+
+    def test_access_and_temporal_boundaries(self):
+        self.cases[0]['access'] = 'restricted'
+        self.assertEqual(discover(self.cases, self.request)['matches'], [])
+        self.cases[0]['access'] = 'public-synthetic'
+        self.request['known_by'] = '2026-01-01'
+        self.assertEqual(discover(self.cases, self.request)['matches'], [])
+
+    def test_motion_binding_does_not_cross_resources(self):
+        row = self.cases[0]
+        for resource, key, value in [('motion-one','issue','overtime'), ('motion-two','outcome','won')]:
+            text = f'Maya Chen {resource} {key} {value}.'
+            row['text'] += ' ' + text
+            row['assertions'].append({'type':'motion_outcome','subject':'lawyer-maya','resource':resource,'key':key,'value':value,'status':'affirmed','review':'reviewed','source_version':'v1','quote':text,'surfaces':{'subject':'Maya Chen','resource':resource,'key':key,'value':value}})
+        self.request['criteria'] += [{'type':'motion_outcome','resource':'$motion','key':'issue','value':'overtime'}, {'type':'motion_outcome','resource':'$motion','key':'outcome','value':'won'}]
+        self.assertEqual(discover(self.cases, self.request)['matches'], [])
+
+    def test_duplicate_identity_version_rejected(self):
+        self.cases.append(copy.deepcopy(self.cases[0]))
+        with self.assertRaises(ValueError):
+            MatterProof(self.cases)
+
+if __name__ == '__main__': unittest.main()

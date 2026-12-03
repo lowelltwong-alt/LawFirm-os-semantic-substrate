@@ -1,0 +1,74 @@
+[
+  {
+    "group_id": 40,
+    "group_name": "Tort & Catastrophic Liability",
+    "intent": "routine",
+    "query_id": "q413cefc",
+    "query": "Find a corporate defendant's premises-liability case involving a serious guest injury.",
+    "matter_id": "m50383ba",
+    "matter": "A hotel guest alleges a broken balcony rail caused a fall and permanent spinal injuries; the hotel denies notice of a defect.",
+    "native_tags": [
+      "practice-tort",
+      "issue-negligence",
+      "issue-premises-condition",
+      "practice-premises"
+    ],
+    "tag_source": "../../record-tags.json",
+    "location": {
+      "location_id": "census2020:place:1221850",
+      "jurisdiction": "FL",
+      "level": "incorporated_municipality",
+      "name": "Fanning Springs city",
+      "parent_id": "",
+      "source_url": "https://www2.census.gov/geo/docs/reference/codes2020/national_place2020.txt"
+    },
+    "interpretation": "hypothetical overlay; neither relevance nor location is a labeled matter fact"
+  },
+  {
+    "group_id": 74,
+    "group_name": "Transportation",
+    "intent": "unusual",
+    "query_id": "q6984304",
+    "query": "Find a shipper's carrier-selection case where it allegedly ignored prior safety violations before tendering freight.",
+    "matter_id": "m017d7d8",
+    "matter": "A motor carrier and its driver defend a highway collision suit involving a commercial tractor-trailer and multiple injuries.",
+    "native_tags": [
+      "practice-transport",
+      "practice-tort"
+    ],
+    "tag_source": "../../record-tags.json",
+    "location": {
+      "location_id": "census2020:place:1221850",
+      "jurisdiction": "FL",
+      "level": "incorporated_municipality",
+      "name": "Fanning Springs city",
+      "parent_id": "",
+      "source_url": "https://www2.census.gov/geo/docs/reference/codes2020/national_place2020.txt"
+    },
+    "interpretation": "hypothetical overlay; neither relevance nor location is a labeled matter fact"
+  },
+  {
+    "group_id": 36,
+    "group_name": "Insurance Coverage & Extra-Contractual Liability",
+    "intent": "confusable",
+    "query_id": "qfc3cb5d",
+    "query": "Find work advising an insurer on a coverage dispute, not defending the insured's underlying tort case.",
+    "matter_id": "m6d36b2b",
+    "matter": "A liability insurer asks counsel whether allegations in a restaurant injury complaint trigger a duty to defend its insured.",
+    "native_tags": [
+      "practice-insurance",
+      "practice-coverage",
+      "issue-duty-defend"
+    ],
+    "tag_source": "../../record-tags.json",
+    "location": {
+      "location_id": "census2020:place:1221850",
+      "jurisdiction": "FL",
+      "level": "incorporated_municipality",
+      "name": "Fanning Springs city",
+      "parent_id": "",
+      "source_url": "https://www2.census.gov/geo/docs/reference/codes2020/national_place2020.txt"
+    },
+    "interpretation": "hypothetical overlay; neither relevance nor location is a labeled matter fact"
+  }
+]

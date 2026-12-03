@@ -1,0 +1,83 @@
+"""Regression controls for safe discovery and complete text accounting."""
+from copy import deepcopy
+import os
+import subprocess
+import sys
+from pathlib import Path
+import unittest
+
+from evidence_search import EvidenceSearch
+from test_evidence_search import record
+
+
+class DiscoveryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.owl = Path(os.environ['LAWFIRM_TAXONOMY_SALI_OWL'])
+        cls.cases = [record('first', 'Tort Trial', 'affirmed'),
+                     record('denied', 'Coverage Trial', 'denied'),
+                     record('hidden', 'Private Arbitration', 'affirmed', access='restricted')]
+        cls.cases[0]['text'] += ' We defended employers against unpaid overtime.'
+        cls.engine = EvidenceSearch(cls.owl, cls.cases)
+
+    def query(self, question, **options):
+        return self.engine.search(question, as_of='2026-06-20', known_by='2026-06-20', **options)
+
+    def test_discovery_is_a_lead_and_firm_scope_is_explicit(self):
+        result = self.query('Have we defended employers?', mode='discovery')
+        self.assertTrue(result['matches'])
+        self.assertTrue(all(x['status'] == 'lead' for x in result['matches']))
+        self.assertIsNone(result['scope']['firm'])
+        scoped = self.query('deposition transcript', mode='discovery', firm='Firm Atlas')
+        self.assertEqual(['first'], [x['id'] for x in scoped['matches']])
+        self.assertEqual([], self.query('deposition transcript', mode='discovery', firm='Unknown')['matches'])
+        self.assertNotIn('hidden', str(result))
+
+    def test_unknown_constraints_never_certify(self):
+        for suffix in ('at an apartment complex', 'during a cancelled hearing',
+                       'where Firm Atlas represented Client Shore and Client Bay'):
+            result = self.query('Find a deposition transcript ' + suffix)
+            self.assertNotEqual('evidence-backed-fixture-match', result['status'])
+            self.assertEqual([], result['matches'])
+
+    def test_deferral_explains_filing_scope_and_keeps_visibility_dates_separate(self):
+        question = 'Find a deposition transcript filed in Nevada before 2020'
+        answer = self.query(question)
+        self.assertEqual([], answer['matches'])
+        self.assertNotIn(question, answer['reason'])
+        self.assertEqual({'unsupported_filing_forum', 'unsupported_filing_date'}, set(answer['reason_codes']))
+        other = self.query('Find a deposition transcript about a contested lien observed by end of 2020')
+        self.assertEqual(['unsupported_qualifier'], other['reason_codes'])
+        self.assertEqual('2020-12-31', other['known_by'])
+
+    def test_quote_must_support_concept_and_role_names(self):
+        rows = deepcopy(self.cases[:1])
+        rows[0]['text'] += ' The carrier paid defense invoices.'
+        rows[0]['tags'][0]['quote'] = 'The carrier paid defense invoices.'
+        engine = EvidenceSearch(self.owl, rows)
+        result = engine.search('deposition transcript', as_of='2026-06-20', known_by='2026-06-20')
+        self.assertEqual([], result['matches'])
+        rows[0]['representation'][0]['quote'] = 'The carrier paid defense invoices.'
+        engine = EvidenceSearch(self.owl, rows)
+        result = engine.search('deposition transcript', as_of='2026-06-20', known_by='2026-06-20',
+                               mode='discovery', firm='Firm Atlas')
+        self.assertEqual([], result['matches'])
+
+    def test_cli_help_registers_options_once(self):
+        completed = subprocess.run([sys.executable, str(Path(__file__).with_name('evidence_search.py')), '--help'],
+                                   capture_output=True, text=True)
+        self.assertEqual(0, completed.returncode, completed.stderr)
+
+    def test_role_direction_exclusion_and_boilerplate(self):
+        self.assertEqual('unavailable', self.query('deposition transcript where Client Shore represented Firm Atlas',
+                                                  mode='discovery')['status'])
+        self.assertEqual('unavailable', self.query('deposition transcript excluding Tort Trial', mode='discovery')['status'])
+        self.assertEqual([], self.query('Who has worked on cases?', mode='discovery')['matches'])
+
+    def test_typed_request_requires_separate_explicit_scope(self):
+        with self.assertRaises(ValueError):
+            self.query('deposition transcript', mode='discovery', requirements={'op': 'AND'})
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,77 @@
+"""Read-only graph roundtrip and SHACL checks for the held-out-independent hotel example."""
+from argparse import ArgumentParser
+import json
+from pathlib import Path
+import sys
+
+from pyshacl import validate
+from rdflib import Graph, RDF
+from rdflib.compare import isomorphic
+from rdflib.namespace import PROV
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "reference"))
+from evidence_search import EvidenceSearch
+from search_graph import EX, project
+from test_evidence_search import record
+
+
+SHAPES = """
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ex: <urn:lawfirm-os:example:anchored-search:v1:> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+ex:ProofShape a sh:NodeShape ;
+    sh:targetClass ex:TermAssignment, ex:Representation, ex:SourceFact ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class ex:SourceSpan ] .
+ex:SpanShape a sh:NodeShape ;
+    sh:targetClass ex:SourceSpan ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class ex:SourceRevision ] ;
+    sh:property [ sh:path ex:quoteSHA256 ; sh:minCount 1 ; sh:pattern "^[0-9a-f]{64}$" ] .
+ex:RevisionShape a sh:NodeShape ;
+    sh:targetClass ex:SourceRevision ;
+    sh:property [ sh:path ex:sourceSHA256 ; sh:minCount 1 ; sh:pattern "^[0-9a-f]{64}$" ] .
+"""
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl", required=True, type=Path)
+    args = parser.parse_args()
+    cases = [record("hotel-transcript", "Tort Trial", "affirmed"),
+             record("coverage-event", "Coverage Trial", "denied", event=True)]
+    engine = EvidenceSearch(args.sali_owl, cases)
+    question = "Find a deposition transcript in Tort Trial where Firm Atlas represented Client Shore."
+    result = engine.search(question, as_of="2026-06-20", known_by="2026-06-20")
+    graph = project(result)
+    for fmt in ("turtle", "json-ld"):
+        replay = Graph().parse(data=graph.serialize(format=fmt), format=fmt)
+        assert isomorphic(graph, replay), f"{fmt} roundtrip lost evidence"
+    shapes = Graph().parse(data=SHAPES, format="turtle")
+    assert validate(graph, shacl_graph=shapes, inference="none")[0]
+    assert not any(cases[0]["text"] in str(s) for s in graph.all_nodes())
+    assert len(list(graph.subjects(RDF.type, EX.ScopedResult))) == 1
+    assert len(list(graph.subjects(RDF.type, EX.Representation))) == 1
+    assert len(list(graph.subjects(RDF.type, EX.SourceSpan))) == 2
+    historical = engine.search(question, as_of="2026-06-20", known_by="2026-06-04")
+    assert not list(project(historical).subjects(RDF.type, EX.ScopedResult))
+    spans = list(graph.subjects(RDF.type, EX.SourceSpan))
+    graph.remove((spans[0], PROV.wasDerivedFrom, None))
+    assert not validate(graph, shacl_graph=shapes, inference="none")[0]
+    cases[0]["text"] += " Fire pump calibration."
+    cases[0]["tags"].append({"facet": "subject", "label": "fire pump calibration", "quote": "Fire pump calibration"})
+    facts_engine = EvidenceSearch(args.sali_owl, cases)
+    facts_result = facts_engine.search("Find fire pump calibration", as_of="2026-06-20", known_by="2026-06-20")
+    facts_graph = project(facts_result)
+    assert list(facts_graph.subjects(RDF.type, EX.SourceFact))
+    assert not list(facts_graph.subjects(RDF.type, EX.TermAssignment))
+    assert validate(facts_graph, shacl_graph=shapes, inference="none")[0]
+    assert all("fire pump calibration" not in str(value).casefold() for value in facts_graph.all_nodes())
+    assert list(facts_graph.objects(None, EX.labelSHA256))
+
+    print(json.dumps({"roundtrips": ["turtle", "json-ld"], "shacl_clean": True,
+                      "orphan_span_rejected": True, "two_anchored_spans": True,
+                      "fact_export_without_fabricated_sali_iri": True, "full_source_text_excluded": True, "earlier_snapshot_withheld": True}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

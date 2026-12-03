@@ -1,0 +1,210 @@
+"""Compare base, preview and proposal vocabularies on the sealed holdout.
+
+Usage: python -E -B compare.py <REF package dir> <OUT dir>
+
+Retrieval for every AND-set goes through Codex's own optional_depth.option.retrieve and
+interop.Vocabulary. This script adds only what the holdout rules declare: OR unions, term
+fallback into smaller vocabularies, and role filters at three schema levels.
+"""
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+REF, OUT = Path(sys.argv[1]), Path(sys.argv[2])
+sys.path.insert(0, str(REF))
+from interop import Vocabulary  # noqa: E402
+from optional_depth.option import load_vocabulary, retrieve  # noqa: E402
+
+SCHEMAS = ("tags-only", "base-roles", "proposed-schema")
+BASE_ROLE_KEYS = {"client_kind", "client_kind_not", "payer_kind"}
+# The sealed fixture names vocabularies by size; the harness names them by role.
+FALLBACK_NAMES = {"base22": "base", "preview47": "preview", "proposal63": "proposal"}
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def verify_seal():
+    seal = load(OUT / "fixtures" / "SEAL.json")
+    changed = [p for p, digest in seal["sha256"].items()
+               if hashlib.sha256((OUT / p).read_bytes()).hexdigest() != digest]
+    if changed:
+        raise SystemExit(f"sealed files changed since {seal['sealed_at_utc']}: {changed}")
+    return seal["sealed_at_utc"]
+
+
+def normalize_fallback(raw):
+    """Fail closed on a fallback that names a vocabulary the harness does not run."""
+    out = {}
+    for term, by_vocab in raw.items():
+        for name, alt in by_vocab.items():
+            if name not in FALLBACK_NAMES:
+                raise SystemExit(f"fallback for {term} names unknown vocabulary {name}")
+            out.setdefault(term, {})[FALLBACK_NAMES[name]] = alt
+    return out
+
+
+class Mapper:
+    """Map a proposal-vocabulary term into vocabulary `name` per the sealed fallback rule."""
+
+    def __init__(self, proposal, model, name, fallback):
+        self.p, self.m, self.name, self.fallback = proposal, model, name, fallback
+
+    def term(self, t):
+        if t in self.m.concepts:
+            return t
+        alt = self.fallback.get(t, {}).get(self.name)
+        if alt in self.m.concepts:
+            return alt
+        return next((a for a in self.p.ancestors(t) if a in self.m.concepts), None)
+
+    def tags(self, terms):
+        return sorted({x for x in map(self.term, terms) if x})
+
+
+def role_ok(facts, roles, schema, mapper, model):
+    """True, False, or None when the configuration can evaluate a constraint but roles are unknown."""
+    active = {k: v for k, v in roles.items() if schema == "proposed-schema" or k in BASE_ROLE_KEYS}
+    if not active:
+        return True
+    if not facts.get("roles_known"):
+        return None
+    kinds = [c["kind"] for c in facts.get("clients", [])]
+    subtypes = [c.get("subtype") for c in facts.get("clients", [])]
+    checks = {
+        "client_kind": lambda v: v in kinds,
+        "client_kind_not": lambda v: v not in kinds,
+        "payer_kind": lambda v: v in facts.get("payers", []),
+        "client_subtype": lambda v: v in subtypes,
+        "asserted_against_client": lambda v: any(
+            a["against"] == "client" and mapper.term(a["issue"]) is not None and mapper.term(v) is not None
+            and (mapper.term(v) == mapper.term(a["issue"]) or mapper.term(v) in set(model.ancestors(mapper.term(a["issue"]))))
+            for a in facts.get("assertions", [])),
+    }
+    return all(checks[k](v) for k, v in active.items())
+
+
+def run_query(q, record_tags, records, schema, mapper, model):
+    roles = q.get("roles", {})
+    sets = q["any_of"] if (q["any_of"] or schema != "tags-only") else q.get("tag_proxy", [])
+    if schema == "tags-only" and roles and q["any_of"]:
+        pass  # roles silently unavailable; tag sets alone
+    mapped = [mapper.tags(s) for s in sets]
+    mapped = [s for s in mapped if s]
+    role_evaluable = schema != "tags-only" and any(schema == "proposed-schema" or k in BASE_ROLE_KEYS for k in roles)
+    if sets and not mapped:
+        return {"expressible": False, "returned": [], "withheld_unknown_roles": []}
+    if not sets and not role_evaluable:
+        return {"expressible": False, "returned": [], "withheld_unknown_roles": []}
+    if mapped:
+        rows = [{"id": rid, "terms": tags} for rid, tags in record_tags.items()]
+        qs = [{"id": f"{q['id']}#{i}", "terms": s} for i, s in enumerate(mapped)]
+        answers, _ = retrieve(model, rows, qs)
+        candidates = sorted(set().union(*map(set, answers.values())))
+    else:
+        candidates = sorted(record_tags)
+    returned, withheld = [], []
+    for rid in candidates:
+        ok = role_ok(records[rid]["facts"], roles, schema, mapper, model) if schema != "tags-only" else True
+        if ok is None:
+            withheld.append(rid)
+        elif ok:
+            returned.append(rid)
+    return {"expressible": True, "mapped_any_of": mapped, "returned": returned, "withheld_unknown_roles": withheld}
+
+
+def score(q, res):
+    rel, unk, ret = set(q["relevant"]), set(q["unknown"]), set(res["returned"])
+    return {"hits": sorted(ret & rel), "missed": sorted(rel - ret), "false_inclusions": sorted(ret - rel - unk),
+            "unknown_returned": sorted(ret & unk)}
+
+
+def totals(rows):
+    t = {"queries": len(rows), "expressible": 0, "exact": 0, "relevant": 0, "hits": 0, "false_inclusions": 0,
+         "unknown_returned": 0, "withheld_unknown_roles": 0}
+    for r in rows:
+        t["expressible"] += r["expressible"]
+        t["exact"] += r["expressible"] and not r["missed"] and not r["false_inclusions"]
+        t["relevant"] += len(r["hits"]) + len(r["missed"])
+        t["hits"] += len(r["hits"])
+        t["false_inclusions"] += len(r["false_inclusions"])
+        t["unknown_returned"] += len(r["unknown_returned"])
+        t["withheld_unknown_roles"] += len(r["withheld_unknown_roles"])
+    t["recall"] = round(t["hits"] / t["relevant"], 3) if t["relevant"] else None
+    ret = t["hits"] + t["false_inclusions"]
+    t["precision"] = round(t["hits"] / ret, 3) if ret else None
+    return t
+
+
+def label_agreement(gold_tags, labels, model):
+    """Tag-level agreement after ancestor expansion, plus exact per-record match."""
+    tp = fp = fn = exact = 0
+    diffs = {}
+    for rid, gold in gold_tags.items():
+        expand = lambda ts: set(ts).union(*[set(model.ancestors(t)) for t in ts]) if ts else set()
+        g, lab = expand(gold), expand([t for t in labels.get(rid, []) if t in model.concepts])
+        tp, fp, fn = tp + len(g & lab), fp + len(lab - g), fn + len(g - lab)
+        exact += g == lab
+        if g != lab:
+            diffs[rid] = {"gold_only": sorted(g - lab), "label_only": sorted(lab - g)}
+    return {"records": len(gold_tags), "exact_records": exact,
+            "tag_precision": round(tp / (tp + fp), 3) if tp + fp else None,
+            "tag_recall": round(tp / (tp + fn), 3) if tp + fn else None, "differences": diffs}
+
+
+def main():
+    sealed_at = verify_seal()
+    fx = load(OUT / "fixtures" / "holdout-v1.json")
+    fallback = normalize_fallback(fx.get("fallback", {}))
+    key = load(OUT / "fixtures" / "label-key.json")
+    vocabs = {"base": load_vocabulary(False), "preview": load_vocabulary(True),
+              "proposal": load(OUT / "proposal" / "kmr-composed-vocabulary.json")}
+    models = {k: Vocabulary(v) for k, v in vocabs.items()}
+    records = {r["id"]: r for r in fx["records"]}
+    sources = {"supplied-gold": None}
+    for name in vocabs:
+        path = OUT / "labeling" / "outputs" / f"labels-{name}.json"
+        if path.exists():
+            raw = load(path)["labels"]
+            sources[f"blind-{name}"] = (name, {key[o]: tags for o, tags in raw.items() if o in key})
+    label_files = sorted((OUT / "labeling" / "outputs").glob("labels-*.json"))
+    out = {"fixture": fx["fixture_id"], "seal_verified": sealed_at, "fallback_applied": fallback,
+           "label_sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in label_files},
+           "configs": [], "label_agreement": {}, "unmapped_label_terms": {}}
+    for vname, model in models.items():
+        mapper = Mapper(models["proposal"], model, vname, fallback)
+        gold_tags = {rid: mapper.tags(r["gold"]) for rid, r in records.items()}
+        for sname, src in sources.items():
+            if src is None:
+                tags = gold_tags
+            elif src[0] == vname:
+                tags = {rid: src[1].get(rid, []) for rid in records}
+                bad = sorted({t for ts in tags.values() for t in ts if t not in model.concepts})
+                out["unmapped_label_terms"][sname] = bad
+                tags = {rid: [t for t in ts if t in model.concepts] for rid, ts in tags.items()}
+                out["label_agreement"][sname] = label_agreement(gold_tags, tags, model)
+            else:
+                continue
+            for schema in SCHEMAS:
+                rows = []
+                for q in fx["queries"]:
+                    res = run_query(q, tags, records, schema, mapper, model)
+                    rows.append({"query": q["id"], "contrast": q["contrast"], **res, **score(q, res)})
+                out["configs"].append({"vocabulary": vname, "tag_source": sname, "schema": schema,
+                                       "totals": totals(rows), "queries": rows})
+    dest = OUT / "results"
+    dest.mkdir(exist_ok=True)
+    (dest / "compare-results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    for c in out["configs"]:
+        t = c["totals"]
+        print(f"{c['vocabulary']:9}{c['tag_source']:15}{c['schema']:16}expr {t['expressible']:2}/30 exact {t['exact']:2} "
+              f"hits {t['hits']:3}/{t['relevant']} FI {t['false_inclusions']:3} unkRet {t['unknown_returned']} "
+              f"withheld {t['withheld_unknown_roles']} P {t['precision']} R {t['recall']}")
+    for s, a in out["label_agreement"].items():
+        print(s, {k: v for k, v in a.items() if k != "differences"}, "unmapped", out["unmapped_label_terms"][s])
+
+
+if __name__ == "__main__":
+    main()

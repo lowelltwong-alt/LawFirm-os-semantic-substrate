@@ -1,0 +1,17 @@
+{
+  "provenance": "Model-authored synthetic evaluation data; not authored or reviewed by an attorney.",
+  "method": "Thirty separately specified legal subject and event scenarios; three synthetic records and four manually specified query intents per family. Judgments cover only the three records in each query family; all other query-record pairs are unjudged. Each family includes an affirmed representation, an explicit denial, and a separately represented client with a later observed date and different event.",
+  "counts": {
+    "families": 30,
+    "cases": 90,
+    "queries": 120,
+    "judged_pairs": 360,
+    "relevant": 210,
+    "nonrelevant": 150,
+    "uncertain": 0
+  },
+  "sha256": {
+    "inputs.json": "0b6dd37fc2ae189e75e209c00b066c35ada5fa6e7b8b45f2e8ca6d019d6a4aef",
+    "judgments.json": "3f0670d36d9b814f7e2bac32e30a967aeb8b723969147bca3fc8a8b6d11b44d9"
+  }
+}

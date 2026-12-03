@@ -1,0 +1,272 @@
+"""Run the Claude reviewer's fresh depth.3 cases against a scratch copy (pass its slice root)."""
+import copy
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(sys.argv[1]).resolve()
+OUT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from engagement import SCHEMA  # noqa: E402
+from interop import Vocabulary  # noqa: E402
+from optional_depth.option import load_vocabulary  # noqa: E402
+from optional_depth.role_search import search  # noqa: E402
+from optional_depth.evaluate import compare  # noqa: E402
+
+MODEL = Vocabulary(load_vocabulary(True))
+APPEAL_FORUM = "state-appellate"  # forum is a free id in engagement.schema.json
+CS, NEG = "issue-negligent-carrier-selection", "issue-negligence"
+HIRE, RET = "issue-negligent-driver-hiring", "issue-negligent-retention-supervision"
+D0 = "2026-01-05"
+
+
+def per(frm=D0, until=None):
+    return {"from": frm, **({"until": until} if until else {})}
+
+
+class Packet:
+    def __init__(self):
+        self.b = {"version": "draft-1", "synthetic": True,
+                  "matters": [{"id": "m1", "incident": "synthetic-fresh", "label": "Fresh reviewer cases"}],
+                  "parties": [{"id": i, "kind": k} for i, k in [
+                      ("firm-a", "law-firm"), ("firm-b", "law-firm"), ("brk-1", "organization"),
+                      ("brk-2", "organization"), ("mc-1", "organization"), ("parent-co", "organization"),
+                      ("ins-1", "insurer"), ("owner-op", "person")]],
+                  "evidence": [], "engagements": [], "proceedings": [], "roles": [],
+                  "coverage": [], "filing": [], "policies": []}
+        self.p = {"bundle": self.b, "representations": [], "assertions": [], "queries": []}
+
+    def ev(self, i, kind, date="2026-01-06"):
+        self.b["evidence"].append({"id": i, "kind": kind, "date": date, "description": f"synthetic {kind}"})
+
+    def eng(self, i, frm=D0, until=None):
+        self.b["engagements"].append({"id": i, "matter": "m1", "service": "underlying-defense", "period": per(frm, until)})
+
+    def proc(self, i, engs, stage="trial", prior=None):
+        row = {"id": i, "matter": "m1", "engagements": engs, "stage": stage,
+               "forum": APPEAL_FORUM if stage == "appeal" else "state-trial"}
+        if prior:
+            row["prior"] = prior
+        self.b["proceedings"].append(row)
+
+    def role(self, e, party, role, evid, proceeding=None, frm=D0, until=None, state="affirmed"):
+        row = {"engagement": e, "party": party, "role": role, "evidence": evid, "period": per(frm, until), "state": state}
+        if proceeding:
+            row["proceeding"] = proceeding
+        self.b["roles"].append(row)
+
+    def _scoped(self, e, p, party, evid, state, frm, until, end):
+        row = {"engagement": e, "proceeding": p, "party": party, "state": state, "period": per(frm, until), "evidence": evid}
+        if end:
+            row["end_evidence"] = end
+        return row
+
+    def rep(self, e, p, party, firm, subtype, evid, state="affirmed", frm=D0, until=None, end=None):
+        self.p["representations"].append({**self._scoped(e, p, party, evid, state, frm, until, end),
+                                          "firm": firm, "client_subtype": subtype})
+
+    def asr(self, e, p, party, issue, evid, state="affirmed", frm=D0, until=None, end=None):
+        self.p["assertions"].append({**self._scoped(e, p, party, evid, state, frm, until, end), "issue": issue})
+
+    def q(self, i, firm, subtype, issue, as_of="2026-04-01", known_by=None, proceeding=None):
+        row = {"id": i.lower(), "firm": firm, "client_subtype": subtype, "issue": issue, "as_of": as_of}
+        if known_by:
+            row["known_by"] = known_by
+        if proceeding:
+            row["proceeding"] = proceeding
+        self.p["queries"].append(row)
+
+    def defended(self, e, p, clients, firm="firm-a", letter=None, pleading=None, frm=D0, until=None):
+        """Counsel, client and defendant roles for one engagement and proceeding."""
+        self.role(e, firm, "counsel", letter, frm=frm, until=until)
+        for c in clients:
+            self.role(e, c, "client", letter, frm=frm, until=until)
+            self.role(e, c, "defendant", pleading, proceeding=p, frm=frm, until=until)
+
+
+def r1():
+    k = Packet()
+    for i, kind in [("e1-letter", "engagement-letter"), ("e1-appear", "appearance"),
+                    ("e1-complaint", "pleading"), ("e1-docket", "court-docket")]:
+        k.ev(i, kind)
+    k.eng("e1"); k.proc("p1", ["e1"])
+    k.role("e1", "firm-a", "counsel", "e1-appear"); k.role("e1", "brk-1", "client", "e1-letter")
+    k.role("e1", "brk-1", "defendant", "e1-complaint", "p1"); k.role("e1", "brk-1", "defendant", "e1-docket", "p1")
+    k.rep("e1", "p1", "brk-1", "firm-a", "freight-broker", "e1-letter")
+    k.asr("e1", "p1", "brk-1", CS, "e1-complaint")
+    return k
+
+
+def simple(e, p, clients=("brk-1",), subtype="freight-broker", issue=CS, **kw):
+    k = Packet()
+    k.ev(f"{e}-letter", "engagement-letter", kw.get("date", "2026-01-06"))
+    k.ev(f"{e}-complaint", "pleading", kw.get("date", "2026-01-06"))
+    k.eng(e, kw.get("frm", D0), kw.get("until")); k.proc(p, [e])
+    k.defended(e, p, clients, letter=f"{e}-letter", pleading=f"{e}-complaint", frm=kw.get("frm", D0), until=kw.get("until"))
+    for c in clients:
+        k.rep(e, p, c, "firm-a", subtype, f"{e}-letter", frm=kw.get("frm", D0), until=kw.get("until"))
+    if issue:
+        k.asr(e, p, clients[0], issue, f"{e}-complaint", frm=kw.get("frm", D0), until=kw.get("until"))
+    return k
+
+
+def cases():
+    out = {}
+    k = r1(); k.q("R1-positive", "firm-a", "freight-broker", CS); k.q("R7a-broad-query-issue", "firm-a", "freight-broker", NEG)
+    out["r1"] = k
+    k = r1(); k.p["assertions"][0]["issue"] = NEG; k.q("R7b-broad-assertion", "firm-a", "freight-broker", CS); out["r7b"] = k
+
+    k = simple("e2", "p2", clients=("brk-2", "brk-1"))
+    k.asr("e2", "p2", "brk-1", NEG, "e2-complaint"); k.q("R2-co-client", "firm-a", "freight-broker", CS); out["r2"] = k
+
+    k = Packet()
+    for i, kind in [("e3-letter", "engagement-letter"), ("e3-invoice", "invoice"), ("e3-complaint", "pleading")]:
+        k.ev(i, kind)
+    k.eng("e3"); k.proc("p3", ["e3"])
+    k.defended("e3", "p3", ["mc-1"], letter="e3-letter", pleading="e3-complaint")
+    k.role("e3", "parent-co", "payer", "e3-invoice"); k.role("e3", "parent-co", "defendant", "e3-complaint", "p3")
+    k.rep("e3", "p3", "mc-1", "firm-a", "motor-carrier", "e3-letter")
+    k.rep("e3", "p3", "parent-co", "firm-a", "motor-carrier", "e3-letter")
+    k.asr("e3", "p3", "parent-co", HIRE, "e3-complaint"); k.asr("e3", "p3", "mc-1", RET, "e3-complaint")
+    k.q("R3a-payer-only", "firm-a", "motor-carrier", HIRE); k.q("R3b-client-not-payer", "firm-a", "motor-carrier", RET)
+    out["r3"] = k
+    k = copy.deepcopy(k); k.p["queries"] = [k.p["queries"][0] | {"id": "r3c-insurer-payer-row"}]
+    k.role("e3", "ins-1", "payer", "e3-invoice"); k.rep("e3", "p3", "ins-1", "firm-a", "motor-carrier", "e3-letter")
+    out["r3c"] = k
+
+    k = Packet()
+    for i, kind, d in [("e4-letter", "engagement-letter", "2026-01-06"), ("e4-complaint", "pleading", "2026-01-06"),
+                       ("e4-amended", "pleading", "2026-02-01"), ("e4-b-complaint", "pleading", "2026-01-06")]:
+        k.ev(i, kind, d)
+    k.eng("e4"); k.proc("p4", ["e4"]); k.proc("p4b", ["e4"])
+    k.defended("e4", "p4", ["brk-1"], letter="e4-letter", pleading="e4-complaint")
+    k.role("e4", "brk-1", "defendant", "e4-b-complaint", "p4b")
+    k.rep("e4", "p4", "brk-1", "firm-a", "freight-broker", "e4-letter")
+    k.rep("e4", "p4", "brk-1", "firm-a", "motor-carrier", "e4-letter", state="disputed")
+    k.asr("e4", "p4", "brk-1", CS, "e4-complaint"); k.asr("e4", "p4b", "brk-1", CS, "e4-b-complaint", state="disputed")
+    k.q("R4b-disputed-other-proceeding", "firm-a", "freight-broker", CS)
+    k.q("R4c-disputed-other-subtype", "firm-a", "freight-broker", CS)
+    k.q("R4c-control-disputed-subtype-query", "firm-a", "motor-carrier", CS)
+    out["r4"] = k
+    k = copy.deepcopy(k); k.p["queries"] = [k.p["queries"][0] | {"id": "r4a-disputed-same-scope"}]
+    k.asr("e4", "p4", "brk-1", CS, "e4-amended", state="disputed"); out["r4a"] = k
+    k = simple("e4d", "p4d"); k.rep("e4d", "p4d", "brk-1", "firm-a", "motor-carrier", "e4d-letter")
+    k.q("R4d-two-affirmed-subtypes", "firm-a", "motor-carrier", CS)
+    k.q("R4d-control-freight-broker", "firm-a", "freight-broker", CS); out["r4d"] = k
+
+    def r5(end_kind="pleading"):
+        k = simple("e5", "p5", clients=("brk-1", "brk-2"), issue=None)
+        k.ev("e5-amended", end_kind, "2026-03-01")
+        k.asr("e5", "p5", "brk-1", CS, "e5-complaint", until="2026-03-01", end="e5-amended")
+        k.asr("e5", "p5", "brk-2", CS, "e5-amended" if end_kind == "pleading" else "e5-complaint", frm="2026-03-01")
+        return k
+    k = r5()
+    k.q("R5a-superseded-now", "firm-a", "freight-broker", CS)
+    k.q("R5b-superseded-before", "firm-a", "freight-broker", CS, as_of="2026-02-01")
+    k.q("R5c-superseded-known-by", "firm-a", "freight-broker", CS, known_by="2026-02-15")
+    out["r5"] = k
+    k = r5("invoice"); k.q("R5d-end-evidence-invoice", "firm-a", "freight-broker", CS); out["r5d"] = k
+
+    k = simple("e6", "p6", frm="2025-01-05", until="2025-12-31", date="2025-01-06")
+    k.q("R6a-concluded-engagement", "firm-a", "freight-broker", CS)
+    k.q("R6b-concluded-engagement-in-window", "firm-a", "freight-broker", CS, as_of="2025-06-01")
+    out["r6"] = k
+
+    k = Packet()
+    for i, kind in [("e8-letter", "engagement-letter"), ("e8-complaint", "pleading"), ("e8-notice", "court-docket")]:
+        k.ev(i, kind)
+    k.eng("e8"); k.proc("p8t", ["e8"]); k.proc("p8a", ["e8"], stage="appeal", prior="p8t")
+    k.defended("e8", "p8t", ["brk-1"], letter="e8-letter", pleading="e8-complaint")
+    k.role("e8", "brk-1", "appellee", "e8-notice", "p8a")
+    k.rep("e8", "p8a", "brk-1", "firm-a", "freight-broker", "e8-letter"); k.asr("e8", "p8a", "brk-1", CS, "e8-complaint")
+    k.q("R8-appeal", "firm-a", "freight-broker", CS); out["r8"] = k
+
+    k = simple("e9", "p9"); k.ev("e9-counterclaim", "pleading"); k.role("e9", "brk-1", "plaintiff", "e9-counterclaim", "p9")
+    k.q("R9-counterclaim", "firm-a", "freight-broker", CS); out["r9"] = k
+
+    k = simple("e10", "p10", clients=("owner-op",), subtype="motor-carrier", issue=HIRE)
+    k.q("R10-person-carrier", "firm-a", "motor-carrier", HIRE); out["r10"] = k
+
+    k = simple("e11", "p11", issue=None); k.ev("e1-complaint", "pleading")
+    k.b["evidence"][-1]["description"] = "complaint filed in a different case (p1)"
+    k.asr("e11", "p11", "brk-1", CS, "e1-complaint"); k.q("R11-cross-wired-pleading", "firm-a", "freight-broker", CS)
+    out["r11"] = k
+
+    k = Packet()
+    for i, kind in [("e12-letter", "engagement-letter"), ("e12-b-appear", "appearance"),
+                    ("e12-b-confirm", "client-confirmation"), ("e12-complaint", "pleading")]:
+        k.ev(i, kind)
+    k.eng("e12"); k.proc("p12", ["e12"])
+    k.defended("e12", "p12", ["brk-1"], letter="e12-letter", pleading="e12-complaint")
+    k.role("e12", "firm-b", "counsel", "e12-b-appear"); k.role("e12", "mc-1", "client", "e12-b-confirm")
+    k.role("e12", "mc-1", "defendant", "e12-complaint", "p12")
+    k.rep("e12", "p12", "brk-1", "firm-a", "freight-broker", "e12-letter")
+    k.rep("e12", "p12", "mc-1", "firm-b", "motor-carrier", "e12-b-confirm")
+    k.asr("e12", "p12", "brk-1", CS, "e12-complaint"); k.asr("e12", "p12", "mc-1", HIRE, "e12-complaint")
+    k.q("R12a-other-counsel-correct", "firm-b", "freight-broker", CS); out["r12a"] = k
+    k = copy.deepcopy(k); k.p["queries"][0]["id"] = "r12b-other-counsel-miswired"
+    k.rep("e12", "p12", "brk-1", "firm-b", "freight-broker", "e12-letter"); out["r12b"] = k
+
+    k = simple("e13", "p13a", issue=None); k.proc("p13b", ["e13"]); k.role("e13", "brk-1", "defendant", "e13-complaint", "p13b")
+    k.asr("e13", "p13b", "brk-1", CS, "e13-complaint"); k.q("R13-different-proceeding", "firm-a", "freight-broker", CS)
+    out["r13"] = k
+
+    k = r1(); k.p["representations"][0]["issue"] = CS; k.q("R14a-extra-field", "firm-a", "freight-broker", CS); out["r14a"] = k
+    k = r1(); k.p["assertions"][0]["state"] = "superseded"; k.q("R14b-superseded-state", "firm-a", "freight-broker", CS); out["r14b"] = k
+    k = r1(); k.q("R14c-duplicate-query", "firm-a", "freight-broker", CS); k.q("R14c-duplicate-query", "firm-a", "freight-broker", NEG)
+    out["r14c"] = k
+    return out
+
+
+def norm(v):
+    return v if isinstance(v, str) else sorted(map(list, v))
+
+
+def main():
+    expected = json.loads((OUT / "fixtures" / "expected-before-run.json").read_text(encoding="utf-8"))
+    exp = {c["id"].lower(): c for c in expected["role_cases"]}
+    rows, packets = [], {}
+    for name, k in cases().items():
+        packets[name] = k.p
+        try:
+            res = search(MODEL, k.p)
+            got = {qid: [[m["engagement"], m["proceeding"], m["party"]] for m in ms] for qid, ms in res.items()}
+            detail = res
+        except ValueError as error:
+            got = {q["id"]: f"ValueError:{str(error)[:160]}" for q in k.p["queries"]}
+            detail = {}
+        for qid, actual in got.items():
+            e = exp.get(qid)
+            row = {"case": qid, "actual": actual}
+            if e:
+                pc, rq = e["predicted_code"], e["requirement"]
+                row["prediction_held"] = (actual.startswith(pc) if isinstance(pc, str) and pc.startswith("ValueError")
+                                          else norm(actual) == norm(pc))
+                row["meets_requirement"] = (actual.startswith("ValueError") if rq == "reject"
+                                            else "judgment" if isinstance(rq, str) else norm(actual) == norm(rq))
+                if "predicted_evidence" in e and detail.get(qid):
+                    hit = {f: detail[qid][0][f] for f in e["predicted_evidence"]}
+                    row["evidence"] = hit
+                    row["evidence_prediction_held"] = hit == e["predicted_evidence"]
+            else:
+                row["note"] = "control query, no pre-written expectation"
+            rows.append(row)
+    (OUT / "fixtures" / "fresh-role-packets.json").write_text(json.dumps(packets, indent=1), encoding="utf-8")
+    terms = compare(OUT / "fixtures" / "fresh-term-cases.json")
+    pred = expected["term_cases"]["predicted_actual"]
+    term_rows = [{"query": r["query"], "expected": r["expected"], "actual": r["actual"], "passed": r["passed"],
+                  "prediction_held": r["actual"] == pred[r["query"]], "broad_actual": r.get("broad_actual")}
+                 for r in terms["results"]]
+    report = {"role": rows, "terms": {"passed": terms["passed"], "queries": terms["queries"], "results": term_rows}}
+    (OUT / "results" / "fresh-results.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
+    for r in rows:
+        print(r["case"], "|", r["actual"] if isinstance(r["actual"], str) else [tuple(x) for x in r["actual"]],
+              "| pred", r.get("prediction_held"), "| req", r.get("meets_requirement"),
+              "| ev", r.get("evidence_prediction_held", ""))
+    for r in term_rows:
+        print(r["query"], r["passed"], r["actual"], "pred", r["prediction_held"], "broad", r["broad_actual"])
+
+
+if __name__ == "__main__":
+    main()

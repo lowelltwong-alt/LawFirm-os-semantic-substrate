@@ -1,0 +1,134 @@
+"""Score only judgments actually made. Keep out-of-pool and ambiguous results visible."""
+from collections import Counter, defaultdict
+from prepare import HERE, read, save, digest
+
+
+def table(rows, method):
+    fields = ["correct", "wrong", "missed", "uncertain_returned", "outside_pool", "relevant",
+              "exact_inside_pool", "known_positive_in_top_five", "first_confirmed", "returned", "judged_negatives_returned"]
+    return {k:sum(r[method][k] for r in rows) for k in fields} | {"questions":len(rows)}
+
+
+def evaluate_hits(hits, positive, uncertain, pool):
+    found=set(hits)
+    negative=pool-positive-uncertain
+    return dict(correct=len(found & positive),wrong=len(found & negative),missed=len(positive-found),
+                uncertain_returned=len(found & uncertain),outside_pool=len(found-pool),relevant=len(positive),
+                exact_inside_pool=int(found & (pool-uncertain)==positive),returned=len(found),
+                known_positive_in_top_five=int(bool(set(hits[:5]) & positive)),
+                first_confirmed=int(bool(hits) and hits[0] in positive),
+                judged_negatives_returned=len(negative & found))
+
+
+def main():
+    for filename,sha in {**read(HERE/"source-lock.json"),**read(HERE/"retrieval-lock.json")}.items():
+        if digest(HERE/filename)!=sha:
+            raise ValueError(f"changed source: {filename}")
+    actual=read(HERE/"retrieval.json")
+    origin=read(HERE/"origins.json")
+    matters=read(HERE/"blind/records.json")
+    corrections_path=HERE/"quality/adjudication.json"
+    corrections=read(corrections_path) if corrections_path.exists() else {}
+    result=[]
+    disagreements=[]
+    closest_returned=Counter()
+    applied=set()
+    all_pools={}
+    group_index={r["group"]:r for f in ["odd","even"] for r in read(HERE/f"authors/{f}.json")}
+    for path in sorted((HERE/"pools").glob("p*.json")):
+        block=read(path)
+        pool=set(block["matters"])
+        judged=read(HERE/"judgments"/path.name)
+        supplement=read(HERE/"extra-pools"/path.name)
+        extra_labels=read(HERE/"extra-judgments"/path.name)
+        assert set(extra_labels)==set(judged)==set(supplement["queries"])
+        assert set(judged)==set(block["queries"]),path.name
+        for q,question in block["queries"].items():
+            row=judged[q]
+            pos,unc=set(row["yes"]),set(row["uncertain"])
+            close=row["near"]
+            assert not pos&unc and (pos|unc)<=pool and close in pool-pos-unc and row["why"].strip(),(q,row)
+            for mid, decision in corrections.get(q,{}).items():
+                assert mid in pool and decision["to"] in {"yes","no","uncertain"}
+                pos.discard(mid)
+                unc.discard(mid)
+                if decision["to"]=="yes": pos.add(mid)
+                if decision["to"]=="uncertain": unc.add(mid)
+                applied.add((q,mid))
+            o=origin[q]
+            additional=set(supplement["queries"][q]["candidates"])
+            extra=extra_labels[q]
+            ey,eu=set(extra["yes"]),set(extra["uncertain"])
+            assert not (ey&eu or pool&additional) and (ey|eu)<=additional
+            expanded=pool|additional
+            all_pools[q]=expanded
+            core_pos,core_unc=set(pos),set(unc)
+            pos|=ey
+            unc|=eu
+            assert set(actual[q]["text"]+actual[q]["assisted"])<=expanded
+            author=set(o["author_expected"])
+            home=set(o["home_ids"])
+            if author!=(pos & home) or unc & home:
+                disagreements.append(dict(query=q,question=question,group=o["name"],author=sorted(author),
+                                          reviewed_home=sorted(pos&home),uncertain_home=sorted(unc&home)))
+            outcome={m:evaluate_hits(h,pos,unc,expanded) for m,h in actual[q].items()}
+            core={m:evaluate_hits(h,core_pos,core_unc,pool) for m,h in actual[q].items()}
+            for m,h in actual[q].items():
+                if close not in pos|unc and close in h:
+                    closest_returned[m]+=1
+            result.append(dict(id=q,group=o["name"],kind=o["kind"],intent=o["intent"],question=question,
+                               source=group_index[o["group"]]["source"],pool=path.stem,pool_size=len(expanded),
+                               core_pool_size=len(pool),fixed_pool_scores=core,
+                               relevant=sorted(pos),uncertain=sorted(unc),near=close,reason=row["why"],**outcome))
+    assert len(applied)==sum(len(d) for d in corrections.values())
+    assert len(result)==len(actual)==len({r["id"] for r in result})
+    def stats(rows):
+        return {m:table(rows,m) for m in ("tags","text","assisted")}
+    slices={dim:{v:stats([r for r in result if r[dim]==v]) for v in sorted({r[dim] for r in result})}
+            for dim in ("kind","intent")}
+    universe=len(result)*len(matters)
+    assessed=sum(r["pool_size"] for r in result)
+    positives=sum(len(r["relevant"]) for r in result)
+    uncertain=sum(len(r["uncertain"]) for r in result)
+    negatives=assessed-positives-uncertain
+    assert positives and negatives
+    controls={}
+    for method in ["none","all","home"]:
+        tally=Counter()
+        for row in result:
+            q=row["id"]
+            p=all_pools[q]
+            hit=[] if method=="none" else sorted(matters) if method=="all" else origin[q]["home_ids"]
+            tally.update(evaluate_hits(hit,set(row["relevant"]),set(row["uncertain"]),p))
+        controls[method]=dict(tally)
+    assert controls["all"]["wrong"]==negatives and controls["none"]["missed"]==positives
+    assert controls["home"]["wrong"]>0 and controls["home"]["missed"]>0
+    summary=dict(questions=len(result),matters=len(matters),global_query_record_pairs=universe,
+                 reviewed_pairs=assessed,fixed_pool_pairs=sum(r["core_pool_size"] for r in result),
+                 supplemental_pairs=sum(r["pool_size"]-r["core_pool_size"] for r in result),
+                 positive_pairs=positives,uncertain_pairs=uncertain,
+                 negative_pairs=negatives,outside_review=universe-assessed,queries_without_confirmed_positive=sum(not r["relevant"] for r in result),
+                 author_judge_disagreement_queries=len(disagreements),overall=stats(result),
+                 slices=slices,closest_negative_returned=dict(closest_returned),negative_controls=controls)
+    save(HERE/"scores.json",dict(summary=summary,results=result,author_disagreements=disagreements))
+    print({k:v for k,v in summary.items() if isinstance(v,int)})
+    print(summary["overall"])
+    lines=["# Search results by practice group", "", "The first score is the number of questions for which each ranked method returned at least one independently confirmed relevant matter in its global first five. Outside-pool results are unjudged. Each group contributes three searches. The last column counts the selected near misses actually returned by the installed tag query.", "",
+           "| Public group | Kind | Text | Tag-assisted text | Selected near misses in tag results |",
+           "| --- | --- | ---: | ---: | ---: |"]
+    by_group=defaultdict(list)
+    for r in result: by_group[(r["kind"],r["group"])].append(r)
+    for (kind,group),rs in sorted(by_group.items()):
+        def top(m): return sum(r[m]["known_positive_in_top_five"] for r in rs)
+        near_hits=sum(r["near"] in actual[r["id"]]["tags"] and r["near"] not in r["relevant"]+r["uncertain"] for r in rs)
+        lines.append(f"| {group} | {kind} | {top('text')}/3 | {top('assisted')}/3 | {near_hits}/3 |")
+    lines+=["","## Individual searches","","| Group | Intent | Question | Confirmed relevant in pool | Closest reviewed negative and reason |",
+            "| --- | --- | --- | ---: | --- |"]
+    for r in sorted(result,key=lambda r:(r["kind"],r["group"],r["intent"])):
+        near=r["near"]
+        lines.append(f"| {r['group']} | {r['intent']} | {r['question']} | {len(r['relevant'])} | {matters[near]} — {r['reason']} |")
+    (HERE/"GROUPS.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+
+if __name__=="__main__":
+    main()

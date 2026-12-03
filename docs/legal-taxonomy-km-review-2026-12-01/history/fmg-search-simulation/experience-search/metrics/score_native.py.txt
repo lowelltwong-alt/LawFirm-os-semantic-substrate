@@ -1,0 +1,11 @@
+"""Score frozen native adapter output with independent semantic key; disjoint query sets."""
+import json,pathlib
+from blind_score import sha,rd,score
+P=pathlib.Path(__file__).resolve().parent; B=P.parent/'blind-native'; O=P.parent/'evaluation/native-results.json';K=B/'KEY.json';F=B/'native-input.json'
+assert sha(K)=='73a348dcd7fbd3ccbbcb4cb8da3a1290af190bdb98ceda6aecc70327787d96e3'
+assert sha(O)=='76f330bcb7e55f660447ef2fb74e4a54dff76950d637933ae9364ad02c071ca9'
+assert sha(F)=='a92b9e3fae1e88c1da11d46fe608d7532a8e4b1e588422682d9ceb890e45f762'
+k=rd(K);o=rd(O);f=rd(F);ids={x['id'] for x in f['packet']['bundle']['engagements']};assert len(ids)==9
+old=score(o['old_predictions'],k['old_semantic_defense'],ids);new=score(o['new_predictions'],k['new_semantic'],ids)
+out={'key_sha256':sha(K),'fixture_sha256':sha(F),'output_sha256':sha(O),'universe_engagements':len(ids),'old_4_defense_queries':old,'new_6_queries':new,'warning':'Query sets differ; metrics are not a paired before/after comparison. Old direction mismatch is capability/annotation limitation, not necessarily implementation error.'}
+(P/'native-results-scored.json').write_text(json.dumps(out,indent=2,sort_keys=True)+'\n',encoding='utf-8');print(json.dumps({k:{a:b for a,b in v.items() if a!='queries'} for k,v in [('old',old),('new',new)]},indent=2))

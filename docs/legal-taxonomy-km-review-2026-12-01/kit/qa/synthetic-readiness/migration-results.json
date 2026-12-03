@@ -1,0 +1,78 @@
+{
+  "scope": "synthetic rehearsal; target scheme is the local reference vocabulary",
+  "semantic_review": {
+    "DELAY-DX": "Retain diagnosis delay and injury. The unchanged source definition does not assert breach of the professional standard of care required by the local malpractice target.",
+    "DP-LOG": "Old definition supports a written transcript. The new definition lacks the local deposition target's express recorded, sworn testimony outside trial. Retain the new code as unresolved.",
+    "DUTY-OP": "Maps only the named duty-to-defend issue. The assignment establishes neither the result nor representation."
+  },
+  "distinct_code_strings": 21,
+  "dictionary_sizes": [
+    20,
+    20
+  ],
+  "dictionary_versions": [
+    "2026-11-demo",
+    "2027-01-demo"
+  ],
+  "assignments": 26,
+  "derived_statuses_original": {
+    "mapped": 12,
+    "partial": 7,
+    "needs-review": 7
+  },
+  "lossy_inverse": {
+    "status": "needs-review",
+    "candidates": [
+      "DOC-17",
+      "DOC-ALT",
+      "DP-LOG"
+    ]
+  },
+  "withdrawal_changed_target_sets": [
+    "a-fleet-tort",
+    "a-second-fleet"
+  ],
+  "original_assignment_digest": "8b4c3703b80338d2337bb545434e2b3833297d4ea0fddf56c880b5a9d24647f2",
+  "projection_digests_before_withdrawn_restored": [
+    "792dca0bb404e5b4162558b02c910d61c7b35a58f263cb35289f4d39e03ab15f",
+    "9de5b0102e2b17866fa959795552872da8b646b4db66e251eb418bd3dca6a5d7",
+    "792dca0bb404e5b4162558b02c910d61c7b35a58f263cb35289f4d39e03ab15f"
+  ],
+  "historical_report": {
+    "2026-11-demo": {
+      "ADR-MED": 1,
+      "APPEAL-X": 1,
+      "CARR-COV": 1,
+      "CITY-TORT": 1,
+      "DELAY-DX": 1,
+      "DOC-17": 1,
+      "DOC-ALT": 1,
+      "DP-LOG": 1,
+      "DUTY-OP": 1,
+      "EEOC-POS": 1,
+      "EMP-WAGE": 1,
+      "FLEET-TORT": 2,
+      "GC-DES": 1,
+      "GEN-DD": 1,
+      "GL-WALK": 1,
+      "PREM-NSEC": 1,
+      "PRIV-AD": 1,
+      "PROP-COV": 1,
+      "RESERVE": 1,
+      "WORK-DEP": 1
+    },
+    "2027-01-demo": {
+      "ADR-MED": 1,
+      "CARR-COV": 1,
+      "DOC-17": 1,
+      "DP-LOG": 1,
+      "FLEET-LIT": 1
+    }
+  },
+  "checks_passed": true,
+  "limitations": [
+    "No FMG codebook, billing system or document access.",
+    "Tests fixture-level mapping mechanics and manually specified examples. SALI equivalence, FMG code usage and real migration quality require separate evidence.",
+    "Rollback uses local serialized fixture snapshots; source system and production deployment were not exercised."
+  ]
+}

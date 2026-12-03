@@ -1,0 +1,443 @@
+"""Bounded synthetic experience search over explicitly attested defended claims."""
+
+from datetime import date
+import json
+import sys
+from jsonschema import Draft202012Validator, FormatChecker
+from engagement import EngagementView, active, read_bundle
+from interop import Vocabulary, unique
+from .option import HERE, load_vocabulary
+from .role_search import affirmed_evidence, require_issue, validate
+
+SHAPE = Draft202012Validator(
+    read_bundle(HERE / "experience.schema.json"), format_checker=FormatChecker()
+)
+
+
+def usable(rows, context, evidence, purpose, day, cutoff):
+    selected = [
+        r
+        for r in rows
+        if r["evidence"] == evidence
+        and r["purpose"] == purpose
+        and all(r.get(k) == v for k, v in context.items())
+        and r["reviewed_on"] <= cutoff
+        and r["effective_from"] <= day
+        and (not r.get("effective_until") or day < r["effective_until"])
+    ]
+    return bool(selected) and all(
+        r["authenticity"] == "verified" and r["status"] == "current" for r in selected
+    )
+
+
+def validate_input(model, data):
+    problems = [
+        f"{'.'.join(map(str, e.path))}: {e.message}" for e in SHAPE.iter_errors(data)
+    ]
+    if problems:
+        raise ValueError("experience schema: " + "; ".join(problems))
+    packet = data["packet"]
+    validate(model, packet)
+    if packet.get("proof_mode") != "scoped-v1":
+        raise ValueError("scoped-v1 proof required")
+    evidence = unique(packet["bundle"]["evidence"], "id")
+    parties = unique(packet["bundle"]["parties"], "id")
+    proceedings = unique(packet["bundle"]["proceedings"], "id")
+    engagements = unique(packet["bundle"]["engagements"], "id")
+    for row in data.get("generic_representations", []):
+        if (
+            row["engagement"] not in engagements
+            or row["proceeding"] not in proceedings
+            or row["engagement"] not in proceedings[row["proceeding"]]["engagements"]
+        ):
+            raise ValueError("representation scope mismatch")
+        if (
+            row["party"] not in parties
+            or parties.get(row["firm"], {}).get("kind") != "law-firm"
+        ):
+            raise ValueError("invalid representation party or firm")
+        for key in ("evidence", "end_evidence"):
+            if key in row and evidence.get(row[key], {}).get("kind") not in {
+                "engagement-letter",
+                "client-confirmation",
+            }:
+                raise ValueError("unsupported representation evidence")
+        start = row["period"]["from"]
+        end = row["period"].get("until")
+        parent = engagements[row["engagement"]]["period"]
+        if (
+            (end and end <= start)
+            or start < parent["from"]
+            or (parent.get("until") and (not end or end > parent["until"]))
+        ):
+            raise ValueError("invalid representation period")
+        if "end_evidence" in row and not end:
+            raise ValueError("representation end evidence requires end")
+    seen = {}
+    for row in data["claims"]:
+        identity = tuple(
+            row[k]
+            for k in (
+                "engagement",
+                "proceeding",
+                "claimant",
+                "respondent",
+                "firm",
+                "issue",
+                "claim_kind",
+            )
+        )
+        if row["claim_id"] in seen and seen[row["claim_id"]] != identity:
+            raise ValueError("claim ID scope conflict")
+        seen[row["claim_id"]] = identity
+        if (
+            row["engagement"] not in engagements
+            or row["proceeding"] not in proceedings
+            or row["engagement"] not in proceedings[row["proceeding"]]["engagements"]
+        ):
+            raise ValueError("claim scope mismatch")
+        if (
+            row["claimant"] == row["respondent"]
+            or row["claimant"] not in parties
+            or row["respondent"] not in parties
+        ):
+            raise ValueError("invalid claim parties")
+        if parties.get(row["firm"], {}).get("kind") != "law-firm":
+            raise ValueError("invalid claim firm")
+        require_issue(model, row["issue"])
+        for key in ("evidence", "end_evidence"):
+            if key in row and evidence.get(row[key], {}).get("kind") != "pleading":
+                raise ValueError("claim requires pleading evidence")
+        start = row["period"]["from"]
+        end = row["period"].get("until")
+        parent = engagements[row["engagement"]]["period"]
+        if (
+            (end and end <= start)
+            or start < parent["from"]
+            or (parent.get("until") and (not end or end > parent["until"]))
+        ):
+            raise ValueError("invalid claim period")
+        if "end_evidence" in row and not end:
+            raise ValueError("claim end evidence requires end")
+    for row in data.get("status_records", []):
+        if (
+            row["engagement"] not in engagements
+            or parties.get(row["firm"], {}).get("kind") != "law-firm"
+        ):
+            raise ValueError("invalid status scope")
+        for field in ("evidence", "end_evidence"):
+            if field in row and evidence.get(row[field], {}).get("kind") not in {
+                "engagement-letter",
+                "client-confirmation",
+            }:
+                raise ValueError("unsupported status evidence")
+        end = row["period"].get("until")
+        if (end and end <= row["period"]["from"]) or (
+            "end_evidence" in row and not end
+        ):
+            raise ValueError("invalid status period")
+    for proof in (
+        data["claim_proof"] + packet.get("proof", []) + data.get("status_proof", [])
+    ):
+        if (
+            proof.get("effective_until")
+            and proof["effective_until"] <= proof["effective_from"]
+        ):
+            raise ValueError("invalid proof period")
+    queries = unique(data["experience_queries"], "id")
+    for q in queries.values():
+        require_issue(model, q["issue"])
+        if parties.get(q["firm"], {}).get("kind") != "law-firm":
+            raise ValueError("invalid query firm")
+        if q.get("proceeding") and q["proceeding"] not in proceedings:
+            raise ValueError("invalid query proceeding")
+        if q.get("engagement_status", "any") != "any" and not q.get("status_as_of"):
+            raise ValueError("active/completed status requires status_as_of")
+        if q.get("status_as_of") and q["status_as_of"] > q["known_by"]:
+            raise ValueError("future status anchor exceeds known_by")
+        a, b = date.fromisoformat(q["from"]), date.fromisoformat(q["until"])
+        if b <= a:
+            raise ValueError("query window must be nonempty")
+    return queries
+
+
+def status_evidence(data, query, engagement, firm):
+    wanted = query.get("engagement_status", "any")
+    if wanted == "any":
+        return {"status_filter": "any"}
+    anchor, cutoff = query["status_as_of"], query["known_by"]
+    evidence = unique(data["packet"]["bundle"]["evidence"], "id")
+    known = {key for key, value in evidence.items() if value["date"] <= cutoff}
+    rows = [
+        row
+        for row in data.get("status_records", [])
+        if row["engagement"] == engagement
+        and row["firm"] == firm
+        and row["evidence"] in known
+    ]
+
+    def attested(row, source, purpose):
+        matches = [
+            proof
+            for proof in data.get("status_proof", [])
+            if all(proof[k] == row[k] for k in ("engagement", "firm", "status"))
+            and proof["evidence"] == source
+            and proof["purpose"] == purpose
+            and proof["reviewed_on"] <= cutoff
+            and proof["effective_from"] <= anchor
+            and (not proof.get("effective_until") or anchor < proof["effective_until"])
+        ]
+        return bool(matches) and all(
+            p["authenticity"] == "verified" and p["record_status"] == "current"
+            for p in matches
+        )
+
+    current = []
+    for row in rows:
+        start, end = row["period"]["from"], row["period"].get("until")
+        if start > anchor:
+            continue
+        if end and anchor >= end:
+            ending = row.get("end_evidence")
+            if not ending:
+                return None
+            if ending in known:
+                if not attested(row, ending, "end-status"):
+                    return None
+                continue
+        current.append(row)
+    if not current or any(
+        row["state"] != "affirmed" or row["status"] != wanted for row in current
+    ):
+        return None
+    if not all(attested(row, row["evidence"], "status") for row in current):
+        return None
+    return {
+        "status_filter": wanted,
+        "status_as_of": anchor,
+        "status_evidence": sorted({row["evidence"] for row in current}),
+    }
+
+
+def witness(data, query, day):
+    packet = data["packet"]
+    claims = data["claims"]
+    claim_proof = data["claim_proof"]
+    generic_representations = data.get("generic_representations", [])
+    cutoff = query["known_by"]
+    view = EngagementView(packet["bundle"], day, cutoff)
+    subtype = query.get("client_subtype")
+    representations = packet["representations"] if subtype else generic_representations
+    reps = affirmed_evidence(
+        view, representations, ("firm", "client_subtype") if subtype else ("firm",)
+    )
+    by_id = {}
+    for row in claims:
+        by_id.setdefault(row["claim_id"], []).append(row)
+    hits = []
+    for claim_id, versions in sorted(by_id.items()):
+        row = versions[0]
+        eng = row["engagement"]
+        proc = row["proceeding"]
+        direction = query["direction"]
+        party = row["respondent"] if direction == "defended" else row["claimant"]
+        firm = row["firm"]
+        issue = row["issue"]
+        if (
+            (firm, issue) != (query["firm"], query["issue"])
+            or query.get("proceeding", proc) != proc
+            or query.get("claim_id", claim_id) != claim_id
+        ):
+            continue
+        if query.get("claim_kind", row["claim_kind"]) != row["claim_kind"]:
+            continue
+        status = status_evidence(data, query, eng, firm)
+        if status is None:
+            continue
+        rep = reps.get(
+            (eng, proc, party, firm, subtype) if subtype else (eng, proc, party, firm)
+        )
+        if not rep:
+            continue
+        client = view.party_role(eng, party, "client")
+        counsel = view.party_role(eng, firm, "counsel")
+        if client["state"] != "known" or counsel["state"] != "known":
+            continue
+        current = [
+            v
+            for v in versions
+            if v["evidence"] in view.sources and active(view.known_period(v), day)
+        ]
+        if not current or any(v["state"] != "affirmed" for v in current):
+            continue
+        ctx = dict(engagement=eng, proceeding=proc, party=party, firm=firm)
+        proofs = packet.get("proof", [])
+        if not all(
+            usable(proofs, ctx, e, p, day, cutoff)
+            for items, p in (
+                (rep, "representation"),
+                (client["evidence"], "client"),
+                (counsel["evidence"], "counsel"),
+            )
+            for e in items
+        ):
+            continue
+        cctx = dict(
+            claim_id=claim_id,
+            engagement=eng,
+            proceeding=proc,
+            claimant=row["claimant"],
+            respondent=row["respondent"],
+            firm=firm,
+            issue=issue,
+            claim_kind=row["claim_kind"],
+            direction=direction,
+        )
+        if not all(
+            usable(claim_proof, cctx, v["evidence"], "claim", day, cutoff)
+            for v in current
+        ):
+            continue
+        # Do not permit an unverified effective termination to hide contrary facts.
+        relevant = []
+        relevant.extend(
+            (v, "representation")
+            for v in representations
+            if all(v.get(k) == x for k, x in ctx.items())
+            and (not subtype or v["client_subtype"] == subtype)
+        )
+        relevant.extend(
+            (v, "client" if v["party"] == party else "counsel")
+            for v in packet["bundle"]["roles"]
+            if v["engagement"] == eng
+            and (
+                (v["party"] == party and v["role"] == "client")
+                or (v["party"] == firm and v["role"] == "counsel")
+            )
+        )
+        safe = True
+        for v, purpose in relevant:
+            end = v["period"].get("until")
+            if (
+                end
+                and day >= end
+                and (
+                    not v.get("end_evidence")
+                    or (
+                        v["end_evidence"] in view.sources
+                        and not usable(
+                            proofs,
+                            ctx,
+                            v["end_evidence"],
+                            "end-" + purpose,
+                            day,
+                            cutoff,
+                        )
+                    )
+                )
+            ):
+                safe = False
+        for v in versions:
+            end = v["period"].get("until")
+            if (
+                end
+                and day >= end
+                and (
+                    not v.get("end_evidence")
+                    or (
+                        v["end_evidence"] in view.sources
+                        and not usable(
+                            claim_proof,
+                            cctx,
+                            v["end_evidence"],
+                            "end-claim",
+                            day,
+                            cutoff,
+                        )
+                    )
+                )
+            ):
+                safe = False
+        if not safe:
+            continue
+        hits.append(
+            {
+                "claim_id": claim_id,
+                "claim_kind": row["claim_kind"],
+                "direction": direction,
+                "client": party,
+                "engagement": eng,
+                "proceeding": proc,
+                "claimant": row["claimant"],
+                "respondent": row["respondent"],
+                "firm": firm,
+                "issue": issue,
+                "witness_date": day,
+                "claim_evidence": sorted({v["evidence"] for v in current}),
+                "representation_evidence": rep,
+                "client_evidence": client["evidence"],
+                "counsel_evidence": counsel["evidence"],
+                **status,
+            }
+        )
+    return hits
+
+
+def experience_search(model, data):
+    queries = validate_input(model, data)
+    results = {}
+    for key, q in queries.items():
+        found = {}
+        boundaries = {q["from"]}
+        p = data["packet"]
+        for rows in (
+            p["bundle"]["engagements"],
+            p["bundle"]["roles"],
+            p["representations"],
+            data.get("generic_representations", []),
+            data["claims"],
+        ):
+            for row in rows:
+                boundaries.update(
+                    v for v in row["period"].values() if q["from"] <= v < q["until"]
+                )
+        for rows in (p.get("proof", []), data["claim_proof"]):
+            for row in rows:
+                boundaries.update(
+                    row[k]
+                    for k in ("effective_from", "effective_until")
+                    if k in row and q["from"] <= row[k] < q["until"]
+                )
+        for day in sorted(day for day in boundaries if day <= q["known_by"]):
+            for hit in witness(data, q, day):
+                found.setdefault(hit["claim_id"], hit)
+        results[key] = list(found.values())
+    return {
+        "proof_mode": "scoped-v1",
+        "provenance": "human-attested-not-independently-authenticated",
+        "vocabulary": {"id": model.id, "version": model.version},
+        "results": results,
+    }
+
+
+def main():
+    if len(sys.argv) != 2:
+        print(
+            "usage: python -m optional_depth.experience_search INPUT.json",
+            file=sys.stderr,
+        )
+        return 2
+    try:
+        data = read_bundle(sys.argv[1])
+        model = Vocabulary(
+            data["vocabulary"] if "vocabulary" in data else load_vocabulary(True)
+        )
+        print(json.dumps(experience_search(model, data), indent=2))
+    except (ValueError, OSError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

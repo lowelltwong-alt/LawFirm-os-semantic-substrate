@@ -1,0 +1,86 @@
+{
+  "mode": "synthetic local candidate",
+  "pin": {
+    "release": "v2.0.0",
+    "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+  },
+  "matrix_scope": "six exact sample terms, dates, roles and proceedings; independent of national procedure coverage",
+  "forward": {
+    "queries": 10752,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "trace_sha256": "27d8148ce5c819d37110e0c22c1fc9d68aebd7fa722e88807793d16ddb7bb3c6"
+  },
+  "reverse": {
+    "queries": 10752,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "trace_sha256": "d8deaa5cdb4b107b0e0dd3dac48a7ca926b7f37f1486cff4a39651edb8fa2e6b"
+  },
+  "inventory": {
+    "fmg_directory": {
+      "section": 13,
+      "team": 36
+    },
+    "fmg_entries_with_focus_navigation": 47,
+    "fmg_entries_with_public_evidence_candidates": 43,
+    "state_dc_territory_profiles": 56,
+    "state_profiles_with_workers_comp_pointer": 56,
+    "state_profiles_with_employment_pointer": 51,
+    "federal_and_adr_entities": 226,
+    "federal_inventory_by_kind": {
+      "article_iii_court": 1,
+      "article_iii_court_of_appeals": 13,
+      "article_iii_specialized_trial_court": 1,
+      "article_i_specialized_trial_court": 1,
+      "article_i_specialized_court": 1,
+      "article_i_specialized_court_of_appeals": 2,
+      "judicial_panel": 1,
+      "official_directory_source": 1,
+      "federal_agency_enforcement_and_adr": 1,
+      "federal_agency_adjudication_and_adr": 2,
+      "federal_agency_regulator": 1,
+      "federal_agency_regulator_and_adr": 1,
+      "federal_agency_enforcement": 1,
+      "federal_agency_administration_and_appeals": 1,
+      "federal_agency_insurance_program": 2,
+      "federal_agency_insurance_policy": 1,
+      "court_adr_program_family": 2,
+      "agency_mediation_program": 2,
+      "agency_adr_program": 1,
+      "independent_federal_adr_agency": 1,
+      "federal_district_court": 94,
+      "federal_bankruptcy_court": 90,
+      "bankruptcy_appellate_panel": 5
+    },
+    "synthetic_distinct_narratives": 300,
+    "synthetic_ids": 300,
+    "fmg_groups_with_five_synthetic_cases": 49,
+    "sealed_holdout_queries": 120,
+    "sealed_holdout_matters": 90,
+    "sealed_holdout_scored_for_this_engine": true
+  },
+  "complete_handoff": false,
+  "blockers": [
+    "Production relevance, attorney validation, and a fully judged global top-five pool are unverified.",
+    "FMG focus-area mapping and complete suitable public collection coverage still require review.",
+    "The state, territory, local agency and procedure inventory contains evidence gaps.",
+    "All 22 legacy dispositions have proposals. Their canonical promotion is pending human review.",
+    "No successful DAD release preflight or full repository release gate for this candidate."
+  ],
+  "input_sha256": {
+    "coverage/federal-forums.json": "7d4230c3ea5bcc5111a4d8dbe217fbd6622ad57a55851114ef77bec30f292c5c",
+    "coverage/fmg-directory.json": "5df91f33893f1502a7da9d33c02f1544f79375b065b8bdaa49aef67327a11785",
+    "coverage/legacy-migration-review.json": "ded61c47fc26cb477b517578a814b4afee227e77546d4aa252e40f721e38cc94",
+    "coverage/state-forums.json": "c2c8591c43d61e26a88be3194cbc6bc0ecec2b29e633ac98592c8f05f79b9997",
+    "qa/interop-holdout/inputs.json": "7b1749622f6a6c9c043d0bbe2bc0f98664de74a7a251dd90ee45ecfcc29beea7",
+    "qa/interop-holdout/judgments.json": "19eb7492d7c089da23d75a8e22dee5b0371db5c6e638b2424f8866b3d0b7830d",
+    "qa/interop-predictions-final.json": "ddc661a4db0f364819672fe420aba50ffdb5b58027d36898ee51d491e1e95ba8",
+    "qa/interop-score-final.json": "f76b988b6e654732f6035edcb9e2b4d05fabdd695f5392d20eac9dfd05dd13ae",
+    "qa/verify_candidate.py": "20140dcddc4ee81ed9b262f1c7cf3e6765a6d3984373b7d3e7b88d07cf310e3c",
+    "reference/sali-default.assignments.json": "3963f03da6ac8a5265673628269e4b48790f3424594c6724a924896099487753",
+    "reference/sali-default.assignments.schema.json": "431d411356eb3402351221cc4643d76c4efd0288dbcb2ef2c3dbd47a101873e8",
+    "reference/sali-default.reviews.json": "0045acd22930bf523b2e700fb1fada34909c595a0079948da4e350219ed78e8a",
+    "reference/sali_default.py": "de8098ac85ac170bb77144118d98f9ee7e6dfa088937cd66c2f58e3467e5149d"
+  }
+}

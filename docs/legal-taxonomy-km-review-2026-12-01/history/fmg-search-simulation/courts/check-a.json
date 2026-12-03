@@ -1,0 +1,330 @@
+[
+  {
+    "state": "AL",
+    "apex": {
+      "status": "corrected",
+      "pinpoint": "Original homepage only links court; Supreme Court About, highest state court."
+    },
+    "trial": {
+      "status": "corrected",
+      "pinpoint": "Autauga Circuit Court Jurisdiction explicitly calls circuit courts general-jurisdiction trial courts."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "Civil Rule 4(a)(1) issuance and Rule 4(i) service/proof; issuance alone is not service."
+    },
+    "replacements": {
+      "apex_url": "https://judicial.alabama.gov/Appellate/SupremeCourt",
+      "trial": "Circuit Court",
+      "trial_url": "https://autauga.alacourt.gov/circuit-court/",
+      "local_note": "Circuit courts are general-jurisdiction trial courts; Autauga’s official court page also describes civil jurisdiction."
+    }
+  },
+  {
+    "state": "AK",
+    "apex": {
+      "status": "corrected",
+      "pinpoint": "Original ctinfo page returned 502; official appellate FAQ states Supreme Court highest and hears civil appeals."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Official court-system search excerpt, Superior Court Jurisdiction: general-jurisdiction trial court; direct open returned 502."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "CIV-100 p.1, To Defendant: answer to attached complaint and default warning."
+    },
+    "replacements": {
+      "apex_url": "https://www.courts.alaska.gov/shc/appeals/faq.htm"
+    }
+  },
+  {
+    "state": "AZ",
+    "apex": {
+      "status": "corrected",
+      "pinpoint": "Original apex URL returned 403; official three-level guide identifies Supreme Court atop the state system."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Three-level guide identifies Superior Court at trial level; official legal references page describes its civil work."
+    },
+    "doc": {
+      "status": "corrected",
+      "pinpoint": "Original civil guide URL is stale; official Self-Service Civil Law Resources, Steps to Bring a Civil Lawsuit, step 1."
+    },
+    "replacements": {
+      "apex_url": "https://www.azcourts.gov/GuidetoAZCourts/TodaysCourtSystemHasThreeLevels",
+      "doc_url": "https://www.azcourts.gov/selfservicecenter/Civil-Law-Resources"
+    }
+  },
+  {
+    "state": "AR",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Supreme Court page: Amendment 80 statewide appellate jurisdiction and superintending control over all courts."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Circuit Courts page paragraph 2: general-jurisdiction trial courts and five subject divisions."
+    },
+    "doc": {
+      "status": "partial",
+      "pinpoint": "Official Form of Summons page identifies form and links PDF; landing page alone does not demonstrate service or answer instructions."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "CA",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Original overview yielded 403 on direct open; official indexed excerpt explicitly says highest Supreme Court and 58 county trial courts."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Same official indexed overview specifies 58 Superior trial courts, one per county."
+    },
+    "doc": {
+      "status": "corrected",
+      "pinpoint": "Original PDF returned 403; official self-help SUM-100 page explains notice and response consequence."
+    },
+    "replacements": {
+      "doc_url": "https://selfhelp.courts.ca.gov/jcc-form/SUM-100"
+    }
+  },
+  {
+    "state": "CO",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Supreme Court page, The Supreme Court Jurisdiction section, identifies highest state court."
+    },
+    "trial": {
+      "status": "corrected",
+      "pinpoint": "Original county directory identifies locations, not general jurisdiction; official e-filing page explicitly lists district general-jurisdiction civil cases."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "JDF 600 p.1: attached complaint, response and default warning; issued form does not prove service."
+    },
+    "replacements": {
+      "trial_url": "https://www.coloradojudicial.gov/e-filing"
+    }
+  },
+  {
+    "state": "CT",
+    "apex": {
+      "status": "corrected",
+      "pinpoint": "Original field missing; 2026 official Connecticut state register identifies Supreme Court; governor’s 2024 official announcement identifies it as state highest court."
+    },
+    "trial": {
+      "status": "corrected",
+      "pinpoint": "Connecticut General Statutes 51-164s identifies Superior Court as sole original jurisdiction court except probate statutory matters."
+    },
+    "doc": {
+      "status": "partial",
+      "pinpoint": "Original manual URL currently returned 404 though indexed snippet describes writ; form identifier and full wording could not be confirmed from current direct source. A state housing agency 2015 foreclosure guide reproduces historical JD-CV-1 (2009 revision); current version not verified: https://portal.ct.gov/doh/-/media/doh/cfhcforeclosuremanual10thedpdf.pdf?hash=1E4E9D1D268F4B22DE75DB9C7C657CF3&rev=b7ea8f9b8a30403e8fcf68a5afd6ab0a"
+    },
+    "replacements": {
+      "apex": "Connecticut Supreme Court",
+      "apex_url": "https://portal.ct.gov/governor/news/press-releases/2024/08-2024/governor-lamont-nominates-the-honorable-raheem-mullins-as-chief-justice",
+      "trial": "Superior Court",
+      "trial_url": "https://prdext2.cga.ct.gov/2025/pub/chap_882.htm",
+      "local_note": "Section 51-164s makes Superior Court the sole court of original jurisdiction except matters assigned by statute to probate courts.",
+      "doc": null,
+      "doc_url": null,
+      "doc_meaning": "Unverified: original cited manual returned 404; an official current JD-CV-001 form was not directly retrieved."
+    }
+  },
+  {
+    "state": "DE",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Judiciary overview, pyramid and Supreme Court sections: apex and appellate court."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Judiciary overview, Superior Court paragraph: general jurisdiction and original civil jurisdiction except equity."
+    },
+    "doc": {
+      "status": "partial",
+      "pinpoint": "Original download is DOCX unsupported by web reader; complaint’s requested summons content not independently inspected."
+    },
+    "replacements": {
+      "doc": null,
+      "doc_url": null,
+      "doc_meaning": "Unverified: original DOCX download was not readable by the source-checking tool."
+    }
+  },
+  {
+    "state": "FL",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Original structure URL direct open returned 403; indexed official Court Structure text explicitly calls Supreme Court highest."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Official Court Structure indexed text and Trial Courts - Circuit page identify circuit general-jurisdiction trial courts."
+    },
+    "doc": {
+      "status": "partial",
+      "pinpoint": "Original 2025 opinion PDF was inaccessible in this check. Historical 2021 official opinion form says cover sheet does not replace service; current exact version needs confirmation."
+    },
+    "replacements": {
+      "doc": null,
+      "doc_url": null,
+      "doc_meaning": "Unverified: original 2025 opinion could not be read; historical official Form 1.997 source does not establish the current wording."
+    }
+  },
+  {
+    "state": "GA",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Official Georgia courts navigation page, Courts of Review, calls Supreme Court state highest court."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Official Navigating the Courts: superior broad civil and criminal trial jurisdiction."
+    },
+    "doc": {
+      "status": "corrected",
+      "pinpoint": "Council of Magistrate Judges forms page, CLAIMS, lists Statement of Claim; forms usage guidance explains brief statement of grounds and relief."
+    },
+    "replacements": {
+      "doc": "Statement of Claim (Magistrate Court)",
+      "doc_url": "https://georgiamagistratecouncil.com/forms/",
+      "doc_meaning": "The council lists a Statement of Claim under claims; its small-claim guidance describes a concise statement of grounds and requested relief. It does not itself prove service or liability."
+    }
+  },
+  {
+    "state": "HI",
+    "apex": {
+      "status": "corrected",
+      "pinpoint": "Original structure page lists appellate courts but does not say highest; official judiciary overview explicitly says Supreme Court highest."
+    },
+    "trial": {
+      "status": "corrected",
+      "pinpoint": "Original structure page lists trial courts but does not state general jurisdiction; official overview expressly describes circuit civil and criminal general jurisdiction."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "1C-P-787 PDF pp.1 To Defendant: answer to complaint and default warning."
+    },
+    "replacements": {
+      "apex_url": "https://www.courts.state.hi.us/general_information/overview",
+      "trial_url": "https://www.courts.state.hi.us/general_information/overview"
+    }
+  },
+  {
+    "state": "ID",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "About the Courts, Idaho Supreme Court section: highest court."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "About the Courts, Trial Courts: district and magistrate division relationship."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "IRCP Rule 3(b), Filing of Action, identifies commencement by filing; service is separate."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "IL",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Original page timed out on direct open; official indexed excerpt explicitly states Supreme Court highest."
+    },
+    "trial": {
+      "status": "corrected",
+      "pinpoint": "Original source timed out; 17th Judicial Circuit official How the Court Works identifies circuit courts as Illinois trial courts."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "Approved Complaint or Petition page: explains defendant, why suit is filed, and desired relief."
+    },
+    "replacements": {
+      "trial_url": "https://www.17thcircuit.illinoiscourts.gov/public-info/self-representation/how-the-court-works"
+    }
+  },
+  {
+    "state": "IN",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Supreme Court About page, paragraph beginning at line 47: highest appellate court."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Judicial Branch About page lines 40-41 identifies trial court types and notes county variation."
+    },
+    "doc": {
+      "status": "partial",
+      "pinpoint": "Form directory lists the civil appearance form; directory does not itself establish detailed function and form contents were not independently retrieved."
+    },
+    "replacements": {
+      "doc": null,
+      "doc_url": null,
+      "doc_meaning": "Unverified: form is listed in the official directory but its specific contents were not inspected."
+    }
+  },
+  {
+    "state": "IA",
+    "apex": {
+      "status": "corrected",
+      "pinpoint": "Original general overview navigation does not directly state apex; official Supreme Court page calls it court of last resort."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "District Court official page identifies general-jurisdiction trial court."
+    },
+    "doc": {
+      "status": "partial",
+      "pinpoint": "Civil General form library lists Original Notice for Personal Service and service directions; form text was not independently inspected."
+    },
+    "replacements": {
+      "apex_url": "https://www.iowacourts.gov/iowa-courts/supreme-court",
+      "doc": null,
+      "doc_url": null,
+      "doc_meaning": "Unverified: source lists Original Notice for Personal Service but its contents were not independently inspected."
+    }
+  },
+  {
+    "state": "KS",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Original apex page returned 403 direct; official indexed page explicitly states Supreme Court highest."
+    },
+    "trial": {
+      "status": "corrected",
+      "pinpoint": "2026 Kansas Statutes section 20-301 expressly establishes district courts with general original civil and criminal jurisdiction unless otherwise provided."
+    },
+    "doc": {
+      "status": "corrected",
+      "pinpoint": "2026 Kansas Statutes 61-2705: small claims plaintiff statement on Judicial Council form denominated petition; it is a claim, not judgment."
+    },
+    "replacements": {
+      "trial": "District Courts",
+      "trial_url": "https://www.kslegislature.gov/b2025_26/laws/020_000_0000_chapter/020_003_0000_article/020_003_0001_section/020_003_0001_k/",
+      "local_note": "Each county has a district court with general original jurisdiction subject to statutory exceptions.",
+      "doc": "Small claims petition (K.S.A. 61-2705)",
+      "doc_url": "https://kslegislature.gov/b2025_26/laws/061_000_0000_chapter/061_027_0000_article/061_027_0005_section/061_027_0005_k/",
+      "doc_meaning": "Plaintiff’s small claims statement on the Judicial Council form is denominated a petition. It presents a claim and does not prove liability or judgment."
+    }
+  },
+  {
+    "state": "KY",
+    "apex": {
+      "status": "verified",
+      "pinpoint": "Official About the Courts appellate section identifies Supreme Court court of last resort."
+    },
+    "trial": {
+      "status": "verified",
+      "pinpoint": "Circuit Court page, Circuit Court section: general jurisdiction subject to statutory exceptions."
+    },
+    "doc": {
+      "status": "verified",
+      "pinpoint": "AOC-105 PDF p.1: lawsuit notice, answer instruction, and separate return of service."
+    },
+    "replacements": {}
+  }
+]

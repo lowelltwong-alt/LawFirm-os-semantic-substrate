@@ -1,0 +1,516 @@
+{
+  "evaluation": "synthetic, preassigned terms; author-written development queries",
+  "base_version": "0.1.1",
+  "option_version": "0.1.1+depth.2",
+  "records": 29,
+  "queries": 25,
+  "comparable_queries": 22,
+  "passed": 25,
+  "results": [
+    {
+      "query": "carrier-selection",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-carrier-selection"
+      ],
+      "expected": [
+        "road-a"
+      ],
+      "actual": [
+        "road-a"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-transport"
+      ],
+      "broad_actual": [
+        "road-a",
+        "road-b",
+        "road-c"
+      ]
+    },
+    {
+      "query": "driver-hiring",
+      "terms": [
+        "practice-transport",
+        "issue-negligent-driver-hiring"
+      ],
+      "expected": [
+        "road-b"
+      ],
+      "actual": [
+        "road-b"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-transport"
+      ],
+      "broad_actual": [
+        "road-a",
+        "road-b",
+        "road-c"
+      ]
+    },
+    {
+      "query": "premises-security",
+      "terms": [
+        "practice-premises",
+        "issue-premises-security"
+      ],
+      "expected": [
+        "premises"
+      ],
+      "actual": [
+        "premises"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-premises"
+      ],
+      "broad_actual": [
+        "premises",
+        "roundtable",
+        "tile",
+        "trial"
+      ]
+    },
+    {
+      "query": "income-coverage",
+      "terms": [
+        "practice-property",
+        "issue-business-interruption"
+      ],
+      "expected": [
+        "plant"
+      ],
+      "actual": [
+        "plant"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-property"
+      ],
+      "broad_actual": [
+        "delay",
+        "plant",
+        "wind"
+      ]
+    },
+    {
+      "query": "causation-exclusion",
+      "terms": [
+        "issue-property-causation",
+        "issue-policy-exclusion"
+      ],
+      "expected": [
+        "wind"
+      ],
+      "actual": [
+        "wind"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-property"
+      ],
+      "broad_actual": [
+        "delay",
+        "plant",
+        "wind"
+      ]
+    },
+    {
+      "query": "bad-faith",
+      "terms": [
+        "issue-claims-handling-bad-faith"
+      ],
+      "expected": [
+        "delay"
+      ],
+      "actual": [
+        "delay"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-property"
+      ],
+      "broad_actual": [
+        "delay",
+        "plant",
+        "wind"
+      ]
+    },
+    {
+      "query": "commercial-contract",
+      "terms": [
+        "practice-commercial",
+        "issue-breach-contract"
+      ],
+      "expected": [
+        "argument",
+        "trade"
+      ],
+      "actual": [
+        "argument",
+        "trade"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-commercial"
+      ],
+      "broad_actual": [
+        "argument",
+        "trade"
+      ]
+    },
+    {
+      "query": "design-eo",
+      "terms": [
+        "practice-professional",
+        "issue-design-defect"
+      ],
+      "expected": [
+        "bridge"
+      ],
+      "actual": [
+        "bridge"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-professional"
+      ],
+      "broad_actual": [
+        "bridge",
+        "deadline"
+      ]
+    },
+    {
+      "query": "workmanship",
+      "terms": [
+        "issue-construction-workmanship"
+      ],
+      "expected": [
+        "seals"
+      ],
+      "actual": [
+        "seals"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-construction"
+      ],
+      "broad_actual": [
+        "bridge",
+        "draft",
+        "seals"
+      ]
+    },
+    {
+      "query": "draft-contract",
+      "terms": [
+        "work-construction-contract-drafting"
+      ],
+      "expected": [
+        "draft"
+      ],
+      "actual": [
+        "draft"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-construction"
+      ],
+      "broad_actual": [
+        "bridge",
+        "draft",
+        "seals"
+      ]
+    },
+    {
+      "query": "immunity-on-appeal",
+      "terms": [
+        "practice-appellate",
+        "issue-qualified-immunity"
+      ],
+      "expected": [
+        "appeal"
+      ],
+      "actual": [
+        "appeal"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-appellate"
+      ],
+      "broad_actual": [
+        "appeal",
+        "argument"
+      ]
+    },
+    {
+      "query": "argument-only",
+      "terms": [
+        "work-appellate-argument"
+      ],
+      "expected": [
+        "argument"
+      ],
+      "actual": [
+        "argument"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-appellate"
+      ],
+      "broad_actual": [
+        "appeal",
+        "argument"
+      ]
+    },
+    {
+      "query": "privileges",
+      "terms": [
+        "issue-clinical-credentialing"
+      ],
+      "expected": [
+        "privileges"
+      ],
+      "actual": [
+        "privileges"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-healthcare"
+      ],
+      "broad_actual": [
+        "license",
+        "privileges"
+      ]
+    },
+    {
+      "query": "license",
+      "terms": [
+        "issue-professional-licensure"
+      ],
+      "expected": [
+        "license"
+      ],
+      "actual": [
+        "license"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-healthcare"
+      ],
+      "broad_actual": [
+        "license",
+        "privileges"
+      ]
+    },
+    {
+      "query": "overtime-scope",
+      "terms": [
+        "issue-wage-hour"
+      ],
+      "expected": [
+        "wages"
+      ],
+      "actual": [
+        "wages"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-employment"
+      ],
+      "broad_actual": [
+        "mobility",
+        "wages"
+      ]
+    },
+    {
+      "query": "covenant",
+      "terms": [
+        "issue-employment-restriction"
+      ],
+      "expected": [
+        "mobility"
+      ],
+      "actual": [
+        "mobility"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-employment"
+      ],
+      "broad_actual": [
+        "mobility",
+        "wages"
+      ]
+    },
+    {
+      "query": "securities-arb",
+      "terms": [
+        "practice-securities-arbitration"
+      ],
+      "expected": [
+        "arbitration"
+      ],
+      "actual": [
+        "arbitration"
+      ],
+      "passed": true
+    },
+    {
+      "query": "breach-notice",
+      "terms": [
+        "work-breach-notification"
+      ],
+      "expected": [
+        "bank-notice"
+      ],
+      "actual": [
+        "bank-notice"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-privacy"
+      ],
+      "broad_actual": [
+        "bank-notice",
+        "notice"
+      ]
+    },
+    {
+      "query": "investigation",
+      "terms": [
+        "work-incident-investigation"
+      ],
+      "expected": [
+        "forensics"
+      ],
+      "actual": [
+        "forensics"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-cyber"
+      ],
+      "broad_actual": [
+        "bank-notice",
+        "forensics"
+      ]
+    },
+    {
+      "query": "legislative",
+      "terms": [
+        "work-policy-monitoring"
+      ],
+      "expected": [
+        "legislation"
+      ],
+      "actual": [
+        "legislation"
+      ],
+      "passed": true
+    },
+    {
+      "query": "local-development",
+      "terms": [
+        "work-economic-development"
+      ],
+      "expected": [
+        "development"
+      ],
+      "actual": [
+        "development"
+      ],
+      "passed": true
+    },
+    {
+      "query": "takeover",
+      "terms": [
+        "work-trial-takeover"
+      ],
+      "expected": [
+        "trial"
+      ],
+      "actual": [
+        "trial"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-premises"
+      ],
+      "broad_actual": [
+        "premises",
+        "roundtable",
+        "tile",
+        "trial"
+      ]
+    },
+    {
+      "query": "lawyer-eo",
+      "terms": [
+        "issue-legal-malpractice"
+      ],
+      "expected": [
+        "deadline"
+      ],
+      "actual": [
+        "deadline"
+      ],
+      "passed": true,
+      "broad_query": [
+        "practice-professional"
+      ],
+      "broad_actual": [
+        "bridge",
+        "deadline"
+      ]
+    },
+    {
+      "query": "no-takeover-on-appeal",
+      "terms": [
+        "practice-appellate",
+        "work-trial-takeover"
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "broad_query": [
+        "practice-appellate"
+      ],
+      "broad_actual": [
+        "appeal",
+        "argument"
+      ]
+    },
+    {
+      "query": "broader-negligence",
+      "terms": [
+        "issue-negligence"
+      ],
+      "expected": [
+        "premises",
+        "road-a",
+        "road-b",
+        "road-c",
+        "tile"
+      ],
+      "actual": [
+        "premises",
+        "road-a",
+        "road-b",
+        "road-c",
+        "tile"
+      ],
+      "passed": true,
+      "broad_query": [
+        "issue-negligence"
+      ],
+      "broad_actual": [
+        "road-c",
+        "tile"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "state": "AZ",
+    "tribunal": "Superior Court of Arizona in Maricopa County",
+    "system": "Arizona state judiciary",
+    "kind": "general-jurisdiction trial court",
+    "qualifier": "The statewide Superior Court has a county location in Maricopa County.",
+    "wrong": "A separate county-wide appellate court.",
+    "source": [
+      "https://www.azcourts.gov/guidetoazcourts/TodaysCourtSystemHasThreeLevels.aspx"
+    ],
+    "case_query": "Find a hypothetical contract matter in the Superior Court of Arizona in Maricopa County, Arizona."
+  },
+  {
+    "state": "CO",
+    "tribunal": "Water Division One Water Court",
+    "system": "Colorado state judiciary",
+    "kind": "specialist trial court",
+    "qualifier": "Water Division One is located at the Weld County Courthouse in Greeley.",
+    "wrong": "The Colorado Court of Appeals merely because it sits in Colorado.",
+    "source": [
+      "https://www.courts.state.co.us/Courts/Water/Index.cfm"
+    ],
+    "case_query": "Find a hypothetical water-rights matter in Water Division One Water Court in Greeley, Colorado."
+  },
+  {
+    "state": "CT",
+    "tribunal": "Connecticut Superior Court, Hartford Judicial District",
+    "system": "Connecticut state judiciary",
+    "kind": "trial court",
+    "qualifier": "The Judicial Branch identifies Hartford as a judicial district and identifies family matters as Superior Court e-filing matters.",
+    "wrong": "A statewide appellate tribunal because the judicial branch also offers appellate e-filing.",
+    "source": [
+      "https://eservices.jud.ct.gov/AttyEserv/public/AttyRegInstructions.htm",
+      "https://efile.eservices.jud.ct.gov/external/Additionalinfo.aspx"
+    ],
+    "case_query": "Find a hypothetical family matter in Connecticut Superior Court, Hartford Judicial District, Connecticut."
+  },
+  {
+    "state": "IL",
+    "tribunal": "Circuit Court of Madison County, Third Judicial Circuit",
+    "system": "Illinois state judiciary",
+    "kind": "court of original jurisdiction",
+    "qualifier": "The Third Circuit includes both Madison and Bond counties; the circuit court in each county functions separately.",
+    "wrong": "A single-county circuit covering only Madison County.",
+    "source": [
+      "https://www.illinoiscourts.gov/courts-directory/100/Madison-County-Courthouse/court/"
+    ],
+    "case_query": "Find a hypothetical civil matter in the Circuit Court of Madison County, Third Judicial Circuit, Illinois."
+  },
+  {
+    "state": "IN",
+    "tribunal": "Marion County Small Claims Court, Center Township",
+    "system": "Indiana state judiciary",
+    "kind": "small-claims court",
+    "qualifier": "The state lists a Center location in Marion County Small Claims Court and notes that court has its own governing statute.",
+    "wrong": "A general statewide appellate court or the ordinary small-claims procedure described for other Indiana courts.",
+    "source": [
+      "https://www.in.gov/courts/help/odyssey-courts/",
+      "https://secure.in.gov/courts/publications/small-claims-manual/"
+    ],
+    "case_query": "Find a hypothetical small-claims matter in Marion County Small Claims Court, Center Township, Indiana."
+  },
+  {
+    "state": "KY",
+    "tribunal": "Jefferson Family Court",
+    "system": "Kentucky state judiciary",
+    "kind": "family division of circuit court",
+    "qualifier": "Jefferson County has a Family Court; Kentucky Family Court is a division of Circuit Court with primary jurisdiction over family and children cases in counties where established.",
+    "wrong": "A separate statewide appellate court.",
+    "source": [
+      "https://www.kycourts.gov/Courts/County-Information/Pages/Jefferson.aspx",
+      "https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx"
+    ],
+    "case_query": "Find a hypothetical adoption matter in Jefferson Family Court in Louisville, Kentucky."
+  },
+  {
+    "state": "MO",
+    "tribunal": "Municipal Division of the Circuit Court of the City of St. Louis",
+    "system": "Missouri state judiciary",
+    "kind": "municipal division of circuit court",
+    "qualifier": "The 22nd Circuit local rules identify the municipal division as part of the Circuit Court of the City of St. Louis.",
+    "wrong": "A division of the separate St. Louis County circuit court.",
+    "source": [
+      "https://www.courts.mo.gov/file/22.pdf"
+    ],
+    "case_query": "Find a hypothetical ordinance matter in the Municipal Division of the Circuit Court of the City of St. Louis, Missouri."
+  },
+  {
+    "state": "NV",
+    "tribunal": "Las Vegas Justice Court",
+    "system": "Nevada state judiciary",
+    "kind": "limited-jurisdiction justice court",
+    "qualifier": "The Nevada judicial map lists Las Vegas Justice Court separately from Las Vegas Municipal Court; justice courts handle specified matters including evictions and misdemeanors.",
+    "wrong": "The identically located Las Vegas Municipal Court.",
+    "source": [
+      "https://nvcourts.gov/aoc/statistics/nevada_judicial_map",
+      "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary"
+    ],
+    "case_query": "Find a hypothetical eviction matter in Las Vegas Justice Court, Clark County, Nevada."
+  },
+  {
+    "state": "NM",
+    "tribunal": "Bernalillo County Metropolitan Court",
+    "system": "New Mexico state judiciary",
+    "kind": "limited-jurisdiction trial court",
+    "qualifier": "The court hears categories including landlord-tenant disputes, misdemeanors and felony first appearances.",
+    "wrong": "The statewide Court of Appeals or a general-jurisdiction district court.",
+    "source": [
+      "https://metro.nmcourts.gov/court/bernalillo-county-metropolitan-court/"
+    ],
+    "case_query": "Find a hypothetical landlord-tenant matter in Bernalillo County Metropolitan Court, New Mexico."
+  },
+  {
+    "state": "OH",
+    "tribunal": "Franklin County Court of Common Pleas, General Division",
+    "system": "Ohio state judiciary",
+    "kind": "general division of common pleas court",
+    "qualifier": "The Ohio judiciary lists the Franklin County general division; common pleas general divisions have original criminal and civil jurisdiction as described by the court system.",
+    "wrong": "An Ohio intermediate court of appeals.",
+    "source": [
+      "https://www.supremecourt.ohio.gov/courts/judicial-system/ohio-trial-courts/",
+      "https://www.supremecourt.ohio.gov/courts/services-to-courts/managing-courts-in-ohio-a-guide-for-court-managers/ii-overview-of-the-courts/"
+    ],
+    "case_query": "Find a hypothetical civil matter in Franklin County Court of Common Pleas, General Division, Columbus, Ohio."
+  },
+  {
+    "state": "RI",
+    "tribunal": "Rhode Island District Court, Warwick",
+    "system": "Rhode Island state judiciary",
+    "kind": "district trial court",
+    "qualifier": "The District Court sits at Warwick and handles original eviction actions; its trial judgments may be appealed for a new trial in Superior Court.",
+    "wrong": "A federal district court or the Rhode Island Superior Court.",
+    "source": [
+      "https://www.courts.ri.gov/courts/districtcourt/pages/default.aspx",
+      "https://www.courts.ri.gov/Courts/districtcourt/Pages/About-the-District-Court.aspx"
+    ],
+    "case_query": "Find a hypothetical eviction matter in Rhode Island District Court in Warwick, Rhode Island."
+  }
+]

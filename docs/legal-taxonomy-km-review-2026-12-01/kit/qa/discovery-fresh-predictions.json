@@ -1,0 +1,793 @@
+{
+  "workload": "fresh",
+  "protocol": 1,
+  "cutoffs": "2026-12-01",
+  "top_k": 5,
+  "record_count": 28,
+  "hashes": {
+    "inputs.json": "9e0380a9ebeec53bb04be1e806b12bb5583ea0319b523def18b1eb0e30e598f2",
+    "evidence_search.py": "4217fe72d5649885a1cd10757f7d90219ecba9ffcf58b13bccb98e21217f738b",
+    "discovery_search.py": "3fa5aec76fa2a15d56a64dae0d84fa0f5be44859b9111359132b7aa6a254daf4",
+    "matter_proof.py": "00db7f1c7103c6a212b1db92699196500fe80bb1a6751833ab1ece444422537a",
+    "sali-search-lexicon.json": "0c86658b1997fad0b52856f4013a8c1c33736c56c26c0f14b9e95f1184725d37",
+    "evidence_anchors.py": "b70bbca1ae297dd4399a39052fa6aa86a845606ca3f39fd06b765c07ebd704c8",
+    "sali-v2.0.0-LMSS.owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+    "evaluate_discovery.py": "a2cc7d5d9170fec2332f65611917d4e2d15444178fba572d36d71bb535c86add"
+  },
+  "rankings": {
+    "T01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H26",
+          "H03",
+          "H01",
+          "H14",
+          "H05"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H03",
+          "H01",
+          "H26",
+          "H14",
+          "H25"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H02",
+          "H14",
+          "H22",
+          "H01",
+          "H04"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H02",
+          "H14",
+          "H22",
+          "H01",
+          "H04"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H03",
+          "H26",
+          "H01",
+          "H25",
+          "H14"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H03",
+          "H26",
+          "H01",
+          "H25",
+          "H14"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H06",
+          "H23",
+          "H05",
+          "H17",
+          "H04"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H17",
+          "H05",
+          "H04",
+          "H13"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T05": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H17",
+          "H06",
+          "H23"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H17",
+          "H06",
+          "H23"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T06": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H08",
+          "H25",
+          "H10",
+          "H11",
+          "H22"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H08"
+        ],
+        "claims": [
+          "lead"
+        ]
+      }
+    },
+    "T07": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H11",
+          "H12",
+          "H24"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H11",
+          "H12",
+          "H24"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T08": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H12",
+          "H24",
+          "H11",
+          "H15"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H12",
+          "H24",
+          "H11",
+          "H15"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T09": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H14",
+          "H01",
+          "H23",
+          "H26"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H14",
+          "H01",
+          "H23",
+          "H26"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T10": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H15"
+        ],
+        "claims": [
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H15"
+        ],
+        "claims": [
+          "lead"
+        ]
+      }
+    },
+    "T11": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H18"
+        ],
+        "claims": [
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H18"
+        ],
+        "claims": [
+          "lead"
+        ]
+      }
+    },
+    "T12": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H20",
+          "H28",
+          "H26",
+          "H13",
+          "H16"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H20",
+          "H28",
+          "H13",
+          "H16",
+          "H07"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T13": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H21",
+          "H26",
+          "H16",
+          "H08",
+          "H10"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "unsupported requirements in query: Commercial contract appeal reversed for appellant",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H21",
+          "H10",
+          "H23"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T14": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H13",
+          "H11",
+          "H12",
+          "H06",
+          "H04"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H13",
+          "H11",
+          "H12"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T15": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H27",
+          "H15",
+          "H04",
+          "H17"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H27",
+          "H15"
+        ],
+        "claims": [
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T16": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H22",
+          "H26",
+          "H01",
+          "H14",
+          "H13"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "question names more than one proceeding",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "unavailable",
+        "reason": "conflicting or multiple proceeding scopes",
+        "ids": [],
+        "claims": []
+      }
+    },
+    "T17": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H11",
+          "H12",
+          "H24",
+          "H26",
+          "H05"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H11",
+          "H12",
+          "H24"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T18": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H25",
+          "H09",
+          "H01",
+          "H26",
+          "H14"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "unsupported requirements in query: Insurance coverage complaint about defense of trucking collision",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H25",
+          "H09",
+          "H01",
+          "H26",
+          "H14"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T19": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H01",
+          "H14",
+          "H10",
+          "H21",
+          "H23"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H01",
+          "H14",
+          "H10",
+          "H21",
+          "H23"
+        ],
+        "claims": [
+          "lead",
+          "lead",
+          "lead",
+          "lead",
+          "lead"
+        ]
+      }
+    },
+    "T20": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H15",
+          "H26",
+          "H05",
+          "H20",
+          "H03"
+        ],
+        "claims": [
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates",
+          "candidates"
+        ]
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "ids": [],
+        "claims": []
+      },
+      "discovery": {
+        "status": "candidates",
+        "reason": null,
+        "ids": [
+          "H15"
+        ],
+        "claims": [
+          "lead"
+        ]
+      }
+    }
+  }
+}

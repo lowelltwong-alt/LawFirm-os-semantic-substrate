@@ -1,0 +1,72 @@
+"""Write blind labeler inputs and seal the holdout before any comparison or labeling run.
+
+Usage: python -E -B prepare.py <REF package dir> <OUT dir>
+"""
+import datetime
+import hashlib
+import json
+import random
+import sys
+from pathlib import Path
+
+REF, OUT = Path(sys.argv[1]), Path(sys.argv[2])
+sys.path.insert(0, str(REF))
+from optional_depth.option import load_vocabulary  # noqa: E402
+
+FIELDS = ("id", "facet", "label", "definition", "inclusion", "exclusion", "broader")
+INSTRUCTIONS = """# Blind tagging task
+
+You are tagging short synthetic summaries of law-firm matters for a matter index.
+Read only `summaries.json` and the one vocabulary file named in your assignment.
+
+For each summary, list the concept ids from that vocabulary that the summary's facts support.
+- Use each concept's definition, inclusion and exclusion notes.
+- A summary may need several facets (practice, issue, work-event, document) or none.
+- Do not tag on a guess. If no concept is supported, return an empty list.
+- You need not add a broader term when a narrower one applies; the index adds ancestors.
+- Use only ids that appear in your vocabulary file.
+
+Write one JSON file: {"labels": {"L01": ["id", ...], ...}, "notes": {"L07": "short reason when unsure"}}.
+Include every summary id in "labels".
+"""
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def slim(vocab):
+    return {"scheme": vocab["id"], "version": vocab["version"],
+            "concepts": [{k: c.get(k) for k in FIELDS} for c in vocab["concepts"] if c["status"] == "active"]}
+
+
+def main():
+    fixture = json.loads((OUT / "fixtures" / "holdout-v1.json").read_text(encoding="utf-8"))
+    proposal = json.loads((OUT / "proposal" / "kmr-composed-vocabulary.json").read_text(encoding="utf-8"))
+    vocabs = {"base": load_vocabulary(False), "preview": load_vocabulary(True), "proposal": proposal}
+    inputs = OUT / "labeling" / "inputs"
+    inputs.mkdir(parents=True, exist_ok=True)
+    for name, vocab in vocabs.items():
+        (inputs / f"vocab-{name}.json").write_text(json.dumps(slim(vocab), indent=1), encoding="utf-8")
+    records = list(fixture["records"])
+    random.Random(20261125).shuffle(records)
+    key = {f"L{i:02d}": row["id"] for i, row in enumerate(records, 1)}
+    summaries = [{"id": opaque, "summary": row["summary"]} for opaque, row in zip(key, records)]
+    (inputs / "summaries.json").write_text(json.dumps(summaries, indent=1), encoding="utf-8")
+    (inputs / "INSTRUCTIONS.md").write_text(INSTRUCTIONS, encoding="utf-8")
+    (OUT / "fixtures" / "label-key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
+    sealed = [OUT / "fixtures" / "holdout-v1.json", OUT / "fixtures" / "label-key.json",
+              *sorted((OUT / "proposal").glob("*.json")), *sorted(inputs.iterdir()),
+              OUT / "scripts" / "build_proposal.py", Path(__file__).resolve()]
+    seal = {"sealed_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+            "statement": "Records, gold tags, queries, relevance labels, fallback rules and the proposal vocabulary "
+                         "were fixed before any comparison or labeling run. Later files are not covered.",
+            "concept_counts": {k: len(v["concepts"]) for k, v in vocabs.items()},
+            "sha256": {str(p.relative_to(OUT)).replace("\\", "/"): sha(p) for p in sealed}}
+    (OUT / "fixtures" / "SEAL.json").write_text(json.dumps(seal, indent=1), encoding="utf-8")
+    print(json.dumps({"concept_counts": seal["concept_counts"], "sealed_files": len(seal["sha256"]),
+                      "at": seal["sealed_at_utc"]}))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1630 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-01",
+  "scope": "local synthetic diagnostic",
+  "method": "Each arm received the identical untouched query. Lexical and sali_only return candidate leads.",
+  "index_variant": "as-authored",
+  "sha256": {
+    "tasks.json": "800782fda82f935daa93271d51227d5aeb2c0ca538a30f28e2c263edba0a8397",
+    "tort-health.json": "b5346c85e712ba76f4b32d5911c7cc208b325bdb4f7716fc9d93d57e4582930d",
+    "coverage-employment-other.json": "98bca8f3755466487171e7ad5ef79c9629ef5448a0ddf4f930b337432bd3c369",
+    "run_searches.py": "ecb4b1ac7b4a94926954df020ec31833984bb6c58ebdc0b4e584fa183c704986",
+    "evidence_search.py": "cbd7ef2511705c28898016059501fe0cc7cc0ca9e3bef51a03506b8356c2c7e8",
+    "sali-search-lexicon.json": "0c86658b1997fad0b52856f4013a8c1c33736c56c26c0f14b9e95f1184725d37",
+    "sali-v2.0.0-LMSS.owl": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+  },
+  "task_count": 24,
+  "record_count": 45,
+  "results": {
+    "T01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Motion for Summary Judgment"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-004",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-005",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-022",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-011",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-007",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Motion for Summary Judgment"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Motion for Summary Judgment"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-005",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-001",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-011",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-011",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-005",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-016",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-021",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-001",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-010",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-022",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-008",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-014",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-007",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-021",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-013",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T05": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-012",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-016",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-004",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-008",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-016",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T06": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Deposition"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-010",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-021",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-014",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-003",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-018",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Deposition"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Deposition"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T07": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Negligent Security on Property"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-014",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-015",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-017",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-004",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-020",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Negligent Security on Property"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Negligent Security on Property"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RYXueB4WkoL1GFxKIrWyQ5"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "T08": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-023",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-014",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-017",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-014",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-015",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "L01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Motion for Summary Judgment"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-014",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-021",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-022",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-011",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-006",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Motion for Summary Judgment"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Motion for Summary Judgment"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RGcqiLEe0IK8lPRt5mFC0D"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "L02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-015",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-005",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-014",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-010",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-012",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "L03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-016",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-014",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-015",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-016",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-013",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "L04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-011",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-012",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-014",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-004",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-015",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "C01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-005",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-018",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-020",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-017",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-013",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "C02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-001",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-006",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-007",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-016",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-017",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "C03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-024",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-003",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-016",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-014",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-011",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "C04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-007",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-004",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-003",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-023",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-006",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "M01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-017",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-013",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-019",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-021",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-021",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "M02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-020",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-021",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-016",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-019",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-024",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "M03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-020",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-021",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-003",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-010",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-002",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "O01": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-017",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-006",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-004",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-018",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-017",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "O02": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "th-002",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-020",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-016",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-002",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-015",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "O03": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-021",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-006",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-024",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-019",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-001",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "O04": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Appeal"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-022",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-011",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-001",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-020",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-016",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Appeal"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RDv8hBbEMrPuIgEyXvljAYY"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "no-supported-match",
+        "reason": null,
+        "recognized_lexicon_labels": [
+          "Appeal"
+        ],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [
+          "http://lmss.sali.org/RDv8hBbEMrPuIgEyXvljAYY"
+        ],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    },
+    "O05": {
+      "lexical": {
+        "status": "candidates",
+        "reason": null,
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": [
+          {
+            "id": "ce-023",
+            "rank": 1,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-024",
+            "rank": 2,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-017",
+            "rank": 3,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "ce-004",
+            "rank": 4,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          },
+          {
+            "id": "th-018",
+            "rank": 5,
+            "term_evidence": [],
+            "role_evidence": [],
+            "fact_evidence": []
+          }
+        ]
+      },
+      "sali_only": {
+        "status": "unavailable",
+        "reason": "no supported SALI phrase or source fact",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      },
+      "sali_with_context": {
+        "status": "unavailable",
+        "reason": "representation phrasing needs one explicit firm/client pair",
+        "recognized_lexicon_labels": [],
+        "ambiguous_lexicon_phrases": [],
+        "applied_query_iris": [],
+        "applied_source_facts": [],
+        "hits": []
+      }
+    }
+  }
+}

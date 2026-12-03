@@ -1,0 +1,38 @@
+import json
+from pathlib import Path
+p=Path(__file__).resolve().parents[2]
+groups=json.loads((p.parent/'courts'/'practice-noncourt.json').read_text(encoding='utf-8'))['groups']
+rows=[
+('https://www.ftc.gov/legal-library/browse/cases-proceedings','FTC cases and proceedings','enforcement order involving restrictive covenant','contract drafting or employee-side demand','agency enforcement is not an individual private contract or proof of counsel'),
+('https://echo.epa.gov/','EPA ECHO facility and enforcement cases','facility permit and enforcement action','PRP notice versus final order','facility presence or potential responsibility is not final liability'),
+('https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets','DOL Form 5500 datasets','plan annual filing by plan year','form-year versus plan-year, pre/post 2009','plan filing does not disclose an individual benefit appeal'),
+('https://www.hud.gov/stat/fheo/intake-investigation','HUD FHEO investigation process','fair housing administrative allegation','conciliation versus lawsuit','process page, not a public comprehensive case corpus'),
+('https://www.consumerfinance.gov/data-research/consumer-complaints/','CFPB Consumer Complaint Database','consumer finance complaint by product','complaint versus agency finding','complaints are allegations, not verified merits or defense counsel'),
+('https://data.cms.gov/provider-data/topics/nursing-homes/data-sources','CMS nursing home data sources','facility inspection and penalties','management governance claim versus care deficiency','CMS inspection data are not private management liability claims'),
+('https://www.hud.gov/stat/fheo/intake-investigation','HUD fair housing process','housing complaint involving an association','HOA board action versus government agency proceeding','no nationwide public HOA meeting or private mediation corpus established'),
+('https://content.naic.org/mcas_data_dashboard.htm','NAIC public aggregate MCAS scorecards','state line-of-business ratios','premium collection demand versus aggregate market data','aggregate scorecards cannot identify individual premium debts or counsel'),
+('https://www.uspto.gov/patents/ptab/decisions','USPTO PTAB decisions','patent trial decision','patent review versus trademark or copyright dispute','public final decisions only; private license or confidential arbitration absent'),
+('https://floir.gov/tools-and-data/professional-liability-tracking-system','Florida OIR PLCR search','lawyers professional liability closed claims','bar discipline versus insurance claim','no universal bar grievance or retained counsel inference'),
+('https://www.fda.gov/drugs/cder-conversations/understanding-cders-postmarket-safety-surveillance-programs-and-public-data','FDA FAERS public dashboard guidance','drug adverse event reporting','reported event versus drug-caused injury','reports not proof of causation; private narrative fields omitted'),
+('https://www.cpsc.gov/Data','CPSC recall and incident datasets','consumer product recall or unsafe product report','recall versus mass tort or MDL','recall/incident is not litigation or legal causation'),
+('https://www.ftc.gov/legal-library/browse/cases-proceedings','FTC legal library','advertising enforcement action','correction demand versus public agency order','private content disputes and arbitration typically absent'),
+('https://floir.gov/tools-and-data/professional-liability-tracking-system','Florida OIR professional liability claims','medical professional closed claim','settlement/claim versus malpractice finding','reporting thresholds and missing fields restrict completeness'),
+('https://www.cpsc.gov/Data','CPSC recalls and unsafe product reports','product safety report or recall','voluntary report versus adjudicated defect','not proof of defect, court action or causation'),
+('https://www.floir.com/docs-sf/default-source/rule-hearings-workshops/copy-of-2022-florida-property-claims-litigation-data-call-reporting-form-2-9-2022-final.pdf?sfvrsn=79ec05b8_2','Florida OIR property closed-claim data call form','residential property closed-claim field structure','insurer defense cost versus indemnity','2022 reporting template public; underlying records and rights not verified'),
+('https://www.consumerfinance.gov/data-research/consumer-complaints/','CFPB complaint data','mortgage servicing consumer complaint','servicing complaint versus broker professional malpractice','not a real estate licensing board dataset'),
+('https://www.dol.gov/agencies/whd/data/charts/additional-resources','DOL WHD compliance action data','concluded wage investigation','customer incident versus employee wage action','absence of a WHD action does not establish no incident or no private litigation'),
+('https://www.eeoc.gov/field-office','EEOC field-office directory','workplace discrimination process','internal complaint versus EEOC charge or criminal matter','directory is not case data; sensitive allegations and private investigations absent'),
+('https://www.ftc.gov/legal-library/browse/cases-proceedings','FTC public enforcement cases','public technology or privacy enforcement','service outage demand versus agency action','private E&O claims and confidential technology contracts not covered'),
+('https://www.sec.gov/edgar/search/','SEC EDGAR company filings','public company transaction or disclosed agreement','public filing versus insurance notice or private claim','transaction disclosure does not prove warranty insurance or arbitration'),
+('https://www.ntsb.gov/safety/data/Pages/Data_Stats.aspx','NTSB CAROL and accident data','mode-specific safety investigation','accident investigation versus tort liability','NTSB investigations do not adjudicate private liability'),
+('https://www.dol.gov/agencies/whd/data/charts/additional-resources','DOL WHD concluded compliance action data','back wage finding','WHD investigation versus NLRB charge or court judgment','concluded actions only; back wages do not identify defense engagement'),
+('https://www.osha.gov/ords/imis/establishment.html','OSHA establishment inspection search','inspection and citation','citation versus final contest outcome','open data can change and must be checked with case file and state plan')]
+assert len(rows)==24
+out=[]
+for i,(url,source,routine,unusual,limit) in enumerate(rows,25):
+ g=groups[i]
+ out.append({'index':i,'group':g['name'],'source':source,'url':url,'source_status':'official portal or official documentation opened by web search' if i not in (45,) else 'unverified lead: URL not opened in this pass','routine_search':routine,'unusual_search':unusual,'confusable_search':g['limit'],'limitation':limit,'coverage_gap':'Private demands, unfiled advice, confidential agreements and private arbitration are not assumed public; corroborate separately.'})
+out[13]['source_status']='official portal; actual OIR aggregate report opened and downloaded separately in ../claims/'
+out[15]['source_status']='official downloadable PDF template opened; source-data submissions not verified public'
+data={'as_of':'2026-11-25','scope':'Research pointers for groups 25–48, not tests executed or proof of FMG engagement. Uses existing group limits for confusables. One official aggregate PDF test is separately documented in claims/.','entries':out}
+(Path(__file__).parent/'part-b.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

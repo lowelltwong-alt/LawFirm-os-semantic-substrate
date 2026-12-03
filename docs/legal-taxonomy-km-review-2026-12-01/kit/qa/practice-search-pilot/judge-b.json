@@ -1,0 +1,258 @@
+{
+  "record_order": [
+    "ce-001",
+    "ce-002",
+    "ce-003",
+    "ce-004",
+    "ce-005",
+    "ce-006",
+    "ce-007",
+    "ce-008",
+    "ce-009",
+    "ce-010",
+    "ce-011",
+    "ce-012",
+    "ce-013",
+    "ce-014",
+    "ce-015",
+    "ce-016",
+    "ce-017",
+    "ce-018",
+    "ce-019",
+    "ce-020",
+    "ce-021",
+    "ce-022",
+    "ce-023",
+    "ce-024",
+    "th-001",
+    "th-002",
+    "th-003",
+    "th-004",
+    "th-005",
+    "th-006",
+    "th-007",
+    "th-008",
+    "th-009",
+    "th-010",
+    "th-011",
+    "th-012",
+    "th-013",
+    "th-014",
+    "th-015",
+    "th-016",
+    "th-017",
+    "th-018",
+    "th-019",
+    "th-020",
+    "th-021"
+  ],
+  "rubric_version": "1",
+  "tasks": [
+    {
+      "id": "T01",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNLNNLLNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "th-001": "Collision and employee role, but no summary judgment motion: \"struck a cyclist while driving home\".",
+        "th-004": "Collision and employee, but no motion or established work trip: \"off duty\".",
+        "th-005": "Work-trip allegation but no motion: \"returning from a work assignment\"."
+      }
+    },
+    {
+      "id": "T02",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNLNNLHNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "th-001": "Employer defense and employee collision; delivery not established: \"dispute about whether the trip served the company\".",
+        "th-004": "Company defense and employee collision; delivery not established: \"off duty\".",
+        "th-005": "Opposing side rather than company defense: \"represented the injured pedestrian against the delivery company\"."
+      }
+    },
+    {
+      "id": "T03",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNLNLNNLNNNNNNNNNN",
+      "reasons": {
+        "th-006": "Commercial tractor-trailer case but no individual attorney named: \"tractor-trailer collision\".",
+        "th-008": "Carrier and driver defense but no individual attorney named: \"represented Riverline Transport and its driver\".",
+        "th-011": "Collision defense but no named lawyer: \"represented Cedar Haul in a collision suit\"."
+      }
+    },
+    {
+      "id": "T04",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLNNNNNNNNNNNNN",
+      "reasons": {
+        "th-006": "Truck collision but broker selection rather than causation briefing: \"negligently selecting a motor carrier\".",
+        "th-007": "Broker vetting note rather than driver causation briefing: \"do not themselves establish what the broker knew\".",
+        "th-008": "Truck driver negligence and disputed maneuver; no causation briefing: \"contests the asserted lane change\"."
+      }
+    },
+    {
+      "id": "T05",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNRLNNHNNNNN",
+      "reasons": {
+        "th-012": "Store defense with customer slip and fall: \"represented Lantern Market against a slip and fall negligence allegation\".",
+        "th-013": "Same fall investigation but no store defense in this record: \"cleaning schedules\".",
+        "th-016": "Related fall but no visitor lawsuit and contract dispute: \"visitor has not sued either party\"."
+      }
+    },
+    {
+      "id": "T06",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLNNNNNNN",
+      "reasons": {
+        "th-012": "Store premises fall but no deposition outline or property manager: \"customer says a spill was visible\".",
+        "th-013": "Manager and fall investigation, but a call note, not deposition outline: \"Call note: ask the manager\".",
+        "th-014": "Property assault case but no manager outline: \"assaulted in the parking lot\"."
+      }
+    },
+    {
+      "id": "T07",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNHLNNNNNN",
+      "reasons": {
+        "th-014": "Security assault occurred at arcade parking lot, not apartment complex: \"Harbor Arcade\" and \"assaulted in the parking lot\".",
+        "th-015": "Security footage investigation without apartment or assault specified here: \"security footage was overwritten\"."
+      }
+    },
+    {
+      "id": "T08",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLNNNNNN",
+      "reasons": {
+        "th-014": "Property security assault defense but shooting and individual lawyer absent: \"assaulted in the parking lot\".",
+        "th-015": "Security footage but no shooting or individual lawyer: \"security footage was overwritten\"."
+      }
+    },
+    {
+      "id": "L01",
+      "grades": "NNNNNNNNNNLNNHNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-011": "Employer charge but no motion or identified discrimination ground: \"An EEOC charge\".",
+        "ce-014": "Employer discrimination complaint, not summary judgment motion: \"The complaint alleges employment discrimination claims\"."
+      }
+    },
+    {
+      "id": "L02",
+      "grades": "NNNNNNNNNNNNNNRHNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-015": "Company defense against overtime claim: \"Former shift leads allege unpaid overtime\" and \"represented Willow Markets\".",
+        "ce-016": "Payroll software fee dispute expressly excludes wage claim: \"do not assert an employee wage claim\"."
+      }
+    },
+    {
+      "id": "L03",
+      "grades": "NNNNNNNNNNNNNNLHNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-015": "Employer wage litigation, not individual compliance advice: \"Former shift leads allege unpaid overtime\".",
+        "ce-016": "Payroll vendor fee dispute, explicitly no wage claim: \"do not assert an employee wage claim\"."
+      }
+    },
+    {
+      "id": "L04",
+      "grades": "NNNNNNNNNNLLNLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-011": "EEOC termination charge but no response or race stated: \"An EEOC charge alleges the company terminated an employee\".",
+        "ce-012": "Draft EEOC position statement, but race not established: \"draft position statement addresses the same EEOC charge\".",
+        "ce-014": "Discrimination complaint, not EEOC response: \"The complaint alleges employment discrimination claims\"."
+      }
+    },
+    {
+      "id": "C01",
+      "grades": "LLNNHLLNNNNNNNNNNNNLNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-001": "Insurer requests claim analysis but no completed opinion: \"adjuster requests analysis\".",
+        "ce-002": "Coverage memorandum compares exclusion but no conclusion described: \"engineer’s final report is still outstanding\".",
+        "ce-005": "Construction complaint explicitly requests no coverage opinion: \"no coverage opinion is requested\".",
+        "ce-006": "Carrier tender and endorsement but no coverage opinion stated: \"tendered its defense\".",
+        "ce-007": "Coverage memorandum defers conclusion: \"before reaching a duty-to-defend conclusion\".",
+        "ce-020": "Carrier asks coverage questions but policy pending: \"policy wording and forensic report are pending\"."
+      }
+    },
+    {
+      "id": "C02",
+      "grades": "NNNNNLNNLNNNNNNNNNNNNNNNNNLNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-006": "Insurer coverage dispute, no bad faith claim: \"additional insured under a subcontractor’s liability policy\".",
+        "ce-009": "Insurer settlement demand handling; no bad faith claim: \"time-limited settlement demand\".",
+        "th-003": "Separate insurer coverage action; no bad faith claim: \"business-use exclusion\"."
+      }
+    },
+    {
+      "id": "C03",
+      "grades": "LLNLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-001": "Carrier property claim analysis, but no individual attorney identified: \"first-party insurance policy claim for wind damage\".",
+        "ce-002": "Carrier coverage memorandum, but no individual attorney named: \"wind-driven rain\".",
+        "ce-004": "Insurer water damage investigation but no named lawyer or coverage advice: \"burst supply line flooded\"."
+      }
+    },
+    {
+      "id": "C04",
+      "grades": "NNNNNLLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-006": "Defense tender, no letter or duty conclusion: \"tendered its defense\".",
+        "ce-007": "Duty-to-defend memorandum, not reservation of rights letter: \"before reaching a duty-to-defend conclusion\"."
+      }
+    },
+    {
+      "id": "M01",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNRLHNN",
+      "reasons": {
+        "th-017": "Physician defense in delayed-diagnosis malpractice matter: \"represented an emergency physician\" and \"delayed diagnosis\".",
+        "th-018": "Diagnostic causation review, but no physician defense in this record: \"earlier imaging and treatment\".",
+        "th-019": "Hospital treatment-delay claim expressly not diagnostic dispute: \"Diagnosis is not disputed\"."
+      }
+    },
+    {
+      "id": "M02",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLL",
+      "reasons": {
+        "th-020": "Facility defense for resident fall, but no individual lawyer named: \"represented Willow Lodge\" and \"resident fall\".",
+        "th-021": "Resident fall assessment but no attorney identity: \"prior fall assessments\"."
+      }
+    },
+    {
+      "id": "M03",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLL",
+      "reasons": {
+        "th-020": "Long-term facility resident fall; no pressure injury or discovery requests: \"long-term care facility\".",
+        "th-021": "Care-case assessment, no pressure injury or discovery requests: \"review transfer records\"."
+      }
+    },
+    {
+      "id": "O01",
+      "grades": "NNNNNNNNNNNNNNNNRHNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-017": "Architect defense against drainage design allegation: \"represented Reed Studio Architects\" and \"architect’s drainage design\".",
+        "ce-018": "Contractor represented, architect separate and represented by others: \"separate defendant represented by other counsel\"."
+      }
+    },
+    {
+      "id": "O02",
+      "grades": "NNNNNNNNNNNNNNNNNNLLNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-019": "Client incident response but no ransomware or response plan: \"unauthorized access to a fictional patient portal\".",
+        "ce-020": "Portal incident insurance coverage analysis, no ransomware response plan: \"privacy liability provisions\"."
+      }
+    },
+    {
+      "id": "O03",
+      "grades": "NNNNNNNNNNNNNNNNNNNNRLNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-021": "Defense of legal group against lawyer missed appellate deadline claim: \"represented Vale Legal Group\" and \"lawyer missed an appellate filing deadline\".",
+        "ce-022": "Appellate defense, but no claim against a lawyer: \"notice of appeal follows an adverse trial judgment\"."
+      }
+    },
+    {
+      "id": "O04",
+      "grades": "NNNNNNNNNNNNNNNNNNNNLLNNNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-021": "Appellate deadline claim, no evidentiary objection memo: \"missed an appellate filing deadline\".",
+        "ce-022": "Appellate preservation assessment, but no memo or excluded evidence: \"assessing whether objections were preserved\"."
+      }
+    },
+    {
+      "id": "O05",
+      "grades": "NNNNNNNNNNNNNNNNNNNNNNLHNNNNNNNNNNNNNNNNNNNNN",
+      "reasons": {
+        "ce-023": "City civil rights defense but no individual lawyer named: \"represented the fictional City of Bracken\" and \"civil-rights claims\".",
+        "ce-024": "Town advice expressly no lawsuit: \"No lawsuit\"."
+      }
+    }
+  ]
+}

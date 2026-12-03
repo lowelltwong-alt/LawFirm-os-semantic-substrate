@@ -1,0 +1,35 @@
+"""Score frozen unranked blind predictions over the complete closed-world fixture."""
+import argparse,hashlib,json,math,pathlib
+P=pathlib.Path(__file__).resolve().parent; BLIND=P.parent/'blind'; EXPECTED='52b5d900da644e1cf01ae9ee6b96944be8a8ba4c71d51fc2842645af17708d89'
+def rd(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def information(tp,fp,fn,tn):
+ n=tp+fp+fn+tn; t=0.0
+ for v,a,b in [(tp,tp+fn,tp+fp),(fp,fp+tn,tp+fp),(fn,tp+fn,fn+tn),(tn,fp+tn,fn+tn)]:
+  if v:t+=(v/n)*math.log2(v*n/(a*b))
+ return t
+def score(pred,key,ids):
+ assert set(pred)==set(key)
+ total=dict(tp=0,fp=0,fn=0,tn=0);qs=[]
+ for q in sorted(key):
+  actual=set(key[q]); vals=pred[q];assert isinstance(vals,list) and len(vals)==len(set(vals)) and set(vals)<=ids and actual<=ids
+  got=set(vals);tp=len(got&actual);fp=len(got-actual);fn=len(actual-got);tn=len(ids-(got|actual))
+  for k,v in zip(('tp','fp','fn','tn'),(tp,fp,fn,tn)):total[k]+=v
+  qs.append({'query_id':q,'tp':tp,'fp':fp,'fn':fn,'tn':tn,'false_positive_ids':sorted(got-actual),'false_negative_ids':sorted(actual-got),'abstained':not got,'query_conditional_information_bits':information(tp,fp,fn,tn)})
+ tp,fp,fn,tn=(total[k] for k in ('tp','fp','fn','tn'))
+ return {'confusion':total,'precision':tp/(tp+fp) if tp+fp else None,'recall':tp/(tp+fn) if tp+fn else None,'query_coverage':sum(not x['abstained'] for x in qs)/len(qs),'abstentions':sum(x['abstained'] for x in qs),'conditional_mutual_information_bits':sum(x['query_conditional_information_bits'] for x in qs)/len(qs),'information_weight':f'equal queries; each has same {len(ids)}-record universe','queries':qs}
+def main():
+ a=argparse.ArgumentParser();a.add_argument('predictions',nargs='+',type=pathlib.Path);args=a.parse_args()
+ keyfile=BLIND/'KEY.json';assert sha(keyfile)==EXPECTED;key=rd(keyfile);fixture=rd(BLIND/'input.json'); ids={x['id'] for x in fixture['records']};assert len(ids)==20 and len(key)==12
+ out={'key_sha256':EXPECTED,'fixture_sha256':sha(BLIND/'input.json'),'prediction_sha256':{},'methods':{}}
+ for file in args.predictions:
+  out['prediction_sha256'][file.name]=sha(file); data=rd(file)
+  if file.name=='preflight.json':
+   assert sha(file)=='24119a8284b793cf8f08c7dbb1b94bb02d07d02f800c4e89e0d9ead35df56ea5';data=data['projection_predictions']
+  out['methods'][file.stem]=score(data,key,ids)
+ names=list(out['methods']);out['pairwise_second_minus_first']={}
+ for i,x in enumerate(names):
+  for y in names[i+1:]:
+   out['pairwise_second_minus_first'][y+' minus '+x]={k:(out['methods'][y][k]-out['methods'][x][k] if out['methods'][y][k] is not None and out['methods'][x][k] is not None else None) for k in ('precision','recall','query_coverage','conditional_mutual_information_bits')}
+ (P/'blind-results.json').write_text(json.dumps(out,indent=2,sort_keys=True)+'\n',encoding='utf-8');print(json.dumps({k:v for k,v in out.items() if k!='methods'},indent=2));print({k:{j:v for j,v in z.items() if j!='queries'} for k,z in out['methods'].items()})
+if __name__=='__main__':main()

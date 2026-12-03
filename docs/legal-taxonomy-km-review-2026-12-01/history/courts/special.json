@@ -1,0 +1,152 @@
+[
+  {
+    "state": "tribal",
+    "tribunal": "Navajo Nation Chinle District Court",
+    "system": "Navajo Nation judiciary",
+    "kind": "tribal district court",
+    "qualifier": "Identified Navajo Nation forum; other tribal systems may differ.",
+    "wrong": "Arizona state superior court",
+    "source": "https://courts.navajo-nsn.gov/distcts.htm",
+    "case_query": "Synthetic: Counsel defended a civil claim filed in the Navajo Nation Chinle District Court. Find matters in that tribal court."
+  },
+  {
+    "state": "US",
+    "tribunal": "NLRB administrative law judge",
+    "system": "federal administrative",
+    "kind": "agency hearing",
+    "qualifier": "Unfair labor practice hearing before an NLRB ALJ; Board review is distinct.",
+    "wrong": "U.S. district court",
+    "source": "https://www.nlrb.gov/about-nlrb/who-we-are/division-of-judges",
+    "case_query": "Synthetic: Counsel represented an employer at an NLRB administrative law judge hearing on an unfair labor practice complaint. Find NLRB ALJ hearing work."
+  },
+  {
+    "state": "US",
+    "tribunal": "EEOC administrative judge",
+    "system": "federal administrative",
+    "kind": "agency hearing",
+    "qualifier": "Federal-sector EEOC hearing; do not infer this forum for all employment discrimination matters.",
+    "wrong": "NLRB administrative law judge",
+    "source": "https://www.eeoc.gov/federal-sector/hearing-process",
+    "case_query": "Synthetic: A federal employee requested a hearing before an EEOC administrative judge. Find EEOC federal-sector hearing work."
+  },
+  {
+    "state": "DC",
+    "tribunal": "Superior Court of the District of Columbia",
+    "system": "DC local judiciary",
+    "kind": "trial court",
+    "qualifier": "DC local trial court; distinct from federal district court in DC.",
+    "wrong": "U.S. District Court for the District of Columbia",
+    "source": "https://oca.dc.gov/page/dc-government-organization",
+    "case_query": "Synthetic: Counsel defended a civil case in the Superior Court of the District of Columbia. Find DC local trial-court work."
+  },
+  {
+    "state": "DC",
+    "tribunal": "District of Columbia Court of Appeals",
+    "system": "DC local judiciary",
+    "kind": "appellate court",
+    "qualifier": "DC local highest court; distinguish the federal DC Circuit.",
+    "wrong": "U.S. Court of Appeals for the D.C. Circuit",
+    "source": "https://jnc.dc.gov/page/judicial-service-district-columbia-courts-frequently-asked-questions",
+    "case_query": "Synthetic: Counsel appealed a Superior Court judgment to the District of Columbia Court of Appeals. Find local DC appellate work."
+  },
+  {
+    "state": "PR",
+    "tribunal": "Tribunal de Apelaciones de Puerto Rico",
+    "system": "Puerto Rico judiciary",
+    "kind": "territorial appellate court",
+    "qualifier": "Puerto Rico local appellate tribunal, not a federal court.",
+    "wrong": "U.S. Court of Appeals for the First Circuit",
+    "source": "https://www.pr.gov/gobierno-2/gobierno",
+    "case_query": "Synthetic: Counsel briefed an appeal before the Tribunal de Apelaciones de Puerto Rico. Find Puerto Rico territorial appellate work."
+  },
+  {
+    "state": "US",
+    "tribunal": "U.S. Court of Appeals for the Armed Forces",
+    "system": "military justice",
+    "kind": "military appellate court",
+    "qualifier": "Statutory jurisdiction is limited; do not infer appellate forum merely from military status.",
+    "wrong": "U.S. Court of Appeals for the Federal Circuit",
+    "source": "https://www.armfor.uscourts.gov/newcaaf/digest/IVG3.htm",
+    "case_query": "Synthetic: Counsel petitioned the U.S. Court of Appeals for the Armed Forces to review a military appellate decision. Find CAAF appellate work."
+  },
+  {
+    "state": "US",
+    "tribunal": "United States Tax Court",
+    "system": "federal specialized court",
+    "kind": "trial court",
+    "qualifier": "Independent federal court; tax subject alone does not establish forum.",
+    "wrong": "IRS administrative appeals",
+    "source": "https://www.ustaxcourt.gov/court-information/",
+    "case_query": "Synthetic: A taxpayer petitioned the United States Tax Court after an IRS determination. Find Tax Court litigation."
+  },
+  {
+    "state": "US",
+    "tribunal": "United States Court of Federal Claims",
+    "system": "federal specialized court",
+    "kind": "trial court",
+    "qualifier": "Specialized monetary claims jurisdiction, subject to statutory limits; not all claims against the government belong here.",
+    "wrong": "U.S. district court",
+    "source": "https://www.uscfc.uscourts.gov/frequently-asked-questions",
+    "case_query": "Synthetic: A contractor brought its contract claim against the United States in the Court of Federal Claims. Find work in that court."
+  },
+  {
+    "state": "US",
+    "tribunal": "United States Court of International Trade",
+    "system": "federal specialized court",
+    "kind": "Article III trial court",
+    "qualifier": "Nationwide customs and trade jurisdiction within statutory limits.",
+    "wrong": "U.S. District Court for the Southern District of New York",
+    "source": "https://www.cit.uscourts.gov/about-court",
+    "case_query": "Synthetic: An importer challenged a customs determination in the U.S. Court of International Trade. Find work in that court."
+  },
+  {
+    "state": "WA",
+    "tribunal": "Board of Industrial Insurance Appeals",
+    "system": "Washington administrative",
+    "kind": "agency appeal",
+    "qualifier": "Appeal from L&I decision; the agency appeal is not itself a superior court proceeding.",
+    "wrong": "Washington superior court",
+    "source": "https://www.biia.wa.gov/WorkerComp.html",
+    "case_query": "Synthetic: Counsel appealed an L&I workers compensation decision to Washington’s Board of Industrial Insurance Appeals. Find BIIA appeals."
+  },
+  {
+    "state": "TN",
+    "tribunal": "Tennessee Court of Workers’ Compensation Claims",
+    "system": "Tennessee administrative",
+    "kind": "workers compensation tribunal",
+    "qualifier": "For covered disputes with injury dates on or after July 1, 2014; do not infer a forum without a named tribunal or sufficient facts.",
+    "wrong": "Tennessee circuit court",
+    "source": "https://www.tn.gov/content/tn/workforce/injuries-at-work/bureau-services/bureau-services/court-of-wc-claims.html",
+    "case_query": "Synthetic: Counsel litigated a 2022 injury claim before Tennessee’s Court of Workers’ Compensation Claims. Find work in that administrative court."
+  },
+  {
+    "state": "TN",
+    "tribunal": "Tennessee Workers’ Compensation Appeals Board",
+    "system": "Tennessee administrative",
+    "kind": "agency appellate tribunal",
+    "qualifier": "Separate from the Court of Workers’ Compensation Claims; stated injury-date scope applies.",
+    "wrong": "Tennessee Court of Workers’ Compensation Claims",
+    "source": "https://www.tn.gov/workforce/injuries-at-work/bureau-services/bureau-services/appeals-board.html",
+    "case_query": "Synthetic: Counsel appealed a 2022 injury compensation order to the Tennessee Workers’ Compensation Appeals Board. Find Board appeals."
+  },
+  {
+    "state": "WA",
+    "tribunal": "Washington municipal court",
+    "system": "Washington local judiciary",
+    "kind": "limited jurisdiction court",
+    "qualifier": "City ordinance matters are within municipal court authority; exact city and forum must be established.",
+    "wrong": "Washington county district court",
+    "source": "https://www.courts.wa.gov/newsinfo/resources/?altMenu=Citi&fa=newsinfo_jury.display&fileID=limited&folderID=jury_guide",
+    "case_query": "Synthetic: Counsel defended a municipal ordinance charge in a Washington municipal court. Find municipal-court defense."
+  },
+  {
+    "state": "US",
+    "tribunal": "unspecified",
+    "system": "unknown",
+    "kind": "withhold",
+    "qualifier": "A tax dispute alone does not identify whether a tribunal or administrative forum was used.",
+    "wrong": "United States Tax Court",
+    "source": "https://www.ustaxcourt.gov/court-information/",
+    "case_query": "Synthetic: Counsel advised a client disputing a tax assessment; the record does not name a forum. Withhold tribunal classification."
+  }
+]

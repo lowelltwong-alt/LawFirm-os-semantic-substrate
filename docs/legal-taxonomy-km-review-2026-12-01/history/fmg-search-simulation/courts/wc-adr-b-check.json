@@ -1,0 +1,326 @@
+[
+  {
+    "state": "LA",
+    "statuses": {
+      "wc": "partial",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://www.laworks.net/faqs/faq_workcomp_claimantsdisputedclaims.asp",
+      "https://www.lasc.org/rules/dist.ct/finalrules.pdf"
+    ],
+    "limitations": {
+      "wc": "OWCA FAQ: denied benefits and Form 1008; judge jurisdiction needs separate authority.",
+      "adr": "District court Rules 11.0–11.1 and comment, PDF p.52; source says 11.1, not 9.0."
+    },
+    "replacements": {
+      "adr_program": "Louisiana District Court Rules 11.0–11.1 mediation",
+      "adr_scope": "District court civil case referral on a party motion under La. R.S. 9:4103(A); Rule 11.1 requires certification that opposing counsel was contacted and does not object.",
+      "adr_limit": "A referral seeks agreement and does not establish settlement or judgment."
+    }
+  },
+  {
+    "state": "ME",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.maine.gov/wcb/Departments/crs/formal.html",
+      "https://www.courts.maine.gov/programs/adr/index.html"
+    ],
+    "limitations": {
+      "wc": "Official WCB Formal Hearings indexed text: petition, Joint Scheduling Memorandum, evidence and ALJ final decision; direct page returned 403.",
+      "adr": "Maine judiciary CADRES page: Superior Court civil arbitration/ENE and varied case mediation."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "MD",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://newweb.wcc.state.md.us/employees.html",
+      "https://www.mdcourts.gov/courts/circuitcourtcivilmediationprograms"
+    ],
+    "limitations": {
+      "wc": "Commission employees page: contested claims hearing before commissioner and circuit appeal.",
+      "adr": "Maryland Judiciary Circuit Court Civil Mediation Program: Titles 9 and 17; local programs vary."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "MA",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.mass.gov/info-details/division-of-dispute-resolution",
+      "https://www.mass.gov/info-details/alternative-dispute-resolution-adr-services-in-the-trial-court"
+    ],
+    "limitations": {
+      "wc": "DIA Division of Dispute Resolution indexed official text: conciliation, conference and judge hearing; direct page returned 403.",
+      "adr": "Trial Court ADR official indexed text: SJC Rule 1:18 and approved programs across departments; direct open 403."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "MI",
+    "statuses": {
+      "wc": "verified",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://www.michigan.gov/leo/bureaus-agencies/wdca/frequently-asked-questions/employees/disputed-cases",
+      "https://www.courts.michigan.gov/administration/offices/office-of-dispute-resolution/mediator/",
+      "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm"
+    ],
+    "limitations": {
+      "wc": "Michigan disputed cases FAQ: WC-104A/104C application, pretrial with magistrate, possible mediation.",
+      "adr": "Original mediator page returned no readable content; Rule 2.411 is official Michigan court rule."
+    },
+    "replacements": {
+      "adr_url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_2/Court_Rules_Chapter_2.htm"
+    }
+  },
+  {
+    "state": "MN",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.dli.mn.gov/business/workers-compensation/faqs-litigation-process",
+      "https://mn.gov/cah/lawyers-and-litigants/workers-compensation/mediation/"
+    ],
+    "limitations": {
+      "wc": "DLI litigation FAQ: claim petition, optional stages, assignment to compensation judge, hearing if unresolved.",
+      "adr": "CAH Workers’ Compensation Mediation: request form, judge mediator and separate mediation file. It is an administrative compensation tribunal, not an ordinary civil trial court."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "MS",
+    "statuses": {
+      "wc": "verified",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://mwcc.ms.gov/pdf/MWCCGeneralandProceduralRules4.pdf",
+      "https://mwcc.ms.gov/pdf/MSAdjusterGuidebook.pdf",
+      "https://courts.ms.gov/research/rules/msrulesofcourt/court_annexed_mediation.pdf"
+    ],
+    "limitations": {
+      "wc": "Official MWCC 2016 claims guide explains Petition to Controvert B-5 and trial before commission administrative judge; later general rules indexed.",
+      "adr": "Official Mississippi Supreme Court court-annexed mediation rules, introduction and sections II–III, cover circuit, chancery and county civil referrals."
+    },
+    "replacements": {
+      "wc_url": "https://mwcc.ms.gov/pdf/MSAdjusterGuidebook.pdf",
+      "wc_step": "A claimant may file Petition to Controvert Form B-5; a contested hearing is held before a Commission administrative judge.",
+      "wc_limit": "The cited Commission guide is dated 2016; confirm current procedure and review rights against current rules.",
+      "adr_url": "https://courts.ms.gov/research/rules/msrulesofcourt/court_annexed_mediation.pdf",
+      "adr_limit": "Referral is discretionary under the rules; mediation seeks agreement and does not adjudicate merits."
+    }
+  },
+  {
+    "state": "MO",
+    "statuses": {
+      "wc": "verified",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://labor.mo.gov/dwc/units/docketing-adjudication",
+      "https://www.courts.mo.gov/hosted/circuit11/Documents/LOCAL_COURT_RULES.pdf"
+    ],
+    "limitations": {
+      "wc": "Division docketing/adjudication page: request for hearing, claim and ALJ hearing/award.",
+      "adr": "11th Circuit Local Rule 68.15–68.17, PDF pp.89–91, is family-law and custody/visitation specific."
+    },
+    "replacements": {
+      "adr_program": "Eleventh Circuit family-law mediation, Local Rules 68.15–68.17",
+      "adr_scope": "Eleventh Circuit family-law matters, especially contested custody or visitation, subject to waiver for good cause.",
+      "adr_limit": "The rule is not a general statewide civil mediation program; the mediator facilitates party agreement."
+    }
+  },
+  {
+    "state": "MT",
+    "statuses": {
+      "wc": "corrected",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://courts.mt.gov/courts/workers-comp/page",
+      "https://courts.mt.gov/external/rules/wcc_rules.pdf"
+    ],
+    "limitations": {
+      "wc": "Original page failed direct retrieval; court rules 24.5.101 describe jurisdiction and administrative review exceptions.",
+      "adr": "WCC Rule 24.5.334 authorizes court-ordered settlement conference or mediation in pending WCC cases; six-city/staff-only specifics not established."
+    },
+    "replacements": {
+      "wc_url": "https://courts.mt.gov/external/rules/wcc_rules.pdf",
+      "adr_url": "https://courts.mt.gov/external/rules/wcc_rules.pdf",
+      "adr_scope": "Workers’ Compensation Court may order a settlement conference or mediation in a pending court case.",
+      "adr_limit": "Court discretion and the rule govern selection; do not infer automatic agreement, location or staffing."
+    }
+  },
+  {
+    "state": "NE",
+    "statuses": {
+      "wc": "corrected",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://www.newcc.gov/resources/court-forms-and-publications/rules-of-procedure",
+      "https://www.newcc.gov/resources/court-forms-and-publications/rules-of-procedure/rule-48",
+      "https://www.newcc.gov/home/judges-of-the-court"
+    ],
+    "limitations": {
+      "wc": "Original rules index alone does not prove adjudicator; court judges page says judges resolve workplace injury disputes.",
+      "adr": "Rule 48 allows party request, court referral in specified unrepresented case, or judge referral; court staff attempt informal resolution, not necessarily bilateral voluntary mediation."
+    },
+    "replacements": {
+      "wc_url": "https://www.newcc.gov/home/judges-of-the-court",
+      "adr_program": "Workers’ Compensation Court Rule 48 Informal Dispute Resolution",
+      "adr_kind": "informal dispute resolution",
+      "adr_scope": "A party may request it, the court may refer a qualifying unrepresented docket, or a judge may refer parties.",
+      "adr_limit": "Court staff attempt informal resolution; the rule does not require both parties to agree before every referral or characterize all IDR as mediation."
+    }
+  },
+  {
+    "state": "NV",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.hearings.nv.gov/hearings/authority/",
+      "https://nvcourts.gov/settlement_program/overview"
+    ],
+    "limitations": {
+      "wc": "Hearings Division Authority page: hearing officer first level for insurer final determinations; appeals officers review hearing-officer decisions.",
+      "adr": "Nevada Supreme Court Settlement Program overview: represented civil appeals generally eligible with stated exceptions; mediator does not decide."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "NH",
+    "statuses": {
+      "wc": "verified",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://gc.nh.gov/rsa/html/XXIII/281-A/281-A-43.htm",
+      "https://gc.nh.gov/rsa/html/LI/490-E/490-E-mrg.htm",
+      "https://www.courts.nh.gov/rules-circuit-court-state-new-hampshire-district-division/civil-rules-exceptions-noted-below-26"
+    ],
+    "limitations": {
+      "wc": "RSA 281-A:43(I): written petition for hearing, commissioner or authorized representative hears and decides.",
+      "adr": "Original RSA 490-E establishes ADR office, not specific civil-writ conditions; District Division Rule 3.28 directly governs program."
+    },
+    "replacements": {
+      "adr_url": "https://www.courts.nh.gov/rules-circuit-court-state-new-hampshire-district-division/civil-rules-exceptions-noted-below-26"
+    }
+  },
+  {
+    "state": "NJ",
+    "statuses": {
+      "wc": "verified",
+      "adr": "corrected"
+    },
+    "sources": [
+      "https://www.nj.gov/labor/workerscompensation/get-support/navigating-disputes/index.shtml",
+      "https://www.njcourts.gov/courts/civil/mediation",
+      "https://www.njcourts.gov/faq/how-does-a-case-get-mediation"
+    ],
+    "limitations": {
+      "wc": "NJ Labor Navigating Disputes: formal petition or informal hearing; informal suggestions nonbinding and no limitations tolling.",
+      "adr": "Official Civil Mediation page indexed and judiciary referral FAQ support civil mediation; original page does not establish arbitration scope."
+    },
+    "replacements": {
+      "adr_program": "New Jersey Superior Court Civil Mediation",
+      "adr_kind": "mediation",
+      "adr_scope": "Eligible civil matters may be referred by judges, court staff or parties; judge signs referral order.",
+      "adr_limit": "Referral is not settlement; mediator facilitates party agreement.",
+      "adr_url": "https://www.njcourts.gov/faq/how-does-a-case-get-mediation"
+    }
+  },
+  {
+    "state": "NM",
+    "statuses": {
+      "wc": "corrected",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.workerscomp.nm.gov/bureaus/adjudication/",
+      "https://adr.nmcourts.gov/services-programs/magistrate-court-mediation/",
+      "https://www.workerscomp.nm.gov/wp-content/uploads/2025/04/Stipulated_Recommended_Resolution.pdf",
+      "https://www.workerscomp.nm.gov/bureaus/mediation/"
+    ],
+    "limitations": {
+      "wc": "WCA Adjudication Bureau and Mediation Bureau explain judges and recommended resolutions; official form also identifies failure to reject as binding, so both-side express acceptance is too narrow.",
+      "adr": "Judiciary Magistrate Court Mediation FAQ: statewide general civil and limited deposit/damage landlord-tenant referrals; court can require attendance, agreement voluntary."
+    },
+    "replacements": {
+      "wc_step": "A WCA complaint proceeds through mediation; a timely rejected recommended resolution is void and the matter is assigned to a workers’ compensation judge.",
+      "wc_limit": "A recommendation may become binding through acceptance or failure to reject; it is distinct from a judge’s adjudication.",
+      "wc_url": "https://www.workerscomp.nm.gov/bureaus/mediation/"
+    }
+  },
+  {
+    "state": "NY",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.wcb.ny.gov/content/main/hearings.jsp",
+      "https://www.nycourts.gov/alternative-dispute-resolution/court-adr-programs"
+    ],
+    "limitations": {
+      "wc": "WCB Hearings, Agreements & Appeals: examiners/conciliators try resolution; WCLJ hears evidence and decides.",
+      "adr": "Unified Court System court ADR page lists court-connected local programs; referral is not a settlement."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "NC",
+    "statuses": {
+      "wc": "verified",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.ic.nc.gov/workers-compensation-claims/injured-workers",
+      "https://www.nccourts.gov/programs/mediated-settlement-conference-program"
+    ],
+    "limitations": {
+      "wc": "Industrial Commission Injured Workers FAQ: Form 33 requests deputy commissioner hearing after denial.",
+      "adr": "Judicial Branch Mediated Settlement Conference Program: court supervised settlement process for eligible civil cases."
+    },
+    "replacements": {}
+  },
+  {
+    "state": "ND",
+    "statuses": {
+      "wc": "partial",
+      "adr": "verified"
+    },
+    "sources": [
+      "https://www.oah.nd.gov/meet-your-alj",
+      "https://www.ndcourts.gov/legal-resources/rules/ndrct/8-8",
+      "https://www.oah.nd.gov/requesting-administrative-law-judge"
+    ],
+    "limitations": {
+      "wc": "OAH ALJ page establishes OAH conducts WSI hearings, but it does not establish every claimant appeal step, WSI insurer characterization or final-decision authority.",
+      "adr": "Court Rule 8.8(a)–(b): all civil parties discuss ADR; neutral designated only if parties agree to ADR but cannot agree on neutral."
+    },
+    "replacements": {
+      "wc_body": "Workforce Safety & Insurance administers claims; Office of Administrative Hearings ALJs conduct WSI hearings when designated.",
+      "wc_step": null,
+      "wc_limit": "Unverified: the cited OAH page does not establish the individual appeal sequence or who issues a final order in every WSI case.",
+      "adr_scope": "Civil parties must discuss ADR; a neutral may be designated when parties agree on a process but cannot agree on a neutral."
+    }
+  }
+]

@@ -1,0 +1,638 @@
+{
+  "cases": [
+    {
+      "id": "H01",
+      "family": "vehicle",
+      "engagement": "defense",
+      "proceeding": "jury verdict",
+      "effective": "2022-04-12",
+      "observed": "2022-04-14",
+      "access": "public-synthetic",
+      "text": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Cedar Freight",
+          "status": "affirmed",
+          "quote": "Attorney Mara Vale defended Cedar Freight in a tractor-trailer rear-end collision; jury returned a defense verdict."
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "family": "vehicle",
+      "engagement": "defense",
+      "proceeding": "settlement",
+      "effective": "2023-07-01",
+      "observed": "2023-07-03",
+      "access": "public-synthetic",
+      "text": "Attorney Niko Bell defended Ridge Cartage in a highway truck rollover; the injury claim settled before trial.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Ridge Cartage",
+          "status": "affirmed",
+          "quote": "Attorney Niko Bell defended Ridge Cartage in a highway truck rollover; the injury claim settled before trial."
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "family": "vehicle",
+      "engagement": "plaintiff",
+      "proceeding": "jury verdict",
+      "effective": "2021-06-08",
+      "observed": "2021-06-09",
+      "access": "public-synthetic",
+      "text": "Attorney Lila Frost represented injured driver Eva Dane against a trucking company after a rear-end crash; a jury awarded damages.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Eva Dane",
+          "status": "affirmed",
+          "quote": "Attorney Lila Frost represented injured driver Eva Dane against a trucking company after a rear-end crash; a jury awarded damages."
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "family": "vehicle",
+      "engagement": "defense",
+      "proceeding": "summary judgment",
+      "effective": "2020-03-04",
+      "observed": "2020-03-05",
+      "access": "public-synthetic",
+      "text": "Attorney Oren Pike defended city bus operator North Transit in a passenger injury case and won summary judgment.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "North Transit",
+          "status": "affirmed",
+          "quote": "Attorney Oren Pike defended city bus operator North Transit in a passenger injury case and won summary judgment."
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "family": "premises",
+      "engagement": "defense",
+      "proceeding": "summary judgment",
+      "effective": "2022-11-08",
+      "observed": "2022-11-10",
+      "access": "public-synthetic",
+      "text": "Attorney Tess Rowan defended Market Lantern after a customer slipped on a wet aisle; summary judgment was entered for the store.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Market Lantern",
+          "status": "affirmed",
+          "quote": "Attorney Tess Rowan defended Market Lantern after a customer slipped on a wet aisle; summary judgment was entered for the store."
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "family": "premises",
+      "engagement": "plaintiff",
+      "proceeding": "settlement",
+      "effective": "2023-01-10",
+      "observed": "2023-01-11",
+      "access": "public-synthetic",
+      "text": "Attorney Amir Wren represented shopper Ida Moss in a grocery-store slip and fall; the case settled.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Ida Moss",
+          "status": "affirmed",
+          "quote": "Attorney Amir Wren represented shopper Ida Moss in a grocery-store slip and fall; the case settled."
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "family": "tort",
+      "engagement": "defense",
+      "proceeding": "dismissal",
+      "effective": "2021-08-13",
+      "observed": "2021-08-14",
+      "access": "public-synthetic",
+      "text": "Attorney June Ash defended Haven Inn in a negligent security assault claim; the court dismissed the claim.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Haven Inn",
+          "status": "affirmed",
+          "quote": "Attorney June Ash defended Haven Inn in a negligent security assault claim; the court dismissed the claim."
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "family": "coverage",
+      "engagement": "insurer",
+      "proceeding": "declaratory judgment",
+      "effective": "2022-09-20",
+      "observed": "2022-09-22",
+      "access": "public-synthetic",
+      "text": "Attorney Finn Reed represented insurer Lake Mutual in a duty-to-defend dispute under a commercial general liability policy; the court granted declaratory judgment.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Lake Mutual",
+          "status": "affirmed",
+          "quote": "Attorney Finn Reed represented insurer Lake Mutual in a duty-to-defend dispute under a commercial general liability policy; the court granted declaratory judgment."
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "family": "coverage",
+      "engagement": "policyholder",
+      "proceeding": "settlement",
+      "effective": "2023-02-05",
+      "observed": "2023-02-07",
+      "access": "public-synthetic",
+      "text": "Attorney Esme North represented policyholder Alder Works in a property insurance coverage dispute after a factory fire; the parties settled.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Alder Works",
+          "status": "affirmed",
+          "quote": "Attorney Esme North represented policyholder Alder Works in a property insurance coverage dispute after a factory fire; the parties settled."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "family": "coverage",
+      "engagement": "insurer",
+      "proceeding": "appeal",
+      "effective": "2021-10-11",
+      "observed": "2021-10-13",
+      "access": "public-synthetic",
+      "text": "Attorney Cal Linden represented insurer Brook Indemnity on appeal over an automobile policy exclusion; the appellate court affirmed.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Brook Indemnity",
+          "status": "affirmed",
+          "quote": "Attorney Cal Linden represented insurer Brook Indemnity on appeal over an automobile policy exclusion; the appellate court affirmed."
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "family": "employment",
+      "engagement": "employer",
+      "proceeding": "agency charge",
+      "effective": "2023-05-02",
+      "observed": "2023-05-04",
+      "access": "public-synthetic",
+      "text": "Attorney Veda Hart represented employer Pine Labs responding to an EEOC disability discrimination charge; the agency closed the charge.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Pine Labs",
+          "status": "affirmed",
+          "quote": "Attorney Veda Hart represented employer Pine Labs responding to an EEOC disability discrimination charge; the agency closed the charge."
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "family": "employment",
+      "engagement": "employee",
+      "proceeding": "agency charge",
+      "effective": "2022-06-06",
+      "observed": "2022-06-08",
+      "access": "public-synthetic",
+      "text": "Attorney Eli Vale represented employee Rosa Linn in an EEOC race discrimination charge against her employer; mediation resolved the charge.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Rosa Linn",
+          "status": "affirmed",
+          "quote": "Attorney Eli Vale represented employee Rosa Linn in an EEOC race discrimination charge against her employer; mediation resolved the charge."
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "family": "employment",
+      "engagement": "employer",
+      "proceeding": "summary judgment",
+      "effective": "2020-12-01",
+      "observed": "2020-12-02",
+      "access": "public-synthetic",
+      "text": "Attorney Zora Finch defended Oak Studio against a wage-and-hour collective action; the court granted summary judgment.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Oak Studio",
+          "status": "affirmed",
+          "quote": "Attorney Zora Finch defended Oak Studio against a wage-and-hour collective action; the court granted summary judgment."
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "family": "medical",
+      "engagement": "defense",
+      "proceeding": "jury verdict",
+      "effective": "2022-02-09",
+      "observed": "2022-02-10",
+      "access": "public-synthetic",
+      "text": "Attorney Ivo Snow defended surgeon Dr. Mila Penn in a surgical negligence trial; the jury returned a defense verdict.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Dr. Mila Penn",
+          "status": "affirmed",
+          "quote": "Attorney Ivo Snow defended surgeon Dr. Mila Penn in a surgical negligence trial; the jury returned a defense verdict."
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "family": "medical",
+      "engagement": "plaintiff",
+      "proceeding": "settlement",
+      "effective": "2021-04-15",
+      "observed": "2021-04-16",
+      "access": "public-synthetic",
+      "text": "Attorney Ada Lake represented patient Nora Day in a delayed cancer diagnosis claim against a hospital; settlement followed mediation.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Nora Day",
+          "status": "affirmed",
+          "quote": "Attorney Ada Lake represented patient Nora Day in a delayed cancer diagnosis claim against a hospital; settlement followed mediation."
+        }
+      ]
+    },
+    {
+      "id": "H16",
+      "family": "medical",
+      "engagement": "defense",
+      "proceeding": "dismissal",
+      "effective": "2023-03-16",
+      "observed": "2023-03-18",
+      "access": "public-synthetic",
+      "text": "Attorney Bo Moss defended West Clinic in a billing contract dispute; the court dismissed the complaint.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "West Clinic",
+          "status": "affirmed",
+          "quote": "Attorney Bo Moss defended West Clinic in a billing contract dispute; the court dismissed the complaint."
+        }
+      ]
+    },
+    {
+      "id": "H17",
+      "family": "public entity",
+      "engagement": "defense",
+      "proceeding": "summary judgment",
+      "effective": "2022-05-19",
+      "observed": "2022-05-20",
+      "access": "public-synthetic",
+      "text": "Attorney Cora Field defended the City of Briar against a sidewalk fall claim; summary judgment was granted on municipal immunity.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "City of Briar",
+          "status": "affirmed",
+          "quote": "Attorney Cora Field defended the City of Briar against a sidewalk fall claim; summary judgment was granted on municipal immunity."
+        }
+      ]
+    },
+    {
+      "id": "H18",
+      "family": "construction",
+      "engagement": "owner",
+      "proceeding": "arbitration award",
+      "effective": "2023-08-21",
+      "observed": "2023-08-22",
+      "access": "public-synthetic",
+      "text": "Attorney Dev Stone represented owner Fern College in an arbitration over a defective roof; the arbitrator awarded repair costs.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Fern College",
+          "status": "affirmed",
+          "quote": "Attorney Dev Stone represented owner Fern College in an arbitration over a defective roof; the arbitrator awarded repair costs."
+        }
+      ]
+    },
+    {
+      "id": "H19",
+      "family": "construction",
+      "engagement": "contractor",
+      "proceeding": "settlement",
+      "effective": "2021-09-09",
+      "observed": "2021-09-10",
+      "access": "public-synthetic",
+      "text": "Attorney Faye Grove represented contractor Acorn Builders in a payment dispute concerning a school renovation; the parties settled.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Acorn Builders",
+          "status": "affirmed",
+          "quote": "Attorney Faye Grove represented contractor Acorn Builders in a payment dispute concerning a school renovation; the parties settled."
+        }
+      ]
+    },
+    {
+      "id": "H20",
+      "family": "cyber",
+      "engagement": "defense",
+      "proceeding": "dismissal",
+      "effective": "2023-11-01",
+      "observed": "2023-11-02",
+      "access": "public-synthetic",
+      "text": "Attorney Gus Hale defended retailer Willow Shop in a consumer data breach class action; the court dismissed for lack of standing.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Willow Shop",
+          "status": "affirmed",
+          "quote": "Attorney Gus Hale defended retailer Willow Shop in a consumer data breach class action; the court dismissed for lack of standing."
+        }
+      ]
+    },
+    {
+      "id": "H21",
+      "family": "appellate",
+      "engagement": "appellant",
+      "proceeding": "appeal",
+      "effective": "2022-07-07",
+      "observed": "2022-07-08",
+      "access": "public-synthetic",
+      "text": "Attorney Hana Wood represented appellant Northbank in an appeal from a commercial contract judgment; the appellate court reversed.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Northbank",
+          "status": "affirmed",
+          "quote": "Attorney Hana Wood represented appellant Northbank in an appeal from a commercial contract judgment; the appellate court reversed."
+        }
+      ]
+    },
+    {
+      "id": "H22",
+      "family": "vehicle",
+      "engagement": "defense",
+      "proceeding": "motion pending",
+      "effective": "2024-01-04",
+      "observed": "2024-01-05",
+      "access": "public-synthetic",
+      "text": "Attorney Ian Brook defended Elm Haulage in a delivery truck collision. A summary judgment motion remained pending.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Elm Haulage",
+          "status": "affirmed",
+          "quote": "Attorney Ian Brook defended Elm Haulage in a delivery truck collision. A summary judgment motion remained pending."
+        }
+      ]
+    },
+    {
+      "id": "H23",
+      "family": "premises",
+      "engagement": "defense",
+      "proceeding": "appeal",
+      "effective": "2020-06-12",
+      "observed": "2020-06-14",
+      "access": "public-synthetic",
+      "text": "Attorney Jessa Pine defended Cedar Mall in an appeal from a verdict in a parking-lot slip and fall; the appellate court affirmed the verdict.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Cedar Mall",
+          "status": "affirmed",
+          "quote": "Attorney Jessa Pine defended Cedar Mall in an appeal from a verdict in a parking-lot slip and fall; the appellate court affirmed the verdict."
+        }
+      ]
+    },
+    {
+      "id": "H24",
+      "family": "employment",
+      "engagement": "employer",
+      "proceeding": "agency charge",
+      "effective": "2024-02-02",
+      "observed": "2024-02-03",
+      "access": "public-synthetic",
+      "text": "Attorney Kian Marsh advised Birch Foods regarding an employee complaint. An EEOC charge was threatened but had not been filed.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Birch Foods",
+          "status": "affirmed",
+          "quote": "Attorney Kian Marsh advised Birch Foods regarding an employee complaint. An EEOC charge was threatened but had not been filed."
+        }
+      ]
+    },
+    {
+      "id": "H25",
+      "family": "coverage",
+      "engagement": "insurer",
+      "proceeding": "pleading",
+      "effective": "2024-04-03",
+      "observed": "2024-04-04",
+      "access": "public-synthetic",
+      "text": "Attorney Liv West represented Harbor Insurance in a complaint seeking a declaration about the duty to defend a trucking collision suit; no ruling was reported.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Harbor Insurance",
+          "status": "affirmed",
+          "quote": "Attorney Liv West represented Harbor Insurance in a complaint seeking a declaration about the duty to defend a trucking collision suit; no ruling was reported."
+        }
+      ]
+    },
+    {
+      "id": "H26",
+      "family": "vehicle",
+      "engagement": "defense",
+      "proceeding": "jury verdict",
+      "effective": "2020-08-03",
+      "observed": "2020-08-04",
+      "access": "public-synthetic",
+      "text": "Attorney Mo Vale defended a collision lawsuit for Mesa Trucking. The jury returned a verdict for the injured plaintiff.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Mesa Trucking",
+          "status": "affirmed",
+          "quote": "Attorney Mo Vale defended a collision lawsuit for Mesa Trucking. The jury returned a verdict for the injured plaintiff."
+        }
+      ]
+    },
+    {
+      "id": "H27",
+      "family": "public entity",
+      "engagement": "defense",
+      "proceeding": "settlement",
+      "effective": "2021-11-11",
+      "observed": "2021-11-12",
+      "access": "public-synthetic",
+      "text": "Attorney Nia Fern defended the City of Alder in a police excessive-force suit; the parties settled.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "City of Alder",
+          "status": "affirmed",
+          "quote": "Attorney Nia Fern defended the City of Alder in a police excessive-force suit; the parties settled."
+        }
+      ]
+    },
+    {
+      "id": "H28",
+      "family": "cyber",
+      "engagement": "plaintiff",
+      "proceeding": "settlement",
+      "effective": "2022-03-03",
+      "observed": "2022-03-04",
+      "access": "public-synthetic",
+      "text": "Attorney Pax Winter represented claimant Iris Bay in a data breach lawsuit against a payment processor; the claim settled.",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fictional Counsel LLP",
+          "client": "Iris Bay",
+          "status": "affirmed",
+          "quote": "Attorney Pax Winter represented claimant Iris Bay in a data breach lawsuit against a payment processor; the claim settled."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "query": "Defense verdict for a trucking company after a road collision",
+      "practice": "auto/trucking"
+    },
+    {
+      "id": "T02",
+      "query": "Truck injury defense settled before trial",
+      "practice": "auto/trucking"
+    },
+    {
+      "id": "T03",
+      "query": "Plaintiff rear-end trucking jury award",
+      "practice": "auto/trucking"
+    },
+    {
+      "id": "T04",
+      "query": "Store slip and fall defense summary judgment",
+      "practice": "premises/tort"
+    },
+    {
+      "id": "T05",
+      "query": "Municipal sidewalk fall immunity win",
+      "practice": "public entity"
+    },
+    {
+      "id": "T06",
+      "query": "Insurer duty to defend declaratory judgment",
+      "practice": "coverage"
+    },
+    {
+      "id": "T07",
+      "query": "EEOC employer-side charge actually filed",
+      "practice": "L&E/EEOC"
+    },
+    {
+      "id": "T08",
+      "query": "EEOC employee race charge mediation",
+      "practice": "L&E/EEOC"
+    },
+    {
+      "id": "T09",
+      "query": "Defense verdict surgical malpractice",
+      "practice": "med mal"
+    },
+    {
+      "id": "T10",
+      "query": "Patient delayed diagnosis settlement",
+      "practice": "med mal"
+    },
+    {
+      "id": "T11",
+      "query": "Owner defective roof arbitration award",
+      "practice": "construction"
+    },
+    {
+      "id": "T12",
+      "query": "Retailer data breach class action dismissed for standing",
+      "practice": "cyber"
+    },
+    {
+      "id": "T13",
+      "query": "Commercial contract appeal reversed for appellant",
+      "practice": "appellate"
+    },
+    {
+      "id": "T14",
+      "query": "Wage and hour collective SJ employer",
+      "practice": "L&E/EEOC"
+    },
+    {
+      "id": "T15",
+      "query": "City police excessive force settlement",
+      "practice": "public entity"
+    },
+    {
+      "id": "T16",
+      "query": "Defense jury verdict for delivery truck collision with summary judgment granted",
+      "practice": "auto/trucking"
+    },
+    {
+      "id": "T17",
+      "query": "EEOC pregnancy discrimination charge for employer",
+      "practice": "L&E/EEOC"
+    },
+    {
+      "id": "T18",
+      "query": "Insurance coverage complaint about defense of trucking collision",
+      "practice": "coverage"
+    },
+    {
+      "id": "T19",
+      "query": "Medical malpractice defense appellate reversal",
+      "practice": "med mal"
+    },
+    {
+      "id": "T20",
+      "query": "Ransomware injunction obtained for a hospital",
+      "practice": "cyber"
+    }
+  ]
+}

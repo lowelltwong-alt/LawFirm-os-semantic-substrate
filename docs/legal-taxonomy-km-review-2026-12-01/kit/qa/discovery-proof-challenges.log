@@ -1,0 +1,28 @@
+baseline ('verified', True)
+access ('unverified', True)
+review ('unverified', True)
+synthetic ('unverified', True)
+effective ('unverified', True)
+observed ('unverified', True)
+expired ('unverified', True)
+version ('unverified', True)
+scope ('unverified', True)
+quote ('unverified', True)
+identity ('unverified', True)
+resource ('unverified', True)
+outcome ('unverified', True)
+status ('unverified', True)
+opposing motion values ('conflict', True)
+opposing document values ('verified', True)
+compound distinct resources ('verified', True)
+wrong identity and outcome surfaces ('verified', True)
+graph mutation urn:lawfirm-os:example:legal-search:v1:source False
+graph mutation urn:lawfirm-os:example:legal-search:v1:sourceVersion False
+empty OR ValueError
+invalid assertions shape ('unverified', True)
+discovery different motions 0
+discovery joined motion 1
+discovery wrong firm 0
+discovery conflicting outcome 0
+discovery conflicting displays [('lawyer-1', 'Alice'), ('lawyer-1', 'Bob')]
+single-valued document conflict ('conflict', True)

@@ -1,0 +1,77 @@
+{
+  "note": "Independent diagnostic predicate, not production engine; one condition group removed at a time, all other groups retained. Compare with independently frozen key.",
+  "input_sha256": "2bca7a11bd3d1c4d3803f527518c6abcf0b52a71953f733afe3108a5df764821",
+  "key_sha256": "52b5d900da644e1cf01ae9ee6b96944be8a8ba4c71d51fc2842645af17708d89",
+  "results": {
+    "reference": {
+      "confusion": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "tn": 218
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "query_coverage": 1.0,
+      "abstentions": 0,
+      "conditional_mutual_information_bits": 0.4163721984567817,
+      "information_weight": "equal queries; each has same 20-record universe"
+    },
+    "scope": {
+      "confusion": {
+        "tp": 22,
+        "fp": 11,
+        "fn": 0,
+        "tn": 207
+      },
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "query_coverage": 1.0,
+      "abstentions": 0,
+      "conditional_mutual_information_bits": 0.3158893738688093,
+      "information_weight": "equal queries; each has same 20-record universe"
+    },
+    "direction": {
+      "confusion": {
+        "tp": 22,
+        "fp": 7,
+        "fn": 0,
+        "tn": 211
+      },
+      "precision": 0.7586206896551724,
+      "recall": 1.0,
+      "query_coverage": 1.0,
+      "abstentions": 0,
+      "conditional_mutual_information_bits": 0.33629186116980825,
+      "information_weight": "equal queries; each has same 20-record universe"
+    },
+    "time": {
+      "confusion": {
+        "tp": 22,
+        "fp": 10,
+        "fn": 0,
+        "tn": 208
+      },
+      "precision": 0.6875,
+      "recall": 1.0,
+      "query_coverage": 1.0,
+      "abstentions": 0,
+      "conditional_mutual_information_bits": 0.3441014569236717,
+      "information_weight": "equal queries; each has same 20-record universe"
+    },
+    "proof": {
+      "confusion": {
+        "tp": 22,
+        "fp": 2,
+        "fn": 0,
+        "tn": 216
+      },
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "query_coverage": 1.0,
+      "abstentions": 0,
+      "conditional_mutual_information_bits": 0.39137219845678173,
+      "information_weight": "equal queries; each has same 20-record universe"
+    }
+  }
+}

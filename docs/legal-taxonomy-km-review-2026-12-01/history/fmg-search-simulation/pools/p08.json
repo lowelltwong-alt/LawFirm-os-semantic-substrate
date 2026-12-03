@@ -1,0 +1,38 @@
+{
+  "matters": {
+    "m041cec5": "A family alleges a nursing facility failed to prevent pressure injuries during a resident's stay.",
+    "m170f831": "Counsel advised a healthcare organization on management responsibilities before a patient brought any claim.",
+    "m224352e": "A medical device manufacturer defended a patient’s claim that an allegedly defective implant caused injury.",
+    "m2bd2423": "A physician group disputes whether its management-liability insurer must defend a board-level governance claim alleging inadequate oversight.",
+    "m3192dbb": "A patient claims a surgeon negligently performed a procedure and caused permanent nerve damage requiring ongoing rehabilitation.",
+    "m3326336": "Counsel advised a device maker on participant consent documents for a proposed clinical investigation before enrollment began.",
+    "m5497f3c": "Assisted living operator requested advice before any resident suit.",
+    "m7269bee": "A hospital faces a negligent-credentialing claim based on its review of a surgeon's prior privileges.",
+    "m75e33e7": "Nursing facility defended a claim that inadequate care injured a resident.",
+    "m881033f": "Hospital defended a patient injury suit alleging delayed treatment.",
+    "m8a11327": "A patient alleges a physician negligently delayed diagnosis during a hospital admission, worsening an otherwise treatable condition.",
+    "m98322db": "A hospital faces negligent-credentialing allegations after granting privileges to a physician with prior disciplinary findings.",
+    "ma307548": "A physician sought contract advice about joining a hospital; there was no patient injury or management engagement.",
+    "mbf505f9": "A pharmaceutical company retained counsel to respond to a regulator’s inquiry about its product operations.",
+    "mc0de495": "A behavioral-health provider's directors face claims alleging inadequate oversight of patient-safety policies after repeated incident reports.",
+    "mdaa06e7": "Counsel advised a nursing facility after a resident’s family complained about the resident’s care, before suit was filed.",
+    "me6aae6f": "A patient alleges an emergency physician failed to diagnose a stroke, causing delayed treatment and lasting impairment.",
+    "mf045d9c": "Nursing home defended allegations concerning a resident’s care.",
+    "mf0c866b": "A life sciences employee sought personal advice about a home purchase, unrelated to the employer’s operations or products.",
+    "mf166f69": "A senior living facility negotiated a building lease; no resident care issue or facility operations advice was involved."
+  },
+  "queries": {
+    "q007ec8f": "Find a patient's claim alleging negligent diagnosis by a treating physician.",
+    "q127aa58": "Find a post-surgical malpractice claim alleging clinicians failed to diagnose an infection before discharge.",
+    "q343465d": "Who has defended a hospital against a patient injury claim?",
+    "q446c460": "Has anyone handled advice for senior living operators before a claim?",
+    "q6b1881c": "Who advised a life sciences company responding to a regulator?",
+    "q84a044d": "Find a healthcare case about clinical treatment, not a hospital's credentialing or management decision.",
+    "q89832c6": "Has anyone handled resident care claims against nursing facilities?",
+    "q96d4871": "Who advised a long-term care facility after a resident care complaint?",
+    "qb55bddd": "Who defended a device maker against a product injury claim?",
+    "qb7211eb": "Has anyone handled long-term care claims?",
+    "qef7c748": "Who advised a medical device sponsor about clinical trial consent?",
+    "qf9a3773": "Who advised a healthcare operator about its management responsibilities?"
+  }
+}

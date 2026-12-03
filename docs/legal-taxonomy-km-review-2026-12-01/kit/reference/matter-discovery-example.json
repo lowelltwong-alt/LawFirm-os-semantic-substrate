@@ -1,0 +1,476 @@
+{
+  "cases": [
+    {
+      "id": "one",
+      "engagement": "eng-northstar",
+      "proceeding": "trial",
+      "effective": "2026-01-01",
+      "observed": "2026-01-02",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Maya Chen works for Atlas Counsel. Maya Chen represented Northstar Foods, an employer. Maya Chen defended Northstar Foods in overtime litigation. Maya Chen is named Maya Chen. Delta Carrier paid Northstar Foods defense invoices.",
+      "assertions": [
+        {
+          "type": "role",
+          "subject": "lawyer-maya",
+          "resource": "firm-atlas",
+          "key": "works-for",
+          "value": "firm-atlas",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Maya Chen works for Atlas Counsel.",
+          "surfaces": {
+            "subject": "Maya Chen",
+            "resource": "Atlas Counsel",
+            "key": "works for",
+            "value": "Atlas Counsel"
+          }
+        },
+        {
+          "type": "role",
+          "subject": "lawyer-maya",
+          "resource": "lawyer-maya",
+          "key": "display",
+          "value": "Maya Chen",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Maya Chen is named Maya Chen.",
+          "surfaces": {
+            "subject": "Maya Chen",
+            "resource": "Maya Chen",
+            "key": "is named",
+            "value": "Maya Chen"
+          }
+        },
+        {
+          "type": "representation",
+          "subject": "lawyer-maya",
+          "resource": "client-northstar",
+          "key": "client-type",
+          "value": "employer",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Maya Chen represented Northstar Foods, an employer.",
+          "surfaces": {
+            "subject": "Maya Chen",
+            "resource": "Northstar Foods",
+            "key": "represented",
+            "value": "employer"
+          }
+        },
+        {
+          "type": "lawyer_work",
+          "subject": "lawyer-maya",
+          "resource": "client-northstar",
+          "key": "service",
+          "value": "wage-hour-defense",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Maya Chen defended Northstar Foods in overtime litigation.",
+          "surfaces": {
+            "subject": "Maya Chen",
+            "resource": "Northstar Foods",
+            "key": "defended",
+            "value": "overtime litigation"
+          }
+        },
+        {
+          "type": "role",
+          "subject": "carrier-delta",
+          "resource": "client-northstar",
+          "key": "payer",
+          "value": "delta",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Delta Carrier paid Northstar Foods defense invoices.",
+          "surfaces": {
+            "subject": "Delta Carrier",
+            "resource": "Northstar Foods",
+            "key": "paid",
+            "value": "Delta Carrier"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "two",
+      "engagement": "eng-northstar",
+      "proceeding": "trial",
+      "effective": "2026-01-01",
+      "observed": "2026-01-02",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Eli Moss works for Atlas Counsel. Eli Moss represented Northstar Foods, an employer. Eli Moss defended Northstar Foods in overtime litigation. Eli Moss is named Eli Moss.",
+      "assertions": [
+        {
+          "type": "role",
+          "subject": "lawyer-eli",
+          "resource": "firm-atlas",
+          "key": "works-for",
+          "value": "firm-atlas",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Eli Moss works for Atlas Counsel.",
+          "surfaces": {
+            "subject": "Eli Moss",
+            "resource": "Atlas Counsel",
+            "key": "works for",
+            "value": "Atlas Counsel"
+          }
+        },
+        {
+          "type": "role",
+          "subject": "lawyer-eli",
+          "resource": "lawyer-eli",
+          "key": "display",
+          "value": "Eli Moss",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Eli Moss is named Eli Moss.",
+          "surfaces": {
+            "subject": "Eli Moss",
+            "resource": "Eli Moss",
+            "key": "is named",
+            "value": "Eli Moss"
+          }
+        },
+        {
+          "type": "representation",
+          "subject": "lawyer-eli",
+          "resource": "client-northstar",
+          "key": "client-type",
+          "value": "employer",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Eli Moss represented Northstar Foods, an employer.",
+          "surfaces": {
+            "subject": "Eli Moss",
+            "resource": "Northstar Foods",
+            "key": "represented",
+            "value": "employer"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "three",
+      "engagement": "eng-orchard",
+      "proceeding": "trial",
+      "effective": "2026-01-01",
+      "observed": "2026-01-02",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "unreviewed",
+      "synthetic": true,
+      "text": "Ada Vale works for Atlas Counsel. Ada Vale represented Orchard Services, an employer. Ada Vale defended Orchard Services in overtime litigation. Ada Vale is named Ada Vale.",
+      "assertions": [
+        {
+          "type": "role",
+          "subject": "lawyer-ada",
+          "resource": "firm-atlas",
+          "key": "works-for",
+          "value": "firm-atlas",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Ada Vale works for Atlas Counsel.",
+          "surfaces": {
+            "subject": "Ada Vale",
+            "resource": "Atlas Counsel",
+            "key": "works for",
+            "value": "Atlas Counsel"
+          }
+        },
+        {
+          "type": "role",
+          "subject": "lawyer-ada",
+          "resource": "lawyer-ada",
+          "key": "display",
+          "value": "Ada Vale",
+          "status": "alleged",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Ada Vale is named Ada Vale.",
+          "surfaces": {
+            "subject": "Ada Vale",
+            "resource": "Ada Vale",
+            "key": "is named",
+            "value": "Ada Vale"
+          }
+        },
+        {
+          "type": "representation",
+          "subject": "lawyer-ada",
+          "resource": "client-orchard",
+          "key": "client-type",
+          "value": "employer",
+          "status": "alleged",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Ada Vale represented Orchard Services, an employer.",
+          "surfaces": {
+            "subject": "Ada Vale",
+            "resource": "Orchard Services",
+            "key": "represented",
+            "value": "employer"
+          }
+        },
+        {
+          "type": "lawyer_work",
+          "subject": "lawyer-ada",
+          "resource": "client-orchard",
+          "key": "service",
+          "value": "wage-hour-defense",
+          "status": "alleged",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Ada Vale defended Orchard Services in overtime litigation.",
+          "surfaces": {
+            "subject": "Ada Vale",
+            "resource": "Orchard Services",
+            "key": "defended",
+            "value": "overtime litigation"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "four",
+      "engagement": "eng-east",
+      "proceeding": "trial",
+      "effective": "2026-01-01",
+      "observed": "2026-01-02",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Sam King works for Other Counsel. Sam King represented East Works, an employer. Sam King defended East Works in overtime litigation. Sam King is named Sam King.",
+      "assertions": [
+        {
+          "type": "role",
+          "subject": "lawyer-sam",
+          "resource": "firm-other",
+          "key": "works-for",
+          "value": "firm-other",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Sam King works for Other Counsel.",
+          "surfaces": {
+            "subject": "Sam King",
+            "resource": "Other Counsel",
+            "key": "works for",
+            "value": "Other Counsel"
+          }
+        },
+        {
+          "type": "role",
+          "subject": "lawyer-sam",
+          "resource": "lawyer-sam",
+          "key": "display",
+          "value": "Sam King",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Sam King is named Sam King.",
+          "surfaces": {
+            "subject": "Sam King",
+            "resource": "Sam King",
+            "key": "is named",
+            "value": "Sam King"
+          }
+        },
+        {
+          "type": "representation",
+          "subject": "lawyer-sam",
+          "resource": "client-east",
+          "key": "client-type",
+          "value": "employer",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Sam King represented East Works, an employer.",
+          "surfaces": {
+            "subject": "Sam King",
+            "resource": "East Works",
+            "key": "represented",
+            "value": "employer"
+          }
+        },
+        {
+          "type": "lawyer_work",
+          "subject": "lawyer-sam",
+          "resource": "client-east",
+          "key": "service",
+          "value": "wage-hour-defense",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Sam King defended East Works in overtime litigation.",
+          "surfaces": {
+            "subject": "Sam King",
+            "resource": "East Works",
+            "key": "defended",
+            "value": "overtime litigation"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "five",
+      "engagement": "eng-quiet",
+      "proceeding": "trial",
+      "effective": "2026-01-01",
+      "observed": "2026-01-02",
+      "version": "v1",
+      "access": "restricted",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Rae Park works for Atlas Counsel. Rae Park represented Quiet Works, an employer. Rae Park defended Quiet Works in overtime litigation. Rae Park is named Rae Park.",
+      "assertions": [
+        {
+          "type": "role",
+          "subject": "lawyer-rae",
+          "resource": "firm-atlas",
+          "key": "works-for",
+          "value": "firm-atlas",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Rae Park works for Atlas Counsel.",
+          "surfaces": {
+            "subject": "Rae Park",
+            "resource": "Atlas Counsel",
+            "key": "works for",
+            "value": "Atlas Counsel"
+          }
+        },
+        {
+          "type": "role",
+          "subject": "lawyer-rae",
+          "resource": "lawyer-rae",
+          "key": "display",
+          "value": "Rae Park",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Rae Park is named Rae Park.",
+          "surfaces": {
+            "subject": "Rae Park",
+            "resource": "Rae Park",
+            "key": "is named",
+            "value": "Rae Park"
+          }
+        },
+        {
+          "type": "representation",
+          "subject": "lawyer-rae",
+          "resource": "client-quiet",
+          "key": "client-type",
+          "value": "employer",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Rae Park represented Quiet Works, an employer.",
+          "surfaces": {
+            "subject": "Rae Park",
+            "resource": "Quiet Works",
+            "key": "represented",
+            "value": "employer"
+          }
+        },
+        {
+          "type": "lawyer_work",
+          "subject": "lawyer-rae",
+          "resource": "client-quiet",
+          "key": "service",
+          "value": "wage-hour-defense",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Rae Park defended Quiet Works in overtime litigation.",
+          "surfaces": {
+            "subject": "Rae Park",
+            "resource": "Quiet Works",
+            "key": "defended",
+            "value": "overtime litigation"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "six",
+      "engagement": "eng-northstar",
+      "proceeding": "appeal",
+      "effective": "2026-01-01",
+      "observed": "2026-01-02",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Eli Moss works for Atlas Counsel. Eli Moss represented Northstar Foods, an employer. Eli Moss defended Northstar Foods in overtime litigation. Eli Moss is named Eli Moss.",
+      "assertions": [
+        {
+          "type": "lawyer_work",
+          "subject": "lawyer-eli",
+          "resource": "client-northstar",
+          "key": "service",
+          "value": "wage-hour-defense",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Eli Moss defended Northstar Foods in overtime litigation.",
+          "surfaces": {
+            "subject": "Eli Moss",
+            "resource": "Northstar Foods",
+            "key": "defended",
+            "value": "overtime litigation"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    }
+  ],
+  "request": {
+    "firm": "firm-atlas",
+    "criteria": [
+      {
+        "type": "representation",
+        "resource": "$client",
+        "key": "client-type",
+        "value": "employer"
+      },
+      {
+        "type": "lawyer_work",
+        "resource": "$client",
+        "key": "service",
+        "value": "wage-hour-defense"
+      }
+    ],
+    "as_of": "2026-06-20",
+    "known_by": "2026-06-20"
+  }
+}

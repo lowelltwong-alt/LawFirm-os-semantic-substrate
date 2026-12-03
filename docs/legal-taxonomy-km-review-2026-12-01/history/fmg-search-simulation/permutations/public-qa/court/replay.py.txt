@@ -1,0 +1,29 @@
+"""Fetch two public PDFs in memory, verify page-scoped claims, save no documents."""
+import datetime, hashlib, io, json, re, urllib.request
+from pathlib import Path
+from pypdf import PdfReader
+
+DOCS = [
+ {'id':'liability','url':'https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_22-cv-02458/pdf/USCOURTS-txsd-4_22-cv-02458-0.pdf','citation':'No. 4:22-cv-02458, S.D. Tex., July 5, 2023, doc. 22','checks':[
+  ('removed',6,r'Defendant removed the case'),('premises_claim',6,r'premises liability'),('abandoned_negligence',13,r'abandoned her negligence claim'),('dismissed_with_prejudice',13,r'dismissed with prejudice')]},
+ {'id':'coverage','url':'https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-04939/pdf/USCOURTS-nyed-1_24-cv-04939-1.pdf','citation':'No. 1:24-cv-04939, E.D.N.Y., Sept. 29, 2026, doc. 55','checks':[
+  ('declaratory_coverage',1,r'declaration.{0,100}defend and to indemnify'),('underlying_dispute',2,r'underlying action'),('adopts_recommendation',4,r'ADOPTED in full'),('defense_duty',4,r'duty to defend'),('primary_excess',4,r'primary.{0,100}excess'),('expense_referred',4,r'expense determination is RE.{0,15}FERRED')]}
+]
+def main():
+ manifest={'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'policy':'PDFs fetched into memory only and not redistributed; hashes, citations, pages, and nonpersonal labels retained. A search miss is not proof of absence.','sources':[],'checks':[]}
+ for doc in DOCS:
+  with urllib.request.urlopen(doc['url'],timeout=30) as response:
+   data=response.read(); content_type=response.headers.get_content_type()
+  if content_type!='application/pdf' or not data.startswith(b'%PDF-'): raise ValueError('Unexpected content type or PDF signature')
+  pdf=PdfReader(io.BytesIO(data)); manifest['sources'].append({'id':doc['id'],'url':doc['url'],'citation':doc['citation'],'content_type':content_type,'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'pages':len(pdf.pages),'retrieval':'public HTTPS GET; ephemeral memory only'})
+  for name,page,pattern in doc['checks']:
+   text=' '.join(pdf.pages[page-1].extract_text().split())
+   passed=bool(re.search(pattern,text,re.IGNORECASE))
+   manifest['checks'].append({'id':name,'source':doc['id'],'page':page,'passed':passed})
+   print(name, 'PASS' if passed else 'FAIL')
+  # Unsupported affiliations are neither asserted nor adjudicated from missing strings.
+ manifest['negative_control']={'claim':'a particular firm represented a party','result':'unsupported: abstain','basis':'no roster, identity match or representation evidence supplied; lack of a keyword is not proof of absence'}
+ path=Path(__file__).with_name('manifest.json'); path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
+ if not all(x['passed'] for x in manifest['checks']): raise SystemExit(1)
+ print('PASS: unsupported firm representation is abstained from')
+if __name__=='__main__': main()

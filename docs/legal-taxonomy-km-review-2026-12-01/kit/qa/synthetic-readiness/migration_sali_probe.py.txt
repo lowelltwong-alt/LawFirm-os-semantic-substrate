@@ -1,0 +1,96 @@
+"""Test three expressly scoped candidate mappings against the pinned LMSS file."""
+import argparse
+from copy import deepcopy
+from hashlib import sha256
+import json
+from pathlib import Path
+
+from migration_rehearsal import REF, OLD, NEW, check, dictionaries, project
+from interop import inputs, verify_sali
+from sali_first import SaliFirst
+
+
+# Each candidate is independently identified in the existing proposed alignment.
+# The source definitions are pinned separately because a reused code can change meaning.
+SCOPE = {
+    (OLD, "DOC-17"): ("Written deposition transcript; excludes summaries and event records.", "document-deposition"),
+    (OLD, "DP-LOG"): ("A written transcript of sworn deposition testimony.", "document-deposition"),
+    (OLD, "WORK-DEP"): ("A deposition event was billed or logged as performed.", "work-deposition"),
+}
+OFFICIAL = {
+    "document-deposition": ("http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB", "Deposition Transcript", "Transcripts and Recordings"),
+    "work-deposition": ("http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8", "Deposition", "Discovery Events"),
+}
+PIN = "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04"
+
+
+def propose(assignment, engine, aligned):
+    result = engine.derive(assignment)
+    out = {"source_code": assignment["code"], "source_revision": assignment["source_revision"],
+           "mapping_version": result["mapping_version"], "source_status": result["status"],
+           "local_targets": result["targets"], "official_comparison_proposals": []}
+    if result["status"] != "mapped" or len(result["targets"]) != 1:
+        return {**out, "reason": "Incomplete, unrecognized or mismatched source mapping."}
+    hop = result["targets"][0]
+    scope = SCOPE.get((assignment["source_revision"], assignment["code"]))
+    if hop["relation"] != "exact" or scope is None:
+        return {**out, "reason": "A separate source-to-official scope decision is required."}
+    original_definition = engine.definitions[assignment["code"]]["definition"]
+    if (original_definition, hop["target"]) != scope:
+        return {**out, "reason": "Reviewed source definition or local destination changed."}
+    external = aligned[hop["target"]]
+    if external["review_status"] != "proposed" or external["relation"] != "exact":
+        return {**out, "reason": "No applicable scoped external proposal."}
+    out["official_comparison_proposals"].append({
+        "iri": external["iri"], "label": external["label"], "official_parent": external["parent_label"],
+        "status": "proposed-codebook-comparison", "record_assignment": None,
+        "limitation": ("Billing or logging does not independently establish that sworn testimony occurred. "
+                       "Review a properly scoped record of the examination before assigning its occurrence."
+                       if hop["target"] == "work-deposition" else
+                       "Review the actual document and source identity before assigning the official document type.")})
+    return out
+
+
+def run(owl):
+    vocab, older, newer = dictionaries()
+    _, engines = project([older, newer], vocab)
+    _, _, _, manifest = inputs()
+    check((manifest["release"], manifest["sha256"], sha256(owl.read_bytes()).hexdigest()),
+          ("v2.0.0", PIN, PIN), "official pin and bytes")
+    catalog = SaliFirst(owl)
+    aligned = {row["concept"]:row for row in verify_sali(manifest, vocab, owl) if row["concept"] in OFFICIAL}
+    for local, (iri, label, parent) in OFFICIAL.items():
+        row = aligned[local]
+        check((row["iri"], catalog.lookup(iri)["label"],row["parent_label"]), (iri,label,parent),
+              "official ID, label and checked parent")
+    controls = [
+        (OLD, "a-transcript", "document-deposition"), (OLD, "a-dp-log", "document-deposition"),
+        (OLD, "a-deposition", "work-deposition"), (NEW, "a-new-exam", None),
+        (OLD, "a-doc-alt", None), (OLD, "a-carrier-code", None), (OLD, "a-practice", None),
+        (OLD, "a-property", None), (OLD, "a-delay-dx", None)]
+    results = {}
+    for revision, identity, local in controls:
+        engine = engines[revision]
+        assignment = next(r for r in engine.data["assignments"] if r["id"] == identity)
+        row = propose(assignment, engine, aligned)
+        check([p["iri"] for p in row["official_comparison_proposals"]], [OFFICIAL[local][0]] if local else [],
+              "proposed official IDs for " + identity)
+        results[identity] = row
+    historical = next(r for r in older["assignments"] if r["id"] == "a-dp-log")
+    check(propose(historical,engines[NEW],aligned)["official_comparison_proposals"], [], "wrong dictionary")
+    # Explicit negative: stale scope approval if a dictionary editor changes the definition in place.
+    edited = deepcopy(older)
+    next(r for r in edited["codes"] if r["code"] == "DP-LOG")["definition"] = "Index of deposition summaries."
+    _, changed_engines = project([edited], vocab)
+    check(propose(historical, changed_engines[OLD], aligned)["official_comparison_proposals"], [], "stale same-version definition")
+    return {"scope":"synthetic codebook comparisons only; no official assignments or approvals",
+            "pin": {k:manifest[k] for k in ("release","commit","sha256","ontology","license")},
+            "tested_source_assignments": len(controls),"admitted_proposals": 3,
+            "additional_rejection_checks":["wrong dictionary version","in-place change to reviewed definition"],
+            "results":results, "limits":"The full bytes, labels and named parents were verified locally. The two external targets lack natural-language definitions in this pin. The comparison covers only the three listed source-version/code pairs. A billing entry alone does not establish a completed event; human semantic review and scoped record evidence are still needed."}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sali-owl",type=Path, default=REF.parents[1] / "sali-v2.0.0-LMSS.owl")
+    print(json.dumps(run(parser.parse_args().sali_owl), indent=2))

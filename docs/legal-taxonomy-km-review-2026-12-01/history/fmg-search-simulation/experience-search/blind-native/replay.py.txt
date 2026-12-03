@@ -1,0 +1,9 @@
+import json,subprocess,sys
+from pathlib import Path
+root=Path.cwd();p=root/'fmg-search-simulation/experience-search';cand=p/'candidate';inp=(p/'evaluation/native-adapted-input.json').resolve();out=p/'blind-native'
+new=subprocess.run([sys.executable,'-B','-m','optional_depth.experience_search',str(inp)],cwd=cand,capture_output=True,text=True)
+print('new CLI exit',new.returncode,'stderr',new.stderr[-500:]);(out/'independent-new-raw.json').write_text(new.stdout,encoding='utf-8')
+oldcode='import json,sys; from interop import Vocabulary; from optional_depth.option import load_vocabulary; from optional_depth.role_search import verified_search; p=json.load(open(sys.argv[1],encoding="utf-8")); print(json.dumps(verified_search(Vocabulary(load_vocabulary(True)),p["packet"])))'
+old=subprocess.run([sys.executable,'-B','-c',oldcode,str(inp)],cwd=cand,capture_output=True,text=True);print('old API exit',old.returncode,'stderr',old.stderr[-500:]);(out/'independent-old-raw.json').write_text(old.stdout,encoding='utf-8')
+if new.returncode or old.returncode:raise SystemExit(1)
+a=json.loads((p/'evaluation/native-results.json').read_text());print('raw parity old',json.loads(old.stdout)==a['old_raw'],'new',json.loads(new.stdout)==a['new_raw'])

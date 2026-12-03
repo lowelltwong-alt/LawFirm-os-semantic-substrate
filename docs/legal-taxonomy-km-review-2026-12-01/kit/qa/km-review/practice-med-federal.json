@@ -1,0 +1,51 @@
+{
+  "records": [
+    {
+      "id": "C1",
+      "practice": "medical-malpractice",
+      "case": "Brown v. United States",
+      "citation": "No. 1:22-cv-00394-GTS-DJS, ECF No. 30 (N.D.N.Y. June 4, 2024)",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nynd-1_22-cv-00394/pdf/USCOURTS-nynd-1_22-cv-00394-0.pdf",
+      "pinpoint": "Court PDF pp. 1-2 (motion and alleged delayed treatment of a foot fracture), 17-20 (administrative claim, equitable tolling, grant of summary judgment and dismissal).",
+      "summary": "A patient alleged negligent delays in treatment for a heel fracture. She filed an administrative tort claim after the FTCA deadline. The district judge found insufficient evidence that the patient and her counsel acted diligently or that pandemic restrictions caused the late filing. The court declined equitable tolling, granted summary judgment to the United States and dismissed the complaint."
+    },
+    {
+      "id": "C2",
+      "practice": "medical-malpractice",
+      "case": "Monestime v. Connelly",
+      "citation": "No. 1:21-cv-10403-IT, Memorandum & Order (D. Mass. July 3, 2024)",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_21-cv-10403/pdf/USCOURTS-mad-1_21-cv-10403-1.pdf",
+      "pinpoint": "Court PDF pp. 1-2 (allegedly negligent post-birth care and counts against the United States), 14-15 (distinction between employees and the charitable organization; conclusion disposing of Counts III through VI on the cap issue).",
+      "summary": "Parents sued over care provided to their child following birth. The United States, substituted on certain claims, sought partial summary judgment on a statutory limit on damages. The district court applied the Massachusetts charitable cap to Counts V and VI, which concerned the health center, and refused it for Counts III and IV, concerning a nurse practitioner. This ruling determined the cap's availability by count; it did not award damages or resolve whether malpractice occurred."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "QC1",
+      "practice": "medical-malpractice",
+      "query": "Find a government defense win in a medical negligence case where the patient blamed pandemic disruptions for a late administrative claim and the judge dismissed the suit.",
+      "usable": ["C1"],
+      "hard_negative": ["C2"],
+      "rationale": "Brown decides the FTCA time bar and rejects tolling. Monestime addresses a partial defense concerning the amount of possible recovery, leaving liability undecided.",
+      "pinpoint": "C1 pp. 18-20; C2 pp. 1 and 15."
+    },
+    {
+      "id": "QC2",
+      "practice": "medical-malpractice",
+      "query": "For a community health center claim, find the order that capped the government's exposure for the organization but left the nurse-related counts uncapped.",
+      "usable": ["C2"],
+      "hard_negative": ["C1"],
+      "rationale": "The Monestime order expressly assigns opposite cap results to two groups of counts. Brown grants a motion disposing of the complaint on timeliness grounds.",
+      "pinpoint": "C2 pp. 14-15, especially the conclusion; C1 pp. 19-20."
+    },
+    {
+      "id": "QC3",
+      "practice": "medical-malpractice",
+      "query": "Find an FTCA malpractice ruling applying a state charitable damages cap to all claims against the United States, including those based on a nurse's own care.",
+      "usable": [],
+      "hard_negative": ["C2"],
+      "rationale": "Monestime describes precisely that request but denies it with respect to the nurse counts. Brown dismisses on the filing deadline and provides no qualifying cap ruling.",
+      "pinpoint": "C2 pp. 1 and 15 distinguish relief sought from relief granted; C1 pp. 19-20."
+    }
+  ]
+}

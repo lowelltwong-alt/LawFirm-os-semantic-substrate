@@ -1,0 +1,35 @@
+import json, unittest
+from pathlib import Path
+from extract import load, ancestry, EXPECTED
+
+class SnapshotTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.nodes=load()
+        here=Path(__file__).resolve().parent
+        cls.cross=json.loads((here/'crosswalk.json').read_text(encoding='utf-8'))
+        cls.coverage=json.loads((here/'coverage.json').read_text(encoding='utf-8'))
+        cls.inventory=json.loads((here.parents[2]/'courts'/'sali-inventory.json').read_text(encoding='utf-8'))
+
+    def test_snapshot_and_inventory(self):
+        self.assertEqual(self.inventory['source']['sha256'], EXPECTED)
+        court='http://lmss.sali.org/R211876CC3565144782A52d8'
+        actual={i for i in self.nodes if i==court or court in ancestry(self.nodes,i)}
+        self.assertEqual(actual,set(self.inventory['us_courts']['class_iris']))
+
+    def test_mappings_are_real_candidates(self):
+        for row in self.cross['mappings']:
+            self.assertEqual(row['status'],'candidate')
+            if row['sali_iri']:
+                self.assertIn(row['sali_label'],self.nodes[row['sali_iri']]['labels'])
+            else:
+                self.assertIn(row['relation'],('review','no supported match'))
+
+    def test_distinct_geographic_roles(self):
+        rows={r['source_concept']:r for r in self.cross['mappings']}
+        self.assertNotEqual(rows['county in a contact address']['sali_iri'],rows['Broward County court']['sali_iri'])
+        self.assertIsNone(rows['county address as legal jurisdiction']['sali_iri'])
+        self.assertEqual(self.coverage['subgraphs']['us_courts']['class_count'],1889)
+        self.assertEqual(self.coverage['subgraphs']['us_location']['substring_class_counts']['County'],0)
+
+if __name__=='__main__': unittest.main()

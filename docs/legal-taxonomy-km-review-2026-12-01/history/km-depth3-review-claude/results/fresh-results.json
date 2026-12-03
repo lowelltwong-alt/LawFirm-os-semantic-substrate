@@ -1,0 +1,386 @@
+{
+ "role": [
+  {
+   "case": "r1-positive",
+   "actual": [
+    [
+     "e1",
+     "p1",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true,
+   "evidence": {
+    "representation_evidence": [
+     "e1-letter"
+    ],
+    "assertion_evidence": [
+     "e1-complaint"
+    ],
+    "client_evidence": [
+     "e1-letter"
+    ],
+    "counsel_evidence": [
+     "e1-appear"
+    ],
+    "litigation_role_evidence": [
+     "e1-complaint",
+     "e1-docket"
+    ]
+   },
+   "evidence_prediction_held": true
+  },
+  {
+   "case": "r7a-broad-query-issue",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r7b-broad-assertion",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r2-co-client",
+   "actual": [
+    [
+     "e2",
+     "p2",
+     "brk-2"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r3a-payer-only",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r3b-client-not-payer",
+   "actual": [
+    [
+     "e3",
+     "p3",
+     "mc-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r3c-insurer-payer-row",
+   "actual": "ValueError:transportation client subtype requires an organization: ins-1",
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r4b-disputed-other-proceeding",
+   "actual": [
+    [
+     "e4",
+     "p4",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r4c-disputed-other-subtype",
+   "actual": [
+    [
+     "e4",
+     "p4",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r4c-control-disputed-subtype-query",
+   "actual": [],
+   "note": "control query, no pre-written expectation"
+  },
+  {
+   "case": "r4a-disputed-same-scope",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r4d-two-affirmed-subtypes",
+   "actual": [
+    [
+     "e4d",
+     "p4d",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r4d-control-freight-broker",
+   "actual": [
+    [
+     "e4d",
+     "p4d",
+     "brk-1"
+    ]
+   ],
+   "note": "control query, no pre-written expectation"
+  },
+  {
+   "case": "r5a-superseded-now",
+   "actual": [
+    [
+     "e5",
+     "p5",
+     "brk-2"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r5b-superseded-before",
+   "actual": [
+    [
+     "e5",
+     "p5",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r5c-superseded-known-by",
+   "actual": [
+    [
+     "e5",
+     "p5",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r5d-end-evidence-invoice",
+   "actual": "ValueError:unsupported end_evidence for e5/brk-1: e5-amended",
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r6a-concluded-engagement",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": false
+  },
+  {
+   "case": "r6b-concluded-engagement-in-window",
+   "actual": [
+    [
+     "e6",
+     "p6",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r8-appeal",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r9-counterclaim",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": false
+  },
+  {
+   "case": "r10-person-carrier",
+   "actual": "ValueError:transportation client subtype requires an organization: owner-op",
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r11-cross-wired-pleading",
+   "actual": [
+    [
+     "e11",
+     "p11",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r12a-other-counsel-correct",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r12b-other-counsel-miswired",
+   "actual": [
+    [
+     "e12",
+     "p12",
+     "brk-1"
+    ]
+   ],
+   "prediction_held": true,
+   "meets_requirement": "judgment"
+  },
+  {
+   "case": "r13-different-proceeding",
+   "actual": [],
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r14a-extra-field",
+   "actual": "ValueError:role-search schema: representations.0: Unevaluated properties are not allowed ('issue' was unexpected)",
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r14b-superseded-state",
+   "actual": "ValueError:role-search schema: assertions.0.state: 'superseded' is not one of ['affirmed', 'disputed']",
+   "prediction_held": true,
+   "meets_requirement": true
+  },
+  {
+   "case": "r14c-duplicate-query",
+   "actual": "ValueError:duplicate id: r14c-duplicate-query",
+   "prediction_held": true,
+   "meets_requirement": true
+  }
+ ],
+ "terms": {
+  "passed": 0,
+  "queries": 7,
+  "results": [
+   {
+    "query": "q-ret",
+    "expected": [
+     "r-dispatch-broad"
+    ],
+    "actual": [
+     "r-loader-mislabel"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": [
+     "e-broad",
+     "r-dispatch-broad"
+    ]
+   },
+   {
+    "query": "q-ent",
+    "expected": [
+     "e-broad",
+     "e-lessor"
+    ],
+    "actual": [
+     "e-lessor"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": [
+     "e-broad",
+     "r-dispatch-broad"
+    ]
+   },
+   {
+    "query": "q-prem",
+    "expected": [
+     "p-broad",
+     "p-death"
+    ],
+    "actual": [
+     "p-death",
+     "p-lock-mislabel"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": [
+     "p-broad"
+    ]
+   },
+   {
+    "query": "q-fts",
+    "expected": [
+     "s-excess",
+     "s-negligent"
+    ],
+    "actual": [
+     "s-excess",
+     "s-offer-mislabel"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": [
+     "s-excess",
+     "s-negligent"
+    ]
+   },
+   {
+    "query": "q-bad-faith",
+    "expected": [
+     "s-excess"
+    ],
+    "actual": [
+     "s-excess",
+     "s-offer-mislabel"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": null
+   },
+   {
+    "query": "q-prod",
+    "expected": [
+     "b-cargo-procure"
+    ],
+    "actual": [
+     "b-cargo-procure",
+     "b-verify-mislabel"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": [
+     "b-cargo-procure",
+     "s-excess",
+     "s-negligent"
+    ]
+   },
+   {
+    "query": "q-comp",
+    "expected": [
+     "c-policy"
+    ],
+    "actual": [
+     "c-dot-mislabel",
+     "c-policy"
+    ],
+    "passed": false,
+    "prediction_held": true,
+    "broad_actual": null
+   }
+  ]
+ }
+}

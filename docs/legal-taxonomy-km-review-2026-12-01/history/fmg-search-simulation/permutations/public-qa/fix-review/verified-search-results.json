@@ -1,0 +1,84 @@
+{
+  "strict_positive": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "results": {
+      "our-broker-defense": [
+        {
+          "engagement": "actual-broker",
+          "proceeding": "actual-trial",
+          "party": "broker",
+          "representation_evidence": [
+            "actual-letter"
+          ],
+          "assertion_evidence": [
+            "actual-pleading"
+          ],
+          "client_evidence": [
+            "actual-letter"
+          ],
+          "counsel_evidence": [
+            "actual-letter"
+          ],
+          "litigation_role_evidence": [
+            "actual-pleading"
+          ]
+        }
+      ]
+    }
+  },
+  "reject_None": "verified search requires proof_mode scoped-v1",
+  "reject_scoped-vI": "verified search requires proof_mode scoped-v1",
+  "legacy_normal_search": {
+    "our-broker-defense": [
+      {
+        "engagement": "actual-broker",
+        "proceeding": "actual-trial",
+        "party": "broker",
+        "representation_evidence": [
+          "actual-letter"
+        ],
+        "assertion_evidence": [
+          "actual-pleading"
+        ],
+        "client_evidence": [
+          "actual-letter"
+        ],
+        "counsel_evidence": [
+          "actual-letter"
+        ],
+        "litigation_role_evidence": [
+          "actual-pleading"
+        ]
+      }
+    ]
+  },
+  "F02": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "results": {
+      "our-broker-defense": []
+    }
+  },
+  "F03": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "results": {
+      "our-broker-defense": []
+    }
+  },
+  "F04": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "results": {
+      "our-broker-defense": []
+    }
+  },
+  "F07": {
+    "proof_mode": "scoped-v1",
+    "provenance": "human-attested-not-independently-authenticated",
+    "results": {
+      "our-broker-defense": []
+    }
+  }
+}

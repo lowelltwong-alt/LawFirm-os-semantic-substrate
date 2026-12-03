@@ -1,0 +1,67 @@
+{
+  "preview": "0.3.0-preview",
+  "unchanged_published_0_2_2_files": 21,
+  "migration_dispositions": {
+    "review": 18,
+    "extension": 2,
+    "direct": 2
+  },
+  "verification_command": "python -B verify_review.py --sali-owl <pinned-LMSS.owl>",
+  "suite": "----------------------------------------------------------------------\nRan 51 tests in 9.288s\n\nOK",
+  "SALI_first_demo": {
+    "release": "v2.0.0",
+    "indexed_labeled_sali_classes": 10480,
+    "direct_searches": [
+      {
+        "term": {
+          "id": "http://lmss.sali.org/RCnTNVCQ1VndGxskbMoaLr8",
+          "release": "v2.0.0",
+          "label": "Deposition",
+          "parents": [
+            "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW"
+          ]
+        },
+        "status": "mapped",
+        "matches": [
+          "coverage-declaration"
+        ]
+      },
+      {
+        "term": {
+          "id": "http://lmss.sali.org/R9lGDb8R7BEFaHDwz4Qe1vB",
+          "release": "v2.0.0",
+          "label": "Deposition Transcript",
+          "parents": [
+            "http://lmss.sali.org/RCn0LN18AxXoXv6siHJN9XM"
+          ]
+        },
+        "status": "mapped",
+        "matches": [
+          "underlying-defense"
+        ]
+      }
+    ],
+    "retained_extensions": [
+      {
+        "legacy_id": "practice-coverage",
+        "status": "local-extension",
+        "matches": [
+          "coverage-declaration",
+          "first-party-advice"
+        ]
+      },
+      {
+        "legacy_id": "practice-property",
+        "status": "local-extension",
+        "matches": [
+          "first-party-advice"
+        ]
+      }
+    ],
+    "our_firm_insurer_clients": [
+      "first-party-advice"
+    ]
+  },
+  "DAD_preflight": "MCP answered with stale dependency status; CLI preflight timed out at 40 seconds. A local preview was prepared without publication or promotion.",
+  "independence": "Independent semantic reviewer checked the pinned source and replayed the initial preview. The wording was corrected to identify the limited mapped search coverage."
+}

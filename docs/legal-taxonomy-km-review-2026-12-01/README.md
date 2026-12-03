@@ -1,0 +1,25 @@
+# A practical guide to finding prior legal work
+
+**For a knowledge management director | December 2026**
+
+When a lawyer asks for a prior order, keywords alone can return the wrong side's brief or a ruling with the wrong outcome. This reference shows how a firm can describe the client, issue, motion and actual decision separately, then trace a result to its source.
+
+[Read the two-page director's guide](KM-directors-guide.pdf) | [See the test scorecard](kit/qa/km-review/README.md) | [Explore the fictional example](kit/reference/matter-proof-example.json)
+
+## What this offers
+
+SALI's Legal Matter Specification Standard is a shared vocabulary for legal work. A firm can keep its own codes and record where their meaning matches, partly matches, or needs review against that vocabulary. The [pinned standard](upstream/LMSS.owl) and its [license](upstream/LICENSE) are included. The [SALI Alliance explains the standard](https://sali.org/explore-the-standard/).
+
+The example also contains a working local knowledge graph: linked records show which party the firm represented and which order supports a motion's outcome. It runs in local files; no blockchain or public ledger is needed. [Graph and citation checks](kit/qa/km-review/graph-ai-check.json).
+
+## What the tests actually show
+
+In a small public-opinion search exercise, a practice filter reduced displayed leads from **60 to 24** across 12 questions. Both approaches placed a useful opinion first on **7 of 8** answerable questions; both offered leads on **all 4** questions with no qualifying opinion in the test set. The filter did not eliminate the named misleading results. In one, *Monestime* appeared to answer a question about a damages cap on every count, but the court did not apply the cap to the nurse-related counts. [Official order, pp. 14-15](https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_21-cv-10403/pdf/USCOURTS-mad-1_21-cv-10403-1.pdf#page=14).
+
+A rehearsal of **26 fictional code assignments** left 12 mapped, seven partly mapped and seven needing review. The focused software suite passed **110 tests**; the wider repository run had **24 failures**, matching the recorded baseline. [Mapping results](kit/qa/km-review/portable-results.md) | [Test comparison](kit/qa/km-review/wrapper.json).
+
+## How to use it
+
+Choose one common search and define what makes a result usable. Compare the current search with a proposed approach on unseen matters; record wrong-side or wrong-outcome results and whether the source supports the answer. For a mapping discussion, start with your code definitions and effective dates. Adapt the fields, questions and evidence requirements to your firm's needs.
+
+The materials use public decisions and fictional records. They are a reviewed reference design and local demonstration, not evidence of deployment or live vendor performance. Confidential work requires your firm's approved environment and access controls. No firm endorsement is implied. [AI reading guide](AI_START_HERE.md) | [Decisions and limits](DECISIONS.md) | [Endpoint index](ENDPOINTS.md)

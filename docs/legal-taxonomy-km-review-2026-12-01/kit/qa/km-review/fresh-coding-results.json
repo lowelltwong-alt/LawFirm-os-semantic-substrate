@@ -1,0 +1,214 @@
+{
+  "method": "Independent model coding of summaries, hidden method author labels. Shared unknowns count separately.",
+  "decisions": 32,
+  "agreement": {
+    "practice": 8,
+    "operative_stage": 8,
+    "jury_award": 8,
+    "carrier_retained_defense_counsel": 8
+  },
+  "shared_unknown": {
+    "carrier_retained_defense_counsel": 8,
+    "jury_award": 1
+  },
+  "source_lock": {
+    "prepared_utc": "2026-12-01T21:20:15.847168+00:00",
+    "sha256": {
+      "practice-a.json": "64598f595360bc66b4eff35bca9ba0a9f174cbe43e0dac5cc4ee8e33e5222ae4",
+      "practice-b.json": "6dae11bf792696040793faa658e7633de009e1c9913b055d6fb13e45f15d59a4",
+      "blind-passages.json": "b22499b34db899370504a29c565afad183a5dbd922d28c105285bfaaba8f28e9",
+      "coding-rubric.json": "89f006b7c94605266ab0cfa765b1635d67b1e59dd0783b5c3bb9e2e50b9d867d"
+    },
+    "ranker_sha256": "172cc43f4543fc3efa44835a6a29574314ad71ae5ee1cbd997a705eb139ee1b8"
+  },
+  "reader_sha256": {
+    "a": "f25615bb67b877bca52d579ba9daaa575457a1d41422ad99a23c1a6325f84610",
+    "b": "3fa883a276b5f4187f9820dad6ade2e1539f9d76afa698b7ebcf06a8cf3816c5"
+  },
+  "records": {
+    "A1": {
+      "votes": [
+        {
+          "practice": "tort",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "tort",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "tort",
+        "operative_stage": "pretrial-ruling",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "A2": {
+      "votes": [
+        {
+          "practice": "tort",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "tort",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "tort",
+        "operative_stage": "pretrial-ruling",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "A3": {
+      "votes": [
+        {
+          "practice": "coverage",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "coverage",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "coverage",
+        "operative_stage": "pretrial-ruling",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "A4": {
+      "votes": [
+        {
+          "practice": "coverage",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "coverage",
+          "operative_stage": "pretrial-ruling",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "coverage",
+        "operative_stage": "pretrial-ruling",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "B1": {
+      "votes": [
+        {
+          "practice": "employment",
+          "operative_stage": "appellate-review",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "employment",
+          "operative_stage": "appellate-review",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "employment",
+        "operative_stage": "appellate-review",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "B2": {
+      "votes": [
+        {
+          "practice": "employment",
+          "operative_stage": "appellate-review",
+          "jury_award": "unknown",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "employment",
+          "operative_stage": "appellate-review",
+          "jury_award": "unknown",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "employment",
+        "operative_stage": "appellate-review",
+        "jury_award": "unknown",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "B3": {
+      "votes": [
+        {
+          "practice": "medical-malpractice",
+          "operative_stage": "appellate-review",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "medical-malpractice",
+          "operative_stage": "appellate-review",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "medical-malpractice",
+        "operative_stage": "appellate-review",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    },
+    "B4": {
+      "votes": [
+        {
+          "practice": "medical-malpractice",
+          "operative_stage": "appellate-review",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        },
+        {
+          "practice": "medical-malpractice",
+          "operative_stage": "appellate-review",
+          "jury_award": "other-disposition",
+          "carrier_retained_defense_counsel": "unknown"
+        }
+      ],
+      "agreed": {
+        "practice": "medical-malpractice",
+        "operative_stage": "appellate-review",
+        "jury_award": "other-disposition",
+        "carrier_retained_defense_counsel": "unknown"
+      },
+      "disputed_fields": []
+    }
+  }
+}

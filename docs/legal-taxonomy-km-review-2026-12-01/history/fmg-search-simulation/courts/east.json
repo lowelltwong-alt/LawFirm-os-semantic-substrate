@@ -1,0 +1,90 @@
+[
+  {
+    "input": "Supreme Court, New York County",
+    "context": "New York state civil action; current period.",
+    "expected": "New York Supreme Court is a state trial court here; the phrase does not identify the state\u2019s highest court.",
+    "wrong": "The highest appellate court in New York.",
+    "source": "https://www.nycourts.gov/courts/AD2/aboutthecourt_ada.shtml",
+    "rule": "New York Supreme Court is the principal trial court; the Court of Appeals is the highest state court."
+  },
+  {
+    "input": "Note of issue filed",
+    "context": "New York state civil action governed by Uniform Rule 202.21; no further disposition stated.",
+    "expected": "A trial-readiness filing with a certificate of readiness under that rule; filing alone does not establish that trial occurred.",
+    "wrong": "An appellate notice proving an appeal was decided.",
+    "source": "https://www.nycourts.gov/rules/rule/section-20221-note-issue-and-certificate-readiness",
+    "rule": "Rule 202.21 generally requires a note of issue and certificate of readiness before a matter is deemed ready for trial or inquest, subject to stated exceptions."
+  },
+  {
+    "input": "Appellate Division, Second Department",
+    "context": "New York state civil appeal; current period.",
+    "expected": "The Second Department of New York\u2019s intermediate appellate court; not the Court of Appeals.",
+    "wrong": "The state\u2019s highest court.",
+    "source": "https://www.nycourts.gov/courts/AD2/aboutthecourt_ada.shtml",
+    "rule": "The Appellate Division is the intermediate appellate court and the Court of Appeals is the highest state court."
+  },
+  {
+    "input": "Superior Court",
+    "context": "Massachusetts state civil matter; current period.",
+    "expected": "A Massachusetts trial court department; specific county and case posture are not provided.",
+    "wrong": "The Massachusetts intermediate appellate court.",
+    "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+    "rule": "The Superior Court is a department of the Massachusetts Trial Court; the Appeals Court reviews trial court decisions."
+  },
+  {
+    "input": "Appeals Court reviewed the order",
+    "context": "Massachusetts state civil matter; current period.",
+    "expected": "The Massachusetts Appeals Court is an appellate court; the phrase alone does not establish the outcome.",
+    "wrong": "A trial in the Superior Court necessarily resulted in a verdict for the appellant.",
+    "source": "https://www.mass.gov/info-details/massachusetts-law-about-state-courts",
+    "rule": "The Appeals Court reviews decisions made by trial judges."
+  },
+  {
+    "input": "Court of Appeals opinion",
+    "context": "Maryland state court opinion dated 2021.",
+    "expected": "The historical name of Maryland\u2019s highest court at that date; preserve the original name while noting its later rename.",
+    "wrong": "The current intermediate Appellate Court of Maryland.",
+    "source": "https://www.mdcourts.gov/opinions/opinions",
+    "rule": "On December 14, 2022, the former Court of Appeals was renamed the Supreme Court of Maryland."
+  },
+  {
+    "input": "Court of Special Appeals",
+    "context": "Maryland state appeal in 2021.",
+    "expected": "The historical name of the court now called the Appellate Court of Maryland; retain the historical name for the dated record.",
+    "wrong": "The historical name of Maryland\u2019s highest court.",
+    "source": "https://www.mdcourts.gov/opinions/opinions",
+    "rule": "On December 14, 2022, the Court of Special Appeals was renamed the Appellate Court of Maryland."
+  },
+  {
+    "input": "Circuit Court appeal",
+    "context": "Maryland state matter; current period; source does not identify the lower tribunal.",
+    "expected": "The state circuit court can hear certain appeals as well as civil trials; the source is insufficient to identify the tribunal appealed from.",
+    "wrong": "A federal circuit court of appeals necessarily reviewed a federal district court.",
+    "source": "https://www.mdcourts.gov/circuit/howard",
+    "rule": "Maryland circuit courts hear complex civil matters and appeals from specified lower courts and agencies."
+  },
+  {
+    "input": "Appellate Division",
+    "context": "New Jersey state civil matter; current period.",
+    "expected": "The Appellate Division of the New Jersey Superior Court is an appellate forum; the origin and outcome are unspecified.",
+    "wrong": "The civil trial division simply because its name contains Superior Court.",
+    "source": "https://www.njcourts.gov/self-help/appeals/guide",
+    "rule": "The Appellate Division of Superior Court reviews cases from trial courts, the Tax Court and state agencies."
+  },
+  {
+    "input": "Superior Court",
+    "context": "Pennsylvania state civil matter; current period.",
+    "expected": "The Pennsylvania Superior Court is an intermediate appellate court; do not assume it is the county trial court.",
+    "wrong": "A Pennsylvania Court of Common Pleas trial court.",
+    "source": "https://www.pacourts.us/courts/superior-court",
+    "rule": "Pennsylvania Superior Court is one of two statewide intermediate appellate courts."
+  },
+  {
+    "input": "Superior Court",
+    "context": "State and federal system unspecified; no date or case posture supplied.",
+    "expected": "Ambiguous: the name alone is insufficient to choose a state or a trial versus appellate role.",
+    "wrong": "It must be Pennsylvania\u2019s intermediate appellate court.",
+    "source": "https://www.pacourts.us/courts",
+    "rule": "Pennsylvania has intermediate appellate courts called Superior and Commonwealth Courts, and trial courts called Courts of Common Pleas."
+  }
+]

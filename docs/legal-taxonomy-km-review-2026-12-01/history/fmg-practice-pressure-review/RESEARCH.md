@@ -1,0 +1,33 @@
+# Designing a better prior-matter search
+
+**Keep SALI as the interoperability reference. Improve the evidence behind the answer a lawyer receives.** The useful comparison is whether a lawyer can recover the right engagements for a defined question and understand what the firm actually did. There is no common performance benchmark in the following sources that ranks them or establishes a universally best legal taxonomy.
+
+Primary public sources consulted on 2026-11-25.
+
+| Reference | What its publisher actually describes | Design choice for this pilot |
+| --- | --- | --- |
+| SALI LMSS | Attributes of legal matters including services, law and industry. The public viewer describes versioned, attribute-by-attribute review for v3. [SALI overview and viewer](https://sali.org/explore-the-standard/) | Identify a reusable class in the pinned release, read its facet and neighboring concepts, then propose a typed mapping. Record the release, IRI, reviewer and disposition. Keep external IDs and local IDs distinct. |
+| West Key Number System | Editorial indexing of specific points of law discussed in opinions. [Thomson Reuters’ explanation](https://legal.thomsonreuters.com/blog/why-you-need-the-west-key-number-system/) | Index issues below whole-matter level. Record whether an issue was alleged, argued or decided. A mention of an issue in an opinion does not establish that the firm handled it. No West editorial taxonomy or data are needed for the pilot. |
+| Lex Machina | Litigation analytics distinguishes participants, judges’ findings, damages, timelines and case resolutions. Coverage varies by court and data set. [Product description](https://lexmachina.com/) · [Coverage](https://help.lexmachina.com/hc/en-us/articles/13449740222875-Coverage-Summary) | Attach state, venue and dated outcome to the relevant proceeding or count. Allow withdrawal, pending and unknown. Require sources for resolutions and experience claims. Vendor descriptions establish features only. |
+| U.S. Courts JS-44 Nature of Suit | Where multiple categories could apply, the civil cover sheet instructs the filer to choose the most applicable. [Official JS-44, instructions IV](https://www.uscourts.gov/sites/default/files/js_044_-_civil_cover_sheet_1.pdf) | Preserve the code as an optional observed federal filing attribute, with source and date. A multi-claim matter can carry multiple independent issue tags. Intake and advisory matters may have no filing code. |
+| Litera Foundation / Jackson Lewis | A publisher-reported law-firm implementation combined structured fields with searchable narratives and lawyer review of drafted descriptions. [Law-firm experience management case study](https://www.litera.com/customers/case-study/how-jackson-lewis-built-high-impact-matter-data-program-litera-foundation) | Let KM search both tags and a sourced short narrative. Start with a small number of useful fields and send exceptions to a reviewer. The case study establishes a workflow example, not a performance estimate for FMG. |
+| W3C SKOS | Provides definitions, examples, aliases, hierarchical and associative links, and mapping strengths including close, broad and exact. [W3C SKOS Primer](https://www.w3.org/TR/skos-primer/) | Put law-firm terminology in scoped labels or a dated organization map. Reserve exact equivalence for reviewed meaning and keep proposed matches separate. |
+
+## What we actually tried
+
+I verified the bytes of the packaged test dependency against its SHA-256 and read its class IRIs from RDF/XML. The release is **LMSS v2.0.0**, commit `3f14749f5f24b207d6e8314443f02f6409ae8547`, hash `6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04`. The newer public viewer and changing main branch were not used in this comparison. Review applicable licensing for the particular artifact before redistributing substantial source content. [Pinned release](https://github.com/sali-legal/LMSS/releases/tag/v2.0.0) · [Pinned source](https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LMSS.owl) · [License at that revision](https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LICENSE)
+
+| Distinction | Same broad depth.3 tag on both cases | Result using the source-derived SALI identifier in the correct field |
+| --- | --- | --- |
+| Amicus brief / appellant's brief | Appellate brief | Document filter returned the amicus brief only. |
+| Accountant malpractice / attorney malpractice with an accountant witness | Professional liability | Issue filter returned the alleged accounting error only. |
+| Certification order / complaint merely proposing a class | Commercial disputes | Event filter returned the order only. |
+
+These six synthetic records were authored with the distinctions assigned explicitly. The three successful contrasts demonstrate how the identifiers can be used. Automatic tagging quality, completeness of LMSS, crosswalk equivalence and comparative product accuracy were outside this experiment. The code writes the actual IRIs and record-level results. [Probe source](sali_probes.py.txt) · [Executed results](sali-probe-results.json)
+
+## Priority for the next optional revision
+
+1. **Ground experience in the work performed.** Link firm, client, allegation/count, proceeding, role, time interval and a source supporting the assignment. The previous split-retainer test credited a firm for another firm's count against its own client. Acceptance requires returning the handling firm and keeping a separate disputed count from suppressing an affirmed one. Earlier executable review (external input omitted; original reference: `../depth3-km-recheck-6c095c90/REVIEW.md`)
+2. **Pilot the three SALI distinctions above and distinguish advisory work, incident response and trial assistance from takeover.** Check the existing local and external contracts before introducing a new concept. Re-run the existing tests and include one new unseen positive and one same-practice counterexample per candidate distinction.
+3. **Offer a precise tagged search plus a broader text-assisted search, with source snippets.** The separated-author section experiment improved on many questions using text, but returned a record saying “no trial assistance.” Treat negated, uncertain and historical statements explicitly; keep fallback candidates visibly separate from evidenced matches.
+4. **Ask each participating group for a frequent search, a costly false match and a missed similar matter described synthetically.** Start with the groups that have the most consequential errors. Use their adjudication to set trade-offs, then expand coverage to additional case types. FMG’s internal codes and confidential files are unnecessary for this review.

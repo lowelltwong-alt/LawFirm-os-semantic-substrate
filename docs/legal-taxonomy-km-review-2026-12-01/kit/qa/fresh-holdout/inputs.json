@@ -1,0 +1,3456 @@
+{
+  "cases": [
+    {
+      "id": "patent-a",
+      "family": "patent",
+      "engagement": "patent infringement litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 1 Legal represented Atlas 1 LLC in a patent infringement litigation concerning semiconductor packaging. The record describes a claim construction hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "semiconductor packaging",
+          "quote": "semiconductor packaging"
+        },
+        {
+          "facet": "event",
+          "label": "claim construction hearing",
+          "quote": "claim construction hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 1 Legal",
+          "client": "Atlas 1 LLC",
+          "status": "affirmed",
+          "quote": "North 1 Legal represented Atlas 1 LLC"
+        }
+      ]
+    },
+    {
+      "id": "patent-b",
+      "family": "patent",
+      "engagement": "patent infringement litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 1 Legal did not represent Atlas 1 LLC in a patent infringement litigation concerning semiconductor packaging. The record describes a claim construction hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "semiconductor packaging",
+          "quote": "semiconductor packaging"
+        },
+        {
+          "facet": "event",
+          "label": "claim construction hearing",
+          "quote": "claim construction hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 1 Legal",
+          "client": "Atlas 1 LLC",
+          "status": "denied",
+          "quote": "North 1 Legal did not represent Atlas 1 LLC"
+        }
+      ]
+    },
+    {
+      "id": "patent-c",
+      "family": "patent",
+      "engagement": "patent infringement litigation",
+      "proceeding": "federal court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 1 Counsel represented Birch 1 Inc in a patent infringement litigation concerning semiconductor packaging. The record describes a preliminary injunction hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "semiconductor packaging",
+          "quote": "semiconductor packaging"
+        },
+        {
+          "facet": "event",
+          "label": "preliminary injunction hearing",
+          "quote": "preliminary injunction hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 1 Counsel",
+          "client": "Birch 1 Inc",
+          "status": "affirmed",
+          "quote": "South 1 Counsel represented Birch 1 Inc"
+        }
+      ]
+    },
+    {
+      "id": "employment-a",
+      "family": "employment",
+      "engagement": "employment discrimination dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 2 Legal represented Atlas 2 LLC in a employment discrimination dispute concerning parental leave retaliation. The record describes a witness examination.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "parental leave retaliation",
+          "quote": "parental leave retaliation"
+        },
+        {
+          "facet": "event",
+          "label": "witness examination",
+          "quote": "witness examination"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 2 Legal",
+          "client": "Atlas 2 LLC",
+          "status": "affirmed",
+          "quote": "North 2 Legal represented Atlas 2 LLC"
+        }
+      ]
+    },
+    {
+      "id": "employment-b",
+      "family": "employment",
+      "engagement": "employment discrimination dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 2 Legal did not represent Atlas 2 LLC in a employment discrimination dispute concerning parental leave retaliation. The record describes a witness examination.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "parental leave retaliation",
+          "quote": "parental leave retaliation"
+        },
+        {
+          "facet": "event",
+          "label": "witness examination",
+          "quote": "witness examination"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 2 Legal",
+          "client": "Atlas 2 LLC",
+          "status": "denied",
+          "quote": "North 2 Legal did not represent Atlas 2 LLC"
+        }
+      ]
+    },
+    {
+      "id": "employment-c",
+      "family": "employment",
+      "engagement": "employment discrimination dispute",
+      "proceeding": "arbitration",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 2 Counsel represented Birch 2 Inc in a employment discrimination dispute concerning parental leave retaliation. The record describes a award conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "parental leave retaliation",
+          "quote": "parental leave retaliation"
+        },
+        {
+          "facet": "event",
+          "label": "award conference",
+          "quote": "award conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 2 Counsel",
+          "client": "Birch 2 Inc",
+          "status": "affirmed",
+          "quote": "South 2 Counsel represented Birch 2 Inc"
+        }
+      ]
+    },
+    {
+      "id": "merger-a",
+      "family": "merger",
+      "engagement": "merger clearance",
+      "proceeding": "agency investigation",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 3 Legal represented Atlas 3 LLC in a merger clearance concerning regional hospital acquisition. The record describes a second request response.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "regional hospital acquisition",
+          "quote": "regional hospital acquisition"
+        },
+        {
+          "facet": "event",
+          "label": "second request response",
+          "quote": "second request response"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 3 Legal",
+          "client": "Atlas 3 LLC",
+          "status": "affirmed",
+          "quote": "North 3 Legal represented Atlas 3 LLC"
+        }
+      ]
+    },
+    {
+      "id": "merger-b",
+      "family": "merger",
+      "engagement": "merger clearance",
+      "proceeding": "agency investigation",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 3 Legal did not represent Atlas 3 LLC in a merger clearance concerning regional hospital acquisition. The record describes a second request response.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "regional hospital acquisition",
+          "quote": "regional hospital acquisition"
+        },
+        {
+          "facet": "event",
+          "label": "second request response",
+          "quote": "second request response"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 3 Legal",
+          "client": "Atlas 3 LLC",
+          "status": "denied",
+          "quote": "North 3 Legal did not represent Atlas 3 LLC"
+        }
+      ]
+    },
+    {
+      "id": "merger-c",
+      "family": "merger",
+      "engagement": "merger clearance",
+      "proceeding": "agency investigation",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 3 Counsel represented Birch 3 Inc in a merger clearance concerning regional hospital acquisition. The record describes a remedy negotiation.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "regional hospital acquisition",
+          "quote": "regional hospital acquisition"
+        },
+        {
+          "facet": "event",
+          "label": "remedy negotiation",
+          "quote": "remedy negotiation"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 3 Counsel",
+          "client": "Birch 3 Inc",
+          "status": "affirmed",
+          "quote": "South 3 Counsel represented Birch 3 Inc"
+        }
+      ]
+    },
+    {
+      "id": "environment-a",
+      "family": "environment",
+      "engagement": "environmental enforcement",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 4 Legal represented Atlas 4 LLC in a environmental enforcement concerning groundwater contamination. The record describes a permit revocation hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "groundwater contamination",
+          "quote": "groundwater contamination"
+        },
+        {
+          "facet": "event",
+          "label": "permit revocation hearing",
+          "quote": "permit revocation hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 4 Legal",
+          "client": "Atlas 4 LLC",
+          "status": "affirmed",
+          "quote": "North 4 Legal represented Atlas 4 LLC"
+        }
+      ]
+    },
+    {
+      "id": "environment-b",
+      "family": "environment",
+      "engagement": "environmental enforcement",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 4 Legal did not represent Atlas 4 LLC in a environmental enforcement concerning groundwater contamination. The record describes a permit revocation hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "groundwater contamination",
+          "quote": "groundwater contamination"
+        },
+        {
+          "facet": "event",
+          "label": "permit revocation hearing",
+          "quote": "permit revocation hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 4 Legal",
+          "client": "Atlas 4 LLC",
+          "status": "denied",
+          "quote": "North 4 Legal did not represent Atlas 4 LLC"
+        }
+      ]
+    },
+    {
+      "id": "environment-c",
+      "family": "environment",
+      "engagement": "environmental enforcement",
+      "proceeding": "administrative proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 4 Counsel represented Birch 4 Inc in a environmental enforcement concerning groundwater contamination. The record describes a sampling conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "groundwater contamination",
+          "quote": "groundwater contamination"
+        },
+        {
+          "facet": "event",
+          "label": "sampling conference",
+          "quote": "sampling conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 4 Counsel",
+          "client": "Birch 4 Inc",
+          "status": "affirmed",
+          "quote": "South 4 Counsel represented Birch 4 Inc"
+        }
+      ]
+    },
+    {
+      "id": "privacy-a",
+      "family": "privacy",
+      "engagement": "consumer privacy class action",
+      "proceeding": "state court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 5 Legal represented Atlas 5 LLC in a consumer privacy class action concerning biometric identifier collection. The record describes a class certification hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "biometric identifier collection",
+          "quote": "biometric identifier collection"
+        },
+        {
+          "facet": "event",
+          "label": "class certification hearing",
+          "quote": "class certification hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 5 Legal",
+          "client": "Atlas 5 LLC",
+          "status": "affirmed",
+          "quote": "North 5 Legal represented Atlas 5 LLC"
+        }
+      ]
+    },
+    {
+      "id": "privacy-b",
+      "family": "privacy",
+      "engagement": "consumer privacy class action",
+      "proceeding": "state court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 5 Legal did not represent Atlas 5 LLC in a consumer privacy class action concerning biometric identifier collection. The record describes a class certification hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "biometric identifier collection",
+          "quote": "biometric identifier collection"
+        },
+        {
+          "facet": "event",
+          "label": "class certification hearing",
+          "quote": "class certification hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 5 Legal",
+          "client": "Atlas 5 LLC",
+          "status": "denied",
+          "quote": "North 5 Legal did not represent Atlas 5 LLC"
+        }
+      ]
+    },
+    {
+      "id": "privacy-c",
+      "family": "privacy",
+      "engagement": "consumer privacy class action",
+      "proceeding": "state court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 5 Counsel represented Birch 5 Inc in a consumer privacy class action concerning biometric identifier collection. The record describes a settlement fairness hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "biometric identifier collection",
+          "quote": "biometric identifier collection"
+        },
+        {
+          "facet": "event",
+          "label": "settlement fairness hearing",
+          "quote": "settlement fairness hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 5 Counsel",
+          "client": "Birch 5 Inc",
+          "status": "affirmed",
+          "quote": "South 5 Counsel represented Birch 5 Inc"
+        }
+      ]
+    },
+    {
+      "id": "securities-a",
+      "family": "securities",
+      "engagement": "securities fraud litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 6 Legal represented Atlas 6 LLC in a securities fraud litigation concerning revenue recognition statements. The record describes a motion to dismiss hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "revenue recognition statements",
+          "quote": "revenue recognition statements"
+        },
+        {
+          "facet": "event",
+          "label": "motion to dismiss hearing",
+          "quote": "motion to dismiss hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 6 Legal",
+          "client": "Atlas 6 LLC",
+          "status": "affirmed",
+          "quote": "North 6 Legal represented Atlas 6 LLC"
+        }
+      ]
+    },
+    {
+      "id": "securities-b",
+      "family": "securities",
+      "engagement": "securities fraud litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 6 Legal did not represent Atlas 6 LLC in a securities fraud litigation concerning revenue recognition statements. The record describes a motion to dismiss hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "revenue recognition statements",
+          "quote": "revenue recognition statements"
+        },
+        {
+          "facet": "event",
+          "label": "motion to dismiss hearing",
+          "quote": "motion to dismiss hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 6 Legal",
+          "client": "Atlas 6 LLC",
+          "status": "denied",
+          "quote": "North 6 Legal did not represent Atlas 6 LLC"
+        }
+      ]
+    },
+    {
+      "id": "securities-c",
+      "family": "securities",
+      "engagement": "securities fraud litigation",
+      "proceeding": "federal court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 6 Counsel represented Birch 6 Inc in a securities fraud litigation concerning revenue recognition statements. The record describes a expert deposition.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "revenue recognition statements",
+          "quote": "revenue recognition statements"
+        },
+        {
+          "facet": "event",
+          "label": "expert deposition",
+          "quote": "expert deposition"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 6 Counsel",
+          "client": "Birch 6 Inc",
+          "status": "affirmed",
+          "quote": "South 6 Counsel represented Birch 6 Inc"
+        }
+      ]
+    },
+    {
+      "id": "tax-a",
+      "family": "tax",
+      "engagement": "transfer pricing controversy",
+      "proceeding": "tax court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 7 Legal represented Atlas 7 LLC in a transfer pricing controversy concerning intercompany royalty valuation. The record describes a trial testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "intercompany royalty valuation",
+          "quote": "intercompany royalty valuation"
+        },
+        {
+          "facet": "event",
+          "label": "trial testimony",
+          "quote": "trial testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 7 Legal",
+          "client": "Atlas 7 LLC",
+          "status": "affirmed",
+          "quote": "North 7 Legal represented Atlas 7 LLC"
+        }
+      ]
+    },
+    {
+      "id": "tax-b",
+      "family": "tax",
+      "engagement": "transfer pricing controversy",
+      "proceeding": "tax court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 7 Legal did not represent Atlas 7 LLC in a transfer pricing controversy concerning intercompany royalty valuation. The record describes a trial testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "intercompany royalty valuation",
+          "quote": "intercompany royalty valuation"
+        },
+        {
+          "facet": "event",
+          "label": "trial testimony",
+          "quote": "trial testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 7 Legal",
+          "client": "Atlas 7 LLC",
+          "status": "denied",
+          "quote": "North 7 Legal did not represent Atlas 7 LLC"
+        }
+      ]
+    },
+    {
+      "id": "tax-c",
+      "family": "tax",
+      "engagement": "transfer pricing controversy",
+      "proceeding": "tax court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 7 Counsel represented Birch 7 Inc in a transfer pricing controversy concerning intercompany royalty valuation. The record describes a discovery conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "intercompany royalty valuation",
+          "quote": "intercompany royalty valuation"
+        },
+        {
+          "facet": "event",
+          "label": "discovery conference",
+          "quote": "discovery conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 7 Counsel",
+          "client": "Birch 7 Inc",
+          "status": "affirmed",
+          "quote": "South 7 Counsel represented Birch 7 Inc"
+        }
+      ]
+    },
+    {
+      "id": "bankruptcy-a",
+      "family": "bankruptcy",
+      "engagement": "corporate restructuring",
+      "proceeding": "bankruptcy court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 8 Legal represented Atlas 8 LLC in a corporate restructuring concerning airline lease rejection. The record describes a plan confirmation hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "airline lease rejection",
+          "quote": "airline lease rejection"
+        },
+        {
+          "facet": "event",
+          "label": "plan confirmation hearing",
+          "quote": "plan confirmation hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 8 Legal",
+          "client": "Atlas 8 LLC",
+          "status": "affirmed",
+          "quote": "North 8 Legal represented Atlas 8 LLC"
+        }
+      ]
+    },
+    {
+      "id": "bankruptcy-b",
+      "family": "bankruptcy",
+      "engagement": "corporate restructuring",
+      "proceeding": "bankruptcy court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 8 Legal did not represent Atlas 8 LLC in a corporate restructuring concerning airline lease rejection. The record describes a plan confirmation hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "airline lease rejection",
+          "quote": "airline lease rejection"
+        },
+        {
+          "facet": "event",
+          "label": "plan confirmation hearing",
+          "quote": "plan confirmation hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 8 Legal",
+          "client": "Atlas 8 LLC",
+          "status": "denied",
+          "quote": "North 8 Legal did not represent Atlas 8 LLC"
+        }
+      ]
+    },
+    {
+      "id": "bankruptcy-c",
+      "family": "bankruptcy",
+      "engagement": "corporate restructuring",
+      "proceeding": "bankruptcy court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 8 Counsel represented Birch 8 Inc in a corporate restructuring concerning airline lease rejection. The record describes a asset sale hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "airline lease rejection",
+          "quote": "airline lease rejection"
+        },
+        {
+          "facet": "event",
+          "label": "asset sale hearing",
+          "quote": "asset sale hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 8 Counsel",
+          "client": "Birch 8 Inc",
+          "status": "affirmed",
+          "quote": "South 8 Counsel represented Birch 8 Inc"
+        }
+      ]
+    },
+    {
+      "id": "insurance-a",
+      "family": "insurance",
+      "engagement": "insurance coverage dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 9 Legal represented Atlas 9 LLC in a insurance coverage dispute concerning cyber incident coverage. The record describes a coverage allocation hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "cyber incident coverage",
+          "quote": "cyber incident coverage"
+        },
+        {
+          "facet": "event",
+          "label": "coverage allocation hearing",
+          "quote": "coverage allocation hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 9 Legal",
+          "client": "Atlas 9 LLC",
+          "status": "affirmed",
+          "quote": "North 9 Legal represented Atlas 9 LLC"
+        }
+      ]
+    },
+    {
+      "id": "insurance-b",
+      "family": "insurance",
+      "engagement": "insurance coverage dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 9 Legal did not represent Atlas 9 LLC in a insurance coverage dispute concerning cyber incident coverage. The record describes a coverage allocation hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "cyber incident coverage",
+          "quote": "cyber incident coverage"
+        },
+        {
+          "facet": "event",
+          "label": "coverage allocation hearing",
+          "quote": "coverage allocation hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 9 Legal",
+          "client": "Atlas 9 LLC",
+          "status": "denied",
+          "quote": "North 9 Legal did not represent Atlas 9 LLC"
+        }
+      ]
+    },
+    {
+      "id": "insurance-c",
+      "family": "insurance",
+      "engagement": "insurance coverage dispute",
+      "proceeding": "arbitration",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 9 Counsel represented Birch 9 Inc in a insurance coverage dispute concerning cyber incident coverage. The record describes a mediator conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "cyber incident coverage",
+          "quote": "cyber incident coverage"
+        },
+        {
+          "facet": "event",
+          "label": "mediator conference",
+          "quote": "mediator conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 9 Counsel",
+          "client": "Birch 9 Inc",
+          "status": "affirmed",
+          "quote": "South 9 Counsel represented Birch 9 Inc"
+        }
+      ]
+    },
+    {
+      "id": "realestate-a",
+      "family": "realestate",
+      "engagement": "commercial lease dispute",
+      "proceeding": "state court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 10 Legal represented Atlas 10 LLC in a commercial lease dispute concerning retail rent abatement. The record describes a bench trial.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "retail rent abatement",
+          "quote": "retail rent abatement"
+        },
+        {
+          "facet": "event",
+          "label": "bench trial",
+          "quote": "bench trial"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 10 Legal",
+          "client": "Atlas 10 LLC",
+          "status": "affirmed",
+          "quote": "North 10 Legal represented Atlas 10 LLC"
+        }
+      ]
+    },
+    {
+      "id": "realestate-b",
+      "family": "realestate",
+      "engagement": "commercial lease dispute",
+      "proceeding": "state court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 10 Legal did not represent Atlas 10 LLC in a commercial lease dispute concerning retail rent abatement. The record describes a bench trial.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "retail rent abatement",
+          "quote": "retail rent abatement"
+        },
+        {
+          "facet": "event",
+          "label": "bench trial",
+          "quote": "bench trial"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 10 Legal",
+          "client": "Atlas 10 LLC",
+          "status": "denied",
+          "quote": "North 10 Legal did not represent Atlas 10 LLC"
+        }
+      ]
+    },
+    {
+      "id": "realestate-c",
+      "family": "realestate",
+      "engagement": "commercial lease dispute",
+      "proceeding": "state court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 10 Counsel represented Birch 10 Inc in a commercial lease dispute concerning retail rent abatement. The record describes a status conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "retail rent abatement",
+          "quote": "retail rent abatement"
+        },
+        {
+          "facet": "event",
+          "label": "status conference",
+          "quote": "status conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 10 Counsel",
+          "client": "Birch 10 Inc",
+          "status": "affirmed",
+          "quote": "South 10 Counsel represented Birch 10 Inc"
+        }
+      ]
+    },
+    {
+      "id": "trade-a",
+      "family": "trade",
+      "engagement": "customs classification appeal",
+      "proceeding": "trade tribunal",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 11 Legal represented Atlas 11 LLC in a customs classification appeal concerning solar panel components. The record describes a evidentiary hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "solar panel components",
+          "quote": "solar panel components"
+        },
+        {
+          "facet": "event",
+          "label": "evidentiary hearing",
+          "quote": "evidentiary hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 11 Legal",
+          "client": "Atlas 11 LLC",
+          "status": "affirmed",
+          "quote": "North 11 Legal represented Atlas 11 LLC"
+        }
+      ]
+    },
+    {
+      "id": "trade-b",
+      "family": "trade",
+      "engagement": "customs classification appeal",
+      "proceeding": "trade tribunal",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 11 Legal did not represent Atlas 11 LLC in a customs classification appeal concerning solar panel components. The record describes a evidentiary hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "solar panel components",
+          "quote": "solar panel components"
+        },
+        {
+          "facet": "event",
+          "label": "evidentiary hearing",
+          "quote": "evidentiary hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 11 Legal",
+          "client": "Atlas 11 LLC",
+          "status": "denied",
+          "quote": "North 11 Legal did not represent Atlas 11 LLC"
+        }
+      ]
+    },
+    {
+      "id": "trade-c",
+      "family": "trade",
+      "engagement": "customs classification appeal",
+      "proceeding": "trade tribunal",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 11 Counsel represented Birch 11 Inc in a customs classification appeal concerning solar panel components. The record describes a remand conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "solar panel components",
+          "quote": "solar panel components"
+        },
+        {
+          "facet": "event",
+          "label": "remand conference",
+          "quote": "remand conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 11 Counsel",
+          "client": "Birch 11 Inc",
+          "status": "affirmed",
+          "quote": "South 11 Counsel represented Birch 11 Inc"
+        }
+      ]
+    },
+    {
+      "id": "construction-a",
+      "family": "construction",
+      "engagement": "construction defect claim",
+      "proceeding": "arbitration",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 12 Legal represented Atlas 12 LLC in a construction defect claim concerning bridge bearing failures. The record describes a engineer testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "bridge bearing failures",
+          "quote": "bridge bearing failures"
+        },
+        {
+          "facet": "event",
+          "label": "engineer testimony",
+          "quote": "engineer testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 12 Legal",
+          "client": "Atlas 12 LLC",
+          "status": "affirmed",
+          "quote": "North 12 Legal represented Atlas 12 LLC"
+        }
+      ]
+    },
+    {
+      "id": "construction-b",
+      "family": "construction",
+      "engagement": "construction defect claim",
+      "proceeding": "arbitration",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 12 Legal did not represent Atlas 12 LLC in a construction defect claim concerning bridge bearing failures. The record describes a engineer testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "bridge bearing failures",
+          "quote": "bridge bearing failures"
+        },
+        {
+          "facet": "event",
+          "label": "engineer testimony",
+          "quote": "engineer testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 12 Legal",
+          "client": "Atlas 12 LLC",
+          "status": "denied",
+          "quote": "North 12 Legal did not represent Atlas 12 LLC"
+        }
+      ]
+    },
+    {
+      "id": "construction-c",
+      "family": "construction",
+      "engagement": "construction defect claim",
+      "proceeding": "arbitration",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 12 Counsel represented Birch 12 Inc in a construction defect claim concerning bridge bearing failures. The record describes a scheduling conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "bridge bearing failures",
+          "quote": "bridge bearing failures"
+        },
+        {
+          "facet": "event",
+          "label": "scheduling conference",
+          "quote": "scheduling conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 12 Counsel",
+          "client": "Birch 12 Inc",
+          "status": "affirmed",
+          "quote": "South 12 Counsel represented Birch 12 Inc"
+        }
+      ]
+    },
+    {
+      "id": "telecom-a",
+      "family": "telecom",
+      "engagement": "telecommunications regulatory matter",
+      "proceeding": "agency proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 13 Legal represented Atlas 13 LLC in a telecommunications regulatory matter concerning rural broadband subsidies. The record describes a public comment hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "rural broadband subsidies",
+          "quote": "rural broadband subsidies"
+        },
+        {
+          "facet": "event",
+          "label": "public comment hearing",
+          "quote": "public comment hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 13 Legal",
+          "client": "Atlas 13 LLC",
+          "status": "affirmed",
+          "quote": "North 13 Legal represented Atlas 13 LLC"
+        }
+      ]
+    },
+    {
+      "id": "telecom-b",
+      "family": "telecom",
+      "engagement": "telecommunications regulatory matter",
+      "proceeding": "agency proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 13 Legal did not represent Atlas 13 LLC in a telecommunications regulatory matter concerning rural broadband subsidies. The record describes a public comment hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "rural broadband subsidies",
+          "quote": "rural broadband subsidies"
+        },
+        {
+          "facet": "event",
+          "label": "public comment hearing",
+          "quote": "public comment hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 13 Legal",
+          "client": "Atlas 13 LLC",
+          "status": "denied",
+          "quote": "North 13 Legal did not represent Atlas 13 LLC"
+        }
+      ]
+    },
+    {
+      "id": "telecom-c",
+      "family": "telecom",
+      "engagement": "telecommunications regulatory matter",
+      "proceeding": "agency proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 13 Counsel represented Birch 13 Inc in a telecommunications regulatory matter concerning rural broadband subsidies. The record describes a compliance workshop.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "rural broadband subsidies",
+          "quote": "rural broadband subsidies"
+        },
+        {
+          "facet": "event",
+          "label": "compliance workshop",
+          "quote": "compliance workshop"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 13 Counsel",
+          "client": "Birch 13 Inc",
+          "status": "affirmed",
+          "quote": "South 13 Counsel represented Birch 13 Inc"
+        }
+      ]
+    },
+    {
+      "id": "health-a",
+      "family": "health",
+      "engagement": "healthcare reimbursement appeal",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 14 Legal represented Atlas 14 LLC in a healthcare reimbursement appeal concerning outpatient coding adjustments. The record describes a provider testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "outpatient coding adjustments",
+          "quote": "outpatient coding adjustments"
+        },
+        {
+          "facet": "event",
+          "label": "provider testimony",
+          "quote": "provider testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 14 Legal",
+          "client": "Atlas 14 LLC",
+          "status": "affirmed",
+          "quote": "North 14 Legal represented Atlas 14 LLC"
+        }
+      ]
+    },
+    {
+      "id": "health-b",
+      "family": "health",
+      "engagement": "healthcare reimbursement appeal",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 14 Legal did not represent Atlas 14 LLC in a healthcare reimbursement appeal concerning outpatient coding adjustments. The record describes a provider testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "outpatient coding adjustments",
+          "quote": "outpatient coding adjustments"
+        },
+        {
+          "facet": "event",
+          "label": "provider testimony",
+          "quote": "provider testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 14 Legal",
+          "client": "Atlas 14 LLC",
+          "status": "denied",
+          "quote": "North 14 Legal did not represent Atlas 14 LLC"
+        }
+      ]
+    },
+    {
+      "id": "health-c",
+      "family": "health",
+      "engagement": "healthcare reimbursement appeal",
+      "proceeding": "administrative proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 14 Counsel represented Birch 14 Inc in a healthcare reimbursement appeal concerning outpatient coding adjustments. The record describes a settlement conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "outpatient coding adjustments",
+          "quote": "outpatient coding adjustments"
+        },
+        {
+          "facet": "event",
+          "label": "settlement conference",
+          "quote": "settlement conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 14 Counsel",
+          "client": "Birch 14 Inc",
+          "status": "affirmed",
+          "quote": "South 14 Counsel represented Birch 14 Inc"
+        }
+      ]
+    },
+    {
+      "id": "copyright-a",
+      "family": "copyright",
+      "engagement": "copyright infringement litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 15 Legal represented Atlas 15 LLC in a copyright infringement litigation concerning architectural drawings. The record describes a summary judgment hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "architectural drawings",
+          "quote": "architectural drawings"
+        },
+        {
+          "facet": "event",
+          "label": "summary judgment hearing",
+          "quote": "summary judgment hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 15 Legal",
+          "client": "Atlas 15 LLC",
+          "status": "affirmed",
+          "quote": "North 15 Legal represented Atlas 15 LLC"
+        }
+      ]
+    },
+    {
+      "id": "copyright-b",
+      "family": "copyright",
+      "engagement": "copyright infringement litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 15 Legal did not represent Atlas 15 LLC in a copyright infringement litigation concerning architectural drawings. The record describes a summary judgment hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "architectural drawings",
+          "quote": "architectural drawings"
+        },
+        {
+          "facet": "event",
+          "label": "summary judgment hearing",
+          "quote": "summary judgment hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 15 Legal",
+          "client": "Atlas 15 LLC",
+          "status": "denied",
+          "quote": "North 15 Legal did not represent Atlas 15 LLC"
+        }
+      ]
+    },
+    {
+      "id": "copyright-c",
+      "family": "copyright",
+      "engagement": "copyright infringement litigation",
+      "proceeding": "federal court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 15 Counsel represented Birch 15 Inc in a copyright infringement litigation concerning architectural drawings. The record describes a damages trial.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "architectural drawings",
+          "quote": "architectural drawings"
+        },
+        {
+          "facet": "event",
+          "label": "damages trial",
+          "quote": "damages trial"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 15 Counsel",
+          "client": "Birch 15 Inc",
+          "status": "affirmed",
+          "quote": "South 15 Counsel represented Birch 15 Inc"
+        }
+      ]
+    },
+    {
+      "id": "trademark-a",
+      "family": "trademark",
+      "engagement": "trademark opposition",
+      "proceeding": "trademark tribunal",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 16 Legal represented Atlas 16 LLC in a trademark opposition concerning beverage brand confusion. The record describes a opposition hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "beverage brand confusion",
+          "quote": "beverage brand confusion"
+        },
+        {
+          "facet": "event",
+          "label": "opposition hearing",
+          "quote": "opposition hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 16 Legal",
+          "client": "Atlas 16 LLC",
+          "status": "affirmed",
+          "quote": "North 16 Legal represented Atlas 16 LLC"
+        }
+      ]
+    },
+    {
+      "id": "trademark-b",
+      "family": "trademark",
+      "engagement": "trademark opposition",
+      "proceeding": "trademark tribunal",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 16 Legal did not represent Atlas 16 LLC in a trademark opposition concerning beverage brand confusion. The record describes a opposition hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "beverage brand confusion",
+          "quote": "beverage brand confusion"
+        },
+        {
+          "facet": "event",
+          "label": "opposition hearing",
+          "quote": "opposition hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 16 Legal",
+          "client": "Atlas 16 LLC",
+          "status": "denied",
+          "quote": "North 16 Legal did not represent Atlas 16 LLC"
+        }
+      ]
+    },
+    {
+      "id": "trademark-c",
+      "family": "trademark",
+      "engagement": "trademark opposition",
+      "proceeding": "trademark tribunal",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 16 Counsel represented Birch 16 Inc in a trademark opposition concerning beverage brand confusion. The record describes a discovery conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "beverage brand confusion",
+          "quote": "beverage brand confusion"
+        },
+        {
+          "facet": "event",
+          "label": "discovery conference",
+          "quote": "discovery conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 16 Counsel",
+          "client": "Birch 16 Inc",
+          "status": "affirmed",
+          "quote": "South 16 Counsel represented Birch 16 Inc"
+        }
+      ]
+    },
+    {
+      "id": "labor-a",
+      "family": "labor",
+      "engagement": "collective bargaining dispute",
+      "proceeding": "labor board proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 17 Legal represented Atlas 17 LLC in a collective bargaining dispute concerning warehouse shift changes. The record describes a unfair labor practice hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "warehouse shift changes",
+          "quote": "warehouse shift changes"
+        },
+        {
+          "facet": "event",
+          "label": "unfair labor practice hearing",
+          "quote": "unfair labor practice hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 17 Legal",
+          "client": "Atlas 17 LLC",
+          "status": "affirmed",
+          "quote": "North 17 Legal represented Atlas 17 LLC"
+        }
+      ]
+    },
+    {
+      "id": "labor-b",
+      "family": "labor",
+      "engagement": "collective bargaining dispute",
+      "proceeding": "labor board proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 17 Legal did not represent Atlas 17 LLC in a collective bargaining dispute concerning warehouse shift changes. The record describes a unfair labor practice hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "warehouse shift changes",
+          "quote": "warehouse shift changes"
+        },
+        {
+          "facet": "event",
+          "label": "unfair labor practice hearing",
+          "quote": "unfair labor practice hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 17 Legal",
+          "client": "Atlas 17 LLC",
+          "status": "denied",
+          "quote": "North 17 Legal did not represent Atlas 17 LLC"
+        }
+      ]
+    },
+    {
+      "id": "labor-c",
+      "family": "labor",
+      "engagement": "collective bargaining dispute",
+      "proceeding": "labor board proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 17 Counsel represented Birch 17 Inc in a collective bargaining dispute concerning warehouse shift changes. The record describes a mediation session.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "warehouse shift changes",
+          "quote": "warehouse shift changes"
+        },
+        {
+          "facet": "event",
+          "label": "mediation session",
+          "quote": "mediation session"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 17 Counsel",
+          "client": "Birch 17 Inc",
+          "status": "affirmed",
+          "quote": "South 17 Counsel represented Birch 17 Inc"
+        }
+      ]
+    },
+    {
+      "id": "product-a",
+      "family": "product",
+      "engagement": "product liability litigation",
+      "proceeding": "state court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 18 Legal represented Atlas 18 LLC in a product liability litigation concerning defective bicycle brakes. The record describes a expert admissibility hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "defective bicycle brakes",
+          "quote": "defective bicycle brakes"
+        },
+        {
+          "facet": "event",
+          "label": "expert admissibility hearing",
+          "quote": "expert admissibility hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 18 Legal",
+          "client": "Atlas 18 LLC",
+          "status": "affirmed",
+          "quote": "North 18 Legal represented Atlas 18 LLC"
+        }
+      ]
+    },
+    {
+      "id": "product-b",
+      "family": "product",
+      "engagement": "product liability litigation",
+      "proceeding": "state court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 18 Legal did not represent Atlas 18 LLC in a product liability litigation concerning defective bicycle brakes. The record describes a expert admissibility hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "defective bicycle brakes",
+          "quote": "defective bicycle brakes"
+        },
+        {
+          "facet": "event",
+          "label": "expert admissibility hearing",
+          "quote": "expert admissibility hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 18 Legal",
+          "client": "Atlas 18 LLC",
+          "status": "denied",
+          "quote": "North 18 Legal did not represent Atlas 18 LLC"
+        }
+      ]
+    },
+    {
+      "id": "product-c",
+      "family": "product",
+      "engagement": "product liability litigation",
+      "proceeding": "state court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 18 Counsel represented Birch 18 Inc in a product liability litigation concerning defective bicycle brakes. The record describes a jury selection.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "defective bicycle brakes",
+          "quote": "defective bicycle brakes"
+        },
+        {
+          "facet": "event",
+          "label": "jury selection",
+          "quote": "jury selection"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 18 Counsel",
+          "client": "Birch 18 Inc",
+          "status": "affirmed",
+          "quote": "South 18 Counsel represented Birch 18 Inc"
+        }
+      ]
+    },
+    {
+      "id": "energy-a",
+      "family": "energy",
+      "engagement": "energy project development",
+      "proceeding": "agency proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 19 Legal represented Atlas 19 LLC in a energy project development concerning offshore wind transmission. The record describes a environmental impact hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "offshore wind transmission",
+          "quote": "offshore wind transmission"
+        },
+        {
+          "facet": "event",
+          "label": "environmental impact hearing",
+          "quote": "environmental impact hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 19 Legal",
+          "client": "Atlas 19 LLC",
+          "status": "affirmed",
+          "quote": "North 19 Legal represented Atlas 19 LLC"
+        }
+      ]
+    },
+    {
+      "id": "energy-b",
+      "family": "energy",
+      "engagement": "energy project development",
+      "proceeding": "agency proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 19 Legal did not represent Atlas 19 LLC in a energy project development concerning offshore wind transmission. The record describes a environmental impact hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "offshore wind transmission",
+          "quote": "offshore wind transmission"
+        },
+        {
+          "facet": "event",
+          "label": "environmental impact hearing",
+          "quote": "environmental impact hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 19 Legal",
+          "client": "Atlas 19 LLC",
+          "status": "denied",
+          "quote": "North 19 Legal did not represent Atlas 19 LLC"
+        }
+      ]
+    },
+    {
+      "id": "energy-c",
+      "family": "energy",
+      "engagement": "energy project development",
+      "proceeding": "agency proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 19 Counsel represented Birch 19 Inc in a energy project development concerning offshore wind transmission. The record describes a interconnection conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "offshore wind transmission",
+          "quote": "offshore wind transmission"
+        },
+        {
+          "facet": "event",
+          "label": "interconnection conference",
+          "quote": "interconnection conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 19 Counsel",
+          "client": "Birch 19 Inc",
+          "status": "affirmed",
+          "quote": "South 19 Counsel represented Birch 19 Inc"
+        }
+      ]
+    },
+    {
+      "id": "finance-a",
+      "family": "finance",
+      "engagement": "secured lending transaction",
+      "proceeding": null,
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 20 Legal represented Atlas 20 LLC in a secured lending transaction concerning inventory financing. The record describes a closing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "inventory financing",
+          "quote": "inventory financing"
+        },
+        {
+          "facet": "event",
+          "label": "closing",
+          "quote": "closing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 20 Legal",
+          "client": "Atlas 20 LLC",
+          "status": "affirmed",
+          "quote": "North 20 Legal represented Atlas 20 LLC"
+        }
+      ]
+    },
+    {
+      "id": "finance-b",
+      "family": "finance",
+      "engagement": "secured lending transaction",
+      "proceeding": null,
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 20 Legal did not represent Atlas 20 LLC in a secured lending transaction concerning inventory financing. The record describes a closing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "inventory financing",
+          "quote": "inventory financing"
+        },
+        {
+          "facet": "event",
+          "label": "closing",
+          "quote": "closing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 20 Legal",
+          "client": "Atlas 20 LLC",
+          "status": "denied",
+          "quote": "North 20 Legal did not represent Atlas 20 LLC"
+        }
+      ]
+    },
+    {
+      "id": "finance-c",
+      "family": "finance",
+      "engagement": "secured lending transaction",
+      "proceeding": null,
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 20 Counsel represented Birch 20 Inc in a secured lending transaction concerning inventory financing. The record describes a lender diligence meeting.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "inventory financing",
+          "quote": "inventory financing"
+        },
+        {
+          "facet": "event",
+          "label": "lender diligence meeting",
+          "quote": "lender diligence meeting"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 20 Counsel",
+          "client": "Birch 20 Inc",
+          "status": "affirmed",
+          "quote": "South 20 Counsel represented Birch 20 Inc"
+        }
+      ]
+    },
+    {
+      "id": "venture-a",
+      "family": "venture",
+      "engagement": "venture capital financing",
+      "proceeding": null,
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 21 Legal represented Atlas 21 LLC in a venture capital financing concerning series B preferred shares. The record describes a financing closing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "series B preferred shares",
+          "quote": "series B preferred shares"
+        },
+        {
+          "facet": "event",
+          "label": "financing closing",
+          "quote": "financing closing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 21 Legal",
+          "client": "Atlas 21 LLC",
+          "status": "affirmed",
+          "quote": "North 21 Legal represented Atlas 21 LLC"
+        }
+      ]
+    },
+    {
+      "id": "venture-b",
+      "family": "venture",
+      "engagement": "venture capital financing",
+      "proceeding": null,
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 21 Legal did not represent Atlas 21 LLC in a venture capital financing concerning series B preferred shares. The record describes a financing closing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "series B preferred shares",
+          "quote": "series B preferred shares"
+        },
+        {
+          "facet": "event",
+          "label": "financing closing",
+          "quote": "financing closing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 21 Legal",
+          "client": "Atlas 21 LLC",
+          "status": "denied",
+          "quote": "North 21 Legal did not represent Atlas 21 LLC"
+        }
+      ]
+    },
+    {
+      "id": "venture-c",
+      "family": "venture",
+      "engagement": "venture capital financing",
+      "proceeding": null,
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 21 Counsel represented Birch 21 Inc in a venture capital financing concerning series B preferred shares. The record describes a investor presentation.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "series B preferred shares",
+          "quote": "series B preferred shares"
+        },
+        {
+          "facet": "event",
+          "label": "investor presentation",
+          "quote": "investor presentation"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 21 Counsel",
+          "client": "Birch 21 Inc",
+          "status": "affirmed",
+          "quote": "South 21 Counsel represented Birch 21 Inc"
+        }
+      ]
+    },
+    {
+      "id": "trust-a",
+      "family": "trust",
+      "engagement": "trust administration dispute",
+      "proceeding": "probate court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 22 Legal represented Atlas 22 LLC in a trust administration dispute concerning trustee accounting. The record describes a accounting hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "trustee accounting",
+          "quote": "trustee accounting"
+        },
+        {
+          "facet": "event",
+          "label": "accounting hearing",
+          "quote": "accounting hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 22 Legal",
+          "client": "Atlas 22 LLC",
+          "status": "affirmed",
+          "quote": "North 22 Legal represented Atlas 22 LLC"
+        }
+      ]
+    },
+    {
+      "id": "trust-b",
+      "family": "trust",
+      "engagement": "trust administration dispute",
+      "proceeding": "probate court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 22 Legal did not represent Atlas 22 LLC in a trust administration dispute concerning trustee accounting. The record describes a accounting hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "trustee accounting",
+          "quote": "trustee accounting"
+        },
+        {
+          "facet": "event",
+          "label": "accounting hearing",
+          "quote": "accounting hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 22 Legal",
+          "client": "Atlas 22 LLC",
+          "status": "denied",
+          "quote": "North 22 Legal did not represent Atlas 22 LLC"
+        }
+      ]
+    },
+    {
+      "id": "trust-c",
+      "family": "trust",
+      "engagement": "trust administration dispute",
+      "proceeding": "probate court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 22 Counsel represented Birch 22 Inc in a trust administration dispute concerning trustee accounting. The record describes a beneficiary conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "trustee accounting",
+          "quote": "trustee accounting"
+        },
+        {
+          "facet": "event",
+          "label": "beneficiary conference",
+          "quote": "beneficiary conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 22 Counsel",
+          "client": "Birch 22 Inc",
+          "status": "affirmed",
+          "quote": "South 22 Counsel represented Birch 22 Inc"
+        }
+      ]
+    },
+    {
+      "id": "immigration-a",
+      "family": "immigration",
+      "engagement": "business immigration petition",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 23 Legal represented Atlas 23 LLC in a business immigration petition concerning specialty occupation visa. The record describes a petition interview.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "specialty occupation visa",
+          "quote": "specialty occupation visa"
+        },
+        {
+          "facet": "event",
+          "label": "petition interview",
+          "quote": "petition interview"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 23 Legal",
+          "client": "Atlas 23 LLC",
+          "status": "affirmed",
+          "quote": "North 23 Legal represented Atlas 23 LLC"
+        }
+      ]
+    },
+    {
+      "id": "immigration-b",
+      "family": "immigration",
+      "engagement": "business immigration petition",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 23 Legal did not represent Atlas 23 LLC in a business immigration petition concerning specialty occupation visa. The record describes a petition interview.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "specialty occupation visa",
+          "quote": "specialty occupation visa"
+        },
+        {
+          "facet": "event",
+          "label": "petition interview",
+          "quote": "petition interview"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 23 Legal",
+          "client": "Atlas 23 LLC",
+          "status": "denied",
+          "quote": "North 23 Legal did not represent Atlas 23 LLC"
+        }
+      ]
+    },
+    {
+      "id": "immigration-c",
+      "family": "immigration",
+      "engagement": "business immigration petition",
+      "proceeding": "administrative proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 23 Counsel represented Birch 23 Inc in a business immigration petition concerning specialty occupation visa. The record describes a case status meeting.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "specialty occupation visa",
+          "quote": "specialty occupation visa"
+        },
+        {
+          "facet": "event",
+          "label": "case status meeting",
+          "quote": "case status meeting"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 23 Counsel",
+          "client": "Birch 23 Inc",
+          "status": "affirmed",
+          "quote": "South 23 Counsel represented Birch 23 Inc"
+        }
+      ]
+    },
+    {
+      "id": "maritime-a",
+      "family": "maritime",
+      "engagement": "maritime cargo dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 24 Legal represented Atlas 24 LLC in a maritime cargo dispute concerning refrigerated fruit spoilage. The record describes a captain testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "refrigerated fruit spoilage",
+          "quote": "refrigerated fruit spoilage"
+        },
+        {
+          "facet": "event",
+          "label": "captain testimony",
+          "quote": "captain testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 24 Legal",
+          "client": "Atlas 24 LLC",
+          "status": "affirmed",
+          "quote": "North 24 Legal represented Atlas 24 LLC"
+        }
+      ]
+    },
+    {
+      "id": "maritime-b",
+      "family": "maritime",
+      "engagement": "maritime cargo dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 24 Legal did not represent Atlas 24 LLC in a maritime cargo dispute concerning refrigerated fruit spoilage. The record describes a captain testimony.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "refrigerated fruit spoilage",
+          "quote": "refrigerated fruit spoilage"
+        },
+        {
+          "facet": "event",
+          "label": "captain testimony",
+          "quote": "captain testimony"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 24 Legal",
+          "client": "Atlas 24 LLC",
+          "status": "denied",
+          "quote": "North 24 Legal did not represent Atlas 24 LLC"
+        }
+      ]
+    },
+    {
+      "id": "maritime-c",
+      "family": "maritime",
+      "engagement": "maritime cargo dispute",
+      "proceeding": "arbitration",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 24 Counsel represented Birch 24 Inc in a maritime cargo dispute concerning refrigerated fruit spoilage. The record describes a settlement conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "refrigerated fruit spoilage",
+          "quote": "refrigerated fruit spoilage"
+        },
+        {
+          "facet": "event",
+          "label": "settlement conference",
+          "quote": "settlement conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 24 Counsel",
+          "client": "Birch 24 Inc",
+          "status": "affirmed",
+          "quote": "South 24 Counsel represented Birch 24 Inc"
+        }
+      ]
+    },
+    {
+      "id": "antitrust-a",
+      "family": "antitrust",
+      "engagement": "antitrust litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 25 Legal represented Atlas 25 LLC in a antitrust litigation concerning industrial pump price fixing. The record describes a deposition of purchasing manager.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "industrial pump price fixing",
+          "quote": "industrial pump price fixing"
+        },
+        {
+          "facet": "event",
+          "label": "deposition of purchasing manager",
+          "quote": "deposition of purchasing manager"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 25 Legal",
+          "client": "Atlas 25 LLC",
+          "status": "affirmed",
+          "quote": "North 25 Legal represented Atlas 25 LLC"
+        }
+      ]
+    },
+    {
+      "id": "antitrust-b",
+      "family": "antitrust",
+      "engagement": "antitrust litigation",
+      "proceeding": "federal court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 25 Legal did not represent Atlas 25 LLC in a antitrust litigation concerning industrial pump price fixing. The record describes a deposition of purchasing manager.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "industrial pump price fixing",
+          "quote": "industrial pump price fixing"
+        },
+        {
+          "facet": "event",
+          "label": "deposition of purchasing manager",
+          "quote": "deposition of purchasing manager"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 25 Legal",
+          "client": "Atlas 25 LLC",
+          "status": "denied",
+          "quote": "North 25 Legal did not represent Atlas 25 LLC"
+        }
+      ]
+    },
+    {
+      "id": "antitrust-c",
+      "family": "antitrust",
+      "engagement": "antitrust litigation",
+      "proceeding": "federal court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 25 Counsel represented Birch 25 Inc in a antitrust litigation concerning industrial pump price fixing. The record describes a discovery hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "industrial pump price fixing",
+          "quote": "industrial pump price fixing"
+        },
+        {
+          "facet": "event",
+          "label": "discovery hearing",
+          "quote": "discovery hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 25 Counsel",
+          "client": "Birch 25 Inc",
+          "status": "affirmed",
+          "quote": "South 25 Counsel represented Birch 25 Inc"
+        }
+      ]
+    },
+    {
+      "id": "education-a",
+      "family": "education",
+      "engagement": "student accessibility dispute",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 26 Legal represented Atlas 26 LLC in a student accessibility dispute concerning exam accommodation. The record describes a due process hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "exam accommodation",
+          "quote": "exam accommodation"
+        },
+        {
+          "facet": "event",
+          "label": "due process hearing",
+          "quote": "due process hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 26 Legal",
+          "client": "Atlas 26 LLC",
+          "status": "affirmed",
+          "quote": "North 26 Legal represented Atlas 26 LLC"
+        }
+      ]
+    },
+    {
+      "id": "education-b",
+      "family": "education",
+      "engagement": "student accessibility dispute",
+      "proceeding": "administrative proceeding",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 26 Legal did not represent Atlas 26 LLC in a student accessibility dispute concerning exam accommodation. The record describes a due process hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "exam accommodation",
+          "quote": "exam accommodation"
+        },
+        {
+          "facet": "event",
+          "label": "due process hearing",
+          "quote": "due process hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 26 Legal",
+          "client": "Atlas 26 LLC",
+          "status": "denied",
+          "quote": "North 26 Legal did not represent Atlas 26 LLC"
+        }
+      ]
+    },
+    {
+      "id": "education-c",
+      "family": "education",
+      "engagement": "student accessibility dispute",
+      "proceeding": "administrative proceeding",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 26 Counsel represented Birch 26 Inc in a student accessibility dispute concerning exam accommodation. The record describes a resolution meeting.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "exam accommodation",
+          "quote": "exam accommodation"
+        },
+        {
+          "facet": "event",
+          "label": "resolution meeting",
+          "quote": "resolution meeting"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 26 Counsel",
+          "client": "Birch 26 Inc",
+          "status": "affirmed",
+          "quote": "South 26 Counsel represented Birch 26 Inc"
+        }
+      ]
+    },
+    {
+      "id": "family-a",
+      "family": "family",
+      "engagement": "international custody dispute",
+      "proceeding": "family court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 27 Legal represented Atlas 27 LLC in a international custody dispute concerning cross-border child relocation. The record describes a custody hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "cross-border child relocation",
+          "quote": "cross-border child relocation"
+        },
+        {
+          "facet": "event",
+          "label": "custody hearing",
+          "quote": "custody hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 27 Legal",
+          "client": "Atlas 27 LLC",
+          "status": "affirmed",
+          "quote": "North 27 Legal represented Atlas 27 LLC"
+        }
+      ]
+    },
+    {
+      "id": "family-b",
+      "family": "family",
+      "engagement": "international custody dispute",
+      "proceeding": "family court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 27 Legal did not represent Atlas 27 LLC in a international custody dispute concerning cross-border child relocation. The record describes a custody hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "cross-border child relocation",
+          "quote": "cross-border child relocation"
+        },
+        {
+          "facet": "event",
+          "label": "custody hearing",
+          "quote": "custody hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 27 Legal",
+          "client": "Atlas 27 LLC",
+          "status": "denied",
+          "quote": "North 27 Legal did not represent Atlas 27 LLC"
+        }
+      ]
+    },
+    {
+      "id": "family-c",
+      "family": "family",
+      "engagement": "international custody dispute",
+      "proceeding": "family court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 27 Counsel represented Birch 27 Inc in a international custody dispute concerning cross-border child relocation. The record describes a case management conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "cross-border child relocation",
+          "quote": "cross-border child relocation"
+        },
+        {
+          "facet": "event",
+          "label": "case management conference",
+          "quote": "case management conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 27 Counsel",
+          "client": "Birch 27 Inc",
+          "status": "affirmed",
+          "quote": "South 27 Counsel represented Birch 27 Inc"
+        }
+      ]
+    },
+    {
+      "id": "defamation-a",
+      "family": "defamation",
+      "engagement": "defamation litigation",
+      "proceeding": "state court",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 28 Legal represented Atlas 28 LLC in a defamation litigation concerning newspaper correction. The record describes a motion hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "newspaper correction",
+          "quote": "newspaper correction"
+        },
+        {
+          "facet": "event",
+          "label": "motion hearing",
+          "quote": "motion hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 28 Legal",
+          "client": "Atlas 28 LLC",
+          "status": "affirmed",
+          "quote": "North 28 Legal represented Atlas 28 LLC"
+        }
+      ]
+    },
+    {
+      "id": "defamation-b",
+      "family": "defamation",
+      "engagement": "defamation litigation",
+      "proceeding": "state court",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 28 Legal did not represent Atlas 28 LLC in a defamation litigation concerning newspaper correction. The record describes a motion hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "newspaper correction",
+          "quote": "newspaper correction"
+        },
+        {
+          "facet": "event",
+          "label": "motion hearing",
+          "quote": "motion hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 28 Legal",
+          "client": "Atlas 28 LLC",
+          "status": "denied",
+          "quote": "North 28 Legal did not represent Atlas 28 LLC"
+        }
+      ]
+    },
+    {
+      "id": "defamation-c",
+      "family": "defamation",
+      "engagement": "defamation litigation",
+      "proceeding": "state court",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 28 Counsel represented Birch 28 Inc in a defamation litigation concerning newspaper correction. The record describes a witness deposition.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "newspaper correction",
+          "quote": "newspaper correction"
+        },
+        {
+          "facet": "event",
+          "label": "witness deposition",
+          "quote": "witness deposition"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 28 Counsel",
+          "client": "Birch 28 Inc",
+          "status": "affirmed",
+          "quote": "South 28 Counsel represented Birch 28 Inc"
+        }
+      ]
+    },
+    {
+      "id": "sanctions-a",
+      "family": "sanctions",
+      "engagement": "economic sanctions investigation",
+      "proceeding": "agency investigation",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 29 Legal represented Atlas 29 LLC in a economic sanctions investigation concerning export screening controls. The record describes a voluntary disclosure meeting.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "export screening controls",
+          "quote": "export screening controls"
+        },
+        {
+          "facet": "event",
+          "label": "voluntary disclosure meeting",
+          "quote": "voluntary disclosure meeting"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 29 Legal",
+          "client": "Atlas 29 LLC",
+          "status": "affirmed",
+          "quote": "North 29 Legal represented Atlas 29 LLC"
+        }
+      ]
+    },
+    {
+      "id": "sanctions-b",
+      "family": "sanctions",
+      "engagement": "economic sanctions investigation",
+      "proceeding": "agency investigation",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 29 Legal did not represent Atlas 29 LLC in a economic sanctions investigation concerning export screening controls. The record describes a voluntary disclosure meeting.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "export screening controls",
+          "quote": "export screening controls"
+        },
+        {
+          "facet": "event",
+          "label": "voluntary disclosure meeting",
+          "quote": "voluntary disclosure meeting"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 29 Legal",
+          "client": "Atlas 29 LLC",
+          "status": "denied",
+          "quote": "North 29 Legal did not represent Atlas 29 LLC"
+        }
+      ]
+    },
+    {
+      "id": "sanctions-c",
+      "family": "sanctions",
+      "engagement": "economic sanctions investigation",
+      "proceeding": "agency investigation",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 29 Counsel represented Birch 29 Inc in a economic sanctions investigation concerning export screening controls. The record describes a remediation workshop.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "export screening controls",
+          "quote": "export screening controls"
+        },
+        {
+          "facet": "event",
+          "label": "remediation workshop",
+          "quote": "remediation workshop"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 29 Counsel",
+          "client": "Birch 29 Inc",
+          "status": "affirmed",
+          "quote": "South 29 Counsel represented Birch 29 Inc"
+        }
+      ]
+    },
+    {
+      "id": "franchise-a",
+      "family": "franchise",
+      "engagement": "franchise termination dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-10",
+      "effective": "2024-03-01",
+      "text": "North 30 Legal represented Atlas 30 LLC in a franchise termination dispute concerning restaurant territory rights. The record describes a termination hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "restaurant territory rights",
+          "quote": "restaurant territory rights"
+        },
+        {
+          "facet": "event",
+          "label": "termination hearing",
+          "quote": "termination hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 30 Legal",
+          "client": "Atlas 30 LLC",
+          "status": "affirmed",
+          "quote": "North 30 Legal represented Atlas 30 LLC"
+        }
+      ]
+    },
+    {
+      "id": "franchise-b",
+      "family": "franchise",
+      "engagement": "franchise termination dispute",
+      "proceeding": "arbitration",
+      "observed": "2024-05-11",
+      "effective": "2024-03-01",
+      "text": "North 30 Legal did not represent Atlas 30 LLC in a franchise termination dispute concerning restaurant territory rights. The record describes a termination hearing.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "restaurant territory rights",
+          "quote": "restaurant territory rights"
+        },
+        {
+          "facet": "event",
+          "label": "termination hearing",
+          "quote": "termination hearing"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "North 30 Legal",
+          "client": "Atlas 30 LLC",
+          "status": "denied",
+          "quote": "North 30 Legal did not represent Atlas 30 LLC"
+        }
+      ]
+    },
+    {
+      "id": "franchise-c",
+      "family": "franchise",
+      "engagement": "franchise termination dispute",
+      "proceeding": "arbitration",
+      "observed": "2025-08-09",
+      "effective": "2024-03-01",
+      "text": "South 30 Counsel represented Birch 30 Inc in a franchise termination dispute concerning restaurant territory rights. The record describes a preliminary conference.",
+      "tags": [
+        {
+          "facet": "subject",
+          "label": "restaurant territory rights",
+          "quote": "restaurant territory rights"
+        },
+        {
+          "facet": "event",
+          "label": "preliminary conference",
+          "quote": "preliminary conference"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "South 30 Counsel",
+          "client": "Birch 30 Inc",
+          "status": "affirmed",
+          "quote": "South 30 Counsel represented Birch 30 Inc"
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "patent-q1",
+      "family": "patent",
+      "question": "Find matters concerning semiconductor packaging where North 1 Legal represented Atlas 1 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "patent-q2",
+      "family": "patent",
+      "question": "Which records concern semiconductor packaging in a patent infringement litigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "patent-q3",
+      "family": "patent",
+      "question": "Find records describing a claim construction hearing concerning semiconductor packaging that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "patent-q4",
+      "family": "patent",
+      "question": "Show matters where South 1 Counsel represented Birch 1 Inc and the record describes a preliminary injunction hearing.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "employment-q1",
+      "family": "employment",
+      "question": "Find matters concerning parental leave retaliation where North 2 Legal represented Atlas 2 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "employment-q2",
+      "family": "employment",
+      "question": "Which records concern parental leave retaliation in a employment discrimination dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "employment-q3",
+      "family": "employment",
+      "question": "Find records describing a witness examination concerning parental leave retaliation that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "employment-q4",
+      "family": "employment",
+      "question": "Show matters where South 2 Counsel represented Birch 2 Inc and the record describes a award conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "merger-q1",
+      "family": "merger",
+      "question": "Find matters concerning regional hospital acquisition where North 3 Legal represented Atlas 3 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "merger-q2",
+      "family": "merger",
+      "question": "Which records concern regional hospital acquisition in a merger clearance?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "merger-q3",
+      "family": "merger",
+      "question": "Find records describing a second request response concerning regional hospital acquisition that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "merger-q4",
+      "family": "merger",
+      "question": "Show matters where South 3 Counsel represented Birch 3 Inc and the record describes a remedy negotiation.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "environment-q1",
+      "family": "environment",
+      "question": "Find matters concerning groundwater contamination where North 4 Legal represented Atlas 4 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "environment-q2",
+      "family": "environment",
+      "question": "Which records concern groundwater contamination in a environmental enforcement?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "environment-q3",
+      "family": "environment",
+      "question": "Find records describing a permit revocation hearing concerning groundwater contamination that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "environment-q4",
+      "family": "environment",
+      "question": "Show matters where South 4 Counsel represented Birch 4 Inc and the record describes a sampling conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "privacy-q1",
+      "family": "privacy",
+      "question": "Find matters concerning biometric identifier collection where North 5 Legal represented Atlas 5 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "privacy-q2",
+      "family": "privacy",
+      "question": "Which records concern biometric identifier collection in a consumer privacy class action?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "privacy-q3",
+      "family": "privacy",
+      "question": "Find records describing a class certification hearing concerning biometric identifier collection that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "privacy-q4",
+      "family": "privacy",
+      "question": "Show matters where South 5 Counsel represented Birch 5 Inc and the record describes a settlement fairness hearing.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "securities-q1",
+      "family": "securities",
+      "question": "Find matters concerning revenue recognition statements where North 6 Legal represented Atlas 6 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "securities-q2",
+      "family": "securities",
+      "question": "Which records concern revenue recognition statements in a securities fraud litigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "securities-q3",
+      "family": "securities",
+      "question": "Find records describing a motion to dismiss hearing concerning revenue recognition statements that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "securities-q4",
+      "family": "securities",
+      "question": "Show matters where South 6 Counsel represented Birch 6 Inc and the record describes a expert deposition.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "tax-q1",
+      "family": "tax",
+      "question": "Find matters concerning intercompany royalty valuation where North 7 Legal represented Atlas 7 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "tax-q2",
+      "family": "tax",
+      "question": "Which records concern intercompany royalty valuation in a transfer pricing controversy?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "tax-q3",
+      "family": "tax",
+      "question": "Find records describing a trial testimony concerning intercompany royalty valuation that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "tax-q4",
+      "family": "tax",
+      "question": "Show matters where South 7 Counsel represented Birch 7 Inc and the record describes a discovery conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "bankruptcy-q1",
+      "family": "bankruptcy",
+      "question": "Find matters concerning airline lease rejection where North 8 Legal represented Atlas 8 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "bankruptcy-q2",
+      "family": "bankruptcy",
+      "question": "Which records concern airline lease rejection in a corporate restructuring?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "bankruptcy-q3",
+      "family": "bankruptcy",
+      "question": "Find records describing a plan confirmation hearing concerning airline lease rejection that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "bankruptcy-q4",
+      "family": "bankruptcy",
+      "question": "Show matters where South 8 Counsel represented Birch 8 Inc and the record describes a asset sale hearing.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "insurance-q1",
+      "family": "insurance",
+      "question": "Find matters concerning cyber incident coverage where North 9 Legal represented Atlas 9 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "insurance-q2",
+      "family": "insurance",
+      "question": "Which records concern cyber incident coverage in a insurance coverage dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "insurance-q3",
+      "family": "insurance",
+      "question": "Find records describing a coverage allocation hearing concerning cyber incident coverage that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "insurance-q4",
+      "family": "insurance",
+      "question": "Show matters where South 9 Counsel represented Birch 9 Inc and the record describes a mediator conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "realestate-q1",
+      "family": "realestate",
+      "question": "Find matters concerning retail rent abatement where North 10 Legal represented Atlas 10 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "realestate-q2",
+      "family": "realestate",
+      "question": "Which records concern retail rent abatement in a commercial lease dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "realestate-q3",
+      "family": "realestate",
+      "question": "Find records describing a bench trial concerning retail rent abatement that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "realestate-q4",
+      "family": "realestate",
+      "question": "Show matters where South 10 Counsel represented Birch 10 Inc and the record describes a status conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trade-q1",
+      "family": "trade",
+      "question": "Find matters concerning solar panel components where North 11 Legal represented Atlas 11 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trade-q2",
+      "family": "trade",
+      "question": "Which records concern solar panel components in a customs classification appeal?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trade-q3",
+      "family": "trade",
+      "question": "Find records describing a evidentiary hearing concerning solar panel components that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trade-q4",
+      "family": "trade",
+      "question": "Show matters where South 11 Counsel represented Birch 11 Inc and the record describes a remand conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "construction-q1",
+      "family": "construction",
+      "question": "Find matters concerning bridge bearing failures where North 12 Legal represented Atlas 12 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "construction-q2",
+      "family": "construction",
+      "question": "Which records concern bridge bearing failures in a construction defect claim?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "construction-q3",
+      "family": "construction",
+      "question": "Find records describing a engineer testimony concerning bridge bearing failures that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "construction-q4",
+      "family": "construction",
+      "question": "Show matters where South 12 Counsel represented Birch 12 Inc and the record describes a scheduling conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "telecom-q1",
+      "family": "telecom",
+      "question": "Find matters concerning rural broadband subsidies where North 13 Legal represented Atlas 13 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "telecom-q2",
+      "family": "telecom",
+      "question": "Which records concern rural broadband subsidies in a telecommunications regulatory matter?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "telecom-q3",
+      "family": "telecom",
+      "question": "Find records describing a public comment hearing concerning rural broadband subsidies that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "telecom-q4",
+      "family": "telecom",
+      "question": "Show matters where South 13 Counsel represented Birch 13 Inc and the record describes a compliance workshop.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "health-q1",
+      "family": "health",
+      "question": "Find matters concerning outpatient coding adjustments where North 14 Legal represented Atlas 14 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "health-q2",
+      "family": "health",
+      "question": "Which records concern outpatient coding adjustments in a healthcare reimbursement appeal?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "health-q3",
+      "family": "health",
+      "question": "Find records describing a provider testimony concerning outpatient coding adjustments that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "health-q4",
+      "family": "health",
+      "question": "Show matters where South 14 Counsel represented Birch 14 Inc and the record describes a settlement conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "copyright-q1",
+      "family": "copyright",
+      "question": "Find matters concerning architectural drawings where North 15 Legal represented Atlas 15 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "copyright-q2",
+      "family": "copyright",
+      "question": "Which records concern architectural drawings in a copyright infringement litigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "copyright-q3",
+      "family": "copyright",
+      "question": "Find records describing a summary judgment hearing concerning architectural drawings that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "copyright-q4",
+      "family": "copyright",
+      "question": "Show matters where South 15 Counsel represented Birch 15 Inc and the record describes a damages trial.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trademark-q1",
+      "family": "trademark",
+      "question": "Find matters concerning beverage brand confusion where North 16 Legal represented Atlas 16 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trademark-q2",
+      "family": "trademark",
+      "question": "Which records concern beverage brand confusion in a trademark opposition?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trademark-q3",
+      "family": "trademark",
+      "question": "Find records describing a opposition hearing concerning beverage brand confusion that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trademark-q4",
+      "family": "trademark",
+      "question": "Show matters where South 16 Counsel represented Birch 16 Inc and the record describes a discovery conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "labor-q1",
+      "family": "labor",
+      "question": "Find matters concerning warehouse shift changes where North 17 Legal represented Atlas 17 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "labor-q2",
+      "family": "labor",
+      "question": "Which records concern warehouse shift changes in a collective bargaining dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "labor-q3",
+      "family": "labor",
+      "question": "Find records describing a unfair labor practice hearing concerning warehouse shift changes that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "labor-q4",
+      "family": "labor",
+      "question": "Show matters where South 17 Counsel represented Birch 17 Inc and the record describes a mediation session.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "product-q1",
+      "family": "product",
+      "question": "Find matters concerning defective bicycle brakes where North 18 Legal represented Atlas 18 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "product-q2",
+      "family": "product",
+      "question": "Which records concern defective bicycle brakes in a product liability litigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "product-q3",
+      "family": "product",
+      "question": "Find records describing a expert admissibility hearing concerning defective bicycle brakes that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "product-q4",
+      "family": "product",
+      "question": "Show matters where South 18 Counsel represented Birch 18 Inc and the record describes a jury selection.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "energy-q1",
+      "family": "energy",
+      "question": "Find matters concerning offshore wind transmission where North 19 Legal represented Atlas 19 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "energy-q2",
+      "family": "energy",
+      "question": "Which records concern offshore wind transmission in a energy project development?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "energy-q3",
+      "family": "energy",
+      "question": "Find records describing a environmental impact hearing concerning offshore wind transmission that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "energy-q4",
+      "family": "energy",
+      "question": "Show matters where South 19 Counsel represented Birch 19 Inc and the record describes a interconnection conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "finance-q1",
+      "family": "finance",
+      "question": "Find matters concerning inventory financing where North 20 Legal represented Atlas 20 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "finance-q2",
+      "family": "finance",
+      "question": "Which records concern inventory financing in a secured lending transaction?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "finance-q3",
+      "family": "finance",
+      "question": "Find records describing a closing concerning inventory financing that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "finance-q4",
+      "family": "finance",
+      "question": "Show matters where South 20 Counsel represented Birch 20 Inc and the record describes a lender diligence meeting.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "venture-q1",
+      "family": "venture",
+      "question": "Find matters concerning series B preferred shares where North 21 Legal represented Atlas 21 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "venture-q2",
+      "family": "venture",
+      "question": "Which records concern series B preferred shares in a venture capital financing?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "venture-q3",
+      "family": "venture",
+      "question": "Find records describing a financing closing concerning series B preferred shares that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "venture-q4",
+      "family": "venture",
+      "question": "Show matters where South 21 Counsel represented Birch 21 Inc and the record describes a investor presentation.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trust-q1",
+      "family": "trust",
+      "question": "Find matters concerning trustee accounting where North 22 Legal represented Atlas 22 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trust-q2",
+      "family": "trust",
+      "question": "Which records concern trustee accounting in a trust administration dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trust-q3",
+      "family": "trust",
+      "question": "Find records describing a accounting hearing concerning trustee accounting that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "trust-q4",
+      "family": "trust",
+      "question": "Show matters where South 22 Counsel represented Birch 22 Inc and the record describes a beneficiary conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "immigration-q1",
+      "family": "immigration",
+      "question": "Find matters concerning specialty occupation visa where North 23 Legal represented Atlas 23 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "immigration-q2",
+      "family": "immigration",
+      "question": "Which records concern specialty occupation visa in a business immigration petition?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "immigration-q3",
+      "family": "immigration",
+      "question": "Find records describing a petition interview concerning specialty occupation visa that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "immigration-q4",
+      "family": "immigration",
+      "question": "Show matters where South 23 Counsel represented Birch 23 Inc and the record describes a case status meeting.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "maritime-q1",
+      "family": "maritime",
+      "question": "Find matters concerning refrigerated fruit spoilage where North 24 Legal represented Atlas 24 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "maritime-q2",
+      "family": "maritime",
+      "question": "Which records concern refrigerated fruit spoilage in a maritime cargo dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "maritime-q3",
+      "family": "maritime",
+      "question": "Find records describing a captain testimony concerning refrigerated fruit spoilage that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "maritime-q4",
+      "family": "maritime",
+      "question": "Show matters where South 24 Counsel represented Birch 24 Inc and the record describes a settlement conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "antitrust-q1",
+      "family": "antitrust",
+      "question": "Find matters concerning industrial pump price fixing where North 25 Legal represented Atlas 25 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "antitrust-q2",
+      "family": "antitrust",
+      "question": "Which records concern industrial pump price fixing in a antitrust litigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "antitrust-q3",
+      "family": "antitrust",
+      "question": "Find records describing a deposition of purchasing manager concerning industrial pump price fixing that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "antitrust-q4",
+      "family": "antitrust",
+      "question": "Show matters where South 25 Counsel represented Birch 25 Inc and the record describes a discovery hearing.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "education-q1",
+      "family": "education",
+      "question": "Find matters concerning exam accommodation where North 26 Legal represented Atlas 26 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "education-q2",
+      "family": "education",
+      "question": "Which records concern exam accommodation in a student accessibility dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "education-q3",
+      "family": "education",
+      "question": "Find records describing a due process hearing concerning exam accommodation that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "education-q4",
+      "family": "education",
+      "question": "Show matters where South 26 Counsel represented Birch 26 Inc and the record describes a resolution meeting.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "family-q1",
+      "family": "family",
+      "question": "Find matters concerning cross-border child relocation where North 27 Legal represented Atlas 27 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "family-q2",
+      "family": "family",
+      "question": "Which records concern cross-border child relocation in a international custody dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "family-q3",
+      "family": "family",
+      "question": "Find records describing a custody hearing concerning cross-border child relocation that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "family-q4",
+      "family": "family",
+      "question": "Show matters where South 27 Counsel represented Birch 27 Inc and the record describes a case management conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "defamation-q1",
+      "family": "defamation",
+      "question": "Find matters concerning newspaper correction where North 28 Legal represented Atlas 28 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "defamation-q2",
+      "family": "defamation",
+      "question": "Which records concern newspaper correction in a defamation litigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "defamation-q3",
+      "family": "defamation",
+      "question": "Find records describing a motion hearing concerning newspaper correction that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "defamation-q4",
+      "family": "defamation",
+      "question": "Show matters where South 28 Counsel represented Birch 28 Inc and the record describes a witness deposition.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "sanctions-q1",
+      "family": "sanctions",
+      "question": "Find matters concerning export screening controls where North 29 Legal represented Atlas 29 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "sanctions-q2",
+      "family": "sanctions",
+      "question": "Which records concern export screening controls in a economic sanctions investigation?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "sanctions-q3",
+      "family": "sanctions",
+      "question": "Find records describing a voluntary disclosure meeting concerning export screening controls that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "sanctions-q4",
+      "family": "sanctions",
+      "question": "Show matters where South 29 Counsel represented Birch 29 Inc and the record describes a remediation workshop.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "franchise-q1",
+      "family": "franchise",
+      "question": "Find matters concerning restaurant territory rights where North 30 Legal represented Atlas 30 LLC.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "franchise-q2",
+      "family": "franchise",
+      "question": "Which records concern restaurant territory rights in a franchise termination dispute?",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "franchise-q3",
+      "family": "franchise",
+      "question": "Find records describing a termination hearing concerning restaurant territory rights that were observed by the end of 2024.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    },
+    {
+      "id": "franchise-q4",
+      "family": "franchise",
+      "question": "Show matters where South 30 Counsel represented Birch 30 Inc and the record describes a preliminary conference.",
+      "as_of": "2026-11-30",
+      "known_by": "2026-11-30"
+    }
+  ]
+}

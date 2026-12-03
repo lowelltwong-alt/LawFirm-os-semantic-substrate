@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "id": "example-hotel-transcript",
+      "family": "hotel",
+      "engagement": "hotel-tort-defense",
+      "proceeding": "Tort Trial",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "text": "Atlas Counsel represented Shore Hotel in Tort Trial. The fictional pleading alleges negligent security on property. A deposition transcript is present. The carrier paid defense invoices.",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Negligent Security on Property",
+          "quote": "negligent security on property"
+        },
+        {
+          "facet": "document",
+          "label": "Deposition Transcript",
+          "quote": "deposition transcript"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Shore Hotel",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Shore Hotel"
+        }
+      ]
+    },
+    {
+      "id": "example-coverage-event",
+      "family": "hotel",
+      "engagement": "carrier-coverage-dispute",
+      "proceeding": "Coverage Trial",
+      "effective": "2026-06-02",
+      "observed": "2026-06-04",
+      "text": "Harper Counsel represented Delta Indemnity in Coverage Trial. A deposition event was recorded for that coverage dispute. The separate hotel defense is outside this engagement.",
+      "tags": [
+        {
+          "facet": "work-event",
+          "label": "Deposition",
+          "quote": "deposition event"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Harper Counsel",
+          "client": "Delta Indemnity",
+          "status": "affirmed",
+          "quote": "Harper Counsel represented Delta Indemnity"
+        }
+      ]
+    }
+  ]
+}

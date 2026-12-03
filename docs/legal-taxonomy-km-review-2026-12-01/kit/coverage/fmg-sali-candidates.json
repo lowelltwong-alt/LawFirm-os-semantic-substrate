@@ -1,0 +1,404 @@
+{
+  "method": "literal official labels only; review proposals",
+  "entries": [
+    {
+      "public_directory_id": "section-appellate-advocacy",
+      "label": "Appellate Advocacy",
+      "source": "https://www.fmglaw.com/practices/appellate-advocacy/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Oral Argument",
+          "sali_iris": [
+            "http://lmss.sali.org/RNYDfoq9SukIrHmKWwdKSY"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "section-banking-financial-services",
+      "label": "Banking & Financial Services",
+      "source": "https://www.fmglaw.com/practices/financial-services-and-banking/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-commercial-litigation-directors-officers",
+      "label": "Commercial Litigation / Directors & Officers",
+      "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Class Action",
+          "sali_iris": [
+            "http://lmss.sali.org/RCg7sZurj0WriXwfKokeRyD"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "section-construction-design",
+      "label": "Construction & Design",
+      "source": "https://www.fmglaw.com/practices/construction-and-design-law/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-data-security-privacy-technology",
+      "label": "Data Security, Privacy & Technology",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-government",
+      "label": "Government",
+      "source": "https://www.fmglaw.com/practices/government-law/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-government-relations-freeman-mathis-decisions",
+      "label": "Government Relations \u2013 Freeman Mathis Decisions",
+      "source": "https://www.fmglaw.com/practices/governmental-relations-freeman-mathis-decisions/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-healthcare",
+      "label": "Healthcare",
+      "source": "https://www.fmglaw.com/practices/healthcare/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Medical Malpractice",
+          "sali_iris": [
+            "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "section-insurance-coverage-extra-contractual-liability",
+      "label": "Insurance Coverage & Extra-Contractual Liability",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-labor-employment",
+      "label": "Labor & Employment",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-on-call-trial-advocacy",
+      "label": "On-Call / Trial Advocacy",
+      "source": "https://www.fmglaw.com/practices/trial-advocacy-trial-on-call/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-professional-liability-e-o",
+      "label": "Professional Liability / E&O",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "section-tort-catastrophic-liability",
+      "label": "Tort & Catastrophic Liability",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-accountants-professional-liability",
+      "label": "Accountants\u00a0Professional Liability",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/accountants-liability/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-ada-accessibility",
+      "label": "ADA & Accessibility",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/ada-accessibility/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-aging-services-long-term-care",
+      "label": "Aging Services & Long-Term Care",
+      "source": "https://www.fmglaw.com/practices/healthcare/aging-services-and-long-term-care/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Medical Malpractice",
+          "sali_iris": [
+            "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "team-architects-engineers-design-liability",
+      "label": "Architects & Engineers Design Liability",
+      "source": "https://www.fmglaw.com/practices/construction-and-design-law/architects-engineers-design-liability-2/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-aviation",
+      "label": "Aviation",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/aviation-2/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-class-action",
+      "label": "Class Action",
+      "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/class-action/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Class Action",
+          "sali_iris": [
+            "http://lmss.sali.org/RCg7sZurj0WriXwfKokeRyD"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "team-compliance-cyber-risk-management",
+      "label": "Compliance & Cyber Risk Management",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-cyber-risk-insurance-coverage",
+      "label": "Cyber Risk Insurance Coverage",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/cyber-risk-insurance-coverage-services/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-data-breach-incident-response",
+      "label": "Data Breach & Incident Response",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/24-7-emergency-data-incident-response/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-data-breach-privacy",
+      "label": "Data Breach & Privacy",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/privacy-data-breach-litigation/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-ediscovery-records-management",
+      "label": "eDiscovery & Records Management",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/ediscovery-records-management/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-education",
+      "label": "Education",
+      "source": "https://www.fmglaw.com/practices/government-law/education-3/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-employer-restrictive-covenants",
+      "label": "Employer Restrictive Covenants",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/employer-restrictive-covenants/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-environment",
+      "label": "Environment",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/environmental/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-erisa-employee-benefits",
+      "label": "ERISA & Employee Benefits",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/erisa-employee-benefits/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-fair-housing",
+      "label": "Fair Housing",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/fair-housing/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-financial-services",
+      "label": "Financial Services",
+      "source": "https://www.fmglaw.com/practices/financial-services-and-banking/financial-services/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-healthcare-management-liability",
+      "label": "Healthcare Management Liability",
+      "source": "https://www.fmglaw.com/practices/healthcare-management-liability/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-homeowners-associations-hoa",
+      "label": "Homeowners Associations (HOA)",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/home-owners-associations-hoa/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-insurance-premium-deductible-collection",
+      "label": "Insurance Premium & Deductible Collection",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/insurance-premium-and-deductible-collection/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-intellectual-property",
+      "label": "Intellectual Property",
+      "source": "https://www.fmglaw.com/practices/commercial-litigation-directors-officers/intellectual-property-2/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Class Action",
+          "sali_iris": [
+            "http://lmss.sali.org/RCg7sZurj0WriXwfKokeRyD"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "team-lawyers-professional-liability",
+      "label": "Lawyers Professional Liability",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/lawyers-professional-liability/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-life-sciences",
+      "label": "Life Sciences",
+      "source": "https://www.fmglaw.com/practices/healthcare/life-sciences/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Medical Malpractice",
+          "sali_iris": [
+            "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "team-mass-tort-litigation",
+      "label": "Mass Tort Litigation",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/mass-tort-litigation/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-media",
+      "label": "Media",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/media/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-medical-malpractice",
+      "label": "Medical Malpractice",
+      "source": "https://www.fmglaw.com/practices/healthcare/medical-malpractice/",
+      "status": "lexical-candidates-for-review",
+      "candidate_targets": [
+        {
+          "source_label": "Medical Malpractice",
+          "sali_iris": [
+            "http://lmss.sali.org/R7athlXhsUuRtg7LvK0uUaF"
+          ]
+        }
+      ]
+    },
+    {
+      "public_directory_id": "team-products-liability",
+      "label": "Products Liability",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/products-liability-2/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-property-insurance-coverage",
+      "label": "Property Insurance Coverage",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/property-insurance-coverage/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-real-estate-professional-liability",
+      "label": "Real Estate Professional Liability",
+      "source": "https://www.fmglaw.com/practices/professional-liability-errors-and-omissions/real-estate/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-retail-hospitality-beverage",
+      "label": "Retail, Hospitality & Beverage",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-sexual-misconduct-human-trafficking",
+      "label": "Sexual Misconduct & Human Trafficking",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/sexual-torts/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-tech-e-o-litigation",
+      "label": "Tech E&O Litigation",
+      "source": "https://www.fmglaw.com/practices/data-security-privacy-technology/tech-eo-regulatory-actions-and-litigation/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-transactional-risks-representations-warranties",
+      "label": "Transactional Risks / Representations & Warranties",
+      "source": "https://www.fmglaw.com/practices/insurance-coverage-and-extra-contractual-liability/transactional-risks-representations-warranties/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-transportation",
+      "label": "Transportation",
+      "source": "https://www.fmglaw.com/practices/tort-catastrophic-liability/transportation-2/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-wage-hour",
+      "label": "Wage & Hour",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/wage-and-hour/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    },
+    {
+      "public_directory_id": "team-workplace-health-safety",
+      "label": "Workplace Health & Safety",
+      "source": "https://www.fmglaw.com/practices/labor-and-employment-law/workplace-health-and-safety/",
+      "status": "needs-semantic-review",
+      "candidate_targets": []
+    }
+  ]
+}

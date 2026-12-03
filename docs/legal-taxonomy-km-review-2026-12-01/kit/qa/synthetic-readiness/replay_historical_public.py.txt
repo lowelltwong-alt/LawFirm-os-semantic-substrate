@@ -1,0 +1,64 @@
+"""Replay archived QA in scratch copies, preserving historical manifests and input bytes."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+HERE = Path(__file__).resolve().parent
+PUBLIC_QA = HERE.parents[2] / "fmg-search-simulation" / "permutations" / "public-qa"
+SUITES = {
+    "claims": ("verify.py", "baseline.json", ["fl-oir-2024-report.pdf"]),
+    "sector-tests": ("replay.py", "results.json", ["sources"]),
+    "court": ("replay.py", "manifest.json", []),
+}
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def run(name):
+    script, receipt, inputs = SUITES[name]
+    source = PUBLIC_QA / name
+    original = digest(source / receipt)
+    with TemporaryDirectory() as tmp:
+        scratch = Path(tmp)
+        shutil.copy2(source / script, scratch / script)
+        for filename in inputs:
+            item = source / filename
+            if item.is_dir():
+                shutil.copytree(item, scratch / filename)
+            else:
+                shutil.copy2(item, scratch / filename)
+        command = [sys.executable, "-B", script]
+        try:
+            proc = subprocess.run(command, cwd=scratch, text=True, capture_output=True, timeout=78)
+            result = {"exit": proc.returncode, "output": proc.stdout + proc.stderr}
+        except subprocess.TimeoutExpired:
+            result = {"exit": None, "error": "timed out after 78 seconds"}
+        result.update(suite=name, command=command, script_sha256=digest(source / script),
+                      historical_receipt_sha256=original, historical_receipt_preserved=digest(source / receipt) == original)
+        if (scratch / receipt).is_file():
+            result["replayed"] = json.loads((scratch / receipt).read_text(encoding="utf-8-sig"))
+            if name == "court":
+                before = json.loads((source / receipt).read_text(encoding="utf-8-sig"))
+                result["pdf_digests_match_original"] = {s["id"]: s["sha256"] for s in before["sources"]} == {
+                    s["id"]: s["sha256"] for s in result["replayed"]["sources"]}
+        if not result["historical_receipt_preserved"]:
+            raise ValueError("historical receipt changed")
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("suite", choices=SUITES)
+    args = parser.parse_args()
+    result = run(args.suite)
+    output = HERE / f"replay-historical-{args.suite}.json"
+    output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    print(output.name, result["exit"])
+    sys.exit(1 if result["exit"] is None else result["exit"])

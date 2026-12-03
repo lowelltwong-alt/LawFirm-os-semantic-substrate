@@ -1,0 +1,845 @@
+{
+  "scope": "Potential noncourt leads, not claims of FMG staffing, history or a specific matter. Resolve actual agency, jurisdiction, client role and forum; states, DC and territories have different coverage. Confirm any court case independently. Directory accessed 2026-11-25.",
+  "families": [
+    {
+      "id": "F01",
+      "name": "EEOC and state/local FEPAs",
+      "entity_kind": "enforcement agencies",
+      "authority_url": "https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing",
+      "documents": [
+        "charge",
+        "position statement",
+        "right-to-sue notice"
+      ],
+      "distinctions": "Dual filing links agency records; it is not a lawsuit."
+    },
+    {
+      "id": "F02",
+      "name": "NLRB",
+      "entity_kind": "labor agency",
+      "authority_url": "https://www.nlrb.gov/reports/nlrb-case-activity-reports/unfair-labor-practice-cases/intake/unfair-labor-practice-charges",
+      "documents": [
+        "unfair labor practice charge",
+        "agency complaint"
+      ],
+      "distinctions": "A charge is not automatically an issued complaint."
+    },
+    {
+      "id": "F03",
+      "name": "OSHA, OSHRC, state and territorial plans",
+      "entity_kind": "safety agencies and adjudicator",
+      "authority_url": "https://www.osha.gov/fom/chapter-7",
+      "documents": [
+        "inspection",
+        "citation",
+        "contest",
+        "administrative hearing"
+      ],
+      "distinctions": "Federal OSHA enforcement and OSHRC adjudication differ; verify state plans at https://www.osha.gov/stateplans."
+    },
+    {
+      "id": "F04",
+      "name": "State workers compensation boards",
+      "entity_kind": "state administrative body",
+      "authority_url": "https://www.wcb.ny.gov/content/main/Workers/IssueResolution.jsp",
+      "documents": [
+        "benefit claim",
+        "board decision"
+      ],
+      "distinctions": "New York is an example, not a national board."
+    },
+    {
+      "id": "F05",
+      "name": "Insurance regulators and NAIC",
+      "entity_kind": "regulators and nonprofit association",
+      "authority_url": "https://content.naic.org/about/understanding-naic-governance-accountability",
+      "documents": [
+        "regulator complaint",
+        "policy claim",
+        "model law"
+      ],
+      "distinctions": "NAIC is not a regulator and its models are not automatically law."
+    },
+    {
+      "id": "F06",
+      "name": "SEC and FINRA",
+      "entity_kind": "federal regulator and private self-regulatory organization",
+      "authority_url": "https://www.sec.gov/submit-tip-or-complaint",
+      "documents": [
+        "investor complaint",
+        "arbitration demand"
+      ],
+      "distinctions": "SEC complaint and FINRA private arbitration are separate; https://syndication.finra.org/content/securities-arbitration-should-you-hire-attorney."
+    },
+    {
+      "id": "F07",
+      "name": "Construction and design licensing authorities",
+      "entity_kind": "state regulator",
+      "authority_url": "https://www.cslb.ca.gov/consumers/filing_a_complaint/Complaint_Against_Licensed_Contractors.aspx",
+      "documents": [
+        "contractor complaint",
+        "license inquiry"
+      ],
+      "distinctions": "California contractor board is an example; identify relevant profession and state."
+    },
+    {
+      "id": "F08",
+      "name": "EPA and state environmental agencies",
+      "entity_kind": "environmental regulator",
+      "authority_url": "https://www.epa.gov/enforcement/fact-sheet-how-superfund-enforcement-process-works",
+      "documents": [
+        "PRP notice",
+        "cleanup order"
+      ],
+      "distinctions": "A notice alleges potential responsibility; it is not a judgment."
+    },
+    {
+      "id": "F09",
+      "name": "Professional licensing authorities",
+      "entity_kind": "state licensing board",
+      "authority_url": "https://medicalboard.georgia.gov/consumers/frequently-asked-questions-about-complaints",
+      "documents": [
+        "license complaint",
+        "investigation"
+      ],
+      "distinctions": "Georgia medical board is an example; confirm the actual profession and state board."
+    },
+    {
+      "id": "F10",
+      "name": "Education civil-rights agencies",
+      "entity_kind": "federal or state agency",
+      "authority_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-the-office-for-civil-rights-handles-complaints",
+      "documents": [
+        "OCR complaint",
+        "opening letter"
+      ],
+      "distinctions": "Opening investigation does not determine merits."
+    },
+    {
+      "id": "F11",
+      "name": "HUD and state/local fair housing partners",
+      "entity_kind": "housing agencies",
+      "authority_url": "https://www.hud.gov/program_offices/fair_housing_equal_opp/complaint-process",
+      "documents": [
+        "housing complaint",
+        "referral",
+        "conciliation"
+      ],
+      "distinctions": "Housing allegations and partner referral do not establish a lawsuit."
+    },
+    {
+      "id": "F12",
+      "name": "Government and legislatures",
+      "entity_kind": "public authority or policymaker",
+      "authority_url": "https://www.congress.gov/legislative-process",
+      "documents": [
+        "bill",
+        "hearing notice",
+        "procurement request"
+      ],
+      "distinctions": "A bill is not enacted law; identify body and jurisdiction."
+    },
+    {
+      "id": "F13",
+      "name": "Internal response and claims handling",
+      "entity_kind": "organizational and insurer process",
+      "authority_url": "https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business",
+      "documents": [
+        "incident report",
+        "notification",
+        "insurance tender",
+        "demand"
+      ],
+      "distinctions": "Internal documents, notice or demand do not establish a tribunal or suit; a federal court case requires separate complaint evidence: https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases."
+    },
+    {
+      "id": "F14",
+      "name": "AAA",
+      "entity_kind": "private ADR administrator",
+      "authority_url": "https://www.adr.org/arbitration/",
+      "documents": [
+        "arbitration demand",
+        "award"
+      ],
+      "distinctions": "Administrator supports process; neutral arbitrator decides and parties are distinct."
+    },
+    {
+      "id": "F15",
+      "name": "ICDR",
+      "entity_kind": "AAA international ADR division",
+      "authority_url": "https://icdr.org/about_icdr?language=en",
+      "documents": [
+        "international arbitration request",
+        "procedural order"
+      ],
+      "distinctions": "ICDR administers; the neutral decides. Do not infer international arbitration."
+    },
+    {
+      "id": "F16",
+      "name": "JAMS",
+      "entity_kind": "private ADR administrator and neutrals",
+      "authority_url": "https://www.jamsadr.com/neutrality",
+      "documents": [
+        "mediation submission",
+        "arbitration demand"
+      ],
+      "distinctions": "Mediator facilitates; arbitrator decides; administrator and parties differ."
+    },
+    {
+      "id": "F17",
+      "name": "Federal and state wage agencies",
+      "entity_kind": "employment enforcement agencies",
+      "authority_url": "https://www.dol.gov/agencies/whd/faq/workers",
+      "documents": [
+        "wage complaint",
+        "payroll request"
+      ],
+      "distinctions": "A WHD investigation is not a wage judgment; identify agency and jurisdiction."
+    },
+    {
+      "id": "F18",
+      "name": "FTC and privacy regulators",
+      "entity_kind": "federal and state regulators",
+      "authority_url": "https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business",
+      "documents": [
+        "breach notice",
+        "inquiry"
+      ],
+      "distinctions": "A notice is not proof of enforcement; applicability is fact-dependent."
+    },
+    {
+      "id": "F19",
+      "name": "Transportation safety agencies",
+      "entity_kind": "federal safety investigators",
+      "authority_url": "https://asip.faa.gov/explore/ntsb/info",
+      "documents": [
+        "accident report",
+        "investigation"
+      ],
+      "distinctions": "NTSB investigation is distinct from civil liability adjudication."
+    },
+    {
+      "id": "F20",
+      "name": "Employee benefit plan administrators",
+      "entity_kind": "plan internal claims process",
+      "authority_url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-retirement-benefits",
+      "documents": [
+        "benefit claim",
+        "denial",
+        "plan appeal"
+      ],
+      "distinctions": "A plan denial is not a court judgment."
+    },
+    {
+      "id": "F21",
+      "name": "USPTO Patent Trial and Appeal Board",
+      "entity_kind": "federal agency adjudicator",
+      "authority_url": "https://www.uspto.gov/patents/ptab",
+      "documents": [
+        "PTAB petition",
+        "decision"
+      ],
+      "distinctions": "PTAB is an agency board, not a court or generic trademark forum."
+    },
+    {
+      "id": "F22",
+      "name": "HHS healthcare privacy authorities",
+      "entity_kind": "federal healthcare regulator",
+      "authority_url": "https://www.hhs.gov/hipaa/filing-a-complaint/index.html",
+      "documents": [
+        "HIPAA complaint",
+        "investigation"
+      ],
+      "distinctions": "Complaint does not establish a violation or court case."
+    }
+  ],
+  "groups": [
+    {
+      "name": "Appellate Advocacy",
+      "kind": "section",
+      "family_ids": [
+        "F01",
+        "F03",
+        "F04"
+      ],
+      "likely_work": "administrative record potentially reviewed on appeal",
+      "example_document": "agency final order",
+      "limit": "Only when a specific agency decision is actually appealed.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Banking & Financial Services",
+      "kind": "section",
+      "family_ids": [
+        "F06",
+        "F14"
+      ],
+      "likely_work": "financial regulator complaint or contract arbitration",
+      "example_document": "investor complaint",
+      "limit": "A bank matter does not imply securities.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Commercial Litigation / Directors & Officers",
+      "kind": "section",
+      "family_ids": [
+        "F14",
+        "F16"
+      ],
+      "likely_work": "commercial contractual ADR",
+      "example_document": "arbitration demand",
+      "limit": "Requires a proven agreement or other basis.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Construction & Design",
+      "kind": "section",
+      "family_ids": [
+        "F07",
+        "F14"
+      ],
+      "likely_work": "construction licensing or project ADR",
+      "example_document": "contractor complaint",
+      "limit": "Board jurisdiction depends on profession and location.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Data Security, Privacy & Technology",
+      "kind": "section",
+      "family_ids": [
+        "F18",
+        "F13"
+      ],
+      "likely_work": "privacy compliance and breach response",
+      "example_document": "incident notice",
+      "limit": "Preventive work does not prove breach or investigation.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Government",
+      "kind": "section",
+      "family_ids": [
+        "F12",
+        "F01"
+      ],
+      "likely_work": "public program work or employer charge",
+      "example_document": "public hearing notice",
+      "limit": "Government client does not automatically act as regulator.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Government Relations \u2013 Freeman Mathis Decisions",
+      "kind": "section",
+      "family_ids": [
+        "F12"
+      ],
+      "likely_work": "legislation and policy monitoring",
+      "example_document": "proposed bill",
+      "limit": "A proposal is not enacted law.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Healthcare",
+      "kind": "section",
+      "family_ids": [
+        "F09",
+        "F22"
+      ],
+      "likely_work": "provider licensing or privacy inquiry",
+      "example_document": "board inquiry",
+      "limit": "Confirm licensure and jurisdiction.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Insurance Coverage & Extra-Contractual Liability",
+      "kind": "section",
+      "family_ids": [
+        "F05",
+        "F13"
+      ],
+      "likely_work": "coverage evaluation or regulator inquiry",
+      "example_document": "coverage position letter",
+      "limit": "Coverage dispute does not imply regulatory action.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Labor & Employment",
+      "kind": "section",
+      "family_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F17"
+      ],
+      "likely_work": "workplace charges and compliance",
+      "example_document": "EEOC position statement",
+      "limit": "Confirm covered employer and agency authority.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "On-Call / Trial Advocacy",
+      "kind": "section",
+      "family_ids": [
+        "F13",
+        "F14"
+      ],
+      "likely_work": "pre-suit claim or conditional ADR",
+      "example_document": "settlement demand",
+      "limit": "Trial work does not imply ADR.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Professional Liability / E&O",
+      "kind": "section",
+      "family_ids": [
+        "F09",
+        "F14"
+      ],
+      "likely_work": "professional complaint or conditional arbitration",
+      "example_document": "licensing complaint",
+      "limit": "Identify actual profession and board.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Tort & Catastrophic Liability",
+      "kind": "section",
+      "family_ids": [
+        "F13",
+        "F16"
+      ],
+      "likely_work": "pre-suit claim or mediation",
+      "example_document": "settlement demand",
+      "limit": "Demand or possible mediation is not a suit.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Accountants Professional Liability",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F14"
+      ],
+      "likely_work": "accountant licensing complaint or arbitration",
+      "example_document": "licensing complaint",
+      "limit": "Georgia medical board is structural analogy only; identify accountancy board.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "ADA & Accessibility",
+      "kind": "team",
+      "family_ids": [
+        "F01",
+        "F11"
+      ],
+      "likely_work": "employment or housing accessibility charge",
+      "example_document": "accommodation complaint",
+      "limit": "Employment and housing programs differ.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Aging Services & Long-Term Care",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F22"
+      ],
+      "likely_work": "provider licensing or privacy inquiry",
+      "example_document": "licensing complaint",
+      "limit": "Agency and provider status must be verified.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Architects & Engineers Design Liability",
+      "kind": "team",
+      "family_ids": [
+        "F07",
+        "F14"
+      ],
+      "likely_work": "design licensing or project arbitration",
+      "example_document": "arbitration demand",
+      "limit": "California contractor board is not automatically a design board.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Aviation",
+      "kind": "team",
+      "family_ids": [
+        "F19",
+        "F13"
+      ],
+      "likely_work": "aviation safety investigation or incident claim",
+      "example_document": "accident report",
+      "limit": "Safety inquiry is not liability finding.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Class Action",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F16"
+      ],
+      "likely_work": "pre-suit consumer claim or mediation",
+      "example_document": "settlement demand",
+      "limit": "Class allegations and mediation need evidence.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Compliance & Cyber Risk Management",
+      "kind": "team",
+      "family_ids": [
+        "F18",
+        "F13"
+      ],
+      "likely_work": "security compliance and incident preparedness",
+      "example_document": "compliance assessment",
+      "limit": "Preventive work does not establish an incident.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Cyber Risk Insurance Coverage",
+      "kind": "team",
+      "family_ids": [
+        "F05",
+        "F13"
+      ],
+      "likely_work": "cyber coverage review",
+      "example_document": "coverage letter",
+      "limit": "No regulator inquiry is implied.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Data Breach & Incident Response",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F18"
+      ],
+      "likely_work": "forensic response and notices",
+      "example_document": "incident notice",
+      "limit": "Response does not imply litigation.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Data Breach & Privacy",
+      "kind": "team",
+      "family_ids": [
+        "F18",
+        "F13"
+      ],
+      "likely_work": "privacy incident or compliance inquiry",
+      "example_document": "breach notice",
+      "limit": "Confirm regulator and applicable notice.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "eDiscovery & Records Management",
+      "kind": "team",
+      "family_ids": [
+        "F13"
+      ],
+      "likely_work": "preservation and records management",
+      "example_document": "preservation instruction",
+      "limit": "Internal instruction is not a tribunal.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Education",
+      "kind": "team",
+      "family_ids": [
+        "F10",
+        "F13"
+      ],
+      "likely_work": "education inquiry or internal grievance",
+      "example_document": "OCR opening letter",
+      "limit": "Confirm recipient and agency authority.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Employer Restrictive Covenants",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F14"
+      ],
+      "likely_work": "employment demand or conditional contractual ADR",
+      "example_document": "cease-and-desist demand",
+      "limit": "A restriction alone does not establish ADR.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Environment",
+      "kind": "team",
+      "family_ids": [
+        "F08"
+      ],
+      "likely_work": "cleanup and environmental compliance",
+      "example_document": "PRP notice",
+      "limit": "Notice does not prove liability.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "ERISA & Employee Benefits",
+      "kind": "team",
+      "family_ids": [
+        "F20"
+      ],
+      "likely_work": "benefit plan claim or appeal",
+      "example_document": "denial notice",
+      "limit": "Confirm plan and procedures.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Fair Housing",
+      "kind": "team",
+      "family_ids": [
+        "F11"
+      ],
+      "likely_work": "housing discrimination complaint",
+      "example_document": "HUD allegation",
+      "limit": "Agency allegation is not a lawsuit.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Financial Services",
+      "kind": "team",
+      "family_ids": [
+        "F06",
+        "F14"
+      ],
+      "likely_work": "broker complaint or conditional arbitration",
+      "example_document": "FINRA arbitration demand",
+      "limit": "Confirm financial product and forum.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Healthcare Management Liability",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F13"
+      ],
+      "likely_work": "healthcare board governance or internal investigation",
+      "example_document": "internal report",
+      "limit": "Governance claim does not imply licensing action.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Homeowners Associations (HOA)",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F16"
+      ],
+      "likely_work": "association internal decision or conditional mediation",
+      "example_document": "board meeting notice",
+      "limit": "HOA board is not a court.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Insurance Premium & Deductible Collection",
+      "kind": "team",
+      "family_ids": [
+        "F05",
+        "F13"
+      ],
+      "likely_work": "premium audit or collection demand",
+      "example_document": "premium billing demand",
+      "limit": "Demand is not a regulator complaint or suit.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Intellectual Property",
+      "kind": "team",
+      "family_ids": [
+        "F21",
+        "F14"
+      ],
+      "likely_work": "patent board or conditional arbitration",
+      "example_document": "PTAB petition",
+      "limit": "Do not infer PTAB for all IP.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Lawyers Professional Liability",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F13"
+      ],
+      "likely_work": "professional grievance or pre-suit demand",
+      "example_document": "bar grievance",
+      "limit": "Identify actual bar authority; medical board is an analogy only.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Life Sciences",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F18"
+      ],
+      "likely_work": "conditional professional or product compliance inquiry",
+      "example_document": "regulatory inquiry",
+      "limit": "Industry alone does not establish agency or proceeding.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Mass Tort Litigation",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F16"
+      ],
+      "likely_work": "incident claims or conditional mediation",
+      "example_document": "claim notice",
+      "limit": "Mass claims do not prove agency, ADR or MDL.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Media",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F14"
+      ],
+      "likely_work": "content demand or contractual arbitration",
+      "example_document": "correction demand",
+      "limit": "Publication dispute does not imply ADR.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Medical Malpractice",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F13"
+      ],
+      "likely_work": "provider licensing or patient claim",
+      "example_document": "licensing complaint",
+      "limit": "Licensing inquiry differs from malpractice suit.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Products Liability",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F18"
+      ],
+      "likely_work": "product incident claim or conditional regulator inquiry",
+      "example_document": "incident report",
+      "limit": "FTC source covers privacy; identify product regulator independently.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Property Insurance Coverage",
+      "kind": "team",
+      "family_ids": [
+        "F05",
+        "F13"
+      ],
+      "likely_work": "property coverage evaluation",
+      "example_document": "coverage letter",
+      "limit": "Coverage correspondence does not imply agency complaint.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Real Estate Professional Liability",
+      "kind": "team",
+      "family_ids": [
+        "F09",
+        "F14"
+      ],
+      "likely_work": "real estate licensing complaint or contractual ADR",
+      "example_document": "licensing complaint",
+      "limit": "Identify state real estate board; medical board is only an analogy.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Retail, Hospitality & Beverage",
+      "kind": "team",
+      "family_ids": [
+        "F01",
+        "F13"
+      ],
+      "likely_work": "employee charge or customer incident claim",
+      "example_document": "incident report",
+      "limit": "Business sector does not prove EEOC charge.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Sexual Misconduct & Human Trafficking",
+      "kind": "team",
+      "family_ids": [
+        "F01",
+        "F13"
+      ],
+      "likely_work": "conditional employment charge or internal investigation",
+      "example_document": "internal complaint",
+      "limit": "Do not assume employment, agency, or criminal proceeding.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Tech E&O Litigation",
+      "kind": "team",
+      "family_ids": [
+        "F13",
+        "F14"
+      ],
+      "likely_work": "technology service dispute or contractual ADR",
+      "example_document": "service-failure demand",
+      "limit": "Outage does not prove arbitration or privacy breach.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Transactional Risks / Representations & Warranties",
+      "kind": "team",
+      "family_ids": [
+        "F05",
+        "F13",
+        "F15"
+      ],
+      "likely_work": "warranty insurance claim or conditional international ADR",
+      "example_document": "claim notification",
+      "limit": "ICDR only if evidenced; policy notice is not arbitration.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Transportation",
+      "kind": "team",
+      "family_ids": [
+        "F19",
+        "F13"
+      ],
+      "likely_work": "transportation investigation or incident claim",
+      "example_document": "incident report",
+      "limit": "Verify mode and actual investigative agency.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Wage & Hour",
+      "kind": "team",
+      "family_ids": [
+        "F17",
+        "F02"
+      ],
+      "likely_work": "wage inquiry or separate labor agency charge",
+      "example_document": "payroll request",
+      "limit": "WHD and NLRB jurisdictions are distinct.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    },
+    {
+      "name": "Workplace Health & Safety",
+      "kind": "team",
+      "family_ids": [
+        "F03",
+        "F04"
+      ],
+      "likely_work": "workplace safety or benefits proceeding",
+      "example_document": "safety citation",
+      "limit": "Check state plan and workers compensation separately.",
+      "fmg_source": "https://www.fmglaw.com/service-areas/"
+    }
+  ]
+}

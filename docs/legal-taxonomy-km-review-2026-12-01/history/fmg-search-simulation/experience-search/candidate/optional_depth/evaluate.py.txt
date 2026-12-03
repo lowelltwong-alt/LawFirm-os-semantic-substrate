@@ -1,0 +1,41 @@
+"""Compare development expectations with matched records and a coarse query when available."""
+from argparse import ArgumentParser
+import json
+from pathlib import Path
+from engagement import read_bundle
+from interop import Vocabulary
+from .option import HERE, load_vocabulary, retrieve
+
+
+def compare(path=HERE / "examples.json"):
+    packet = read_bundle(path)
+    records, queries = packet["records"], packet["queries"]
+    base = Vocabulary(load_vocabulary(False))
+    expanded = Vocabulary(load_vocabulary(True))
+    hits, unknown = retrieve(expanded, records, queries)
+    if unknown:
+        raise ValueError("unmapped development record terms")
+    base_records = [{**r, "terms": [t for t in r["terms"] if t in base.concepts]} for r in records]
+    coarse_queries = [{"id": q["id"], "terms": q["broad_query"]} for q in queries if "broad_query" in q]
+    coarse_hits, _ = retrieve(base, base_records, coarse_queries)
+    rows = []
+    for query in queries:
+        key = query["id"]
+        matched = hits[key]
+        row = {"query": key, "terms": query["terms"], "expected": sorted(query["expected"]),
+               "actual": matched, "passed": matched == sorted(query["expected"])}
+        if key in coarse_hits:
+            row.update(broad_query=query["broad_query"], broad_actual=coarse_hits[key])
+        rows.append(row)
+    return {"evaluation": "synthetic, preassigned terms; author-written development queries",
+            "base_version": base.version, "option_version": expanded.version,
+            "records": len(records), "queries": len(rows), "comparable_queries": len(coarse_queries),
+            "passed": sum(r["passed"] for r in rows), "results": rows}
+
+
+if __name__ == "__main__":
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("examples", nargs="?", type=Path, default=HERE / "examples.json")
+    report = compare(parser.parse_args().examples)
+    print(json.dumps(report, indent=2))
+    raise SystemExit(int(report["passed"] != report["queries"]))

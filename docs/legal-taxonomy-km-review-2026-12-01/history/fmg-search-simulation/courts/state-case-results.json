@@ -1,0 +1,39 @@
+{
+  "test": "synthetic state-case qualifier against native depth.3 retrieval",
+  "states": 50,
+  "families": 6,
+  "records": 3000,
+  "queries": 600,
+  "current_queries": 300,
+  "historical_queries": 300,
+  "native_matches_total": 300000,
+  "qualified_matches_total": 2400,
+  "expected_matches_total": 2400,
+  "failed_queries": 0,
+  "errors": {},
+  "reverse_order_invariant": true,
+  "keyword_false_positives": 300,
+  "example": {
+    "query": "AL-premises-current",
+    "native_count": 500,
+    "qualified": [
+      "AL-premises-current",
+      "WY-premises-law",
+      "WY-premises-other"
+    ],
+    "historical": [
+      "AL-premises-current",
+      "AL-premises-past",
+      "AL-premises-removed",
+      "WY-premises-law",
+      "WY-premises-other"
+    ]
+  },
+  "limitations": [
+    "Synthetic fixture conformance only; state repetitions are not legal validations or deployment.",
+    "State abbreviation/name list matches all 50 pairs in the saved USPS-source transcription; no fresh independent download was performed.",
+    "No claim jurisdiction or filing rules modeled.",
+    "Experimental qualifier uses structured facts; venue unknown and advice abstain.",
+    "Native record-wide tags can combine proceedings; same-proceeding issue filter prevents this in the fixture."
+  ]
+}

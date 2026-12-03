@@ -19,3 +19,10 @@ Use `.digital-asset/assets/` for compact metadata-only asset cards. DAD's
 address model uses 9 compact layers with layer 9 as learning/adaptation; put
 long workflow details in workflow cards or source docs and reference them.
 <!-- END DIGITAL_ASSET_DIRECTORY_ENROLLMENT -->
+
+## Legal taxonomy review edition
+
+- [Stakeholder review package](docs/legal-taxonomy-km-review-2026-12-01/README.md) — archival, non-canonical review material.
+- [AI review guide](docs/legal-taxonomy-km-review-2026-12-01/AI_START_HERE.md)
+- [Decisions and evidence](docs/legal-taxonomy-km-review-2026-12-01/DECISIONS.md)
+- [KM review and QA](docs/legal-taxonomy-km-review-2026-12-01/kit/qa/km-review/README.md)

@@ -1,0 +1,84 @@
+{
+  "F01-no-proof": {
+    "exit": 0,
+    "output": {
+      "our-broker-defense": []
+    },
+    "stderr": ""
+  },
+  "F01-attested": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "F08-attested": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "F09-attested": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "F11-attested": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "contested": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "superseded": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "conflict": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property; proof.5: 'effective_from' is a required property\n"
+  },
+  "future-review": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "F12b-attested": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "F06past-later-known": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property; proof.5: 'effective_from' is a required property\n"
+  },
+  "F06past-before-end-known": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property; proof.5: 'effective_from' is a required property\n"
+  },
+  "ended-and-known": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property; proof.5: 'effective_from' is a required property\n"
+  },
+  "future-dispute-before-known": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "future-assertion-correction": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property\n"
+  },
+  "past-later-known-superseded": {
+    "exit": 1,
+    "output": null,
+    "stderr": "role-search schema: proof.0: 'effective_from' is a required property; proof.1: 'effective_from' is a required property; proof.2: 'effective_from' is a required property; proof.3: 'effective_from' is a required property; proof.4: 'effective_from' is a required property; proof.5: 'effective_from' is a required property\n"
+  }
+}

@@ -1,0 +1,187 @@
+"""Search evidenced defense experience in a synthetic engagement bundle."""
+from collections import defaultdict
+
+from jsonschema import Draft202012Validator, FormatChecker
+
+from engagement import EngagementView, SCHEMA, active, lint, read_bundle
+from interop import unique
+from .option import HERE
+
+schema = read_bundle(HERE / "role-search.schema.json")
+SHAPE = Draft202012Validator(
+    {**schema, "$defs": {**SCHEMA["$defs"], **schema["$defs"]}},
+    format_checker=FormatChecker(),
+)
+REPRESENTATION_SOURCES = {"engagement-letter", "client-confirmation"}
+ASSERTION_SOURCES = {"pleading"}
+
+
+def validate(model, packet):
+    problems = [f"{'.'.join(map(str, e.path))}: {e.message}" for e in SHAPE.iter_errors(packet)]
+    if problems:
+        raise ValueError("role-search schema: " + "; ".join(problems))
+    if "proof" in packet and packet.get("proof_mode") != "scoped-v1":
+        raise ValueError("scoped proof requires proof_mode scoped-v1")
+    for claim in packet.get("proof", []):
+        if claim.get("effective_until") and claim["effective_until"] <= claim["effective_from"]:
+            raise ValueError("invalid scoped proof period")
+    bundle = packet["bundle"]
+    problems = lint(bundle)
+    if problems:
+        raise ValueError("engagement bundle: " + "; ".join(problems))
+    engagements = unique(bundle["engagements"], "id")
+    proceedings = unique(bundle["proceedings"], "id")
+    parties = unique(bundle["parties"], "id")
+    evidence = unique(bundle["evidence"], "id")
+
+    for row in packet["representations"] + packet["assertions"]:
+        engagement, proceeding = row["engagement"], row["proceeding"]
+        if proceeding not in proceedings or engagement not in proceedings[proceeding]["engagements"]:
+            raise ValueError(f"role-search proceeding is outside engagement: {proceeding}/{engagement}")
+        party = row["party"]
+        if party not in parties:
+            raise ValueError(f"unknown role-search party: {party}")
+        is_representation = "firm" in row
+        if is_representation:
+            if parties.get(row["firm"], {}).get("kind") != "law-firm":
+                raise ValueError(f"unknown or invalid counsel firm: {row['firm']}")
+            if parties[party]["kind"] != "organization":
+                raise ValueError(f"transportation client subtype requires an organization: {party}")
+        else:
+            require_issue(model, row["issue"])
+        allowed = REPRESENTATION_SOURCES if is_representation else ASSERTION_SOURCES
+        for field in ("evidence", "end_evidence"):
+            if field in row and evidence.get(row[field], {}).get("kind") not in allowed:
+                raise ValueError(f"unsupported {field} for {engagement}/{party}: {row[field]}")
+        start, end = row["period"]["from"], row["period"].get("until")
+        parent = engagements[engagement]["period"]
+        if end and end <= start:
+            raise ValueError("invalid role-search period")
+        if start < parent["from"] or ("until" in parent and (not end or end > parent["until"])):
+            raise ValueError("role-search period outside engagement")
+        if "end_evidence" in row and end is None:
+            raise ValueError("role-search end evidence requires an end date")
+
+    queries = unique(packet["queries"], "id")
+    for query in queries.values():
+        require_issue(model, query["issue"])
+        if parties.get(query["firm"], {}).get("kind") != "law-firm":
+            raise ValueError(f"unknown or invalid query firm: {query['firm']}")
+        if "proceeding" in query and query["proceeding"] not in proceedings:
+            raise ValueError(f"unknown query proceeding: {query['proceeding']}")
+    return queries
+
+
+def require_issue(model, term):
+    concept = model.concepts.get(term, {})
+    if (concept.get("facet"), concept.get("status")) != ("issue", "active"):
+        raise ValueError(f"role-search term is not an active issue: {term}")
+
+
+def affirmed_evidence(view, rows, qualifiers):
+    """Index visible affirmative rows and withhold an exact scope if disputed."""
+    groups = defaultdict(list)
+    for row in rows:
+        if (row["engagement"] in view.engagements and row["evidence"] in view.sources
+                and active(view.known_period(row), view.as_of)):
+            key = tuple(row[field] for field in ("engagement", "proceeding", "party", *qualifiers))
+            groups[key].append(row)
+    return {
+        key: sorted({row["evidence"] for row in group})
+        for key, group in groups.items()
+        if all(row["state"] == "affirmed" for row in group)
+    }
+
+
+def scoped_proof(packet, query, engagement, proceeding, party, firm, issue, hit):
+    """Require human-attested, current, authentic, exact-scope support for every returned source.
+
+    Attestation is supplied data, not authentication performed by this program.
+    Duplicate conflicting attestations fail closed. End evidence and relevant disputed
+    rows are included even when their effective interval has ended.
+    """
+    claims = packet.get("proof", [])
+    cutoff = query.get("known_by", query["as_of"])
+    requirements = []
+    for field, purpose in (("representation_evidence", "representation"),
+                           ("assertion_evidence", "assertion"),
+                           ("client_evidence", "client"), ("counsel_evidence", "counsel"),
+                           ("litigation_role_evidence", "litigation-role")):
+        requirements.extend((e, purpose) for e in hit[field])
+    # An unverified termination must not silently remove a contrary or earlier row.
+    relevant = []
+    for row in packet["representations"]:
+        if all(row.get(k) == v for k, v in (("engagement", engagement), ("proceeding", proceeding), ("party", party), ("firm", firm), ("client_subtype", query["client_subtype"]))):
+            relevant.append((row, "representation"))
+    for row in packet["assertions"]:
+        if all(row.get(k) == v for k, v in (("engagement", engagement), ("proceeding", proceeding), ("party", party), ("issue", issue))):
+            relevant.append((row, "assertion"))
+    for row in packet["bundle"]["roles"]:
+        if row["engagement"] != engagement: continue
+        if row["party"] == party and row["role"] == "client": purpose = "client"
+        elif row["party"] == firm and row["role"] == "counsel": purpose = "counsel"
+        elif row["party"] == party and row.get("proceeding") == proceeding: purpose = "litigation-role"
+        else: continue
+        relevant.append((row, purpose))
+    known_sources = {e["id"] for e in packet["bundle"]["evidence"] if e["date"] <= cutoff}
+    for row, purpose in relevant:
+        # The existing view applies an ending only if its source is known and the
+        # query reaches the effective end. Do not let future information erase
+        # an earlier as-known fact; a used ending must itself be verified.
+        if (row.get("end_evidence") in known_sources and row.get("period", {}).get("until")
+                and query["as_of"] >= row["period"]["until"]):
+            requirements.append((row["end_evidence"], "end-" + purpose))
+        if (row["state"] == "disputed" and row["evidence"] in known_sources
+                and row["period"]["from"] <= query["as_of"]):
+            requirements.append((row["evidence"], purpose))
+    for evidence, purpose in requirements:
+        matching = [c for c in claims if all(c.get(k) == v for k, v in
+                    (("evidence", evidence), ("engagement", engagement), ("proceeding", proceeding),
+                     ("party", party), ("firm", firm), ("purpose", purpose)))
+                    and (purpose not in {"assertion", "end-assertion"} or c.get("issue") == issue)
+                    and c["reviewed_on"] <= cutoff and c["effective_from"] <= query["as_of"]
+                    and (not c.get("effective_until") or query["as_of"] < c["effective_until"])]
+        if not matching or any(c["authenticity"] != "verified" or c["status"] != "current" for c in matching):
+            return False
+    return True
+
+
+def search(model, packet):
+    queries = validate(model, packet)
+    results = {}
+    for query_id, query in queries.items():
+        view = EngagementView(packet["bundle"], query["as_of"], query.get("known_by"))
+        representations = affirmed_evidence(view, packet["representations"], ("firm", "client_subtype"))
+        assertions = affirmed_evidence(view, packet["assertions"], ("issue",))
+        matches = []
+        for (engagement, proceeding, party, firm, subtype), representation in sorted(representations.items()):
+            if (firm, subtype) != (query["firm"], query["client_subtype"]):
+                continue
+            if query.get("proceeding", proceeding) != proceeding:
+                continue
+            claim = assertions.get((engagement, proceeding, party, query["issue"]))
+            if claim is None:
+                continue
+            client = view.party_role(engagement, party, "client")
+            counsel = view.party_role(engagement, firm, "counsel")
+            side = view.litigation_role(engagement, proceeding, party)
+            if client["state"] == counsel["state"] == side["state"] == "known" and side["value"] == "defendant":
+                hit = {
+                    "engagement": engagement, "proceeding": proceeding, "party": party,
+                    "representation_evidence": representation, "assertion_evidence": claim,
+                    "client_evidence": client["evidence"], "counsel_evidence": counsel["evidence"],
+                    "litigation_role_evidence": side["evidence"],
+                }
+                if packet.get("proof_mode") != "scoped-v1" or scoped_proof(
+                        packet, query, engagement, proceeding, party, firm, query["issue"], hit):
+                    matches.append(hit)
+        results[query_id] = matches
+    return results
+
+
+def verified_search(model, packet):
+    """Explicit strict entry point; provenance describes attestations, not independent authentication."""
+    if packet.get("proof_mode") != "scoped-v1":
+        raise ValueError("verified search requires proof_mode scoped-v1")
+    return {"proof_mode": "scoped-v1", "provenance": "human-attested-not-independently-authenticated",
+            "results": search(model, packet)}

@@ -1,0 +1,57 @@
+"""Run untouched native benchmark through both real search entrypoints."""
+import hashlib,json,subprocess,sys,re
+from pathlib import Path
+HERE=Path(__file__).resolve().parent; ROOT=HERE.parent; CANDIDATE=ROOT/'candidate'; INPUT=ROOT/'blind-native'/'native-input.json'
+sys.path.insert(0,str(CANDIDATE))
+from interop import Vocabulary
+from optional_depth.option import load_vocabulary
+from optional_depth.role_search import verified_search
+
+def main():
+ blob=INPUT.read_bytes(); data=json.loads(blob); original=data
+ # Native ID grammar is lowercase; encode uppercase IDs injectively. Original
+ # payload remains untouched. No issue or claim semantics are changed.
+ mapping={}
+ def encode(x):
+  if isinstance(x,dict): return {k:encode(v) for k,v in x.items()}
+  if isinstance(x,list): return [encode(v) for v in x]
+  if isinstance(x,str) and re.fullmatch(r'[A-Za-z][A-Za-z0-9-]*',x) and any(c.isupper() for c in x):
+   y='zid-'+x.encode().hex(); mapping[y]=x; return y
+  return x
+ def decode(x):
+  if isinstance(x,dict): return {mapping.get(k,k):decode(v) for k,v in x.items()}
+  if isinstance(x,list): return [decode(v) for v in x]
+  return mapping.get(x,x) if isinstance(x,str) else x
+ data=encode(data)
+ def strings(x):
+  if isinstance(x,dict):
+   for v in x.values(): yield from strings(v)
+  elif isinstance(x,list):
+   for v in x: yield from strings(v)
+  elif isinstance(x,str): yield x
+ if set(mapping) & set(strings(original)): raise ValueError('encoded ID collides with original data')
+ adapted=HERE/'native-adapted-input.json'; adapted.write_text(json.dumps(data,indent=2)+'\n',encoding='utf8')
+ old=verified_search(Vocabulary(load_vocabulary(True)),data['packet'])
+ process=subprocess.run([sys.executable,'-m','optional_depth.experience_search',str(adapted)],cwd=CANDIDATE,text=True,capture_output=True)
+ new=json.loads(process.stdout) if process.returncode==0 else None
+ old=decode(old); new=decode(new)
+ old_ids={k:sorted({v['engagement'] for v in vals}) for k,vals in old['results'].items()}
+ new_ids={k:sorted({v['engagement'] for v in vals}) for k,vals in new['results'].items()} if new else {}
+ matrix=[]
+ for engine,predictions in (('old',old_ids),('new',new_ids)):
+  for query,hits in predictions.items():
+   for engagement in original['packet']['bundle']['engagements']:
+    eid=engagement['id']
+    matrix.append({'engine':engine,'query_id':query,'engagement':eid,'matched':eid in hits})
+ output={'input_sha256':hashlib.sha256(blob).hexdigest(),
+   'adapter_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+   'adapted_input_sha256':hashlib.sha256(adapted.read_bytes()).hexdigest(), 'id_mapping':mapping,
+   'candidate_hashes':{name:hashlib.sha256((CANDIDATE/'optional_depth'/name).read_bytes()).hexdigest() for name in ('experience_search.py','experience.schema.json','role_search.py','role-search.schema.json')},
+   'old_raw':old,'new_raw':new,'new_exit':process.returncode,'new_error':process.stderr.strip(),
+   'old_predictions':old_ids,'new_predictions':new_ids,'query_engagement_matrix':matrix,
+   'method':'Both use original native fixture and shipped vocabulary. Synthetic scoped attestations are fixture-only, not real authentication. Old results are snapshot defense-role search; new results are claim-level interval search. Query intents differ; compare only mapped comparable queries.',
+   'execution':'old: optional_depth.role_search.verified_search; new: python -m optional_depth.experience_search native-input.json'}
+ path=HERE/'native-results.json'; path.write_text(json.dumps(output,indent=2)+'\n',encoding='utf8')
+ print(json.dumps({'old_queries':len(old_ids),'new_queries':len(new_ids),'new_exit':process.returncode,'new_error':process.stderr.strip(),'output_sha256':hashlib.sha256(path.read_bytes()).hexdigest()},indent=2))
+ if process.returncode: raise SystemExit(1)
+if __name__=='__main__': main()

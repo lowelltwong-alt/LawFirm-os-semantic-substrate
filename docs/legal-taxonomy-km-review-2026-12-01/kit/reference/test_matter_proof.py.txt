@@ -1,0 +1,93 @@
+import copy
+import json
+from pathlib import Path
+import unittest
+from matter_proof import MatterProof
+
+EXAMPLE = json.loads(Path(__file__).with_name('matter-proof-example.json').read_text(encoding='utf-8'))
+
+class MatterProofTest(unittest.TestCase):
+    def setUp(self):
+        self.cases = copy.deepcopy(EXAMPLE['cases'])
+        self.query = copy.deepcopy(EXAMPLE['query'])
+
+    def run_query(self):
+        return MatterProof(self.cases).verify(**self.query)
+
+    def test_joined_chain_and_portable_anchors(self):
+        result = self.run_query()
+        self.assertEqual(result['status'], 'verified')
+        self.assertEqual([x['status'] for x in result['requirements']], ['evidenced'] * 4)
+        self.assertEqual({e['source_id'] for e in result['requirements'][1]['evidence']}, {'motion-source', 'order-source'})
+        self.assertEqual(result['requirements'][3]['requirement']['key'], 'decides-motion')
+        self.assertEqual(result['requirements'][3]['evidence'][0]['source_id'], 'order-source')
+        motion = result['requirements'][1]['evidence'][0]
+        self.assertEqual(motion['assertion']['resource'], 'motion-m1')
+        self.assertEqual(motion['assertion']['key'], 'issue-negligent-security')
+        self.assertEqual(motion['source_version'], 'v1')
+        self.assertEqual(motion['anchor']['start'], 0)
+        self.assertEqual(len(motion['anchor']['source_sha256']), 64)
+
+    def test_conflict_and_qualifications(self):
+        other = copy.deepcopy(self.cases[1])
+        other['id'] = 'contradicting-review'
+        other['assertions'][0]['status'] = 'denied'
+        self.cases.append(other)
+        self.assertEqual(self.run_query()['status'], 'conflict')
+        other['assertions'][0]['status'] = 'disputed'
+        self.assertEqual(self.run_query()['status'], 'conflict')
+        for status in ('alleged', 'superseded'):
+            self.cases[1]['assertions'][0]['status'] = status
+            self.cases.pop()
+            self.assertEqual(self.run_query()['requirements'][1]['status'], 'unknown')
+            self.cases.append(other)
+
+    def test_unusable_sources_fail_closed(self):
+        # Isolate the motion source so another reviewed outcome cannot satisfy it.
+        self.cases[2]['assertions'] = [a for a in self.cases[2]['assertions'] if a['type'] != 'motion_outcome']
+        for field, value in [('access','restricted'), ('version','v2'), ('proceeding','other'),
+                             ('review','unreviewed'), ('synthetic',False), ('observed','2026-07-01')]:
+            with self.subTest(field=field):
+                original = self.cases[1][field]
+                self.cases[1][field] = value
+                self.assertEqual(self.run_query()['status'], 'unverified')
+                self.cases[1][field] = original
+        fact = self.cases[1]['assertions'][0]
+        fact['quote'] = 'Shore Hotel filed motion M1'
+        self.assertEqual(self.run_query()['status'], 'unverified')
+        fact['quote'] = self.cases[1]['text']
+        fact['surfaces']['value'] = 'denied'
+        self.assertEqual(self.run_query()['status'], 'unverified')
+
+    def test_single_and_multi_value_cardinality(self):
+        row = self.cases[0]
+        fact = row['assertions'][0]
+        other = copy.deepcopy(row)
+        other['id'] = 'other-value'
+        other['text'] = row['text'] + ' Other Counsel also represented Shore Hotel.'
+        other_fact = other['assertions'][0]
+        other_fact['value'] = 'other-counsel'
+        other_fact['quote'] = 'Other Counsel also represented Shore Hotel.'
+        other_fact['surfaces'] = {'subject':'Shore Hotel', 'resource':'Other Counsel', 'key':'represented', 'value':'Other Counsel'}
+        self.cases.append(other)
+        self.assertEqual(self.run_query()['requirements'][0]['status'], 'evidenced')
+        self.query['requirements']['requirements'][0]['cardinality'] = 'single'
+        self.assertEqual(self.run_query()['requirements'][0]['status'], 'conflict')
+        self.query['requirements']['requirements'][0]['cardinality'] = 'invalid'
+        self.assertEqual(self.run_query()['requirements'][0]['status'], 'unknown')
+        self.query['requirements']['requirements'][0] = None
+        self.assertEqual(self.run_query()['requirements'][0]['status'], 'unknown')
+
+    def test_scope_subject_unknown_and_boolean(self):
+        reqs = self.query['requirements']['requirements']
+        reqs[1]['resource'] = 'motion-m2'
+        self.assertEqual(self.run_query()['status'], 'unverified')
+        self.query['requirements']['op'] = 'OR'
+        self.assertEqual(self.run_query()['status'], 'verified')
+        reqs[0]['subject'] = 'other-client'
+        self.assertEqual(self.run_query()['requirements'][0]['status'], 'unknown')
+        reqs[2]['type'] = 'unsupported'
+        self.assertEqual(self.run_query()['requirements'][2]['status'], 'unknown')
+
+if __name__ == '__main__':
+    unittest.main()

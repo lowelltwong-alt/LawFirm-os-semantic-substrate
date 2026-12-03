@@ -1,0 +1,7 @@
+{
+  "status": "unavailable",
+  "error": "TimeoutExpired",
+  "details": "Command '['<directory-service>\\\\.venv\\\\Scripts\\\\python.exe', '-m', 'digital_asset_directory.cli', 'agent', 'preflight', '--repo', '<implementation-worktree>', '--agent', 'codex-lawfirm-taxonomy-20261020', '--task', 'Local synthetic discovery search, typed evidence joins, graph parity and independent retrieval QA; no canonical changes', '--hub', '<directory-service>']' timed out after 35 seconds",
+  "timeout_seconds": 35,
+  "target": "<implementation-worktree>"
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "R8Q2",
+    "fields": {
+      "issue": "defense-duty",
+      "deciding_body": "court",
+      "decision_effect": "duty-declared",
+      "beneficiary_of_decided_issue": "policyholder",
+      "defense_counsel_retained_by_carrier": "unknown",
+      "indemnity_obligation_decided": "unknown"
+    },
+    "quote": "the court concluded that the insurer had a duty to defend",
+    "note": "The passage does not say who retained defense counsel or decide indemnity."
+  },
+  {
+    "id": "K4M7",
+    "fields": {
+      "issue": "motor-liability",
+      "deciding_body": "court",
+      "decision_effect": "interlocutory-motion-denial-upheld",
+      "beneficiary_of_decided_issue": "liability-defendant",
+      "defense_counsel_retained_by_carrier": "unknown",
+      "indemnity_obligation_decided": "unknown"
+    },
+    "quote": "an appellate court affirmed denial",
+    "note": "Counsel appeared for the defendants, but the passage does not identify who retained counsel or decide indemnity."
+  },
+  {
+    "id": "T9B3",
+    "fields": {
+      "issue": "premises-liability",
+      "deciding_body": "court",
+      "decision_effect": "dismissal-upheld",
+      "beneficiary_of_decided_issue": "liability-defendant",
+      "defense_counsel_retained_by_carrier": "unknown",
+      "indemnity_obligation_decided": "unknown"
+    },
+    "quote": "the appellate court affirmed dismissal",
+    "note": "The passage does not identify who retained defense counsel or decide indemnity."
+  },
+  {
+    "id": "V2J8",
+    "fields": {
+      "issue": "professional-negligence",
+      "deciding_body": "court",
+      "decision_effect": "dismissal-upheld",
+      "beneficiary_of_decided_issue": "liability-defendant",
+      "defense_counsel_retained_by_carrier": "unknown",
+      "indemnity_obligation_decided": "unknown"
+    },
+    "quote": "the appellate court affirmed the dismissals",
+    "note": "The passage does not identify who retained defense counsel or decide indemnity."
+  },
+  {
+    "id": "H6N1",
+    "fields": {
+      "issue": "commercial-contract",
+      "deciding_body": "court",
+      "decision_effect": "summary-judgment-granted-on-claim",
+      "beneficiary_of_decided_issue": "commercial-claimant",
+      "defense_counsel_retained_by_carrier": "unknown",
+      "indemnity_obligation_decided": "unknown"
+    },
+    "quote": "an appellate court reversed and granted summary judgment on the contract claims",
+    "note": "The buyer is treated as the favored claimant on its contract claims, while counsel retention and indemnity are unstated."
+  },
+  {
+    "id": "P3D5",
+    "fields": {
+      "issue": "workers-comp-discovery",
+      "deciding_body": "administrative-board",
+      "decision_effect": "discovery-order-rescinded-and-returned",
+      "beneficiary_of_decided_issue": "compensation-worker",
+      "defense_counsel_retained_by_carrier": "unknown",
+      "indemnity_obligation_decided": "unknown"
+    },
+    "quote": "The appeals board held additional information about liable entities and policies must be disclosed, rescinded the order and returned the matter for further proceedings.",
+    "note": "The worker obtained further disclosure, but the passage does not establish counsel retention or decide indemnity."
+  }
+]

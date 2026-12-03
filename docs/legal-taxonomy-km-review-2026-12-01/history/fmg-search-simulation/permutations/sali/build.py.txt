@@ -1,0 +1,50 @@
+"""Build small review-only crosswalk and bounded coverage evidence from pinned OWL."""
+import json
+from pathlib import Path
+from extract import load, ancestry, EXPECTED
+
+OUT = Path(__file__).resolve().parent
+# Direction: relationship of proposed SALI class to the described source concept.
+SPECS = [
+ ('contact physical address', 'Contact Physical Address', 'exact', 'Address data, not jurisdiction.'),
+ ('county in a contact address', 'Contact County', 'exact', 'A field, not a county authority or county identifier.'),
+ ('Georgia state location', 'Georgia', 'close', 'Review state/country ambiguity and intended geographic role.'),
+ ('Puerto Rico location', 'Puerto Rico', 'close', 'Place label does not establish court authority.'),
+ ('Broward County court', 'Florida Circuit Court - Broward County (17th Circuit Court)', 'close', 'Named forum candidate only; verify current designation and scope.'),
+ ('municipal court type', 'Municipal Court', 'close', 'Forum type, not a particular city or named court.'),
+ ('Arkansas workers compensation commission', "Arkansas Workers' Compensation Commission", 'close', 'Named organization candidate; verify current identity and function.'),
+ ('workers compensation practice', 'Workers Compensation Law', 'broad', 'Area of law, not a state agency or tribunal.'),
+ ('EEOC', 'U.S. Equal Employment Opportunity Commission', 'close', 'Federal agency; does not identify an office or administrative decision.'),
+ ('mediation forum', 'Mediation Forum', 'close', 'Forum category, not a specific provider.'),
+ ('mediation practice', 'Mediation Practice', 'close', 'Practice and forum are separate.'),
+ ('JAMS provider', 'Judicial Arbitration and Mediation Services (JAMS)', 'close', 'Provider candidate; distinguish from procedure and hearing location.'),
+ ('mediation event', 'Mediation Forum', 'related', 'A forum is related to, but is not, the event.'),
+ ('arbitration award', 'Arbitration Award', 'close', 'Document/event concept, not an arbitral forum.'),
+ ('document', 'Document / Artifact', 'broad', 'Artifact concept, not governing law or court.'),
+ ('county address as legal jurisdiction', None, 'no supported match', 'An address alone cannot establish jurisdiction.'),
+ ('unnamed local workers compensation office', None, 'review', 'Requires state, office identity, function and current authority.'),
+]
+
+def main():
+    nodes = load()
+    labels = {}
+    for iri, d in nodes.items():
+        for label in d['labels']: labels.setdefault(label, []).append(iri)
+    rows=[]
+    for source, target, relation, note in SPECS:
+        matches=labels.get(target, []) if target else []
+        assert not target or len(matches)==1, (target, matches)
+        iri=matches[0] if matches else None
+        rows.append({'source_concept':source,'sali_label':target,'sali_iri':iri,'relation':relation,'status':'candidate','note':note,'asserted_parents':[{'iri':p,'labels':nodes.get(p,{}).get('labels',[])} for p in nodes[iri]['parents']] if iri else []})
+    # Count exact label substrings in separately asserted subgraphs, not coverage of all legal entities.
+    roots={'us_courts':'http://lmss.sali.org/R211876CC3565144782A52d8','us_location':'http://lmss.sali.org/R1E70ce4D699e90144cB32b8','north_america':'http://lmss.sali.org/RE001ab376fa25C94f1244be'}
+    coverage={}
+    for name,root in roots.items():
+        members=[(i,d) for i,d in nodes.items() if i==root or root in ancestry(nodes,i)]
+        counts={term:sum(any(term.casefold() in l.casefold() for l in d['labels']) for _,d in members) for term in ['County','Municipal','Puerto Rico','Guam','Virgin Islands','American Samoa','Northern Mariana']}
+        examples={term:[{'iri':i,'label':next(l for l in d['labels'] if term.casefold() in l.casefold())} for i,d in members if any(term.casefold() in l.casefold() for l in d['labels'])][:4] for term in counts}
+        coverage[name]={'root':root,'root_labels':nodes.get(root,{}).get('labels',[]),'class_count':len(members),'substring_class_counts':counts,'examples':examples}
+    (OUT/'crosswalk.json').write_text(json.dumps({'source_sha256':EXPECTED,'direction':'SALI target relative to source concept','approval':'none; all candidate','mappings':rows},indent=2)+'\n',encoding='utf-8')
+    (OUT/'coverage.json').write_text(json.dumps({'source_sha256':EXPECTED,'method':'asserted named class descendants; case-insensitive label substring; multiple terms can overlap','subgraphs':coverage},indent=2)+'\n',encoding='utf-8')
+
+if __name__=='__main__': main()

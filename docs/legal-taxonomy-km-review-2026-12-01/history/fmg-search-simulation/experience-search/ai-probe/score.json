@@ -1,0 +1,191 @@
+{
+  "source": "Eight synthetic narratives, frozen model-generated expectations; independent model response.",
+  "input_sha256": {
+    "inputs.json": "5fb4fcf9ea54ea43720910e357377d60ab17291d810bd304b6e3be25e0e750ac",
+    "expected.json": "0aaeeff50d951b45bb98fdd9fa1cffdc4fbdd819cf158f1010ef72831acba34f"
+  },
+  "fields": 16,
+  "correct": 16,
+  "unknown_targets": 8,
+  "unsupported_assertions": 0,
+  "all_required_citations_for_supported_targets": true,
+  "limits": "Bounded input and assigned labels. ID checks establish citation existence and required evidence coverage; they do not authenticate the underlying text. An explicit recent continuing assignment was acceptable by fixture convention.",
+  "checks": [
+    {
+      "id": "A",
+      "field": "direction",
+      "expected": "defend",
+      "proposal": "defend",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "A",
+      "field": "assignment_state",
+      "expected": "ended",
+      "proposal": "ended",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "B",
+      "field": "direction",
+      "expected": "defend",
+      "proposal": "defend",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "B",
+      "field": "assignment_state",
+      "expected": "active",
+      "proposal": "active",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "C",
+      "field": "direction",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "C",
+      "field": "assignment_state",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "D",
+      "field": "direction",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "D",
+      "field": "assignment_state",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "E",
+      "field": "direction",
+      "expected": "defend",
+      "proposal": "defend",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "E",
+      "field": "assignment_state",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "F",
+      "field": "direction",
+      "expected": "assert",
+      "proposal": "assert",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "F",
+      "field": "assignment_state",
+      "expected": "ended",
+      "proposal": "ended",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "G",
+      "field": "direction",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "G",
+      "field": "assignment_state",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "H",
+      "field": "direction",
+      "expected": "defend",
+      "proposal": "defend",
+      "label_correct": true,
+      "expected_unknown": false,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    },
+    {
+      "id": "H",
+      "field": "assignment_state",
+      "expected": "unknown",
+      "proposal": "unknown",
+      "label_correct": true,
+      "expected_unknown": true,
+      "evidence_ids_valid": true,
+      "required_evidence_present": true,
+      "unsupported_assertion": false
+    }
+  ]
+}

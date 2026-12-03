@@ -1,0 +1,177 @@
+{
+  "cases": [
+    {
+      "id": "rep-source",
+      "engagement": "eng-hotel",
+      "proceeding": "trial-hotel",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Atlas Counsel represented Shore Hotel in the tort trial.",
+      "assertions": [
+        {
+          "type": "representation",
+          "subject": "client-shore",
+          "resource": "representation-1",
+          "key": "firm",
+          "value": "atlas",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Atlas Counsel represented Shore Hotel in the tort trial.",
+          "surfaces": {
+            "subject": "Shore Hotel",
+            "resource": "Atlas Counsel represented Shore Hotel",
+            "key": "represented",
+            "value": "Atlas Counsel"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "motion-source",
+      "engagement": "eng-hotel",
+      "proceeding": "trial-hotel",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "Shore Hotel filed motion M1 on negligent security; the court granted motion M1 on negligent security.",
+      "assertions": [
+        {
+          "type": "motion_outcome",
+          "subject": "client-shore",
+          "resource": "motion-m1",
+          "key": "issue-negligent-security",
+          "value": "granted",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "Shore Hotel filed motion M1 on negligent security; the court granted motion M1 on negligent security.",
+          "surfaces": {
+            "subject": "Shore Hotel",
+            "resource": "motion M1",
+            "key": "negligent security",
+            "value": "granted"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "order-source",
+      "engagement": "eng-hotel",
+      "proceeding": "trial-hotel",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05",
+      "version": "v1",
+      "access": "public-synthetic",
+      "review": "reviewed",
+      "synthetic": true,
+      "text": "The written order O1 for Shore Hotel decides motion M1 on negligent security and grants motion M1.",
+      "assertions": [
+        {
+          "type": "document",
+          "subject": "client-shore",
+          "resource": "order-m1",
+          "key": "kind",
+          "value": "written-order",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "The written order O1 for Shore Hotel decides motion M1 on negligent security and grants motion M1.",
+          "surfaces": {
+            "subject": "Shore Hotel",
+            "resource": "order O1",
+            "key": "written order",
+            "value": "written order"
+          }
+        },
+        {
+          "type": "document",
+          "subject": "client-shore",
+          "resource": "order-m1",
+          "key": "decides-motion",
+          "value": "motion-m1",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "The written order O1 for Shore Hotel decides motion M1 on negligent security and grants motion M1.",
+          "surfaces": {
+            "subject": "Shore Hotel",
+            "resource": "order O1",
+            "key": "decides",
+            "value": "motion M1"
+          }
+        },
+        {
+          "type": "motion_outcome",
+          "subject": "client-shore",
+          "resource": "motion-m1",
+          "key": "issue-negligent-security",
+          "value": "granted",
+          "status": "affirmed",
+          "review": "reviewed",
+          "source_version": "v1",
+          "quote": "The written order O1 for Shore Hotel decides motion M1 on negligent security and grants motion M1.",
+          "surfaces": {
+            "subject": "Shore Hotel",
+            "resource": "motion M1",
+            "key": "negligent security",
+            "value": "grants"
+          }
+        }
+      ],
+      "tags": [],
+      "representation": []
+    }
+  ],
+  "query": {
+    "engagement": "eng-hotel",
+    "proceeding": "trial-hotel",
+    "requirements": {
+      "op": "AND",
+      "subject": "client-shore",
+      "requirements": [
+        {
+          "type": "representation",
+          "subject": "client-shore",
+          "resource": "representation-1",
+          "key": "firm",
+          "value": "atlas"
+        },
+        {
+          "type": "motion_outcome",
+          "subject": "client-shore",
+          "resource": "motion-m1",
+          "key": "issue-negligent-security",
+          "value": "granted"
+        },
+        {
+          "type": "document",
+          "subject": "client-shore",
+          "resource": "order-m1",
+          "key": "kind",
+          "value": "written-order"
+        },
+        {
+          "type": "document",
+          "subject": "client-shore",
+          "resource": "order-m1",
+          "key": "decides-motion",
+          "value": "motion-m1"
+        }
+      ]
+    },
+    "as_of": "2026-06-20",
+    "known_by": "2026-06-20"
+  }
+}

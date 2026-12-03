@@ -1,0 +1,96 @@
+{
+  "secondary_source_revocation_checked": true,
+  "secondary_source": "motion-source",
+  "scope": "offline synthetic, no vendor tenant",
+  "question": "Find the order on motion M1",
+  "people": [
+    {
+      "name": "Maya Chen",
+      "id": "lawyer-maya",
+      "engagement": "eng-northstar",
+      "proceeding": "trial",
+      "status": "verified"
+    }
+  ],
+  "ranked_leads": [
+    "order-source",
+    "motion-source"
+  ],
+  "explicit_proof": {
+    "status": "verified",
+    "op": "AND",
+    "subject": "client-shore",
+    "requirements": [
+      {
+        "claim": {
+          "type": "representation",
+          "subject": "client-shore",
+          "resource": "representation-1",
+          "key": "firm",
+          "value": "atlas"
+        },
+        "status": "evidenced",
+        "sources": [
+          "rep-source"
+        ]
+      },
+      {
+        "claim": {
+          "type": "motion_outcome",
+          "subject": "client-shore",
+          "resource": "motion-m1",
+          "key": "issue-negligent-security",
+          "value": "granted"
+        },
+        "status": "evidenced",
+        "sources": [
+          "motion-source",
+          "order-source"
+        ]
+      },
+      {
+        "claim": {
+          "type": "document",
+          "subject": "client-shore",
+          "resource": "order-m1",
+          "key": "kind",
+          "value": "written-order"
+        },
+        "status": "evidenced",
+        "sources": [
+          "order-source"
+        ]
+      },
+      {
+        "claim": {
+          "type": "document",
+          "subject": "client-shore",
+          "resource": "order-m1",
+          "key": "decides-motion",
+          "value": "motion-m1"
+        },
+        "status": "evidenced",
+        "sources": [
+          "order-source"
+        ]
+      }
+    ]
+  },
+  "graph_agrees_with_source": true,
+  "jsonl_replay_identical": true,
+  "citation": {
+    "source": {
+      "id": "order-source",
+      "locator": "urn:example:source:order-source",
+      "namespace": "lawfirm-example",
+      "sha256": "b3c7b711257596ddf2bcca128a65b871a2610758fa94782a4f7b66b3d9fbc3bd",
+      "version": "v1"
+    },
+    "start": 0,
+    "end": 98,
+    "quote_sha256": "b3c7b711257596ddf2bcca128a65b871a2610758fa94782a4f7b66b3d9fbc3bd",
+    "status": "source-text-only"
+  },
+  "current_revocation_checked": true,
+  "generated_statement_status": "unverified"
+}

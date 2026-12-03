@@ -1,0 +1,24 @@
+import json,copy,subprocess,sys,hashlib
+from pathlib import Path
+root=Path.cwd();p=root/'fmg-search-simulation/permutations/public-qa/fix-review'; cand=root/'fmg-search-simulation/permutations/public-qa/fix-candidate'; out={}
+def run(name,x):
+ f=p/('candidate-'+name+'.json');f.write_text(json.dumps(x,indent=2)+'\n',encoding='utf-8');z=subprocess.run([sys.executable,'-B','-m','optional_depth.option','--depth','--role-search',str(f)],cwd=cand,text=True,capture_output=True);v=json.loads(z.stdout) if z.returncode==0 else None; out[name]={'exit':z.returncode,'output':v,'stderr':z.stderr[-1000:]}; print(name,z.returncode,[(r['engagement'],r['party']) for r in v.get('our-broker-defense',[])] if v else z.stderr[-200:])
+def packet(name):
+ x=json.loads((p/(name+'.json')).read_text());x['proof_mode']='scoped-v1';return x
+def proof(e,purpose,reviewed='2026-01-10',**kw):
+ d={'evidence':e,'engagement':'actual-broker','proceeding':'actual-trial','party':'broker','firm':'our-firm','purpose':purpose,'authenticity':'verified','status':'current','reviewed_on':reviewed,'reviewer':'reviewer-1'}
+ if purpose in ['assertion','end-assertion']:d['issue']='issue-negligent-carrier-selection'
+ d.update(kw);return d
+def full(x,asr='actual-pleading',adate='2026-01-10'):
+ x['proof']=[proof('actual-letter','representation'),proof(asr,'assertion',adate),proof('actual-letter','client'),proof('actual-letter','counsel'),proof('actual-pleading','litigation-role')];return x
+for file in sorted(p.glob('F*.json')):run(file.stem+'-no-proof',packet(file.stem))
+for name in ['F01','F08','F09','F11']:
+ x=full(packet(name));run(name+'-attested',x)
+x=full(packet('F01'));x['proof'][1]['authenticity']='contested';run('contested',x)
+x=full(packet('F01'));x['proof'][1]['status']='superseded';run('superseded',x)
+x=full(packet('F01'));x['proof'].append({**x['proof'][1],'authenticity':'contested'});run('conflict',x)
+x=full(packet('F01'));x['proof'][1]['reviewed_on']='2026-05-01';run('future-review',x)
+x=full(packet('F12b'),'late-confirmation','2026-05-01');run('F12b-attested',x)
+x=full(packet('F06past'));x['proof'].append(proof('termination-signed','end-representation','2026-02-20'));run('F06past-later-known',x)
+x['queries'][0]['known_by']='2026-02-01';run('F06past-before-end-known',x)
+(p/'candidate-results.json').write_text(json.dumps(out,indent=2)+'\n',encoding='utf-8')

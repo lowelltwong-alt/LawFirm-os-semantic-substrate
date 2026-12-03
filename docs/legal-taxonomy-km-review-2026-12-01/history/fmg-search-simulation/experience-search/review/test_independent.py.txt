@@ -1,0 +1,20 @@
+import copy, unittest
+import repro_scope as f
+class Review(unittest.TestCase):
+ def hit(self,x): return bool(f.experience_search(f.model,x)['results']['q'])
+ def test_baseline_and_source_scope(self):
+  self.assertTrue(self.hit(f.d)); x=copy.deepcopy(f.d); x['claim_proof'][0]['claim_kind']='counterclaim'; self.assertFalse(self.hit(x)); x=copy.deepcopy(f.d); x['claim_proof'][0]['proceeding']='co-client-trial'; self.assertFalse(self.hit(x))
+ def test_knowledge_visibility(self):
+  x=copy.deepcopy(f.d); x['claim_proof'][0]['reviewed_on']='2026-03-01'; self.assertFalse(self.hit(x)); x['experience_queries'][0]['known_by']='2026-03-02'; self.assertTrue(self.hit(x))
+ def test_separate_intervals(self):
+  x=copy.deepcopy(f.d); x['claims'][0]['period']['until']='2026-01-20'; x['experience_queries'][0].update({'from':'2026-01-10','until':'2026-03-01'}); x['packet']['representations'][0]['period']['from']='2026-02-01'; self.assertFalse(self.hit(x))
+ def test_disputed_and_order(self):
+  x=copy.deepcopy(f.d); other=copy.deepcopy(x['claims'][0]); other['state']='disputed'; x['claims'].append(other); self.assertFalse(self.hit(x)); x['claims'].reverse(); self.assertFalse(self.hit(x))
+ def test_typed_evidence(self):
+  x=copy.deepcopy(f.d); x['claims'][0]['evidence']='actual-letter'; x['claim_proof'][0]['evidence']='actual-letter';
+  with self.assertRaises(ValueError): self.hit(x)
+ def test_unsupported_scope(self):
+  for value in ['crossclaim','third-party','appeal']:
+   x=copy.deepcopy(f.d); x['claims'][0]['claim_kind']=value
+   with self.assertRaises(ValueError): self.hit(x)
+if __name__=='__main__': unittest.main()

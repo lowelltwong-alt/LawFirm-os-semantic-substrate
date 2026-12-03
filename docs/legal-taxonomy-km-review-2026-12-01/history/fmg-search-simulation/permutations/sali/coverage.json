@@ -1,0 +1,181 @@
+{
+  "source_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "method": "asserted named class descendants; case-insensitive label substring; multiple terms can overlap",
+  "subgraphs": {
+    "us_courts": {
+      "root": "http://lmss.sali.org/R211876CC3565144782A52d8",
+      "root_labels": [
+        "U.S. Courts"
+      ],
+      "class_count": 1889,
+      "substring_class_counts": {
+        "County": 1071,
+        "Municipal": 8,
+        "Puerto Rico": 2,
+        "Guam": 4,
+        "Virgin Islands": 8,
+        "American Samoa": 0,
+        "Northern Mariana": 2
+      },
+      "examples": {
+        "County": [
+          {
+            "iri": "http://lmss.sali.org/R016Uba5Ca1e7QH2Pcu9Vj",
+            "label": "Missouri Circuit Court - Dade County"
+          },
+          {
+            "iri": "http://lmss.sali.org/R01kgeMqv35ohbHhYaGJnQ",
+            "label": "Indiana City Court - Lake County, Hobart City"
+          },
+          {
+            "iri": "http://lmss.sali.org/R0221pav3e8GfEpYSmLD77",
+            "label": "Georgia Superior Court - Chattooga County"
+          },
+          {
+            "iri": "http://lmss.sali.org/R0ADHpdwNhql3ZVZoVXprt",
+            "label": "Indiana Circuit Court - Jennings County"
+          }
+        ],
+        "Municipal": [
+          {
+            "iri": "http://lmss.sali.org/R8t5ZgAelF7GIF22HOqyVwH",
+            "label": "Ohio Municipal Court"
+          },
+          {
+            "iri": "http://lmss.sali.org/RBGglw8HCEWLRsBTjSTXC89",
+            "label": "New York City - Municipal Court"
+          },
+          {
+            "iri": "http://lmss.sali.org/RBfZBXE5a6YzktNQk3ubz02",
+            "label": "Pennsylvania Municipal Court - Philadelphia County"
+          },
+          {
+            "iri": "http://lmss.sali.org/RBupMNrVFsvvEqeTXgabXLn",
+            "label": "Ohio Municipal Court - Montgomery County"
+          }
+        ],
+        "Puerto Rico": [
+          {
+            "iri": "http://lmss.sali.org/R078fc0DFC70aDDC0f1D18fe",
+            "label": "U.S. Dist. Ct. - D. Puerto Rico"
+          },
+          {
+            "iri": "http://lmss.sali.org/R8C780a68C5b0519f9c94816",
+            "label": "U.S. Bankr. - D. Puerto Rico"
+          }
+        ],
+        "Guam": [
+          {
+            "iri": "http://lmss.sali.org/R83A82e0BF6897A6d4d39da8",
+            "label": "U.S. Bankr. - D. Guam"
+          },
+          {
+            "iri": "http://lmss.sali.org/R9aralMGajtBlC9cpDuLC4O",
+            "label": "Guam Supreme Court"
+          },
+          {
+            "iri": "http://lmss.sali.org/RB07c88F47f47E663f93194b",
+            "label": "U.S. Dist. Ct. - D. Guam"
+          },
+          {
+            "iri": "http://lmss.sali.org/RBqieZofpX6g9xN2RuFUCIp",
+            "label": "Guam Territory Courts"
+          }
+        ],
+        "Virgin Islands": [
+          {
+            "iri": "http://lmss.sali.org/R2BE472D35a75D0E96cF095a",
+            "label": "U.S. Bankr. - D. Virgin Islands"
+          },
+          {
+            "iri": "http://lmss.sali.org/R2dCZAsvi11lxGRJp1xWDB",
+            "label": "Virgin Islands Police Court"
+          },
+          {
+            "iri": "http://lmss.sali.org/R752LnUHc6rfnv4O2TfcpZl",
+            "label": "Virgin Islands Territory Courts"
+          },
+          {
+            "iri": "http://lmss.sali.org/R7JJFiu27ZoIAXcxG0OIgZn",
+            "label": "Virgin Islands Supreme Court"
+          }
+        ],
+        "American Samoa": [],
+        "Northern Mariana": [
+          {
+            "iri": "http://lmss.sali.org/R44015dE07cb278D18a15093",
+            "label": "U.S. Bankr. - Northern Mariana Islands"
+          },
+          {
+            "iri": "http://lmss.sali.org/RD2B5b445300597A966AC45f",
+            "label": "U.S. Dist. Ct. - Northern Mariana Islands"
+          }
+        ]
+      }
+    },
+    "us_location": {
+      "root": "http://lmss.sali.org/R1E70ce4D699e90144cB32b8",
+      "root_labels": [
+        "United States of America (the) (Location)"
+      ],
+      "class_count": 52,
+      "substring_class_counts": {
+        "County": 0,
+        "Municipal": 0,
+        "Puerto Rico": 0,
+        "Guam": 0,
+        "Virgin Islands": 0,
+        "American Samoa": 0,
+        "Northern Mariana": 0
+      },
+      "examples": {
+        "County": [],
+        "Municipal": [],
+        "Puerto Rico": [],
+        "Guam": [],
+        "Virgin Islands": [],
+        "American Samoa": [],
+        "Northern Mariana": []
+      }
+    },
+    "north_america": {
+      "root": "http://lmss.sali.org/RE001ab376fa25C94f1244be",
+      "root_labels": [
+        "North America"
+      ],
+      "class_count": 359,
+      "substring_class_counts": {
+        "County": 0,
+        "Municipal": 0,
+        "Puerto Rico": 1,
+        "Guam": 0,
+        "Virgin Islands": 2,
+        "American Samoa": 0,
+        "Northern Mariana": 0
+      },
+      "examples": {
+        "County": [],
+        "Municipal": [],
+        "Puerto Rico": [
+          {
+            "iri": "http://lmss.sali.org/R8D9fd68A609348F1fc22360",
+            "label": "Puerto Rico"
+          }
+        ],
+        "Guam": [],
+        "Virgin Islands": [
+          {
+            "iri": "http://lmss.sali.org/R81193c1B44b02C9e7e232ee",
+            "label": "Virgin Islands (U.S.)"
+          },
+          {
+            "iri": "http://lmss.sali.org/RECB72a23Da942160565E19e",
+            "label": "Virgin Islands (British)"
+          }
+        ],
+        "American Samoa": [],
+        "Northern Mariana": []
+      }
+    }
+  }
+}

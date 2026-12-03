@@ -1,0 +1,40 @@
+{
+  "exit": 0,
+  "output": "test_expense_is_not_indemnity_or_economic_loss (__main__.EvidenceTests.test_expense_is_not_indemnity_or_economic_loss) ... ok\ntest_no_unsupported_case_inferences (__main__.EvidenceTests.test_no_unsupported_case_inferences) ... ok\ntest_published_count_and_totals (__main__.EvidenceTests.test_published_count_and_totals) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.325s\n\nOK\n",
+  "suite": "claims",
+  "command": [
+    "<python-runtime>\\python.exe",
+    "-B",
+    "verify.py"
+  ],
+  "script_sha256": "96dc7074ee098f38751eab1b73d422ede827eb13530c65fad97bae3a7e911e8f",
+  "historical_receipt_sha256": "4d248393c2555965608b020508e7cdbf19c047a18d5ba02433b1244c601186ca",
+  "historical_receipt_preserved": true,
+  "replayed": {
+    "source_url": "https://floir.com/docs-sf/default-source/property-and-casualty/medical-malpractice-closed-claim-database-and-rate-filing-annual-report/october-1-2024-medical-malpractice-report-%281%29.pdf?sfvrsn=949e7af6_3",
+    "retrieved_utc": "2026-11-25",
+    "sha256": "6a41b32bfb7f8c24b7fb0c448bb06c8a0555f3d5b99df7aa2e5d54fef203612f",
+    "bytes": 2119002,
+    "source_date": "2024-10-01",
+    "extraction": "pypdf, PDF zero-based pages 8 and 85; deterministic matching against source text",
+    "result": {
+      "cohort": "professional liability claims reported closed in 2023 as described in OIR medical malpractice report",
+      "claim_count": 3651,
+      "indemnity_paid": 1165204753,
+      "defense_counsel_lae": 238304372,
+      "other_lae": 46242150,
+      "economic_loss_incurred": 248168515,
+      "economic_loss_anticipated": 122236027,
+      "noneconomic_loss": 318319812,
+      "economic_loss_field_completeness": "not submitted on all claims",
+      "lawsuit_count": null,
+      "settlement_count": null,
+      "counsel_identity": null
+    },
+    "tests_run": 3,
+    "tests_passed": true,
+    "verification_utc": "2026-12-01T21:02:26.300332+00:00",
+    "limits": "Published aggregate report; no individual data, case, attorney, firm, litigation or settlement counts inferred. Economic-loss figures are incomplete; count is not a valid complete denominator for those amounts. The report labels the financial table all claims closed in 2023; do not generalize to all malpractice incidents or open claims.",
+    "reuse": "Public regulator report; no explicit data license verified. Preserve source attribution and verify reuse rights before redistribution."
+  }
+}

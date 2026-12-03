@@ -1,0 +1,945 @@
+{
+  "register": "LawFirm OS local taxonomy QA exception evidence",
+  "version": 1,
+  "date": "2026-11-25",
+  "path_basis": "task-2 workspace root; all local artifact paths are relative to that root",
+  "authority": "Research and QA. Owner roles are proposed routing functions, not a record of attorney approval.",
+  "entries": [
+    {
+      "id": "LF-EX-001",
+      "title": "Docket insurance label and actual representation",
+      "kind": "source misinterpretation",
+      "observed_on": "2026-11-25",
+      "question": "Find matters where insurer-retained counsel defended a premises claim.",
+      "observed": "GovInfo labels the nature of suit Insurance. Document 22 describes the premises-liability claim on PDF page 6 and the disposition on page 13.",
+      "required": "Use docket subject as an administrative observation. Require separate client and engagement evidence for representation.",
+      "disposition": "Unsupported role withheld",
+      "blast_radius": "Any search claiming experience from a docket subject or carrier mention.",
+      "residual": "Retaining party and involvement of a particular law firm remain unknown. No local copy of the opinion or the metadata HTML is archived. Reacquire the opinion and compare its recorded byte digest before relying on the same edition.",
+      "owner_role": "Practice reviewer and KM mapper",
+      "recheck": "Recheck on source recoding or change to role mapping.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/court-sources.json",
+          "pinpoint": "opinion_examples[0], case 4:22-cv-02458; compare metadata_url vs opinion URL",
+          "sha256": "3b8849ffa86c5c4475b03a12d686b9d388fdebc103890e700e5eda07355eea2b",
+          "bytes": 3918,
+          "text_anchor": "4:22-cv-02458"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/court/manifest.json",
+          "pinpoint": "checks premises_claim p.6 and dismissed_with_prejudice p.13; negative_control",
+          "sha256": "eb4ce82ea687df06d3a22978fb06ec8bfb137770701e27ef354a94aa5ca13432",
+          "bytes": 2631,
+          "text_anchor": "4:22-cv-02458"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/source-trace-check.md",
+          "pinpoint": "Independent provenance check on this specific exception; consult the matching LF-EX heading.",
+          "text_anchor": "LF-EX-001",
+          "sha256": "ff7856d1a17fe5f381130b722ca4071733d75fef165bb65ab12d517a146beb2b",
+          "bytes": 3796
+        }
+      ],
+      "upstream": [
+        {
+          "authority": "U.S. District Court for the Southern District of Texas via GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_22-cv-02458/pdf/USCOURTS-txsd-4_22-cv-02458-0.pdf",
+          "edition": "2023-07-05, docket 4:22-cv-02458, document 22",
+          "pinpoint": "PDF pages 6 and 13; package metadata has a different evidentiary role",
+          "accessed_on": "2026-11-25",
+          "retention": "PDF read in memory; hash retained in manifest.",
+          "raw_sha256": "a66c90ee368168ec79961d64b49a8fa51175bab97f11d857a04e0fe4df5feb17"
+        },
+        {
+          "authority": "U.S. Government Publishing Office, GovInfo case details",
+          "url": "https://www.govinfo.gov/app/details/USCOURTS-txsd-4_22-cv-02458/USCOURTS-txsd-4_22-cv-02458-0",
+          "edition": "No. 4:22-cv-02458, S.D. Tex., July 5, 2023, doc. 22",
+          "pinpoint": "Nature of Suit metadata field, reported as Insurance. The opinion itself supplies the claim and disposition.",
+          "accessed_on": "2026-11-25",
+          "retention": "Page URL and observed category are recorded in court-sources.json. HTML bytes were not retained."
+        }
+      ],
+      "access": "Public judicial record; local receipts retain selected metadata and hashes.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Open the GovInfo details and document 22 separately. Compare the PDF hash with court/manifest.json, then inspect PDF pp.6 and 13. Check which source, if any, actually names a retaining client.",
+      "provenance_note": "Distinct public sources supply different facts: the government metadata supplies the category and the judicial opinion supplies the premises claim and disposition. The local manifest is an extraction receipt."
+    },
+    {
+      "id": "LF-EX-002",
+      "title": "Pleading from another proceeding",
+      "kind": "evidence join",
+      "observed_on": "2026-11-25",
+      "question": "Did this firm defend this client's particular count?",
+      "observed": "Original role search returned actual-broker relying on other-pleading.",
+      "required": "Bind party, firm, engagement, proceeding and allegation to supporting documents. Keep a properly scoped opposing-authored pleading eligible.",
+      "disposition": "Fixed in opt-in verified candidate",
+      "blast_radius": "Role, side and assertion evidence in every practice and all consumers of the verified entry point.",
+      "residual": "Fabricated reviewer attestations can still produce a false result. Legacy mode is compatible and unverified.",
+      "owner_role": "Search engineer and evidence reviewer",
+      "recheck": "Rerun when scope fields, accepted evidence kinds or caller entry points change.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-candidate/BEFORE-REPRO.txt",
+          "pinpoint": "observed actual-broker -> other-pleading",
+          "sha256": "0d82cbd2ef4e132956c6b0e102bbade7631befbd21b66a444d567142922a7e86",
+          "bytes": 186,
+          "text_anchor": "other-pleading"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-review/REPORT.md",
+          "pinpoint": "F08 opposing-author control; F09/F11 attestation limitation",
+          "sha256": "9b09e96cbc259db465f64bc4367be685ecbb4310e38525caf48534e36050ee8b",
+          "bytes": 8450,
+          "text_anchor": "F08"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-candidate/REVIEW-CANDIDATE.md",
+          "pinpoint": "verified_search contract and FINAL-SUITE/FINAL-STRICT history",
+          "sha256": "ed9edb77a7a26a0db9dcc0fd0402a599fe5fc66082c2849215d5eaf3c6d8ed9e",
+          "bytes": 4323,
+          "text_anchor": "other-pleading"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-review/F08.json",
+          "pinpoint": "F08 legitimate opposing-authored evidence control, compare with F08 report.",
+          "sha256": "bea73276d8444d7d16fe66428ffe5ba82250dbcdb28d68955d9bb66809386d32",
+          "bytes": 17970,
+          "text_anchor": "other-pleading"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Use the in-memory other-pleading example from BEFORE-REPRO.txt. Compare it with verified F08 (opposing author) in the first candidate review; preserve both outputs.",
+      "provenance_note": "First-run local reproducer plus independently designed structured synthetic proof and adverse controls. No authentic counsel engagement is supplied."
+    },
+    {
+      "id": "LF-EX-003",
+      "title": "Process item mistaken for a document",
+      "kind": "facet defect",
+      "observed_on": "2026-11-25",
+      "question": "Does an OSHA inspection or administrative hearing prove a filing or an outcome?",
+      "observed": "The input puts inspection and administrative hearing in a documents list.",
+      "required": "Keep the original label, distinguish document/activity/mixed, and specify evidence required for each stronger assertion.",
+      "disposition": "Local generator fixed across all 53 family–item pairs",
+      "blast_radius": "All 22 noncourt families, exported fields and ordinal decoder.",
+      "residual": "Classification of an item does not prove the item exists for any particular matter.",
+      "owner_role": "Taxonomy steward",
+      "recheck": "When any source family item changes or new output consumer is added.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/courts/practice-noncourt.json",
+          "pinpoint": "family F03, documents: inspection and administrative hearing",
+          "sha256": "0e2f934107416fdce6585ef89708e8f0f12c4b5912160c238c32ad908c3bdea0",
+          "bytes": 28777,
+          "text_anchor": "inspection"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/engine/item-interpretations.json",
+          "pinpoint": "items with family_id F03 and F05",
+          "sha256": "e18c605ae562ac8ddb2341c966a76e1efa5c3dd07854561d13aaa9a2bd9af833",
+          "bytes": 12801,
+          "text_anchor": "inspection"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/engine/ITEM-INTERPRETATION-RECEIPT.md",
+          "pinpoint": "before/after and fail-closed new-item check",
+          "sha256": "bdf7675609a2362b39293716abeeb235a019e231f08034def5a2fb3c4d5b5bb4",
+          "bytes": 2014,
+          "text_anchor": "inspection"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "From task-2 run python -B -m unittest discover -s fmg-search-simulation/permutations/engine -q and inspect the F03/F05 family entries.",
+      "provenance_note": "Source is the locally curated family inventory. The interpretation map and before/after run document a field semantics change in the generator."
+    },
+    {
+      "id": "LF-EX-004",
+      "title": "Duplicate geographic ID inflates the count",
+      "kind": "identifier integrity",
+      "observed_on": "2026-11-25",
+      "question": "How many unique places match a filtered practice question?",
+      "observed": "Two incompatible locations used ID X and inflated the first filtered count.",
+      "required": "Reject duplicate IDs before returning any candidates. Keep genuine same-name places with distinct IDs.",
+      "disposition": "Input-loader correction independently replayed",
+      "blast_radius": "Location catalog, count, export and all search-space analyses.",
+      "residual": "A unique ID does not verify a source's legal authority.",
+      "owner_role": "Registry maintainer",
+      "recheck": "Any change of input adapter, snapshot or identifier namespace.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/independent/duplicate_control.csv",
+          "pinpoint": "two rows with location_id X",
+          "sha256": "bde424ad6c977105fbcecb64cdeb46538682368daa1ee137c90b51a8b68f8990",
+          "bytes": 186,
+          "text_anchor": "location_id"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/independent/report.md",
+          "pinpoint": "duplicate-ID original result and rerun",
+          "sha256": "16aee10ec3ec51e42c5498f34678d6bcd93aacd23919c447c675f4b522ec4e0c",
+          "bytes": 4347,
+          "text_anchor": "duplicate"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/engine/test_generate.py",
+          "pinpoint": "duplicate/cycle, missing parent and relationship tests",
+          "sha256": "9fd46b87c8b21293fb2059ccd6c8b5170807867eb47f32d5051d6b94aa579436",
+          "bytes": 6418,
+          "text_anchor": "duplicate"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Use the two X rows in duplicate_control.csv as the location input and compare the original and fixed count in independent/report.md. Rerun the engine suite specified under LF-EX-003.",
+      "provenance_note": "Independent reviewer supplied the duplicate input. The first output, corrected output and loader tests are local QA."
+    },
+    {
+      "id": "LF-EX-005",
+      "title": "Municipality crosses county boundaries",
+      "kind": "geography relationship",
+      "observed_on": "2026-11-25",
+      "question": "In which Florida county did a Fanning Springs incident occur?",
+      "observed": "Census places Fanning Springs city in both Gilchrist and Levy counties.",
+      "required": "Record both geographic intersections; the city name alone leaves incident county, hearing place and venue unresolved.",
+      "disposition": "Explicit same-vintage relationships retained",
+      "blast_radius": "County filters, local authority candidates and incident vs hearing vs office fields.",
+      "residual": "2020 boundaries are historical. A rule, court or venue assertion needs separate current authority.",
+      "owner_role": "Geography source steward",
+      "recheck": "When a Census release, dissolution, annexation or administrative boundary changes.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/geography/place_county.csv.gz",
+          "pinpoint": "place census2020:place:1221850, counties census2020:county:12041 and :12075",
+          "sha256": "795e653ac66a570bf974d4620b53f616f15d611973083f9b4c128130c38d7409",
+          "bytes": 158614
+        },
+        {
+          "path": "fmg-search-simulation/permutations/independent/place-county-check.md",
+          "pinpoint": "Fanning Springs ranks 23780 and 24815; Alachua control",
+          "sha256": "795b115c9d5cdee3218202eb81e8356c1bec84a1629a011d08d4354365ad0ac2",
+          "bytes": 2070,
+          "text_anchor": "Fanning Springs"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/geography/sources/national_place_by_county2020.txt.gz",
+          "pinpoint": "2020 Census place-by-county source; filter Florida Fanning Springs and retain both counties. SHA below identifies locally compressed bytes.",
+          "sha256": "3bd7cad27926c33cf13bb008e51cbea5be2d63bfc556f818c39773a1821c704d",
+          "bytes": 493176
+        },
+        {
+          "path": "fmg-search-simulation/permutations/geography/manifest.json",
+          "pinpoint": "Source entry for national_place_by_county2020.txt; original uncompressed download URL and SHA-256.",
+          "text_anchor": "national_place_by_county2020.txt",
+          "sha256": "b1130034604881741c9b723d21c5591a95a1885e7646b7525797f049da86bb17",
+          "bytes": 7520
+        }
+      ],
+      "upstream": [
+        {
+          "authority": "U.S. Census Bureau",
+          "url": "https://www2.census.gov/geo/docs/reference/codes2020/national_place_by_county2020.txt",
+          "edition": "2020 Census ANSI, national place-by-county table",
+          "pinpoint": "Florida place code 21850, Gilchrist 041 and Levy 075",
+          "accessed_on": "2026-11-25",
+          "retention": "Locally compressed copy of the original text. geography/manifest.json records the digest for the uncompressed download."
+        }
+      ],
+      "access": "Public Census geography and synthetic search examples.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Use the saved upstream 2020 table and derived place_county.csv.gz. Compare the two Florida Fanning Springs parent IDs and the single-county control in place-county-check.md.",
+      "provenance_note": "Primary source is the Census Bureau place-by-county table. Compare the derived geography against the raw table of the same vintage."
+    },
+    {
+      "id": "LF-EX-006",
+      "title": "Aggregate defense expense misread as a case label",
+      "kind": "denominator and unit",
+      "observed_on": "2026-11-25",
+      "question": "Does a closed claim establish a lawsuit or panel-counsel assignment?",
+      "observed": "OIR reports 3,651 closed claims and separate indemnity and defense-counsel expense totals for the reporting cohort.",
+      "required": "Preserve period, population, units and missingness. Withhold individual case and counsel labels.",
+      "disposition": "Unsupported case-level inference withheld",
+      "blast_radius": "Aggregate regulator, enforcement and safety datasets used as test sources.",
+      "residual": "The data cannot identify a counsel engagement or establish that every reported claim reached litigation. On PDF p.86 the narrative refers to settled claims while the table says closed. Economic and noneconomic loss fields are incomplete.",
+      "owner_role": "Research data steward",
+      "recheck": "When report year, definition of closed claim or reporting requirements change.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/claims/fl-oir-2024-report.pdf",
+          "pinpoint": "PDF pages 9 and 86; 2023 closed claims and financial fields",
+          "sha256": "6a41b32bfb7f8c24b7fb0c448bb06c8a0555f3d5b99df7aa2e5d54fef203612f",
+          "bytes": 2119002
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/claims/verify.py",
+          "pinpoint": "extract(); verify count on p9, financial fields and missingness on p86",
+          "sha256": "96dc7074ee098f38751eab1b73d422ede827eb13530c65fad97bae3a7e911e8f",
+          "bytes": 4273,
+          "text_anchor": "LAE Paid to Defense Counsel"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/claims/RECEIPT.md",
+          "pinpoint": "SHA-256 and original download and test outcomes",
+          "sha256": "eb96ad2d0326c32377a6587d40c9a346d1f2b47881141724da30f3c55b74a0d5",
+          "bytes": 1018,
+          "text_anchor": "3,651"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/source-trace-check.md",
+          "pinpoint": "Independent provenance check on this specific exception; consult the matching LF-EX heading.",
+          "text_anchor": "LF-EX-006",
+          "sha256": "ff7856d1a17fe5f381130b722ca4071733d75fef165bb65ab12d517a146beb2b",
+          "bytes": 3796
+        }
+      ],
+      "upstream": [
+        {
+          "authority": "Florida Office of Insurance Regulation",
+          "url": "https://floir.com/docs-sf/default-source/property-and-casualty/medical-malpractice-closed-claim-database-and-rate-filing-annual-report/october-1-2024-medical-malpractice-report-%281%29.pdf?sfvrsn=949e7af6_3",
+          "edition": "Medical malpractice report dated 2024-10-01, claims closed in 2023",
+          "pinpoint": "PDF pp. 9 and 86; defense-counsel LAE and incomplete loss fields",
+          "accessed_on": "2026-11-25",
+          "retention": "Public regulator PDF stored locally; redistribution rights not separately established.",
+          "raw_sha256": "6a41b32bfb7f8c24b7fb0c448bb06c8a0555f3d5b99df7aa2e5d54fef203612f",
+          "local_snapshot_path": "fmg-search-simulation/permutations/public-qa/claims/fl-oir-2024-report.pdf"
+        }
+      ],
+      "access": "Public aggregate only. No identification or linkage of claimants.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "From the claims directory run python -B -m unittest verify.EvidenceTests -v. Read the original PDF at pp.9 and 86, including the missingness note.",
+      "provenance_note": "The regulator PDF is the original retained source. The extraction and independent page inspection are separate QA artifacts."
+    },
+    {
+      "id": "LF-EX-007",
+      "title": "Signed agreement and settlement conflated in gold key",
+      "kind": "evaluation ambiguity",
+      "observed_on": "2026-11-25",
+      "question": "Which matters have explicit evidence of a signed settlement agreement?",
+      "observed": "The first locked Q20 included G06 without explicit signature evidence. G11 mentions a signed agreement after mediation without naming its legal effect.",
+      "required": "Preserve first key and score. Distinguish signature, instrument type, settlement and final disposition.",
+      "disposition": "Original key preserved; interpretation qualified",
+      "blast_radius": "Document event classification, training labels, settlement/disposition searches.",
+      "residual": "G11 remains conditional on a contextual interpretation. Fresh records are necessary for an independent retest.",
+      "owner_role": "Independent test adjudicator",
+      "recheck": "When signature, settlement or disposition rules or the source fixture change.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/independent/challenge.md",
+          "pinpoint": "records G01, G06 and G11; query Q20",
+          "sha256": "7fe2087e2d4a085783636deb0690b38f4ea10bfdfe3211500b409cf059f43397",
+          "bytes": 5590,
+          "text_anchor": "Q20"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/independent/key.md",
+          "pinpoint": "original locked Q20",
+          "sha256": "06ca0333a9c5c14338f8e96cbfbb806b07ccfde29952cdb878d5596bc9a187e3",
+          "bytes": 2834,
+          "text_anchor": "Q20"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/independent/report.md",
+          "pinpoint": "first locked result, signature issue and qualification for G11",
+          "sha256": "16aee10ec3ec51e42c5498f34678d6bcd93aacd23919c447c675f4b522ec4e0c",
+          "bytes": 4347,
+          "text_anchor": "Q20"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Compare G06, G11 and G01 against the signature condition in the original Q20 key and independent report. Score the first key separately from any revised interpretation.",
+      "provenance_note": "Origin is a held-out synthetic challenge and locked model-authored key. The later reviewer qualification is retained separately from the original."
+    },
+    {
+      "id": "LF-EX-008",
+      "title": "SALI court name mistaken for a county identifier",
+      "kind": "crosswalk type mismatch",
+      "observed_on": "2026-11-25",
+      "question": "Is the Florida circuit court named for Broward County itself the county geography?",
+      "observed": "A shared name connects a court label to a geography in ordinary text and can look like exact equivalence.",
+      "required": "Preserve the court IRI, geographic identifier and versioned relationship separately. Inspect asserted parent and sense.",
+      "disposition": "Candidate mapping review; exact equivalence withheld",
+      "blast_radius": "Court, contact address, agency, location and venue fields.",
+      "residual": "The screened strings are not a current directory or an attorney-approved equivalence.",
+      "owner_role": "Ontology steward",
+      "recheck": "When SALI, Census or official local court structure changes.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/sali/ROLE-EXAMPLES.md",
+          "pinpoint": "example 1; court RDUw6Gmues6LVh20PiP901W and asserted parent R3Q1HDu5jO8nvhdbr2Uj0c",
+          "sha256": "1e0a1bcde5b49a1424e27371b34662807c3edf6ac3f6d757ef0da5656402bbab",
+          "bytes": 2813,
+          "text_anchor": "RDUw6Gmues6LVh20PiP901W"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/sali/crosswalk.json",
+          "pinpoint": "source_concept Broward County court; compare county in a contact address",
+          "sha256": "36a74f7ec9f22b680af2d935e9b99da23c07545f1aff8dc41616d6361bd1efc8",
+          "bytes": 8538,
+          "text_anchor": "RDUw6Gmues6LVh20PiP901W"
+        },
+        {
+          "path": "sali-v2.0.0-LMSS.owl",
+          "pinpoint": "named class http://lmss.sali.org/RDUw6Gmues6LVh20PiP901W",
+          "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+          "bytes": 5985457,
+          "text_anchor": "RDUw6Gmues6LVh20PiP901W"
+        }
+      ],
+      "upstream": [
+        {
+          "authority": "SALI Alliance",
+          "url": "https://github.com/sali-legal/LMSS/releases/tag/v2.0.0",
+          "edition": "LMSS v2.0.0 release OWL",
+          "pinpoint": "rdfs:subClassOf on the named Florida court IRI",
+          "accessed_on": "2026-11-25",
+          "retention": "Local pinned release. License differences among distributions remain documented.",
+          "raw_sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+          "local_snapshot_path": "sali-v2.0.0-LMSS.owl"
+        }
+      ],
+      "access": "Published standard. External redistribution requires checking the applicable distribution license.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "From task-2 run python -B fmg-search-simulation/permutations/sali/extract.py \"Florida Circuit Court - Broward\" \"Contact County\". Compare the named IRI and its asserted parent in the pinned OWL.",
+      "provenance_note": "SALI OWL v2.0.0 is the external vocabulary source. The project role examples and crosswalk are candidate interpretations."
+    },
+    {
+      "id": "LF-EX-009",
+      "title": "Aggregate statistics are too coarse for a source-fit question",
+      "kind": "research source selection",
+      "observed_on": "2026-11-25",
+      "question": "Find merits-stage amicus briefing before the Supreme Court following a circuit split.",
+      "observed": "Court workload tables indicate volume; they cannot identify filed briefs for a particular case.",
+      "required": "Check a docket and brief cover for filings and signers, then consult independent authority for the split.",
+      "disposition": "Alternate primary source opened; partial source fit",
+      "blast_radius": "Any search requesting counsel, filing, role or stage from aggregates.",
+      "residual": "Circuit split and FMG engagement remain unproven by these docket entries.",
+      "owner_role": "Public-source research reviewer",
+      "recheck": "On adding a stronger source or a new version of the scenario.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/practice-sources/second-pass.json",
+          "pinpoint": "rows, query_id qef5af30, docket 22-451",
+          "sha256": "c822031fa30a7dc0eccaf28cd32bf36a5272e85ab1d1d0fffee7be0b5fd51236",
+          "bytes": 9266,
+          "text_anchor": "qef5af30"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/practice-sources/part-a.json",
+          "pinpoint": "Appellate Advocacy, unusual search",
+          "sha256": "a2fdf5944cadf873f3949c8cac2ebfb27160a7b1af7fbd4e2f9767a7a086afc0",
+          "bytes": 45825,
+          "text_anchor": "qef5af30"
+        }
+      ],
+      "upstream": [
+        {
+          "authority": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/22-451.html",
+          "edition": "Docket 22-451, 2023 merits stage",
+          "pinpoint": "2023-05-01 grant; July/September 2023 amicus filings",
+          "accessed_on": "2026-11-25",
+          "retention": "Web-read docket. No immutable copy of docket HTML was captured."
+        }
+      ],
+      "access": "Public judicial docket; research observations only.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Open question qef5af30 and compare the original source-fit observation with Supreme Court docket 22-451 and the dated amicus entries. Test the circuit-split condition separately.",
+      "provenance_note": "The original synthetic question and first source-fit review are distinct from the alternate public court docket. The second review documents which part of the question remained unresolved."
+    },
+    {
+      "id": "LF-EX-010",
+      "title": "Time of evidence conflated with time of experience",
+      "kind": "temporal defect",
+      "observed_on": "2026-11-25",
+      "question": "What was known about a defense assignment on February 1 before its later termination?",
+      "observed": "In the first strict candidate, a later termination or later dispute suppressed an earlier supported match.",
+      "required": "Evaluate effective dates and evidence known-by dates independently. Require evidence valid in both dimensions.",
+      "disposition": "Repaired in strict candidate and independently replayed",
+      "blast_radius": "All dated roles, claim assertions and proof attestations.",
+      "residual": "Historical records that lack versioned attestations must remain unresolved.",
+      "owner_role": "Search engineer and evidence reviewer",
+      "recheck": "When status, attestation versioning, or retrospective query behavior changes.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-review/CHALLENGE.md",
+          "pinpoint": "F06past closed-later and F12 knowledge-bound checks",
+          "sha256": "d6e2f0b203d4a6299ecce1b8228661f2a739df74421895c02f59ce72589ffaef",
+          "bytes": 6804,
+          "text_anchor": "F12"
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-review/REPORT.md",
+          "pinpoint": "temporal false negatives, adverse ended-and-known control and final retest",
+          "sha256": "9b09e96cbc259db465f64bc4367be685ecbb4310e38525caf48534e36050ee8b",
+          "bytes": 8450,
+          "text_anchor": "F12"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "Compare candidate and patched F06past and F12 results from the independent fix-review. Inspect the two distinct times and the adverse ended-and-known control.",
+      "provenance_note": "Independent reviewer produced the scoped synthetic F06/F12 inputs and recorded successive candidate outputs. These probes test temporal behavior only."
+    },
+    {
+      "id": "LF-EX-011",
+      "title": "Concluded engagement lost in active-only search",
+      "kind": "query intent",
+      "observed_on": "2026-11-25",
+      "question": "Has the firm ever defended this claim during a particular period, including closed work?",
+      "observed": "A present-day active-only lookup omitted past experience that had valid overlapping records earlier.",
+      "required": "Use a bounded experience window, a knowledge cutoff and a separately proved completed-state anchor when requested.",
+      "disposition": "Implemented in local experience candidate; see current comparison",
+      "blast_radius": "Experience vs current caseload, role proofs, entity/date joins.",
+      "residual": "Gap or missing contemporaneous evidence cannot be filled from memory or an office address.",
+      "owner_role": "Search engineer; practice reviewer for real evidence",
+      "recheck": "When window boundaries, end evidence or query interpretation changes.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/experience-search/review/comparison-lock.md",
+          "pinpoint": "preregistered historical comparison",
+          "sha256": "4d994a2e1db9e729528e78d47dd15e9646543db0e4cfe05f1f6010c5b654a12f",
+          "bytes": 1516
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/results.md",
+          "pinpoint": "old closed endpoint vs new historical example; earlier old-date result is a control",
+          "sha256": "0171baffa1ce0ef5ebdbcd2a8e64a0c40e30a5c0176b6a0b61d076a1973afa02",
+          "bytes": 2619
+        },
+        {
+          "path": "fmg-search-simulation/permutations/public-qa/fix-candidate/REVIEW-CANDIDATE.md",
+          "pinpoint": "prior active-only limitation",
+          "sha256": "ed9edb77a7a26a0db9dcc0fd0402a599fe5fc66082c2849215d5eaf3c6d8ed9e",
+          "bytes": 4323,
+          "text_anchor": "concluded"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/native-input.json",
+          "pinpoint": "Native source. Nine fictional engagements, including the claim the client asserted in N02 and concluded work. Inspect claims, dated status and original source descriptions.",
+          "sha256": "a92b9e3fae1e88c1da11d46fe608d7532a8e4b1e588422682d9ceb890e45f762",
+          "bytes": 56017
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/evaluation/native-results.json",
+          "pinpoint": "Frozen outputs per query, input and code hashes. Verify reversible decoding of eng-N02, then compare O1 and X1 for direction. Different windows prevent a direct accuracy comparison.",
+          "sha256": "76f330bcb7e55f660447ef2fb74e4a54dff76950d637933ae9364ad02c071ca9",
+          "bytes": 28080
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/REPORT.md",
+          "pinpoint": "Independent two-API replay, first-locked key and semantic limits.",
+          "text_anchor": "O1",
+          "sha256": "9bd46f52cccafd72b52384497a7535a44b6af8a4b3180628909e69e69cbf5dd0",
+          "bytes": 3452
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "From task-2 run python -B -m unittest discover -s fmg-search-simulation/experience-search/review -p test_independent.py -v. Compare the active-at-earlier-date control and completed-as-of-later-date claim in results.md.",
+      "provenance_note": "Developer and independent reviewer reproduced the limit on structured records. A separate preregistered native sample tests completed work using stated fictional source kinds."
+    },
+    {
+      "id": "LF-EX-012",
+      "title": "Counterclaim and original defense collapse to one side",
+      "kind": "query intent and representation",
+      "observed_on": "2026-11-25",
+      "question": "Who defended the original allegation when the client also asserted a counterclaim?",
+      "observed": "A single proceeding-side condition can suppress a party with both roles or misattribute the client’s own count.",
+      "required": "Use the directed count, represented party, proceeding, claimant, respondent, role and evidence IDs for every match.",
+      "disposition": "Implemented in local experience candidate; see current comparison",
+      "blast_radius": "Original claims, counterclaims, co-clients and opposing counsel roles.",
+      "residual": "Appeals, crossclaims, third-party practice and unreviewed documents need their own policy and evidence.",
+      "owner_role": "Practice reviewer and search engineer",
+      "recheck": "When admitting new claim kinds or sources of direction.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/experience-search/review/comparison-lock.md",
+          "pinpoint": "dual-role comparison predictions",
+          "sha256": "4d994a2e1db9e729528e78d47dd15e9646543db0e4cfe05f1f6010c5b654a12f",
+          "bytes": 1516,
+          "text_anchor": "counterclaim"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/results.md",
+          "pinpoint": "dual-role original, defended counterclaim, asserted-only negative",
+          "sha256": "0171baffa1ce0ef5ebdbcd2a8e64a0c40e30a5c0176b6a0b61d076a1973afa02",
+          "bytes": 2619,
+          "text_anchor": "counterclaim"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/preregistered.md",
+          "pinpoint": "direction and co-client scope controls",
+          "sha256": "c967dc3d9933786088868bcfca4534003b160e7fe9b10f382d0a798499327438",
+          "bytes": 3847,
+          "text_anchor": "counterclaim"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/native-input.json",
+          "pinpoint": "Native source. Nine fictional engagements, including the claim the client asserted in N02 and concluded work. Inspect claims, dated status and original source descriptions.",
+          "sha256": "a92b9e3fae1e88c1da11d46fe608d7532a8e4b1e588422682d9ceb890e45f762",
+          "bytes": 56017,
+          "text_anchor": "counterclaim"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/evaluation/native-results.json",
+          "pinpoint": "Frozen outputs per query, input and code hashes. Verify reversible decoding of eng-N02, then compare O1 and X1 for direction. Different windows prevent a direct accuracy comparison.",
+          "sha256": "76f330bcb7e55f660447ef2fb74e4a54dff76950d637933ae9364ad02c071ca9",
+          "bytes": 28080,
+          "text_anchor": "counterclaim"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/REPORT.md",
+          "pinpoint": "Independent two-API replay, first-locked key and semantic limits.",
+          "text_anchor": "O1",
+          "sha256": "9bd46f52cccafd72b52384497a7535a44b6af8a4b3180628909e69e69cbf5dd0",
+          "bytes": 3452
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "From the experience-search candidate run python -B -m unittest optional_depth.test_experience_search -v. Compare the defended original and asserted counterclaim; see independent comparison and native O1/X1 limits.",
+      "provenance_note": "The same-input development comparison and independently locked native cohort serve different purposes. Review the direction of the sourced claim and note the deliberate synthetic misattestation."
+    },
+    {
+      "id": "LF-EX-013",
+      "title": "Generic engagement record cannot be promoted to verified evidence",
+      "kind": "input coverage",
+      "observed_on": "2026-11-25",
+      "question": "Can both strict engines answer the sealed generic challenge as supplied?",
+      "observed": "The generic input has engagement-record and lacks typed source/authentication information required by the native schema.",
+      "required": "Report unavailable and distinguish fixture-only diagnostic methods. Use literal supported source types in a separate native benchmark.",
+      "disposition": "Documented compatibility boundary",
+      "blast_radius": "Ingest adapters, exchange formats, model extraction, comparisons between systems.",
+      "residual": "A generic record could contain good evidence; its label alone cannot prove it is an engagement letter or confirmation. The neutral input has a different top-level schema. A typed source is a reviewed representation of evidence, not authentication of a real document.",
+      "owner_role": "Adapter maintainer and evidence reviewer",
+      "recheck": "When a new reviewed source type is proposed or an original record becomes available.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/experience-search/blind/input.json",
+          "pinpoint": "records[0].evidence entry L01 kind engagement-record",
+          "sha256": "2bca7a11bd3d1c4d3803f527518c6abcf0b52a71953f733afe3108a5df764821",
+          "bytes": 41228,
+          "text_anchor": "engagement-record"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind/SPEC.md",
+          "pinpoint": "closed-world fixture meaning; independently declared facts",
+          "sha256": "0f9a99cb828582e75f9374a7baa7b69e03dbf2b05f6a986d6d1535404e47cda8",
+          "bytes": 2572
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/evaluation/capability-receipt.json",
+          "pinpoint": "example unchanged vs same example with generic source kind",
+          "sha256": "8aef2d5a55c1ffbda9b986f2a587136dcffcfb1077c9bd9603b7e036c0190361",
+          "bytes": 1796,
+          "text_anchor": "engagement-record"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/replay_source_boundaries.py",
+          "pinpoint": "Public CLI replay; unmodified inputs, isolated evidence-kind mutation, and future-only window.",
+          "text_anchor": "window_after_known_by",
+          "sha256": "dd48978dff8ff0bc1b036f43631768d90d6648dd6005561af933d021c67974da",
+          "bytes": 2681
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/source-boundary-results.json",
+          "pinpoint": "Final snapshot input/code hashes, exit status and exact output for each of the four paired/control invocations.",
+          "text_anchor": "native_example_with_L01_kind_only",
+          "sha256": "01966df20459db0a1f662a8aa9ade69b52dbeed7f611dd3b76d29286460d7106",
+          "bytes": 3504
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/source-trace-check.md",
+          "pinpoint": "Independent provenance check on this specific exception; consult the matching LF-EX heading.",
+          "text_anchor": "LF-EX-013",
+          "sha256": "ff7856d1a17fe5f381130b722ca4071733d75fef165bb65ab12d517a146beb2b",
+          "bytes": 3796
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "provenance_note": "The neutral input originates with the blind reviewer. The earlier capability receipt varies a separate development example. The final replay tests the untouched neutral packet and the transfer of L01.kind alone into the frozen native example. Only the single-field control isolates the type rejection.",
+      "replay": "From task-2 run python -B fmg-search-simulation/experience-search/review/replay_source_boundaries.py. Inspect unaltered_neutral and native_example_with_L01_kind_only separately."
+    },
+    {
+      "id": "LF-EX-014",
+      "title": "Projected future work returned as historical experience",
+      "kind": "temporal defect",
+      "observed_on": "2026-11-25",
+      "question": "Can a lookup known by February 2026 return a 2030 experience date?",
+      "observed": "The intermediate candidate returned claim-1 with witness_date 2030-06-01 using actual-letter and actual-pleading known by 2026-02-01.",
+      "required": "Never claim experience after the search's knowledge horizon. Keep supported dates in a straddling window and test future-only windows.",
+      "disposition": "Fixed in the frozen local candidate; public CLI replay passes.",
+      "blast_radius": "Prior experience and active/completed status time filters.",
+      "residual": "The first failure receipt is a selected transcription from a running development copy without an immutable code digest. Its input path is relative to experience-search. Only the final revision can be replayed byte for byte from retained code and synthetic inputs.",
+      "owner_role": "Search engineer",
+      "recheck": "When witness generation, status anchors or cutoff comparisons change.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/experience-search/review/future-window-first-run.json",
+          "pinpoint": "exact example mutation, expected/observed result, source IDs and limit",
+          "sha256": "5b9c2d13970a460780524848f3dc8ff15256fd133417cf52e47e975f2e9ff2e2",
+          "bytes": 966,
+          "text_anchor": "2030-06-01"
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/replay_source_boundaries.py",
+          "pinpoint": "Public CLI replay; unmodified inputs, isolated evidence-kind mutation, and future-only window.",
+          "text_anchor": "window_after_known_by",
+          "sha256": "dd48978dff8ff0bc1b036f43631768d90d6648dd6005561af933d021c67974da",
+          "bytes": 2681
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/source-boundary-results.json",
+          "pinpoint": "Final snapshot input/code hashes, exit status and exact output for each of the four paired/control invocations.",
+          "text_anchor": "native_example_with_L01_kind_only",
+          "sha256": "01966df20459db0a1f662a8aa9ade69b52dbeed7f611dd3b76d29286460d7106",
+          "bytes": 3504
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/review/source-trace-check.md",
+          "pinpoint": "Independent provenance check on this specific exception; consult the matching LF-EX heading.",
+          "text_anchor": "LF-EX-014",
+          "sha256": "ff7856d1a17fe5f381130b722ca4071733d75fef165bb65ab12d517a146beb2b",
+          "bytes": 3796
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/candidate/optional_depth/experience.example.json",
+          "pinpoint": "Final version of the input file; mutate only the example query as recorded in replay_source_boundaries.py.",
+          "text_anchor": "\"completed-example\"",
+          "sha256": "97e2f44b3fb72fc5d8ca93395879d3200fedb8c3f2ddb3df23d18ee2d1f3b15a",
+          "bytes": 24682
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/candidate/EXPERIENCE-TESTS.txt",
+          "pinpoint": "Future-only and straddling-window regression tests, plus independently anchored status.",
+          "text_anchor": "test_future_only_window_cannot_be_experience",
+          "sha256": "50f7e3fa4588ac4b5e0e8893bcbfc444fb53174e24d426a791ef68bb13178a1f",
+          "bytes": 3366
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/candidate/CANDIDATE-SHA256.txt",
+          "pinpoint": "Final implementation and schema identified by digest.",
+          "text_anchor": "experience_search.py",
+          "sha256": "3ec162f85c2901386a7f6812c913ceec338ff4f2a6e10d5b002531f1378b5ff7",
+          "bytes": 422
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic local testing material. No client files.",
+      "human_approval": "No legal or canonical promotion recorded.",
+      "replay": "From task-2 run python -B fmg-search-simulation/experience-search/review/replay_source_boundaries.py. Inspect window_after_known_by and compare with the original selected transcription. Rerun the straddling-window control in the candidate regression suite.",
+      "provenance_note": "Parent QA observed and transcribed the intermediate failure. An independent source reviewer identified the missing intermediate hash. The final CLI replay uses frozen input and code hashes."
+    },
+    {
+      "id": "LF-EX-015",
+      "title": "Appellee label cannot establish trial defense",
+      "kind": "unsupported role",
+      "observed_on": "2026-11-25",
+      "question": "Find appellate experience defending the underlying allegation.",
+      "observed": "R8-appeal returned no verified defense match when the supplied role was appellee.",
+      "required": "Keep appellate posture separate from the claim, the stage and the client represented at that stage.",
+      "disposition": "Open practice-policy question; default abstention retained.",
+      "blast_radius": "Any cross-stage experience query that carries an underlying claim or represented side into an appeal.",
+      "residual": "A party can change counsel or posture between stages. Evidence linking the proceedings and representation remains necessary.",
+      "owner_role": "Appellate practice and KM reviewers",
+      "recheck": "Recheck when a reviewed trial-to-appeal relationship is added. Include party substitutions and cross-appeals.",
+      "artifacts": [
+        {
+          "path": "km-depth3-review-claude/fixtures/expected-before-run.json",
+          "pinpoint": "First-locked role expectations and scenario; find R8 or its fixture prefix.",
+          "sha256": "6c962fb163768239c6ccbcb5a7137d05e6bb2fe8ff9d87c05196b1139ca79198",
+          "bytes": 7611,
+          "text_anchor": "R8-appeal"
+        },
+        {
+          "path": "km-depth3-review-claude/fixtures/fresh-role-packets.json",
+          "pinpoint": "Original synthetic bundles and query values; find R8 or its fixture prefix.",
+          "sha256": "a715f1360f74558455d642951fd1e5e72b6fb386e718426044c69ae5b15f5f60",
+          "bytes": 78915,
+          "text_anchor": "\"r8\""
+        },
+        {
+          "path": "km-depth3-review-claude/results/fresh-results.json",
+          "pinpoint": "First returned results; find R8 or its fixture prefix.",
+          "sha256": "9bafa1ea30eee97ba5e8f70f53666d15f80221dc2269ab939a9cfba0a02c9286",
+          "bytes": 7194
+        },
+        {
+          "path": "fmg-search-simulation/claude-replay/VERDICT.md",
+          "pinpoint": "Independent reproduction and recommended scope; find R8 or its fixture prefix.",
+          "sha256": "a2ed36eaa8885edd523c343a20fd765d88d371f77c558655d6e0d022e362050f",
+          "bytes": 4745,
+          "text_anchor": "R8"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic QA source; no client or case files.",
+      "human_approval": "Proposed for review. No attorney or firm policy decision recorded.",
+      "provenance_note": "Original input, expectations and first output come from the user-supplied Claude depth.3 review. Codex separately ran the supplied fixtures against the copied revision. These are synthetic judgments.",
+      "replay": "From fmg-search-simulation/claude-replay/slice run python -B ../review/scripts/run_fresh.py . and compare the named record to the preserved first-run output."
+    },
+    {
+      "id": "LF-EX-016",
+      "title": "Owner-operators and dual transportation capacities",
+      "kind": "entity type and scope",
+      "observed_on": "2026-11-25",
+      "question": "Can this client have supported motor-carrier and broker roles on the same matter, or act as an individual?",
+      "observed": "R10 rejected a person in the organization subtype pathway. R4d accepted two affirmed subtype rows. R3c also showed whole-packet rejection for an invalid payer row.",
+      "required": "Separate entity type from capacity on a particular engagement and claim. Preserve valid rows without silently treating another party or payer as the client.",
+      "disposition": "Open transport-policy and input-contract decisions.",
+      "blast_radius": "Transportation searches involving sole proprietors, dual-capacity businesses or mixed valid and invalid inputs.",
+      "residual": "Neither fixture establishes how an actual client acted, or whether FMG prefers atomic rejection. Review both positive and adverse records before a shared schema change.",
+      "owner_role": "Transportation practice reviewer and ingestion owner",
+      "recheck": "Recheck when individual client subtype handling, capacity conflict rules or packet rejection changes.",
+      "artifacts": [
+        {
+          "path": "km-depth3-review-claude/fixtures/expected-before-run.json",
+          "pinpoint": "First-locked role expectations and scenario; find R10 or its fixture prefix.",
+          "sha256": "6c962fb163768239c6ccbcb5a7137d05e6bb2fe8ff9d87c05196b1139ca79198",
+          "bytes": 7611,
+          "text_anchor": "R10-person-carrier"
+        },
+        {
+          "path": "km-depth3-review-claude/fixtures/fresh-role-packets.json",
+          "pinpoint": "Original synthetic bundles and query values; find R10 or its fixture prefix.",
+          "sha256": "a715f1360f74558455d642951fd1e5e72b6fb386e718426044c69ae5b15f5f60",
+          "bytes": 78915,
+          "text_anchor": "\"r10\""
+        },
+        {
+          "path": "km-depth3-review-claude/results/fresh-results.json",
+          "pinpoint": "First returned results; find R10 or its fixture prefix.",
+          "sha256": "9bafa1ea30eee97ba5e8f70f53666d15f80221dc2269ab939a9cfba0a02c9286",
+          "bytes": 7194
+        },
+        {
+          "path": "fmg-search-simulation/claude-replay/VERDICT.md",
+          "pinpoint": "Independent reproduction and recommended scope; find R10 or its fixture prefix.",
+          "sha256": "a2ed36eaa8885edd523c343a20fd765d88d371f77c558655d6e0d022e362050f",
+          "bytes": 4745,
+          "text_anchor": "R4d"
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic QA source; no client or case files.",
+      "human_approval": "Proposed for review. No attorney or firm policy decision recorded.",
+      "provenance_note": "Original input, expectations and first output come from the user-supplied Claude depth.3 review. Codex separately ran the supplied fixtures against the copied revision. These are synthetic judgments.",
+      "replay": "From fmg-search-simulation/claude-replay/slice run python -B ../review/scripts/run_fresh.py . and compare the named record to the preserved first-run output."
+    },
+    {
+      "id": "LF-EX-017",
+      "title": "A broad issue tag cannot supply a narrower allegation",
+      "kind": "retrieval contract",
+      "observed_on": "2026-11-25",
+      "question": "Find verified defense against a specific allegation when a related broader issue is all that was tagged.",
+      "observed": "R7a returned an empty set on the broader query. Fresh term cases also showed missed narrow results from broad-only tagging and false candidates from wrong tags.",
+      "required": "Distinguish an evidence-backed allegation search from ancestor or related-term discovery. Report “possibly relevant” separately where the evidence supports only a broad tag.",
+      "disposition": "Known coverage limit. KM wording and retrieval policy remain subject to review.",
+      "blast_radius": "Any feature using hierarchy expansion or a projected coarse baseline to estimate search gain.",
+      "residual": "The supplied tags were explicit inputs. These cases do not measure how a model labels raw text or prove the quality of ancestor projection.",
+      "owner_role": "KM vocabulary reviewer and search relevance owner",
+      "recheck": "Recheck when the ancestor-expansion, UI semantics, labeling guidance or comparison baseline changes.",
+      "artifacts": [
+        {
+          "path": "km-depth3-review-claude/fixtures/expected-before-run.json",
+          "pinpoint": "First-locked role expectations and scenario; find R7a or its fixture prefix.",
+          "sha256": "6c962fb163768239c6ccbcb5a7137d05e6bb2fe8ff9d87c05196b1139ca79198",
+          "bytes": 7611,
+          "text_anchor": "R7a-broad-query-issue"
+        },
+        {
+          "path": "km-depth3-review-claude/fixtures/fresh-role-packets.json",
+          "pinpoint": "Original synthetic bundles and query values; find R7a or its fixture prefix.",
+          "sha256": "a715f1360f74558455d642951fd1e5e72b6fb386e718426044c69ae5b15f5f60",
+          "bytes": 78915
+        },
+        {
+          "path": "km-depth3-review-claude/results/fresh-results.json",
+          "pinpoint": "First returned results; find R7a or its fixture prefix.",
+          "sha256": "9bafa1ea30eee97ba5e8f70f53666d15f80221dc2269ab939a9cfba0a02c9286",
+          "bytes": 7194
+        },
+        {
+          "path": "fmg-search-simulation/claude-replay/VERDICT.md",
+          "pinpoint": "Independent reproduction and recommended scope; find R7a or its fixture prefix.",
+          "sha256": "a2ed36eaa8885edd523c343a20fd765d88d371f77c558655d6e0d022e362050f",
+          "bytes": 4745,
+          "text_anchor": "R7a"
+        },
+        {
+          "path": "km-depth3-review-claude/fixtures/fresh-term-cases.json",
+          "pinpoint": "Compare r-loader-mislabel with r-dispatch-broad.",
+          "text_anchor": "r-dispatch-broad",
+          "sha256": "5b9b0ec2669d8b2354c8f2be6618ac4fd4e70d4423053590d6d0159c5315c8b1",
+          "bytes": 4427
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic QA source; no client or case files.",
+      "human_approval": "Proposed for review. No attorney or firm policy decision recorded.",
+      "provenance_note": "Original input, expectations and first output come from the user-supplied Claude depth.3 review. Codex separately ran the supplied fixtures against the copied revision. These are synthetic judgments.",
+      "replay": "From fmg-search-simulation/claude-replay/slice run python -B ../review/scripts/run_fresh.py . and compare the named record to the preserved first-run output."
+    },
+    {
+      "id": "LF-EX-018",
+      "title": "Falsely attested claim direction can survive structural proof",
+      "kind": "attestation reliability",
+      "observed_on": "2026-11-25",
+      "question": "Did this firm defend the client against the issue in the old O1 query?",
+      "observed": "O1 returned eng-N02. The synthetic attestation claimed the allegation was against the client; the original fictional material says the client asserted the counterclaim.",
+      "required": "Distinguish the underlying source statement from the structured assertion and its review. Verify claimant and respondent in the cited document before crediting defense experience.",
+      "disposition": "Open source-authentication risk. Recorded as an adverse result on the old search.",
+      "blast_radius": "Any role-aware retrieval fed by mistaken human or machine assertions.",
+      "residual": "The newer benchmark answered its six own questions correctly. That does not demonstrate that the new code detects a fabricated attestation consistent with all its input rows.",
+      "owner_role": "KM evidence reviewer and source-system owner",
+      "recheck": "Retest each proof contract with independently labeled source text and a plausible wrong attestation. Reopen on changes to the ingestion or adjudication workflow.",
+      "artifacts": [
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/native-input.json",
+          "pinpoint": "N02 source material and adverse structured attestation.",
+          "text_anchor": "N02",
+          "sha256": "a92b9e3fae1e88c1da11d46fe608d7532a8e4b1e588422682d9ceb890e45f762",
+          "bytes": 56017
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/KEY.json",
+          "pinpoint": "Original O1 expected set, locked before scoring.",
+          "text_anchor": "O1",
+          "sha256": "73a348dcd7fbd3ccbbcb4cb8da3a1290af190bdb98ceda6aecc70327787d96e3",
+          "bytes": 272
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/evaluation/native-results.json",
+          "pinpoint": "Frozen results from real entry points.",
+          "text_anchor": "eng-N02",
+          "sha256": "76f330bcb7e55f660447ef2fb74e4a54dff76950d637933ae9364ad02c071ca9",
+          "bytes": 28080
+        },
+        {
+          "path": "fmg-search-simulation/experience-search/blind-native/REPORT.md",
+          "pinpoint": "Reviewer explanation and independent decoding of the disputed hit.",
+          "text_anchor": "eng-N02",
+          "sha256": "9bd46f52cccafd72b52384497a7535a44b6af8a4b3180628909e69e69cbf5dd0",
+          "bytes": 3452
+        }
+      ],
+      "upstream": [],
+      "access": "Synthetic QA source; no client or case files.",
+      "human_approval": "Proposed for review. No attorney or firm policy decision recorded.",
+      "provenance_note": "Independent reviewer authored and locked synthetic inputs and key. A technical worker produced native results and the reviewer independently ran and decoded both entry points.",
+      "replay": "Inspect O1 for eng-N02 in the raw old results and compare the underlying N02 source and first-locked KEY. Use the independent replay documented in blind-native/REPORT.md."
+    }
+  ],
+  "retention_policy": "Keep original receipts, keys, source editions and their access conditions. An update to a source or conclusion is a dated follow-up referencing this ID and the previous bytes. Never overwrite a first observation to make a regression pass."
+}

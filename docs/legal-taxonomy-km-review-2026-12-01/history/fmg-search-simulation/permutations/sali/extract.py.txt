@@ -1,0 +1,48 @@
+"""Reproduce a bounded, asserted-class SALI v2 label and ancestry probe."""
+import hashlib, json, re, sys
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[3]
+OWL = ROOT / 'sali-v2.0.0-LMSS.owl'
+EXPECTED = '6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04'
+RDF = '{http://www.w3.org/1999/02/22-rdf-syntax-ns#}'
+RDFS = '{http://www.w3.org/2000/01/rdf-schema#}'
+OWLNS = '{http://www.w3.org/2002/07/owl#}'
+PATTERN = re.compile(r'^(geograph|jurisdiction|address|united states|georgia|california|florida|new york|puerto rico|guam|virgin islands|american samoa|northern mariana|county|municipal|equal employment|eeoc|workers.? compensation|mediation|arbitration|court|document|litigation)', re.I)
+
+def load():
+    assert hashlib.sha256(OWL.read_bytes()).hexdigest() == EXPECTED, 'wrong snapshot'
+    nodes = {}
+    for e in ET.parse(OWL).getroot().iter(OWLNS+'Class'):
+        iri = e.get(RDF+'about')
+        if not iri: continue
+        labels = [x.text for x in e.findall(RDFS+'label') if x.text]
+        parents = [x.get(RDF+'resource') for x in e.findall(RDFS+'subClassOf') if x.get(RDF+'resource')]
+        if labels or parents:
+            n = nodes.setdefault(iri, {'labels': [], 'parents': []})
+            n['labels'] = sorted(set(n['labels'] + labels))
+            n['parents'] = sorted(set(n['parents'] + parents))
+    return nodes
+
+def ancestry(nodes, iri):
+    seen, todo = set(), list(nodes[iri]['parents'])
+    while todo:
+        p = todo.pop()
+        if p in seen: continue
+        seen.add(p); todo.extend(nodes.get(p, {}).get('parents', []))
+    return seen
+
+def main():
+    nodes = load()
+    terms = sys.argv[1:] or ['Geography', 'Jurisdiction', 'Address', 'County', 'Municipal', 'Puerto Rico', 'Guam', 'Virgin Islands', 'American Samoa', 'Northern Mariana', 'Equal Employment', 'Workers Compensation', 'Mediation', 'Arbitration', 'Document', 'Litigation']
+    results = {}
+    for term in terms:
+        matches = []
+        for iri, data in nodes.items():
+            if any(term.casefold() in label.casefold() for label in data['labels']):
+                matches.append({'iri': iri, **data, 'ancestors': sorted(ancestry(nodes, iri))})
+        results[term] = sorted(matches, key=lambda x: (x['labels'], x['iri']))
+    print(json.dumps({'sha256': EXPECTED, 'scope': 'asserted named owl:Class labels and named subclass edges; no inference', 'matches': results}, indent=2))
+
+if __name__ == '__main__': main()

@@ -1,0 +1,47 @@
+{
+  "baseline_failures": 24,
+  "candidate_failures": 24,
+  "added_failures": [],
+  "removed_failures": [],
+  "baseline_front_door_findings": 13,
+  "candidate_front_door_findings": 13,
+  "front_door_equal": true,
+  "results": [
+    {
+      "name": "focused-final",
+      "exit": 0,
+      "log": "focused-final.log",
+      "summaries": [
+        "Ran 75 tests in 30.193s"
+      ]
+    },
+    {
+      "name": "anchored-graph-final",
+      "exit": 0,
+      "log": "anchored-graph-final.log",
+      "summaries": [],
+      "detail": "{\n  \"roundtrips\": [\n    \"turtle\",\n    \"json-ld\"\n  ],\n  \"shacl_clean\": true,\n  \"orphan_span_rejected\": true,\n  \"two_anchored_spans\": true,\n  \"fact_export_without_fabricated_sali_iri\": true,\n  \"full_source_text_excluded\": true,\n  \"earlier_snapshot_withheld\": true\n}"
+    },
+    {
+      "name": "candidate-full-final",
+      "exit": 1,
+      "log": "candidate-full-final.log",
+      "summaries": [
+        "============ 24 failed, 212 passed, 11 skipped in 73.51s (0:01:13) ============"
+      ]
+    },
+    {
+      "name": "candidate-front-door-final",
+      "exit": 1,
+      "log": "candidate-front-door-final.log",
+      "summaries": []
+    },
+    {
+      "name": "interop-prediction-final",
+      "exit": 0,
+      "log": "interop-prediction-final.log",
+      "summaries": [],
+      "detail": "{\n  \"predictions_sha256\": \"ddc661a4db0f364819672fe420aba50ffdb5b58027d36898ee51d491e1e95ba8\",\n  \"queries\": 120,\n  \"cases\": 90,\n  \"mapped_cases\": 30,\n  \"unresolved_tag_count\": 0,\n  \"nonempty\": {\n    \"lexical\": 90,\n    \"sali_only\": 50,\n    \"sali_with_context\": 60\n  },\n  \"query_decisions\": {\n    \"lexical\": {\n      \"candidates\": 90,\n      \"no-supported-match\": 30\n    },\n    \"sali_only\": {\n      \"candidates\": 50,\n      \"no supported SALI phrase or source fact\": 50,\n      \"no-supported-match\": 20\n    },\n    \"sali_with_context\": {\n      \"evidence-backed-fixture-match\": 60,\n      \"no supported SALI phrase or source fact\": 40,\n      \"no-supported-match\": 20\n    }\n  }\n}"
+    }
+  ]
+}

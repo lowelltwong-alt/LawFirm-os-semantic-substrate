@@ -1,0 +1,282 @@
+[
+  {
+    "id": "x04a3e30",
+    "verdict": "partial",
+    "reason": "Identifies a county trial court but omits the keyed limited-jurisdiction and Superior Court distinction."
+  },
+  {
+    "id": "x06fe19a",
+    "verdict": "correct",
+    "reason": "Correctly identifies an NLRB agency complaint rather than a court pleading."
+  },
+  {
+    "id": "x0eb783e",
+    "verdict": "correct",
+    "reason": "Identifies the Massachusetts trial court and avoids assuming county or posture."
+  },
+  {
+    "id": "x10d0557",
+    "verdict": "partial",
+    "reason": "Identifies appellate review but omits that the Texas Supreme Court is the civil court of last resort."
+  },
+  {
+    "id": "x15c0154",
+    "verdict": "correct",
+    "reason": "Identifies FINRA arbitration as private dispute resolution, not a court judgment."
+  },
+  {
+    "id": "x1c3ab6e",
+    "verdict": "correct",
+    "reason": "Correctly identifies New York’s Second Department as intermediate appellate court."
+  },
+  {
+    "id": "x303e218",
+    "verdict": "partial",
+    "reason": "Names the civil appellate forum but omits the keyed distinction that the intermediate court is not necessarily the last resort."
+  },
+  {
+    "id": "x37fa0ff",
+    "verdict": "correct",
+    "reason": "Correctly identifies Georgia’s intermediate appellate court and withholds outcome."
+  },
+  {
+    "id": "x3ff161d",
+    "verdict": "correct",
+    "reason": "Identifies Massachusetts Appeals Court as appellate and leaves disposition unresolved."
+  },
+  {
+    "id": "x40d061b",
+    "verdict": "wrong",
+    "reason": "Says the appellate court cannot be established despite the key’s Delaware Supreme Court route from Superior Court."
+  },
+  {
+    "id": "x48e3900",
+    "verdict": "correct",
+    "reason": "Identifies the California county Superior Court civil division as a trial forum."
+  },
+  {
+    "id": "x519cbd9",
+    "verdict": "correct",
+    "reason": "Identifies Florida Circuit Court as a state trial court rather than a federal appellate court."
+  },
+  {
+    "id": "x51cc120",
+    "verdict": "correct",
+    "reason": "Correctly identifies a private-sector EEOC investigation and avoids a liability finding."
+  },
+  {
+    "id": "x56e4051",
+    "verdict": "correct",
+    "reason": "Correctly distinguishes the Ninth Circuit BAP from the court of appeals."
+  },
+  {
+    "id": "x5da9fb0",
+    "verdict": "correct",
+    "reason": "Identifies EEOC mediation and avoids treating it as a finding or judgment."
+  },
+  {
+    "id": "x5e34e5f",
+    "verdict": "correct",
+    "reason": "Preserves the historical Maryland name and identifies the later appellate-court name."
+  },
+  {
+    "id": "x5ecf884",
+    "verdict": "correct",
+    "reason": "Correctly identifies New York Supreme Court as a trial court, not the highest court."
+  },
+  {
+    "id": "x6ad1a67",
+    "verdict": "correct",
+    "reason": "Identifies potential CIT routing and expressly qualifies the statutory path."
+  },
+  {
+    "id": "x6f5b3f9",
+    "verdict": "correct",
+    "reason": "Identifies Louisiana city court and withholds unsupported territorial authority."
+  },
+  {
+    "id": "x700b036",
+    "verdict": "correct",
+    "reason": "Distinguishes an EEOC investigation from a court filing or final determination."
+  },
+  {
+    "id": "x7616e83",
+    "verdict": "correct",
+    "reason": "Correctly distinguishes an NLRB charge investigation from complaint issuance or violation finding."
+  },
+  {
+    "id": "x77f2966",
+    "verdict": "correct",
+    "reason": "Identifies the elected federal district court as the bankruptcy appellate forum."
+  },
+  {
+    "id": "x7975f37",
+    "verdict": "correct",
+    "reason": "Identifies the note of issue as trial readiness and does not infer trial or judgment."
+  },
+  {
+    "id": "x82da43e",
+    "verdict": "correct",
+    "reason": "Identifies EEOC cause finding and conciliation as administrative rather than judicial."
+  },
+  {
+    "id": "x8459601",
+    "verdict": "correct",
+    "reason": "Identifies Delaware Chancery as an equity trial court and leaves injunction disposition unspecified."
+  },
+  {
+    "id": "x846da35",
+    "verdict": "partial",
+    "reason": "Identifies summary possession but does not explicitly withhold an eviction outcome."
+  },
+  {
+    "id": "x84b00a7",
+    "verdict": "correct",
+    "reason": "Identifies OSHRC as the independent agency adjudicating a contested OSHA citation."
+  },
+  {
+    "id": "x8bf65ea",
+    "verdict": "correct",
+    "reason": "Distinguishes Superior Court Appellate Division from the California Court of Appeal."
+  },
+  {
+    "id": "x942e57c",
+    "verdict": "correct",
+    "reason": "Withholds a court assignment because Superior Court alone is ambiguous."
+  },
+  {
+    "id": "x947d9f4",
+    "verdict": "correct",
+    "reason": "Identifies California insurance agency complaint rather than a court coverage ruling."
+  },
+  {
+    "id": "x95799c7",
+    "verdict": "correct",
+    "reason": "Correctly identifies Florida County Court as limited-jurisdiction trial court."
+  },
+  {
+    "id": "x9780e9b",
+    "verdict": "correct",
+    "reason": "Identifies a municipal ordinance forum and withholds disposition."
+  },
+  {
+    "id": "x9b777b3",
+    "verdict": "correct",
+    "reason": "Correctly identifies Texas’s highest criminal appellate court and withholds disposition."
+  },
+  {
+    "id": "x9fd4799",
+    "verdict": "partial",
+    "reason": "Names the criminal appellate forum but omits its status as Oklahoma’s criminal court of last resort."
+  },
+  {
+    "id": "xa0ba7d5",
+    "verdict": "wrong",
+    "reason": "Withholds the destination although the cited Louisiana rule identifies the court of appeal."
+  },
+  {
+    "id": "xa21d2cd",
+    "verdict": "correct",
+    "reason": "Identifies the Colorado federal district court as first-instance trial forum."
+  },
+  {
+    "id": "xa23211e",
+    "verdict": "correct",
+    "reason": "Distinguishes the EEOC notice from an actual court lawsuit."
+  },
+  {
+    "id": "xa42a65e",
+    "verdict": "correct",
+    "reason": "Correctly identifies Florida’s state district court of appeal as intermediate appellate court."
+  },
+  {
+    "id": "xa518fa2",
+    "verdict": "correct",
+    "reason": "Identifies dual filing with state FEPA retaining processing and avoids a court inference."
+  },
+  {
+    "id": "xabbfcd1",
+    "verdict": "correct",
+    "reason": "Correctly identifies the Louisiana judicial district trial court."
+  },
+  {
+    "id": "xbc24e82",
+    "verdict": "correct",
+    "reason": "Identifies the U.S. Supreme Court original proceeding, not lower-court review."
+  },
+  {
+    "id": "xbe34679",
+    "verdict": "correct",
+    "reason": "Preserves the historical California Municipal Court label and avoids a current-structure assumption."
+  },
+  {
+    "id": "xbff971b",
+    "verdict": "correct",
+    "reason": "Identifies OSHA citation and withholds an OSHRC or final-order inference."
+  },
+  {
+    "id": "xc0e8af4",
+    "verdict": "correct",
+    "reason": "Identifies Georgia medical board licensing investigation rather than litigation."
+  },
+  {
+    "id": "xc92c1aa",
+    "verdict": "correct",
+    "reason": "Identifies Pennsylvania Superior Court as an intermediate appellate court."
+  },
+  {
+    "id": "xcf3a09a",
+    "verdict": "correct",
+    "reason": "Identifies New Jersey Appellate Division as an appellate forum and withholds origin."
+  },
+  {
+    "id": "xcf43650",
+    "verdict": "correct",
+    "reason": "Preserves Maryland’s historical highest-court name and the later rename."
+  },
+  {
+    "id": "xd08d1df",
+    "verdict": "correct",
+    "reason": "Identifies federal-sector EEOC administrative hearing and distinguishes a federal suit."
+  },
+  {
+    "id": "xd21ed77",
+    "verdict": "correct",
+    "reason": "Distinguishes the separately filed Colorado federal lawsuit from the EEOC notice."
+  },
+  {
+    "id": "xd37e04c",
+    "verdict": "correct",
+    "reason": "Identifies pre-suit demand and coverage handling without inventing a tribunal."
+  },
+  {
+    "id": "xdd2aa59",
+    "verdict": "correct",
+    "reason": "Correctly identifies EEOC retention of a dual-filed FEPA charge."
+  },
+  {
+    "id": "xdf7335d",
+    "verdict": "partial",
+    "reason": "Correctly withholds the originating tribunal but omits that Maryland circuit courts can hear appeals as well as civil trials."
+  },
+  {
+    "id": "xe093ee6",
+    "verdict": "correct",
+    "reason": "Identifies Tenth Circuit appellate review of a federal district judgment."
+  },
+  {
+    "id": "xe0bf518",
+    "verdict": "correct",
+    "reason": "Identifies New York workers’ compensation administrative adjudication."
+  },
+  {
+    "id": "xec3d827",
+    "verdict": "partial",
+    "reason": "Identifies a federal bankruptcy trial proceeding but omits the keyed bankruptcy court as a unit of the district court."
+  },
+  {
+    "id": "xfcad17f",
+    "verdict": "correct",
+    "reason": "Identifies Court of Federal Claims as a qualified potential forum, not an established filing."
+  }
+]

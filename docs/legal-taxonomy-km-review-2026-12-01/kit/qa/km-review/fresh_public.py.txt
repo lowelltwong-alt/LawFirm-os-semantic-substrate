@@ -1,0 +1,219 @@
+"""Prepare blinded coding, compare the readers, and test retrieval on public decisions."""
+import argparse
+from collections import Counter
+from datetime import datetime, timezone
+from hashlib import sha256
+from io import BytesIO
+import json
+from pathlib import Path
+import sys
+from urllib.parse import urlsplit
+from urllib.request import urlopen
+
+from pypdf import PdfReader
+
+ROOT = Path(__file__).resolve().parent
+HERE = ROOT
+REF = ROOT.parents[1] / "reference"
+sys.path.insert(0, str(REF))
+from evidence_search import EvidenceSearch
+
+PANELS = ("practice-a.json", "practice-b.json")
+
+
+def read(name):
+    return json.loads((HERE / name).read_text(encoding="utf-8-sig"))
+
+
+def write(name, obj):
+    (HERE / name).write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def unique(rows):
+    by_id = {r["id"]: r for r in rows}
+    if len(by_id) != len(rows):
+        raise ValueError("duplicate ids")
+    return by_id
+
+
+def inputs():
+    if HERE == ROOT:
+        return PANELS
+    return ("../practice-a.json", "../practice-b.json", "../practice-med-federal.json")
+
+
+def rubric():
+    return "coding-rubric.json" if HERE == ROOT else "../coding-rubric.json"
+
+
+def panels():
+    docs, tasks = [], []
+    for filename in inputs():
+        panel = read(filename)
+        records, questions = panel["records"], panel["tasks"]
+        if HERE != ROOT and filename == "../practice-b.json":
+            # The two New York medical opinions returned HTTP 403. Keep the employment pair.
+            records = [r for r in records if r["practice"] == "employment"]
+            questions = [q for q in questions if q["practice"] == "employment"]
+        docs.extend(records)
+        tasks.extend(questions)
+    return unique(docs), unique(tasks)
+
+
+def token(record):
+    return sha256(record["url"].encode()).hexdigest()[:12]
+
+
+def prepare():
+    if (HERE / "source-lock.json").exists():
+        locked()
+        return
+    docs, tasks = panels()
+    practices = set(read(rubric())["fields"]["practice"]) - {"unknown"}
+    if Counter(d["practice"] for d in docs.values()) != {p: 2 for p in practices}:
+        raise ValueError("require a pair of documents for each practice")
+    for task in tasks.values():
+        yes, no = set(task["usable"]), set(task["hard_negative"])
+        if task["practice"] not in practices or yes & no or not (yes | no) <= docs.keys():
+            raise ValueError(f"invalid expected result for {task['id']}")
+    rows = [{"id": token(d), "summary": d["summary"]} for d in docs.values()]
+    unique(rows)
+    write("blind-passages.json", sorted(rows, key=lambda d: d["id"]))
+    write("source-lock.json", {"prepared_utc": datetime.now(timezone.utc).isoformat(),
+          "sha256": {p: digest(HERE / p) for p in (*inputs(), "blind-passages.json", rubric())},
+          "ranker_sha256": digest(REF / "evidence_search.py")})
+
+
+def locked():
+    lock = read("source-lock.json")
+    for name, value in lock["sha256"].items():
+        if digest(HERE / name) != value:
+            raise ValueError("changed evaluation input: " + name)
+    if digest(REF / "evidence_search.py") != lock["ranker_sha256"]:
+        raise ValueError("ranking code changed after selection")
+    return lock
+
+
+def coding():
+    lock = locked()
+    docs, _ = panels()
+    fields = read(rubric())["fields"]
+    expected = {token(r) for r in docs.values()}
+    # Reader B retained six unchanged judgments; reader C coded the replacement panel afresh.
+    names = ("a", "b") if HERE == ROOT else ("b", "c")
+    readers = [unique(read("coder-" + name + ".json")) for name in names]
+    if any(set(p) != expected for p in readers):
+        raise ValueError("missing or extra reader ids")
+    agreement, unknown, result = Counter(), Counter(), {}
+    for rid, record in docs.items():
+        votes = []
+        for panel in readers:
+            row = panel[token(record)]
+            if row["fields"].keys() != fields.keys() or not row["quote"] or row["quote"] not in record["summary"] or not row["note"].strip():
+                raise ValueError(f"incomplete coding or quotation for {rid}")
+            if any(v not in fields[k] for k, v in row["fields"].items()):
+                raise ValueError(f"invalid label for {rid}")
+            votes.append(row["fields"])
+        matches = {k: votes[0][k] for k in fields if votes[0][k] == votes[1][k]}
+        agreement.update(matches.keys())
+        unknown.update(k for k, v in matches.items() if v == "unknown")
+        result[rid] = {"votes": votes, "agreed": matches,
+            "disputed_fields": sorted(set(fields) - matches.keys())}
+    return {"method": "Independent model coding of summaries, hidden method author labels. Shared unknowns count separately.",
+            "decisions": len(fields)*len(docs), "agreement": dict(agreement), "shared_unknown": dict(unknown),
+            "source_lock": lock, "reader_sha256": {k:digest(HERE / f"coder-{k}.json") for k in names},
+            "records": result}
+
+
+def fetch(record):
+    parts = urlsplit(record["url"])
+    host = parts.hostname or ""
+    if parts.scheme != "https" or not host.endswith(".gov") or not parts.path.lower().endswith(".pdf"):
+        raise ValueError("expected official HTTPS government PDF")
+    with urlopen(record["url"], timeout=25) as response:
+        data = response.read(20 * 1024 * 1024 + 1)
+        if not (urlsplit(response.geturl()).hostname or "").endswith(".gov"):
+            raise ValueError("unexpected redirect off government host")
+    if not data.startswith(b"%PDF-") or len(data) > 20*1024*1024:
+        raise ValueError("unexpected PDF content or size")
+    pdf = PdfReader(BytesIO(data))
+    pages = record.get("pdf_pages_1_based", list(range(1, len(pdf.pages)+1)))
+    if not pages or len(set(pages)) != len(pages) or min(pages) < 1 or max(pages) > len(pdf.pages):
+        raise ValueError("invalid PDF page range")
+    text = "\n".join(pdf.pages[i-1].extract_text() or "" for i in pages)
+    if len(text.split()) < 80:
+        raise ValueError("insufficient extractable legal text")
+    return {"id": record["id"], "text": text}, {"url": record["url"], "bytes_sha256": sha256(data).hexdigest(),
+           "extracted_text_sha256": sha256(text.encode()).hexdigest(), "pages_read": len(pages)}
+
+
+def search():
+    grade = coding()
+    write("fresh-coding-results.json", grade)
+    docs, tasks = panels()
+    corpus, metadata, failures = [], {}, {}
+    for rid, record in docs.items():
+        try:
+            item, meta = fetch(record)
+        except (OSError, ValueError) as exc:
+            failures[rid] = f"{type(exc).__name__}: {exc}"
+            continue
+        corpus.append(item)
+        metadata[rid] = meta
+    rows = {}
+    totals = {"keyword": Counter(), "practice_then_keyword": Counter()}
+    if not failures:
+        for tid, task in tasks.items():
+            relevant = set(task["usable"])
+            row = {"question": task["query"], "practice": task["practice"], "usable": task["usable"],
+                   "hard_negative": task["hard_negative"], "results": {}}
+            ranked = [d["id"] for d in EvidenceSearch._lexical(task["query"], corpus)]
+            # Use only labels agreed by both blind readers, without consulting the answer key.
+            filtered = [rid for rid in ranked if grade["records"][rid]["agreed"].get("practice") == task["practice"]]
+            for arm, ids in (("keyword", ranked[:5]), ("practice_then_keyword", filtered[:5])):
+                row["results"][arm] = ids
+                c = totals[arm]
+                c["answerable"] += bool(relevant)
+                c["usable_first"] += bool(relevant.intersection(ids[:1]))
+                c["usable_top3"] += bool(relevant.intersection(ids[:3]))
+                c["intentional_empty"] += not relevant
+                c["lead_on_intentional_empty"] += not relevant and bool(ids)
+                c["displayed"] += len(ids)
+                c["named_hard_negatives_displayed"] += len(set(ids).intersection(task["hard_negative"]))
+            rows[tid] = row
+    receipt = {"completed_utc": datetime.now(timezone.utc).isoformat(), "source_lock": grade["source_lock"],
+               "coding_sha256": digest(HERE / "fresh-coding-results.json"),
+               "method": "Public-document BM25 baseline and an experimental explicit practice filter on that same ranking. Reader-assigned practice labels, independent of the questions and expected answers. No-answer judgments pertain to this eight-document corpus. Results are leads.",
+               "harness_sha256": digest(Path(__file__)), "documents": metadata, "fetch_failures": failures, "by_method":totals, "tasks":rows}
+    previous = HERE / "fresh-search-results.json"
+    if previous.exists():
+        saved = read(previous.name)
+        for key in ("documents", "fetch_failures", "by_method", "tasks", "source_lock", "coding_sha256"):
+            if saved[key] != receipt[key]:
+                raise SystemExit(f"Replay differs at {key}. Original receipt preserved.")
+    else:
+        write(previous.name, receipt)
+    if failures:
+        raise SystemExit("Incomplete full-text corpus; comparison withheld: " + str(failures))
+    print(json.dumps(totals))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("step", choices=("prepare","coding","search"))
+    parser.add_argument("--panel", choices=("original", "federal-medical"), default="original")
+    args = parser.parse_args()
+    step = args.step
+    if args.panel == "federal-medical":
+        HERE = ROOT / args.panel
+        HERE.mkdir(exist_ok=True)
+    if step == "prepare":
+        prepare()
+    elif step == "coding":
+        write("fresh-coding-results.json", coding())
+    else:
+        search()

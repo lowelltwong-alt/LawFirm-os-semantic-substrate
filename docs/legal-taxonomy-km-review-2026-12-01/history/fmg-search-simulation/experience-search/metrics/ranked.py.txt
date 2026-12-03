@@ -1,0 +1,30 @@
+"""Recompute ranked metrics from saved results and pair-level judgments."""
+import csv,hashlib,json,math,random,pathlib,collections
+P=pathlib.Path(__file__).resolve().parent;ROOT=P.parents[1]
+def read(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+actual=read(ROOT/'retrieval.json'); corrections=read(ROOT/'quality/adjudication.json'); rs=[]; inputs=[ROOT/'retrieval.json',ROOT/'quality/adjudication.json']
+for path in sorted((ROOT/'pools').glob('p*.json')):
+ name=path.name; paths=[path,ROOT/'judgments'/name,ROOT/'extra-pools'/name,ROOT/'extra-judgments'/name];inputs+=paths
+ pool,j,extra,ej=map(read,paths)
+ for q,question in pool['queries'].items():
+  v=j[q];pos=set(v['yes']);unc=set(v['uncertain']);core=set(pool['matters']);additional=set(extra['queries'][q]['candidates']);assert not (core&additional)
+  for m,c in corrections.get(q,{}).items():
+   assert m in core;pos.discard(m);unc.discard(m)
+   if c['to']=='yes':pos.add(m)
+   if c['to']=='uncertain':unc.add(m)
+  pos.update(ej[q]['yes']);unc.update(ej[q]['uncertain']);assessed=core|additional;assert not pos&unc and pos|unc<=assessed
+  row={'id':q,'question':question,'pool':name};ranks={}
+  for method in ('text','assisted'):
+   hits=actual[q][method];assert len(hits)==5 and len(set(hits))==5
+   labels=['yes' if x in pos else 'uncertain' if x in unc else 'no' if x in assessed else 'unassessed' for x in hits]
+   ranks[method]={'ids':hits,'labels':labels,'hit1_lower':int(labels[0]=='yes'),'hit1_upper':int(labels[0]!='no'),'hit5_lower':int('yes' in labels),'hit5_upper':int(any(x!='no' for x in labels)),'p5_lower':labels.count('yes')/5,'p5_upper':(5-labels.count('no'))/5,'uncertain':labels.count('uncertain'),'unassessed':labels.count('unassessed')}
+  row.update(ranks);row['overlap_at_5']=len(set(ranks['text']['ids'])&set(ranks['assisted']['ids']));row['delta_confirmed_p5']=round(ranks['assisted']['p5_lower']-ranks['text']['p5_lower'],8);rs.append(row)
+assert len(rs)==len(actual)==147 and len({r['id'] for r in rs})==147
+metrics=('hit1_lower','hit1_upper','hit5_lower','hit5_upper','p5_lower','p5_upper');summary={m:{k:sum(r[m][k] for r in rs)/len(rs) for k in metrics}|{'uncertain_positions':sum(r[m]['uncertain'] for r in rs),'unassessed_positions':sum(r[m]['unassessed'] for r in rs)} for m in ('text','assisted')}
+changes={k:{'gains':sum(r['assisted'][k]>r['text'][k] for r in rs),'losses':sum(r['assisted'][k]<r['text'][k] for r in rs),'ties':sum(r['assisted'][k]==r['text'][k] for r in rs)} for k in ('hit1_lower','hit5_lower','p5_lower')}
+rng=random.Random(20261125);boot={}
+for k in ('hit1_lower','hit5_lower','p5_lower'):
+ delta=[r['assisted'][k]-r['text'][k] for r in rs];vals=sorted(sum(rng.choice(delta) for _ in delta)/len(delta) for _ in range(5000));boot[k]={'mean_delta':sum(delta)/len(delta),'percentile_95':[vals[124],vals[4874]],'resamples':5000,'unit':'query, paired'}
+out={'source_hashes':{str(f.relative_to(ROOT)):sha(f) for f in inputs},'n':len(rs),'summary':summary,'confirmed_changes':changes,'bootstrap':boot,'overlap':{'mean_shared_top5':sum(r['overlap_at_5'] for r in rs)/len(rs),'identical_order':sum(r['text']['ids']==r['assisted']['ids'] for r in rs),'same_set':sum(r['overlap_at_5']==5 for r in rs)},'per_query':sorted(rs,key=lambda r:r['id'])}
+(P/'ranked-results.json').write_text(json.dumps(out,indent=2,sort_keys=True)+'\n',encoding='utf-8');print(json.dumps({k:v for k,v in out.items() if k not in ('source_hashes','per_query')},indent=2))

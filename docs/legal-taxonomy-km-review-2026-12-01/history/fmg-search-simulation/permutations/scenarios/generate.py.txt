@@ -1,0 +1,53 @@
+"""Overlay authored practice scenarios on explicitly identified Census 2020 locations."""
+import argparse, csv, gzip, json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+GEO=ROOT/'permutations/geography'
+def read(path): return json.loads(path.read_text(encoding='utf8'))
+def source():
+ origins=read(ROOT/'origins.json'); questions=read(ROOT/'blind/questions.json'); records=read(ROOT/'blind/records.json'); tags=read(ROOT/'record-tags.json')
+ assert len(origins)==len(questions)==147 and len(records)==len(tags)==196
+ assert set(origins)==set(questions) and set(records)==set(tags)
+ for o in origins.values():
+  assert len(o['home_ids'])==4 and set(o['home_ids'])<=records.keys()
+ return origins,questions,records,tags
+def locations():
+ with gzip.open(GEO/'locations.csv.gz','rt',encoding='utf8',newline='') as f: return {r['location_id']:r for r in csv.DictReader(f)}
+def select_locations(place_id=None,county_id=None):
+ loc=locations()
+ if bool(place_id)==bool(county_id): raise ValueError('Provide exactly one of --location-id or --county-id')
+ if place_id:
+  if place_id not in loc: raise ValueError('Unknown location ID')
+  return [loc[place_id]]
+ if county_id not in loc or loc[county_id]['level']!='county_equivalent': raise ValueError('Unknown or non-county county ID')
+ with gzip.open(GEO/'place_county.csv.gz','rt',encoding='utf8',newline='') as f:
+  rel=[r for r in csv.DictReader(f) if r['county_id']==county_id]
+ result=[]
+ for r in rel:
+  if r['place_id'] not in loc or loc[r['place_id']]['jurisdiction']!=loc[county_id]['jurisdiction']: raise ValueError('Invalid relationship endpoint')
+  result.append({**loc[r['place_id']], 'relationship_county_id':county_id,'relationship_source':r['source_url']})
+ return result
+def overlay(group,place_id=None,county_id=None,intent=None,tag=None):
+ origins,questions,records,tags=source(); groups={o['group'] for o in origins.values()}
+ if group not in groups: raise ValueError('Unknown group ID')
+ if intent and intent not in {'routine','unusual','confusable'}: raise ValueError('Unknown intent')
+ if tag and tag not in {t for ts in tags.values() for t in ts}: raise ValueError('Unknown native tag')
+ geos=select_locations(place_id,county_id)
+ for geo in geos:
+  for qid,o in sorted(origins.items()):
+   if o['group']!=group or (intent and intent!=o['intent']): continue
+   for mid in o['home_ids']:
+    if tag and tag not in tags[mid]: continue
+    yield {'group_id':group,'group_name':o['name'],'intent':o['intent'],'query_id':qid,'query':questions[qid], 'matter_id':mid,'matter':records[mid],'native_tags':tags[mid], 'tag_source':'../../record-tags.json', 'location':geo,'interpretation':'hypothetical overlay; neither relevance nor location is a labeled matter fact'}
+def main():
+ p=argparse.ArgumentParser(description=__doc__); p.add_argument('--group',type=int,required=True); g=p.add_mutually_exclusive_group(required=True); g.add_argument('--location-id'); g.add_argument('--county-id'); p.add_argument('--intent',choices=['routine','unusual','confusable']); p.add_argument('--tag'); p.add_argument('--limit',type=int,default=12); p.add_argument('--count',action='store_true'); a=p.parse_args()
+ if not 0<=a.limit<=100000: p.error('limit must be 0..100000')
+ try:
+  rows=overlay(a.group,a.location_id,a.county_id,a.intent,a.tag)
+  if a.count: print(json.dumps({'hypothetical_overlay_rows':sum(1 for _ in rows),'not_labeled_answers':True}))
+  else:
+   for i,row in enumerate(rows):
+    if i>=a.limit: break
+    print(json.dumps(row,ensure_ascii=False))
+ except ValueError as e: p.error(str(e))
+if __name__=='__main__': main()

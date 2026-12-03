@@ -1,0 +1,21 @@
+base     supplied-gold  tags-only       expr 11/30 exact  3 hits  45/72 FI  83 unkRet 1 withheld 0 P 0.352 R 0.625
+base     supplied-gold  base-roles      expr 12/30 exact  5 hits  48/72 FI  82 unkRet 1 withheld 6 P 0.369 R 0.667
+base     supplied-gold  proposed-schema expr 12/30 exact  6 hits  48/72 FI  54 unkRet 1 withheld 8 P 0.471 R 0.667
+base     blind-base     tags-only       expr 11/30 exact  1 hits  42/72 FI  67 unkRet 0 withheld 0 P 0.385 R 0.583
+base     blind-base     base-roles      expr 12/30 exact  3 hits  45/72 FI  65 unkRet 0 withheld 6 P 0.409 R 0.625
+base     blind-base     proposed-schema expr 12/30 exact  4 hits  45/72 FI  42 unkRet 0 withheld 6 P 0.517 R 0.625
+preview  supplied-gold  tags-only       expr 18/30 exact  9 hits  55/72 FI  14 unkRet 1 withheld 0 P 0.797 R 0.764
+preview  supplied-gold  base-roles      expr 19/30 exact 11 hits  58/72 FI  13 unkRet 1 withheld 6 P 0.817 R 0.806
+preview  supplied-gold  proposed-schema expr 19/30 exact 13 hits  58/72 FI  10 unkRet 1 withheld 6 P 0.853 R 0.806
+preview  blind-preview  tags-only       expr 18/30 exact  9 hits  50/72 FI  12 unkRet 0 withheld 0 P 0.806 R 0.694
+preview  blind-preview  base-roles      expr 19/30 exact 11 hits  53/72 FI  10 unkRet 0 withheld 6 P 0.841 R 0.736
+preview  blind-preview  proposed-schema expr 19/30 exact 13 hits  53/72 FI   7 unkRet 0 withheld 6 P 0.883 R 0.736
+proposal supplied-gold  tags-only       expr 29/30 exact 24 hits  67/72 FI   4 unkRet 1 withheld 0 P 0.944 R 0.931
+proposal supplied-gold  base-roles      expr 30/30 exact 26 hits  70/72 FI   3 unkRet 1 withheld 6 P 0.959 R 0.972
+proposal supplied-gold  proposed-schema expr 30/30 exact 28 hits  70/72 FI   0 unkRet 1 withheld 6 P 1.0 R 0.972
+proposal blind-proposal tags-only       expr 29/30 exact 21 hits  62/72 FI   3 unkRet 0 withheld 0 P 0.954 R 0.861
+proposal blind-proposal base-roles      expr 30/30 exact 23 hits  65/72 FI   1 unkRet 0 withheld 6 P 0.985 R 0.903
+proposal blind-proposal proposed-schema expr 30/30 exact 24 hits  65/72 FI   0 unkRet 0 withheld 6 P 1.0 R 0.903
+blind-base {'records': 48, 'exact_records': 35, 'tag_precision': 0.931, 'tag_recall': 0.88} unmapped []
+blind-preview {'records': 48, 'exact_records': 34, 'tag_precision': 0.953, 'tag_recall': 0.879} unmapped []
+blind-proposal {'records': 48, 'exact_records': 34, 'tag_precision': 0.975, 'tag_recall': 0.852} unmapped []

@@ -1,0 +1,98 @@
+Command: python -B -m unittest test_engagement test_release optional_depth.test_depth optional_depth.test_role_search optional_depth.test_scoped_proof -v
+Exit: 1
+test_clean_bundle (test_engagement.EngagementTests.test_clean_bundle) ... ok
+test_cli_baseline_and_negative (test_engagement.EngagementTests.test_cli_baseline_and_negative) ... ok
+test_client_evidence_removed (test_engagement.EngagementTests.test_client_evidence_removed) ... ok
+test_counsel_handoff_is_closed_open (test_engagement.EngagementTests.test_counsel_handoff_is_closed_open) ... ok
+test_default_counsel_distinguishes_engagements (test_engagement.EngagementTests.test_default_counsel_distinguishes_engagements) ... ok
+test_distinct_trial_appellate_and_coverage_roles (test_engagement.EngagementTests.test_distinct_trial_appellate_and_coverage_roles) ... ok
+test_duplicate_id (test_engagement.EngagementTests.test_duplicate_id) ... ok
+test_duplicate_json_key (test_engagement.EngagementTests.test_duplicate_json_key) ... ok
+test_each_mutation_is_rejected_for_its_exact_reason (test_engagement.EngagementTests.test_each_mutation_is_rejected_for_its_exact_reason) ... ok
+test_earlier_knowledge_does_not_see_later_counsel_or_policy_changes (test_engagement.EngagementTests.test_earlier_knowledge_does_not_see_later_counsel_or_policy_changes) ... ok
+test_evidence_cutoff_does_not_see_future_receipt (test_engagement.EngagementTests.test_evidence_cutoff_does_not_see_future_receipt) ... ok
+test_filing_is_dated_and_scoped (test_engagement.EngagementTests.test_filing_is_dated_and_scoped) ... ok
+test_link_cycle_rejected (test_engagement.EngagementTests.test_link_cycle_rejected) ... ok
+test_overlapping_positions_stay_disputed (test_engagement.EngagementTests.test_overlapping_positions_stay_disputed) ... ok
+test_party_role_dispute_is_not_known (test_engagement.EngagementTests.test_party_role_dispute_is_not_known) ... ok
+test_payer_and_instructing_party (test_engagement.EngagementTests.test_payer_and_instructing_party) ... ok
+test_position_is_not_outcome (test_engagement.EngagementTests.test_position_is_not_outcome) ... ok
+test_position_replacement_does_not_overwrite_excess (test_engagement.EngagementTests.test_position_replacement_does_not_overwrite_excess) ... ok
+test_reversed_input_keeps_results (test_engagement.EngagementTests.test_reversed_input_keeps_results) ... ok
+test_existing_archive_cannot_be_rewritten (test_release.ReleaseTests.test_existing_archive_cannot_be_rewritten) ... ok
+test_external_source_pin (test_release.ReleaseTests.test_external_source_pin) ... ERROR
+test_identical_input_builds_identical_zip (test_release.ReleaseTests.test_identical_input_builds_identical_zip) ... ok
+test_mapping_edit_without_revision_is_rejected (test_release.ReleaseTests.test_mapping_edit_without_revision_is_rejected) ... ok
+test_new_release_needs_new_version (test_release.ReleaseTests.test_new_release_needs_new_version) ... ok
+test_snapshot_replay_before_and_after_mapping_withdrawal (test_release.ReleaseTests.test_snapshot_replay_before_and_after_mapping_withdrawal) ... ERROR
+test_tampered_payload_fails_at_exact_check (test_release.ReleaseTests.test_tampered_payload_fails_at_exact_check) ... ok
+test_unexpected_file_fails (test_release.ReleaseTests.test_unexpected_file_fails) ... ok
+test_wrong_predecessor_or_independent_fingerprint_fails (test_release.ReleaseTests.test_wrong_predecessor_or_independent_fingerprint_fails) ... ok
+test_all_sections_and_terms_accounted_for (optional_depth.test_depth.DepthOptionTests.test_all_sections_and_terms_accounted_for) ... ok
+test_cannot_overwrite_existing_term (optional_depth.test_depth.DepthOptionTests.test_cannot_overwrite_existing_term) ... ok
+test_cross_facet_broader_rejected (optional_depth.test_depth.DepthOptionTests.test_cross_facet_broader_rejected) ... ok
+test_crosswalk_targets_explicit_vocabulary_revision (optional_depth.test_depth.DepthOptionTests.test_crosswalk_targets_explicit_vocabulary_revision) ... ok
+test_development_expectations_and_full_term_exercise (optional_depth.test_depth.DepthOptionTests.test_development_expectations_and_full_term_exercise) ... ok
+test_empty_or_unknown_query_never_broadens_search (optional_depth.test_depth.DepthOptionTests.test_empty_or_unknown_query_never_broadens_search) ... ok
+test_issue_mapping_and_role_query_compose (optional_depth.test_depth.DepthOptionTests.test_issue_mapping_and_role_query_compose) ... ok
+test_rejects_wrong_predecessor (optional_depth.test_depth.DepthOptionTests.test_rejects_wrong_predecessor) ... ok
+test_toggle_preserves_base_records_and_order (optional_depth.test_depth.DepthOptionTests.test_toggle_preserves_base_records_and_order) ... ok
+test_unknown_source_rejected (optional_depth.test_depth.DepthOptionTests.test_unknown_source_rejected) ... ok
+test_unknown_source_retained_only_in_diagnostic (optional_depth.test_depth.DepthOptionTests.test_unknown_source_retained_only_in_diagnostic) ... ok
+test_cli_joins_same_party_engagement_proceeding_and_firm (optional_depth.test_role_search.RoleSearchTests.test_cli_joins_same_party_engagement_proceeding_and_firm) ... ok
+test_client_and_defendant_must_both_be_confirmed (optional_depth.test_role_search.RoleSearchTests.test_client_and_defendant_must_both_be_confirmed) ... ok
+test_disputed_overlay_suppresses_affirmation_in_same_scope (optional_depth.test_role_search.RoleSearchTests.test_disputed_overlay_suppresses_affirmation_in_same_scope) ... ok
+test_invalid_party_and_scope_fail_closed (optional_depth.test_role_search.RoleSearchTests.test_invalid_party_and_scope_fail_closed) ... ok
+test_known_by_and_effective_period_are_independent (optional_depth.test_role_search.RoleSearchTests.test_known_by_and_effective_period_are_independent) ... ok
+test_payer_cannot_fill_client_relationship (optional_depth.test_role_search.RoleSearchTests.test_payer_cannot_fill_client_relationship) ... ok
+test_plaintiff_client_is_not_defense_experience (optional_depth.test_role_search.RoleSearchTests.test_plaintiff_client_is_not_defense_experience) ... ok
+test_query_rejects_nonissue_and_invalid_dates (optional_depth.test_role_search.RoleSearchTests.test_query_rejects_nonissue_and_invalid_dates) ... ok
+test_source_must_support_assertion (optional_depth.test_role_search.RoleSearchTests.test_source_must_support_assertion) ... ok
+test_foreign_pleading_baseline_reproducer (optional_depth.test_scoped_proof.ScopedProofTests.test_foreign_pleading_baseline_reproducer) ... ok
+test_missing_and_conflicting_attestations_fail_closed (optional_depth.test_scoped_proof.ScopedProofTests.test_missing_and_conflicting_attestations_fail_closed) ... ok
+test_missing_proof_mode_payload (optional_depth.test_scoped_proof.ScopedProofTests.test_missing_proof_mode_payload) ... ok
+test_other_firm_letter_cannot_support_representation (optional_depth.test_scoped_proof.ScopedProofTests.test_other_firm_letter_cannot_support_representation) ... ok
+test_public_example_with_attested_proof (optional_depth.test_scoped_proof.ScopedProofTests.test_public_example_with_attested_proof) ... ok
+test_scope_and_proof_states_fail_closed (optional_depth.test_scoped_proof.ScopedProofTests.test_scope_and_proof_states_fail_closed) ... ok
+test_unverified_end_evidence_cannot_hide_a_conflict (optional_depth.test_scoped_proof.ScopedProofTests.test_unverified_end_evidence_cannot_hide_a_conflict) ... ok
+
+======================================================================
+ERROR: test_external_source_pin (test_release.ReleaseTests.test_external_source_pin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[LOCAL_PATH_REDACTED]", line 97, in test_external_source_pin
+    self.assertTrue(verify(self.base, owl=OWL)["external_sali_checked"])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_PATH_REDACTED]", line 127, in verify
+    if owl and digest(Path(owl).read_bytes()) != manifest["components"]["sali"]["sha256"]:
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_PATH_REDACTED]", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_PATH_REDACTED]", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'LMSS.owl'
+
+======================================================================
+ERROR: test_snapshot_replay_before_and_after_mapping_withdrawal (test_release.ReleaseTests.test_snapshot_replay_before_and_after_mapping_withdrawal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[LOCAL_PATH_REDACTED]", line 108, in test_snapshot_replay_before_and_after_mapping_withdrawal
+    self.assertTrue(verify(new_path, self.base, OWL, new_manifest["fingerprint"])["predecessor_verified"])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_PATH_REDACTED]", line 127, in verify
+    if owl and digest(Path(owl).read_bytes()) != manifest["components"]["sali"]["sha256"]:
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_PATH_REDACTED]", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_PATH_REDACTED]", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'LMSS.owl'
+
+----------------------------------------------------------------------
+Ran 55 tests in 6.502s
+
+FAILED (errors=2)

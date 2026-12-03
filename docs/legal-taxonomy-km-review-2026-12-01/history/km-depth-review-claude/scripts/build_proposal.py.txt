@@ -1,0 +1,171 @@
+"""Build the reviewer's term proposal as an option that Codex's own compose() can validate.
+
+Reads Codex's terms.json and research.json from a scratch copy of the preview package (read-only),
+applies the reviewer's revisions to Codex's 25 proposed terms, adds 16 new terms, and writes:
+  proposal/kmr-option.json     option file in Codex's format (41 concepts over the 22-term base)
+  proposal/kmr-research.json   sources with per-source access dates and section routes
+  proposal/kmr-decisions.json  term-by-term decisions, schema proposals, public labels, deferrals
+Usage: python -E -B build_proposal.py <REF dir of scratch package copy> <output dir>
+"""
+import copy, json, sys
+from pathlib import Path
+
+REF, OUT = Path(sys.argv[1]), Path(sys.argv[2])
+ACCESSED = "2026-11-25"
+terms = json.loads((REF / "optional_depth/terms.json").read_text(encoding="utf-8"))
+research = json.loads((REF / "optional_depth/research.json").read_text(encoding="utf-8"))
+FMG = "https://www.fmglaw.com/practices/"
+
+# --- revisions to Codex terms (id -> field changes); meanings preserved except where noted ---
+REVISE = {
+    "issue-negligent-carrier-selection": {
+        "inclusion": "A shipper or broker is alleged to have chosen an unsafe hauler without checking its safety record.",
+        "exclusion": "A motor carrier hires, retains or entrusts a vehicle to its own driver, or a passenger carrier is selected.",
+    },
+    "issue-negligent-driver-hiring": {
+        "exclusion": "Carrier kept or supervised a driver after hiring, with no challenge to the hiring decision itself.",
+    },
+    "issue-premises-security": {"source": "depth-tort"},
+    "work-policy-monitoring": {
+        "definition": "Tracking identified proposed or changing public measures and reporting their implications to a specific client.",
+        "exclusion": "Internal compliance monitoring, or a general client alert with no client-specific analysis.",
+    },
+}
+
+NEW = [
+    ("issue-negligent-retention-supervision", "issue", "Negligent retention or supervision of a worker", "issue-negligence", "depth-driver",
+     "An allegation that an employer or principal failed to use reasonable care in keeping, training or supervising a worker or driver after engagement.",
+     "Plaintiff alleges a carrier kept a driver despite repeated logbook violations.",
+     "Complaint challenges only the initial hiring decision."),
+    ("issue-negligent-entrustment", "issue", "Negligent entrustment", "issue-negligence", "depth-driver",
+     "An allegation that a party negligently allowed another person to use a vehicle or other dangerous instrumentality.",
+     "Owner lent a tractor-trailer to a driver without a commercial license.",
+     "Employer is sued only as the driver's employer for acts within the course of employment."),
+    ("issue-motor-carrier-preemption", "issue", "Federal motor-carrier preemption", None, "depth-selection",
+     "An issue about whether federal law governing motor carrier and broker services preempts a state-law claim, including any safety exception.",
+     "Broker moves to dismiss a negligent-selection claim as preempted.",
+     "Carrier disputes a federal hours-of-service violation on the facts without any preemption argument."),
+    ("issue-premises-condition", "issue", "Dangerous premises condition injury", "issue-negligence", "depth-tort",
+     "An allegation that a physical condition of premises, such as a spill, defect or obstruction, caused bodily injury.",
+     "Customer alleges a fall on spilled liquid in a store aisle.",
+     "Guest alleges an assault enabled by deficient door locks."),
+    ("issue-dram-shop", "issue", "Alcohol service liability", None, "kmr-retail",
+     "A claim that a seller or server of alcohol is liable for harm caused by a patron it served.",
+     "Bar allegedly kept serving a visibly intoxicated patron before a crash.",
+     "Patron slips on a wet bar floor."),
+    ("issue-trafficking-liability", "issue", "Civil human-trafficking liability", None, "kmr-trafficking",
+     "A civil claim alleging that a defendant participated in or knowingly benefited from human trafficking.",
+     "Hotel operator is alleged to have profited from rooms used for trafficking.",
+     "Guest alleges an assault caused by broken locks with no trafficking allegation."),
+    ("issue-duty-indemnify", "issue", "Duty to indemnify", None, "depth-coverage",
+     "An issue about an insurer's contractual obligation to pay a covered judgment or settlement.",
+     "Carrier asks whether its policy must pay a judgment entered against its insured.",
+     "Carrier asks only whether it must provide a defense."),
+    ("issue-failure-to-settle", "issue", "Insurer failure to settle within limits", "issue-claims-handling-bad-faith", "depth-coverage",
+     "An allegation that an insurer unreasonably failed to accept or pursue a settlement within policy limits.",
+     "Insured alleges the carrier refused a limits demand before an excess verdict.",
+     "Policyholder alleges slow adjustment of its own property claim."),
+    ("issue-insurance-producer-liability", "issue", "Insurance agent or broker liability", None, "depth-coverage",
+     "A claim that an insurance agent or broker breached a duty in procuring, placing or servicing insurance.",
+     "Business owner alleges the agent failed to obtain requested flood coverage.",
+     "Freight broker is sued over its selection of a motor carrier."),
+    ("work-policy-advocacy", "work-event", "Public policy advocacy", None, "depth-policy",
+     "Presenting a client's position on an identified public measure to legislators, executive officials or agencies, including proposed language, comments or testimony.",
+     "Counsel drafts amendment language and presents it to a legislative committee.",
+     "Counsel tracks a pending bill and reports its implications without presenting a position."),
+    ("work-compliance-program", "work-event", "Privacy and security compliance program work", None, "kmr-compliance",
+     "Designing or revising an organization's privacy or data-security policies, procedures, training or incident response plans outside a specific incident.",
+     "Counsel builds an incident response plan and runs a tabletop exercise.",
+     "Counsel coordinates forensic investigation of an actual intrusion."),
+    ("issue-sovereign-immunity", "issue", "Sovereign or governmental immunity", None, "depth-gov",
+     "An issue about whether a public entity's immunity from suit or liability bars a claim.",
+     "County moves to dismiss a road-defect claim on sovereign immunity.",
+     "Individual officer asserts qualified immunity."),
+    ("issue-employment-discrimination", "issue", "Employment discrimination or harassment", None, "depth-labor",
+     "A claim that an employer treated a worker adversely, or allowed harassment, because of a protected characteristic.",
+     "Former supervisor alleges age discrimination and a hostile work environment.",
+     "Worker alleges termination for reporting safety violations with no protected-characteristic theory."),
+    ("issue-employment-retaliation", "issue", "Employment retaliation", None, "depth-labor",
+     "A claim that an employer took adverse action because a worker engaged in protected activity, such as complaining or reporting.",
+     "Employees allege shifts were cut after they complained about unpaid overtime.",
+     "Worker alleges a demotion based on age with no protected activity."),
+    ("issue-false-claims-act", "issue", "False Claims Act liability", None, "depth-health",
+     "A claim or investigation alleging false or fraudulent claims for government payment, including qui tam actions.",
+     "Relator alleges a home health agency billed Medicare for unneeded visits.",
+     "Hospital disputes a commercial insurer's payment denial under a network contract."),
+    ("issue-tracking-technology-privacy", "issue", "Online tracking privacy claim", None, "kmr-privacy-lit",
+     "A claim that website or app tracking technology, such as pixels or session replay, unlawfully collected or intercepted user information.",
+     "Visitors allege a session-replay script intercepted their communications.",
+     "Patients sue over records exposed in a ransomware incident."),
+]
+
+NEW_SOURCES = {
+    "kmr-retail": ("Retail, Hospitality & Beverage", FMG + "tort-catastrophic-liability/retail-hospitality-and-beverage-2/",
+                   "Lists dram shop and liquor liability work and hotel clients; does not name slip-and-fall or negligent security."),
+    "kmr-trafficking": ("Sexual Misconduct & Human Trafficking", FMG + "tort-catastrophic-liability/sexual-torts/",
+                        "Names human trafficking in the title only; body cites no statute and does not mention hotels. Weak definitional source."),
+    "kmr-compliance": ("Compliance & Cyber Risk Management", FMG + "data-security-privacy-technology/compliance-and-data-breach-preparedness/",
+                       "Describes privacy and security policies, training, incident response plans and tabletop exercises."),
+    "kmr-privacy-lit": ("Data Breach & Privacy", FMG + "data-security-privacy-technology/privacy-data-breach-litigation/",
+                        "Describes data breach class actions and pixel, session-replay and wiretap claims."),
+}
+VERIFIED = {  # observations made by this review on ACCESSED for existing Codex source ids
+    "depth-selection": "Article dated 2026-09-01: broker negligent-hiring (carrier selection) claims, FAAAA preemption and its safety exception, passive-shipper duty.",
+    "depth-driver": "Article dated 2017-11-08: negligent hiring, retention or supervision, and entrustment claims against motor carriers; ELD data as evidence.",
+    "depth-tort": "Section page lists premises and negligent-security claims, slip-and-fall claims, dram shop and trucking defense (via fetch summary of a long page).",
+    "depth-coverage": "Section page lists bad faith and failure to settle, duty to defend and indemnify, insurer contribution, and agent or broker liability.",
+    "depth-property": "Subpage: first-party property, business interruption, covered cause of loss, bad faith; appraisal not mentioned.",
+    "depth-policy": "Section page: legislative and executive relationships and tracking of policy changes; drafting and testimony not mentioned; economic development team.",
+    "depth-gov": "Section page lists qualified immunity, ante litem notice, open records, excessive force, sovereign immunity.",
+    "depth-labor": "Section page lists Title VII, ADEA, ADA, FMLA, harassment, retaliation, wage and hour, NLRB, workers' compensation.",
+    "depth-health": "Section page lists medical malpractice, long-term care, False Claims Act and anti-kickback, licensing and staff proceedings, payor disputes.",
+    "depth-commercial": "Section page lists derivative actions, False Claims Act qui tam suits, restrictive covenants, class actions.",
+}
+ROUTES = {
+    "depth-tort": ["issue-negligent-retention-supervision", "issue-negligent-entrustment", "issue-motor-carrier-preemption",
+                   "issue-premises-condition", "issue-dram-shop", "issue-trafficking-liability"],
+    "depth-coverage": ["issue-duty-indemnify", "issue-failure-to-settle", "issue-insurance-producer-liability"],
+    "depth-policy": ["work-policy-advocacy"],
+    "depth-cyber": ["work-compliance-program", "issue-tracking-technology-privacy"],
+    "depth-gov": ["issue-sovereign-immunity"],
+    "depth-labor": ["issue-employment-discrimination", "issue-employment-retaliation"],
+    "depth-health": ["issue-false-claims-act"],
+    "depth-commercial": ["issue-false-claims-act"],
+}
+
+option = copy.deepcopy(terms)
+option.update(option_id="km-review-claude-1", preview_version="0.1.1+depth.2.kmr.1", review_status="proposed")
+by_id = {c["id"]: c for c in option["concepts"]}
+for key, change in REVISE.items():
+    by_id[key].update(change)
+for key, facet, label, broader, source, definition, inclusion, exclusion in NEW:
+    row = dict(broader=broader, definition=definition, exclusion=exclusion, facet=facet, id=key,
+               inclusion=inclusion, label=label, source=source, status="active")
+    if broader is None:
+        del row["broader"]
+    option["concepts"].append(row)
+
+res = copy.deepcopy(research)
+res["observed_on"] = ACCESSED
+for ref, row in res["sources"].items():
+    row["accessed_on"] = ACCESSED
+    row["observation_by"] = "Codex (original)"
+    if ref in VERIFIED:
+        row["reviewer_observation"] = VERIFIED[ref]
+for ref, (title, url, obs) in NEW_SOURCES.items():
+    res["sources"][ref] = {"title": title, "url": url, "observation": obs, "accessed_on": ACCESSED, "observation_by": "Claude review"}
+for route in res["section_routes"]:
+    route["concepts"] = list(route["concepts"]) + ROUTES.pop(route["section_source"], [])
+assert not ROUTES, ROUTES
+
+OUT.mkdir(parents=True, exist_ok=True)
+(OUT / "kmr-option.json").write_text(json.dumps(option, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+(OUT / "kmr-research.json").write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+# --- compose with Codex's own guard ---
+sys.path.insert(0, str(REF))
+from optional_depth import option as codex_option  # noqa: E402
+base = json.loads((REF / "practice-vocabulary.json").read_text(encoding="utf-8"))
+composed = codex_option.compose(base, option, res)
+print("compose ok:", composed["version"], len(composed["concepts"]), "concepts")
+(OUT / "kmr-composed-vocabulary.json").write_text(json.dumps(composed, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

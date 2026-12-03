@@ -1,0 +1,3 @@
+# Preserve the exact published bytes on all platforms so the manifest can be verified.
+* -text
+*.pdf binary

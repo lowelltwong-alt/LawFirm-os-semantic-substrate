@@ -1,0 +1,107 @@
+{
+  "exit": 0,
+  "output": "removed PASS\npremises_claim PASS\nabandoned_negligence PASS\ndismissed_with_prejudice PASS\ndeclaratory_coverage PASS\nunderlying_dispute PASS\nadopts_recommendation PASS\ndefense_duty PASS\nprimary_excess PASS\nexpense_referred PASS\nPASS: unsupported firm representation is abstained from\n",
+  "suite": "court",
+  "command": [
+    "<python-runtime>\\python.exe",
+    "-B",
+    "replay.py"
+  ],
+  "script_sha256": "55e9d69bac3f2e325f1ad905681ddd3859df457bfd99c3ba22ae4b533d736382",
+  "historical_receipt_sha256": "eb4ce82ea687df06d3a22978fb06ec8bfb137770701e27ef354a94aa5ca13432",
+  "historical_receipt_preserved": true,
+  "replayed": {
+    "retrieved_utc": "2026-12-01T21:02:44.710736+00:00",
+    "policy": "PDFs fetched into memory only and not redistributed; hashes, citations, pages, and nonpersonal labels retained. A search miss is not proof of absence.",
+    "sources": [
+      {
+        "id": "liability",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_22-cv-02458/pdf/USCOURTS-txsd-4_22-cv-02458-0.pdf",
+        "citation": "No. 4:22-cv-02458, S.D. Tex., July 5, 2023, doc. 22",
+        "content_type": "application/pdf",
+        "sha256": "a66c90ee368168ec79961d64b49a8fa51175bab97f11d857a04e0fe4df5feb17",
+        "bytes": 553522,
+        "pages": 13,
+        "retrieval": "public HTTPS GET; ephemeral memory only"
+      },
+      {
+        "id": "coverage",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-04939/pdf/USCOURTS-nyed-1_24-cv-04939-1.pdf",
+        "citation": "No. 1:24-cv-04939, E.D.N.Y., Sept. 29, 2026, doc. 55",
+        "content_type": "application/pdf",
+        "sha256": "1882628bf9f328ea71c839e3f2156498f74a194df62a02a73f5c64e221f2aa9a",
+        "bytes": 363032,
+        "pages": 20,
+        "retrieval": "public HTTPS GET; ephemeral memory only"
+      }
+    ],
+    "checks": [
+      {
+        "id": "removed",
+        "source": "liability",
+        "page": 6,
+        "passed": true
+      },
+      {
+        "id": "premises_claim",
+        "source": "liability",
+        "page": 6,
+        "passed": true
+      },
+      {
+        "id": "abandoned_negligence",
+        "source": "liability",
+        "page": 13,
+        "passed": true
+      },
+      {
+        "id": "dismissed_with_prejudice",
+        "source": "liability",
+        "page": 13,
+        "passed": true
+      },
+      {
+        "id": "declaratory_coverage",
+        "source": "coverage",
+        "page": 1,
+        "passed": true
+      },
+      {
+        "id": "underlying_dispute",
+        "source": "coverage",
+        "page": 2,
+        "passed": true
+      },
+      {
+        "id": "adopts_recommendation",
+        "source": "coverage",
+        "page": 4,
+        "passed": true
+      },
+      {
+        "id": "defense_duty",
+        "source": "coverage",
+        "page": 4,
+        "passed": true
+      },
+      {
+        "id": "primary_excess",
+        "source": "coverage",
+        "page": 4,
+        "passed": true
+      },
+      {
+        "id": "expense_referred",
+        "source": "coverage",
+        "page": 4,
+        "passed": true
+      }
+    ],
+    "negative_control": {
+      "claim": "a particular firm represented a party",
+      "result": "unsupported: abstain",
+      "basis": "no roster, identity match or representation evidence supplied; lack of a keyword is not proof of absence"
+    }
+  },
+  "pdf_digests_match_original": true
+}

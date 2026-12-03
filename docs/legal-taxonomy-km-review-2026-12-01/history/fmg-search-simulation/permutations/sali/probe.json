@@ -1,0 +1,2989 @@
+{
+  "sha256": "6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04",
+  "scope": "asserted named owl:Class labels and named subclass edges; no inference",
+  "matches": {
+    "Geography": [],
+    "Jurisdiction": [
+      {
+        "iri": "http://lmss.sali.org/R9sbuHkJC9aqDlHAgw58VSB",
+        "labels": [
+          "Court Forum Jurisdiction Types"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rafw4pSzJ3S3d8sq6quprG"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R85OMPBjCJJv2cpg2RCwYim",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/Rafw4pSzJ3S3d8sq6quprG",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7iV1A8QEls3ziKhdKt6oFg",
+        "labels": [
+          "Diversity  Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDZ6AutVo86NJbp7kaM8ybh",
+        "labels": [
+          "Federal-Question Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/Rn9n503V7B3fFkOQdslUns",
+        "labels": [
+          "General Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDud5t0BuXf4Z3yyFT93dL0",
+        "labels": [
+          "Governing Law and Jurisdiction Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCinm0jvGGkzcHth7AnasRI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S",
+          "http://lmss.sali.org/RCinm0jvGGkzcHth7AnasRI"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBZ5IuV0gTh73KJm144lOoR",
+        "labels": [
+          "Jurisdiction Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBxsQi6reKya95JWdAa2SRz",
+        "labels": [
+          "Jurisdiction of Formation Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R96y1Rpq4Dxws1pWvvHcJof",
+        "labels": [
+          "Lack of Subject Matter Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCzs34uEQI9f4cuWp3bQO0P"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RCzs34uEQI9f4cuWp3bQO0P",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz",
+        "labels": [
+          "Lawyer's Admission to Practice in a Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF",
+          "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh",
+          "http://lmss.sali.org/R8CdMpOM0RmyrgCCvbpiLS0",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/R9x6yqzHQfo3MF4rxIcPupm",
+          "http://lmss.sali.org/RBQwuwI8kIy4gvRmoiZHA5m",
+          "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18",
+          "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9CVzEeaWrAlqPlPGv5TPjl",
+        "labels": [
+          "Motion to Dismiss for Lack of Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9Xkp4FqX83NG5ZI0CDfQ1k",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/R9Xkp4FqX83NG5ZI0CDfQ1k",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RC339aKhjRAuw4JtEQUn5xw",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RUM0A3dwvk0A2dp3WHxNrj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9QkbfBhORCO4PzTokhEiJv",
+        "labels": [
+          "Motion to Dismiss for Lack of Personal Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9CVzEeaWrAlqPlPGv5TPjl"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/R9CVzEeaWrAlqPlPGv5TPjl",
+          "http://lmss.sali.org/R9Xkp4FqX83NG5ZI0CDfQ1k",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RC339aKhjRAuw4JtEQUn5xw",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RUM0A3dwvk0A2dp3WHxNrj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDJ9jbKtSOU0ZiD1spYiP1N",
+        "labels": [
+          "Motion to Dismiss for Lack of Subject Matter Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9Xkp4FqX83NG5ZI0CDfQ1k"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/R9Xkp4FqX83NG5ZI0CDfQ1k",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RC339aKhjRAuw4JtEQUn5xw",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RUM0A3dwvk0A2dp3WHxNrj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+        "labels": [
+          "Personal Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+        "labels": [
+          "Personal Jurisdiction Bases"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R4LpdDnZFT9aL3g1mpg4AK",
+        "labels": [
+          "Personal Jurisdiction by Appearance"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBtZFVleTznsPmr5BJaar9c",
+        "labels": [
+          "Personal Jurisdiction by Consent"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R83buoZjuTTqc9djnsDxCz2",
+        "labels": [
+          "Personal Jurisdiction by Fairness"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R54swe946hCCJQs9jVUwPp",
+        "labels": [
+          "Personal Jurisdiction by Long-Arm Statute"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RYXlQz9Y11XIU520NBWsfw",
+        "labels": [
+          "Personal Jurisdiction by National Personal Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R4GDJu8v0mhIoymjh7IZoS",
+        "labels": [
+          "Personal Jurisdiction by Related Property Interests"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9bM7KjhnQvFcxAv6Z1u8aq",
+        "labels": [
+          "Personal Jurisdiction by Residence"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RpFL8eFjObYE5sneSBmS9U",
+        "labels": [
+          "Personal Jurisdiction by Sufficient Contacts"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7X4vuBVsbGf69DAu7Xotdw",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8avLLi0FIwwE86oa8rEeN5",
+        "labels": [
+          "Specific Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RinqHf65TtUhr762WKqN6R",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd",
+        "labels": [
+          "Subject-Matter Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDJc44Ilo9XW8Y74blNyfO9",
+        "labels": [
+          "Supplemental Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDIuHPBKs3x9tZ0vRBJ76AI",
+          "http://lmss.sali.org/ReswYRsH8IbmoE68QpgOCd",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDsCZVkz53SQX78pFJZwxcd",
+        "labels": [
+          "Taxing Jurisdiction Country"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R18qjSeTEcA0ftKswAFKWG"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R18qjSeTEcA0ftKswAFKWG",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RMDZKh0zTn6FdXzpYpbsle",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7vPOgqlI0pfXdkb8pHtlyn",
+        "labels": [
+          "Taxing Jurisdiction Locality"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R18qjSeTEcA0ftKswAFKWG"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R18qjSeTEcA0ftKswAFKWG",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RMDZKh0zTn6FdXzpYpbsle",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RFDJaDDNdrylbcqYqc3d3R",
+        "labels": [
+          "Year of Lawyer's Admission to Practice in a Jurisdiction"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF",
+          "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh",
+          "http://lmss.sali.org/R8CdMpOM0RmyrgCCvbpiLS0",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/R9x6yqzHQfo3MF4rxIcPupm",
+          "http://lmss.sali.org/RBQwuwI8kIy4gvRmoiZHA5m",
+          "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18",
+          "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz",
+          "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RS08hpkETZmHbroiwLWbXo",
+        "labels": [
+          "taxing_jurisdiction_country"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBZL31YCqZA1E1vlIkzRRqw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RBZL31YCqZA1E1vlIkzRRqw",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8M6SdXk6zaD07SLJB9PrbT",
+        "labels": [
+          "taxing_jurisdiction_locality"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBZL31YCqZA1E1vlIkzRRqw"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RBZL31YCqZA1E1vlIkzRRqw",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6"
+        ]
+      }
+    ],
+    "Address": [
+      {
+        "iri": "http://lmss.sali.org/Ri4VCm5wJTuwU7RBeBEFfi",
+        "labels": [
+          "Contact Physical Address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8QBuMoK1uPFeLW0sg40CdA"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8QBuMoK1uPFeLW0sg40CdA",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RBQwuwI8kIy4gvRmoiZHA5m",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RrpK1CvUIfxjBGsocN1aQd",
+        "labels": [
+          "address_1"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8eVVhyXzzsP5iO37SeshwJ",
+        "labels": [
+          "address_2"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCV3fF9gTgZjjV4N6FyfQIf",
+        "labels": [
+          "address_3"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RiYElk4o1PAzXUgf6xyizi",
+        "labels": [
+          "address_info segment"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RuFXo5unJFwpze5OCoVwGV",
+        "labels": [
+          "bill_to_cl_address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RHfeijrOTjaF7qpuoGIGkR"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RHfeijrOTjaF7qpuoGIGkR"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7ZBWQM4myAWN4HHdQ0FdSZ",
+        "labels": [
+          "cl_address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RUhRF0bxk2nZewt5TXbmai"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RUhRF0bxk2nZewt5TXbmai"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCIdp4aVCsugLp5il35kwhI",
+        "labels": [
+          "lf_address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDwNOkyYBQw2SPTqJl6tIjZ"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RDwNOkyYBQw2SPTqJl6tIjZ"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/Rc2qpqYiSBDRUfsU2AJhhD",
+        "labels": [
+          "lf_remit_address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDwNOkyYBQw2SPTqJl6tIjZ"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RDwNOkyYBQw2SPTqJl6tIjZ"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCcPcEmC5hy1frBPug2s81K",
+        "labels": [
+          "payable_by _cl_address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RHfeijrOTjaF7qpuoGIGkR"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RHfeijrOTjaF7qpuoGIGkR"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R88euG3fcgXJRoIIJrV77yo",
+        "labels": [
+          "tax_invoice_cl_address"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RHfeijrOTjaF7qpuoGIGkR"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RC3hDYvR4ffxmqJg2F8YGT6",
+          "http://lmss.sali.org/RHfeijrOTjaF7qpuoGIGkR"
+        ]
+      }
+    ],
+    "Equal Employment": [
+      {
+        "iri": "http://lmss.sali.org/R4CAf320CDa7318Ab70EF72f",
+        "labels": [
+          "U.S. Equal Employment Opportunity Commission"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+          "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+          "http://lmss.sali.org/RF9A23e15C1cfD0540b8Afae"
+        ]
+      }
+    ],
+    "Workers Compensation": [
+      {
+        "iri": "http://lmss.sali.org/Rg7LdUvxMul9fGmqhDrzsJ",
+        "labels": [
+          "Mississippi Workers Compensation Opinions"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8A4a837BE2d5AB3c793565b"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R1F4dbe4CD17b3B2a7f15b97",
+          "http://lmss.sali.org/R211876CC3565144782A52d8",
+          "http://lmss.sali.org/R8A4a837BE2d5AB3c793565b",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7penaMGwxbgCHaVN2apcmx",
+        "labels": [
+          "Montana Workers Compensation Court"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC3721e0D3bb005B83e53e1c"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R1F4dbe4CD17b3B2a7f15b97",
+          "http://lmss.sali.org/R211876CC3565144782A52d8",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/RC3721e0D3bb005B83e53e1c",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RXglkHnO0P9PdVdDRHi9wJ",
+        "labels": [
+          "Workers Compensation Law"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RCzvtNXIrDJF8xkmOoc6JKH",
+          "http://lmss.sali.org/RSYBzf149Mi5KE0YtmpUmr"
+        ]
+      }
+    ],
+    "Mediation": [
+      {
+        "iri": "http://lmss.sali.org/R7ltqLFbA95B5Hwmwgf8WgF",
+        "labels": [
+          "AAA Commercial Arbitration Rules and Mediation Procedures"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/Rvh4toXuvsKHyb8iiH8ueK",
+        "labels": [
+          "AAA Construction Industry Arbitration Rules and Mediation Procedures"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R56Ur1GMPPcmHKGn3BVaK3",
+        "labels": [
+          "AAA Employment Arbitration Rules and Mediation Procedures"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RE06c691EE24d1E4863BF83d",
+        "labels": [
+          "Federal Mediation and Conciliation Service"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+          "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+          "http://lmss.sali.org/RF9A23e15C1cfD0540b8Afae"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RIE2Dl7hRD0DSFfqAPHG6y",
+        "labels": [
+          "JD10 Mediation (UK J-CODE)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDljdV2b9barqaJJzrDUsp4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RCAZQP6AHCQX7HNZqzV7oIR",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe",
+          "http://lmss.sali.org/RDljdV2b9barqaJJzrDUsp4"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDtgiank9cPXBJiBHgaT4AT",
+        "labels": [
+          "Judicial Arbitration and Mediation Services (JAMS)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7SrsKfZnufxClg3K1zEi2f",
+        "labels": [
+          "Mandatory Mediation Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RgsvxYKhqRKNkjPVgxJIKt",
+        "labels": [
+          "Mediation Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RXEKEEEApoXTYB4DbjUJui",
+        "labels": [
+          "Mediation Event"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDHfJHB6de2XR6ZEX7AkW2M"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA",
+          "http://lmss.sali.org/RDHfJHB6de2XR6ZEX7AkW2M"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RIBFgpbQ38dlD4wCMRI9qP",
+        "labels": [
+          "Mediation Forum"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R85OMPBjCJJv2cpg2RCwYim",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9zgcjBBIdWMnwIR8nqsoS8",
+        "labels": [
+          "Mediation Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R85H4hDZWq92xwwBFP7WCtM"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R85H4hDZWq92xwwBFP7WCtM",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8dwyfHIT8JOOqcC6EIvS3w",
+        "labels": [
+          "Motion to Extend Time to File Mediation Questionnaire"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7pZSuLowh1QRBeGOhk6zEr"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R4lG8MIcUfUlMmdpYSCW3P",
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7pZSuLowh1QRBeGOhk6zEr",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8yPMgoH5NMUuEp5UXPgmZo",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://lmss.sali.org/RzfFH8JWSdPtXHz4cLcFGE",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9wmRF0K1qXafhcBaTmyA8F",
+        "labels": [
+          "Motion to Refer Case to Mediation"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8qPkYG4b2xc31CAnToH0Jm",
+        "labels": [
+          "Motion to Supplement or Amend Mediation Questionnaire"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCjqO9o29havCY6KelFiRea",
+        "labels": [
+          "Motion to Waive Filing of Motion to Supplement or Amend Mediation Questionnaire"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBD4ffd0891f727E0169B6b1",
+        "labels": [
+          "National Mediation Board"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R22815eC3Af3bFF0d002Ca58",
+          "http://lmss.sali.org/RBQGborh1CfXanGZipDL0Qo",
+          "http://lmss.sali.org/RF9A23e15C1cfD0540b8Afae"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8QNoHPGUoFXi3PeVUbJ7tD",
+        "labels": [
+          "Waste Management and Remediation Services Industry"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RN2D91ENKaHvvID40zUJvt"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDIwFaFcH4KY0gwEY0QlMTp",
+          "http://lmss.sali.org/RN2D91ENKaHvvID40zUJvt"
+        ]
+      }
+    ],
+    "Arbitration": [
+      {
+        "iri": "http://lmss.sali.org/R4zHYdNBMAIM5ukBugKyrt",
+        "labels": [
+          "896\tArbitration (PACER NoS)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCLxFZZvTWZmKpUYJa6UMmO"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RCLxFZZvTWZmKpUYJa6UMmO",
+          "http://lmss.sali.org/RCSGywkPBv7f2ACrfTSiirV"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7ltqLFbA95B5Hwmwgf8WgF",
+        "labels": [
+          "AAA Commercial Arbitration Rules and Mediation Procedures"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/Rvh4toXuvsKHyb8iiH8ueK",
+        "labels": [
+          "AAA Construction Industry Arbitration Rules and Mediation Procedures"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDRZ05RUD0ScNOff4djBSTw",
+        "labels": [
+          "AAA Consumer Arbitration Rules"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R56Ur1GMPPcmHKGn3BVaK3",
+        "labels": [
+          "AAA Employment Arbitration Rules and Mediation Procedures"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RIrsxdvut2uYOncb3fCTwd",
+        "labels": [
+          "AAA Labor Arbitration Rules"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RYRLJZvUVuu8jTwpLnyyEU",
+        "labels": [
+          "AAA Optional Appellate Arbitration Rules"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RUTsQkj9wvpljBOY43Mqz5",
+        "labels": [
+          "ADR Court-Annexed Arbitration Forum"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R85OMPBjCJJv2cpg2RCwYim",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7uzfpLbCGc2taU7nsJBuor",
+        "labels": [
+          "ALL American Arbitration Association Rules (AAA Rules)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9kKWOMvSKHRSPmBL5EKcMZ",
+        "labels": [
+          "American Arbitration Association (AAA)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBey1qPhJGDlP3xszUL2JDF",
+        "labels": [
+          "Arbitration Award"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+          "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RWQW185M6gqosVVQA1GE0A",
+        "labels": [
+          "Arbitration Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RC2LcVXjOZOiT3wqNc2SU5n",
+        "labels": [
+          "Arbitration Event"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDHfJHB6de2XR6ZEX7AkW2M"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA",
+          "http://lmss.sali.org/RDHfJHB6de2XR6ZEX7AkW2M"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8LtU1k4pyiSD639zaq4vrM",
+        "labels": [
+          "Arbitration Forum"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R85OMPBjCJJv2cpg2RCwYim",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/RC8gGTL4dazXLDWuElLZLjI",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RXO2u2WBkUUcEG1jczLIcA",
+        "labels": [
+          "Arbitration Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R85H4hDZWq92xwwBFP7WCtM"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R85H4hDZWq92xwwBFP7WCtM",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R4M01dzavP5fqzIsJ8ZEPa",
+        "labels": [
+          "Arbitration and Award"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7l492OzFfZUEluIFBwy3xI",
+          "http://lmss.sali.org/RBAoFbSK8WP6xJyVrgQd5PZ",
+          "http://lmss.sali.org/RCzs34uEQI9f4cuWp3bQO0P"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7l492OzFfZUEluIFBwy3xI",
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH",
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBAoFbSK8WP6xJyVrgQd5PZ",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RCzs34uEQI9f4cuWp3bQO0P",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9ZlcWw9hSKW6ufbTbaLF7c",
+        "labels": [
+          "Baseball Arbitration Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9XltHfg2vgFJINhOJ5a7bK",
+        "labels": [
+          "Binding Arbitration Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7gdCxuo1pOeQuksIZwB5qC",
+        "labels": [
+          "ICC Arbitration Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBC0hzYykzvVIU4lgwzWUxn",
+        "labels": [
+          "JAMS International Arbitration Rules"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R81opfsWnlEQvW2jFPWFOxo",
+        "labels": [
+          "Judgment of Arbitration"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9jpIjzc10qdgl78jXOZtfm"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R9jpIjzc10qdgl78jXOZtfm",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDBXUrFP9mCZLCxzqy8nbEX",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDtgiank9cPXBJiBHgaT4AT",
+        "labels": [
+          "Judicial Arbitration and Mediation Services (JAMS)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79PjJAgjkeMLhYBvJMiHNo",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8NUIwfAJqCZ01KNqq2Uj5",
+        "labels": [
+          "Mandatory Arbitration Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDukTetrGS7uJf9YlpclDXz",
+        "labels": [
+          "Motion for Arbitration"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC339aKhjRAuw4JtEQUn5xw",
+          "http://lmss.sali.org/RDYUxkPiLp2EZ5uutWcTC0I"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RC339aKhjRAuw4JtEQUn5xw",
+          "http://lmss.sali.org/RDYUxkPiLp2EZ5uutWcTC0I",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RNjgofhOnpSLNktEz0V3nz",
+        "labels": [
+          "Motion to Confirm Arbitration Award"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8xVj14htMg08Ph5XqOUdbf",
+        "labels": [
+          "Rules of Arbitration"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBqf2fwKJwDeUYNLL3UaWKh",
+        "labels": [
+          "Stay of Arbitration"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RFXc2NtinmfJhHDBnbVgVN"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDbz1PVc6y57oOb9jAIl0eN",
+          "http://lmss.sali.org/RFXc2NtinmfJhHDBnbVgVN",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+          "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp"
+        ]
+      }
+    ],
+    "Document": [
+      {
+        "iri": "http://lmss.sali.org/R8ahNpo9LcSTDkp9Tw5GbCA",
+        "labels": [
+          "Analysis of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RsakFU5c8t7trv10CiWSZc",
+        "labels": [
+          "Ancillary Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9pDifEQPZakjZCBdUYZVOW"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R9pDifEQPZakjZCBdUYZVOW",
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+        "labels": [
+          "Appellate Practice Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBx2qkjiSH2sAIzeihUaI82",
+        "labels": [
+          "By Document / Artifact"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RQ69YOKe39BaW5qr4XUjYo"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RNoW92yXeKjoc34E3HzcI1",
+          "http://lmss.sali.org/RQ69YOKe39BaW5qr4XUjYo",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RuXAgB2Spljjm6XAvTw6sc",
+        "labels": [
+          "Case Assessment, Development, Administration Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RdxEgRnL667VicSJJV3xiZ",
+        "labels": [
+          "Citation to Document (Non-Authority)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RUH9A0VJfKpItj0UkMldZQ"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RUH9A0VJfKpItj0UkMldZQ",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RUH9A0VJfKpItj0UkMldZQ",
+        "labels": [
+          "Citations to Another Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBos5Uv1BXXrw8xJt9qJWGr",
+        "labels": [
+          "Collection of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R93vdMmojgalkwnj531Qdlx",
+        "labels": [
+          "Confidentiality of Documents and Information Clause"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/RBK6ELF1SSFS9lIjKFcgD7S"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBCUY507n1FqryTGMbDabl7",
+        "labels": [
+          "Declaratory Judgment (Document and Event)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9jpIjzc10qdgl78jXOZtfm"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R9jpIjzc10qdgl78jXOZtfm",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDBXUrFP9mCZLCxzqy8nbEX",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RtrxZGwgTL594abOAwpDkz",
+        "labels": [
+          "Discovery Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+        "labels": [
+          "Document / Artifact"
+        ],
+        "parents": [
+          "http://www.w3.org/2002/07/owl#Thing"
+        ],
+        "ancestors": [
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RcChLd2WJsFJqAOE9H4LfV",
+        "labels": [
+          "Document Automation Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8MRtBMmrg5epp6WfJx4lSW",
+          "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8MRtBMmrg5epp6WfJx4lSW",
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBWtD92XVrPI50Mmh2NzXNE",
+        "labels": [
+          "Document Collection Event"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDgWPAyRCiWaRZZ6MoabINM"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA",
+          "http://lmss.sali.org/RDgWPAyRCiWaRZZ6MoabINM"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDgWPAyRCiWaRZZ6MoabINM",
+        "labels": [
+          "Document Collection and Production Events"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+        "labels": [
+          "Document Collection and Production Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN",
+        "labels": [
+          "Document Collections by Areas of Law"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RksoepBjdloPRXXqF06WhE",
+        "labels": [
+          "Document Comparison Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn",
+        "labels": [
+          "Document Components"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4",
+        "labels": [
+          "Document Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8w5P07AUmVBNbU2ou1IBkv",
+        "labels": [
+          "Document Management Add-On"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/RCOOyyZhW3l3cdenBfC5LT4"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R2744dBGaVqMU668Esea3v",
+        "labels": [
+          "Document Management Implementation Services"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9EU57yyGYQyG3GeOJ1VgMr"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/R9EU57yyGYQyG3GeOJ1VgMr"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7AcEGMzdj2ITkpTE35zKXr",
+        "labels": [
+          "Document Name"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/ROdgCqB8F4yKPFPqrDwanV",
+        "labels": [
+          "Document Production Event"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDgWPAyRCiWaRZZ6MoabINM"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/R9XqhlDRrcrbyXu5YJVhaoW",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA",
+          "http://lmss.sali.org/RDgWPAyRCiWaRZZ6MoabINM"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+        "labels": [
+          "Document Types"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8dZ6ebqbuHCjjAa6BuUsPY",
+        "labels": [
+          "Document and File Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RNlaIvo9pK9MgOcwKug5on"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://lmss.sali.org/RNlaIvo9pK9MgOcwKug5on",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7fC10ZFXJvunQwCvOvdAw",
+        "labels": [
+          "Identification of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDT0zvh3SyxJG3wU7L150sl",
+        "labels": [
+          "JF20 Obtaining and reviewing documents (UK J-CODE)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBYu7mrAChLYwfT9Szd5d2x"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RBYu7mrAChLYwfT9Szd5d2x",
+          "http://lmss.sali.org/RCAZQP6AHCQX7HNZqzV7oIR",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBl014893nVYWtogWXLr9ot",
+        "labels": [
+          "L140 Document/File Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RZisChrUg3JTZGhCXcya78"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8QJDc8SCwsfsJARkyevIJ0",
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe",
+          "http://lmss.sali.org/RZisChrUg3JTZGhCXcya78"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBneYr4inzRJcpe6aQWi5jM",
+        "labels": [
+          "L320 Document Production"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R77nPY8Gvlle6KPxDEXlNkM"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R77nPY8Gvlle6KPxDEXlNkM",
+          "http://lmss.sali.org/R8QJDc8SCwsfsJARkyevIJ0",
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9YxIkGNEnotiOtItG96PxY",
+        "labels": [
+          "Legal Services Engagement Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+        "labels": [
+          "Litigation Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+        "labels": [
+          "Litigation Document Identifiers"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7Ld7qyFJbsJW4bUxqQ59Cw",
+        "labels": [
+          "Litigation Document Number"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R80LWzrvt9gX6eHJynn543V",
+        "labels": [
+          "M&A D Ancillary Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RVLgJukt9MTZNfTewtxNIK"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBosma6qE0p7REgIqlUxvIR",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RKzL5nW7IGg4mvAPFX2MUL",
+          "http://lmss.sali.org/RVLgJukt9MTZNfTewtxNIK",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9pDifEQPZakjZCBdUYZVOW",
+        "labels": [
+          "Mergers & Acquisitions Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBGmw0JXsA0c36ZVr7qvYeT",
+        "labels": [
+          "Motion in Limine to Exclude Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rlkdw4J9BQDzBNl3DjAHFI"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R0EU9KrLDwhmIAsBno5K4c",
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7SdenAJ4aI0wyuxBsP7c09",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://lmss.sali.org/Rlkdw4J9BQDzBNl3DjAHFI",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R5wE5PSSQcBpRY7XA7nZNK",
+        "labels": [
+          "Motion to Compel Production of Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBfGu0dj7U3Vhx97y84qzKq",
+          "http://lmss.sali.org/RDYUxkPiLp2EZ5uutWcTC0I"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBfGu0dj7U3Vhx97y84qzKq",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDYUxkPiLp2EZ5uutWcTC0I",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7hhaTLGnE5e07Qcx84bEBv",
+        "labels": [
+          "Motion to Exclude Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDPGBqm8nPwC8jXHJlhU4sH"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7SdenAJ4aI0wyuxBsP7c09",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDPGBqm8nPwC8jXHJlhU4sH",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R99JujbzGglK0qr4dr8q6AB",
+        "labels": [
+          "Motion to File Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8xekNn7K6SxToo5ArjIsTX"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8xekNn7K6SxToo5ArjIsTX",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RC8NXqVrX37iXs2Us9q9bdv",
+        "labels": [
+          "Motion to Unseal Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/Roi2OUuh5i5gPUoKu8Jyuc"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDmHm8XikjkCUxdyjBkR7Q0",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RbAyL0ru5m8CyqAShGVq0e",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://lmss.sali.org/Roi2OUuh5i5gPUoKu8Jyuc",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RB2sCkb5dZ38tzkavJZPazV",
+        "labels": [
+          "Presentation of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBGazseZqCbAWmgxQINEB4i",
+        "labels": [
+          "Preservation of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9ytmPdgahEqzmq3LfI7ak",
+        "labels": [
+          "Processing of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDbm4Kfsl4eSMWiwIMsQt0i",
+        "labels": [
+          "Production of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RC2WMPkRhWUyZLYCJbRJFwj",
+        "labels": [
+          "Project Management Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9OVY5GWczMSrxKsf8cfgpq",
+        "labels": [
+          "Real Estate Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCrH7qmUR43b0Wpyjno4PQ7",
+        "labels": [
+          "Review of Documents Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+          "http://lmss.sali.org/R7ME5bcP1ep2LpnUSiBvP1T",
+          "http://lmss.sali.org/R9hR0S1zExtgPQTzV0LeyD3",
+          "http://lmss.sali.org/RB5lx7xpeCS48DusHwMKcU3",
+          "http://lmss.sali.org/RBgzWJQz52CrObfGXDKH1t7",
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8eT1bTptg5J6ZfnwSUQYpf",
+        "labels": [
+          "Role in Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8CdMpOM0RmyrgCCvbpiLS0"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8CdMpOM0RmyrgCCvbpiLS0",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R83h4k9Hrvl8nKaSH4G3ry6",
+        "labels": [
+          "Separation Agreement (Document)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R88D8i8AcSTUig2X3yPbFHg"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R88D8i8AcSTUig2X3yPbFHg",
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RZ2ygZBRYA0HT25x0f50Du",
+        "labels": [
+          "Service Agreement (Document)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R88D8i8AcSTUig2X3yPbFHg"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R88D8i8AcSTUig2X3yPbFHg",
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RVx9guOHg7qUQmnVpHtcLO",
+        "labels": [
+          "Service of Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RfNcSczOsxXooaI8T73bOX",
+        "labels": [
+          "Settlement Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+        "labels": [
+          "Transactional Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDBXUrFP9mCZLCxzqy8nbEX",
+        "labels": [
+          "Trial Court Created Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+        "labels": [
+          "Trial Court Practice Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBgYlfvGoXoGLN1CBxDQW6B",
+        "labels": [
+          "Trial Court Procedural Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RB4GQZ26zq1PJ9m6vGUuoiy",
+        "labels": [
+          "Trusts and Estate Planning Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBJ4HPUl2DrL4G30lmoFKJN",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RQR64SI6XmYz5JlNaDUOZN",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7X62xlciGs5tCYd8bUCq0N",
+        "labels": [
+          "UTBMS MD00 Ancillary Documents"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9d2DkaIPGh2tQoNNOoEBMu"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R9d2DkaIPGh2tQoNNOoEBMu",
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9PfY9lASO3JAZnFZiWzBKN",
+        "labels": [
+          "oasis:LegalRuleMLDocument"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RG06B87qkXrj4iQBwonhRb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R83spgNoduHRVfnLcxe6nO5",
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RG06B87qkXrj4iQBwonhRb"
+        ]
+      }
+    ],
+    "Litigation": [
+      {
+        "iri": "http://lmss.sali.org/R71WGsHYCpemJLM9y3xVSkP",
+        "labels": [
+          "790\tOther Labor Litigation (PACER NoS)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDrbY6MeW8iV9jZP5QxI6Vg"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RCSGywkPBv7f2ACrfTSiirV",
+          "http://lmss.sali.org/RDrbY6MeW8iV9jZP5QxI6Vg"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCbXsZr6Xfsj0hs0LAGs0im",
+        "labels": [
+          "Citation to Litigation Procedural Rules"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7fEpxSrDSl1VojeYSxppg"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7fEpxSrDSl1VojeYSxppg",
+          "http://lmss.sali.org/RDmbgHQXJxEvx3QYfR6qWAn",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RUH9A0VJfKpItj0UkMldZQ",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDESBBBGxCNay86gDLHd8dI",
+        "labels": [
+          "E118 Litigation support vendors"
+        ],
+        "parents": [
+          "http://lmss.sali.org/ROn8Ax97B0Gx5rgsNR76C4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8QJDc8SCwsfsJARkyevIJ0",
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe",
+          "http://lmss.sali.org/ROn8Ax97B0Gx5rgsNR76C4"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDV74m3ydS2I72hZ88Mf1RX",
+        "labels": [
+          "Litigation Burdens of Proof"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9vXd0Re3VjMag8V2N57h1L",
+        "labels": [
+          "Litigation Case - Long Name"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RzPjBFXOANWEOTITOwQc0u"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R74PEDCu9aothhQ4GcsR6LZ",
+          "http://lmss.sali.org/R9CZTlyeU1hg4NPl7hcDKI2",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://lmss.sali.org/RzPjBFXOANWEOTITOwQc0u",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9TCguLTk7WaINcqKpDaKoJ",
+        "labels": [
+          "Litigation Case - Short Name"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RzPjBFXOANWEOTITOwQc0u"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R74PEDCu9aothhQ4GcsR6LZ",
+          "http://lmss.sali.org/R9CZTlyeU1hg4NPl7hcDKI2",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://lmss.sali.org/RzPjBFXOANWEOTITOwQc0u",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RzPjBFXOANWEOTITOwQc0u",
+        "labels": [
+          "Litigation Case Name"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R74PEDCu9aothhQ4GcsR6LZ",
+          "http://lmss.sali.org/R9CZTlyeU1hg4NPl7hcDKI2",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RCzs34uEQI9f4cuWp3bQO0P",
+        "labels": [
+          "Litigation Civil Defenses"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7l492OzFfZUEluIFBwy3xI",
+        "labels": [
+          "Litigation Civil Legal Theories"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8jYAnNATrfoBxAtIKpf72X",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+        "labels": [
+          "Litigation Claims"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDNy9j94ASJKn7liLm1QfY8",
+        "labels": [
+          "Litigation Collaboration Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9szLiADV9YpQbQthSAE7bv",
+        "labels": [
+          "Litigation Costs"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9rEOlPrMiUpUlQrMe18m1X"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R9rEOlPrMiUpUlQrMe18m1X",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDbz1PVc6y57oOb9jAIl0eN",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+          "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8mREFTbCVNHGAdqneLSd0d",
+        "labels": [
+          "Litigation Criminal Defenses"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH",
+        "labels": [
+          "Litigation Defenses"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RxIAXZIbLd8oSF4ZgqZVdF",
+        "labels": [
+          "Litigation Deliverables"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R7yIjNsOTcwKyqxQ7elA7rC"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7yIjNsOTcwKyqxQ7elA7rC",
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R76LI21wQ90B6IH1x5jfFy0",
+        "labels": [
+          "Litigation Docket Number"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R74PEDCu9aothhQ4GcsR6LZ",
+          "http://lmss.sali.org/R9CZTlyeU1hg4NPl7hcDKI2",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+        "labels": [
+          "Litigation Document"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+        "labels": [
+          "Litigation Document Identifiers"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7Ld7qyFJbsJW4bUxqQ59Cw",
+        "labels": [
+          "Litigation Document Number"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RD1lLhaoiGGAbUS9MLKAxZA",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7yIjNsOTcwKyqxQ7elA7rC",
+        "labels": [
+          "Litigation Engagement Scope"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+        "labels": [
+          "Litigation Events"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RXLAGe4FhY6gwdxiXOP2TC",
+        "labels": [
+          "Litigation Finance Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RJWxS8OHzFXYiezRzXgUaa",
+        "labels": [
+          "Litigation Hold Event"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R73Uo5x4VyfiOXt6i4R256t",
+          "http://lmss.sali.org/R73hoH1RXYjBTYiGfolpsAF",
+          "http://lmss.sali.org/RDFhtJuTWcY7UZGV9F5yOoA"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RypEVGNYSEgH2GgA4sYlyK",
+        "labels": [
+          "Litigation Hold Letter"
+        ],
+        "parents": [
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDwU1R53c1yOciDqUV1gV13",
+        "labels": [
+          "Litigation Identifiers"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R74PEDCu9aothhQ4GcsR6LZ"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R74PEDCu9aothhQ4GcsR6LZ",
+          "http://lmss.sali.org/R9CZTlyeU1hg4NPl7hcDKI2",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG",
+        "labels": [
+          "Litigation Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+        "labels": [
+          "Litigation Objectives"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R79LjWBKHCdmQKEW6zPY8Co",
+        "labels": [
+          "Litigation Practice"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RDK1QEdQg1T8B5HQqMK2pZN",
+          "http://lmss.sali.org/RDigDgTiLFmt7iX3436yCOT",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RBNKZnRpEuzjfwPs0r0VRIN",
+        "labels": [
+          "Litigation Privilege"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RCR7Z71r5mmHYFs1xoAWwzE"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R7vJPxcT40MjEfNZkBK1tKH",
+          "http://lmss.sali.org/R8mREFTbCVNHGAdqneLSd0d",
+          "http://lmss.sali.org/R9m8Wz6rX8oJIJfhFFncV5x",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RCR7Z71r5mmHYFs1xoAWwzE",
+          "http://lmss.sali.org/RCzs34uEQI9f4cuWp3bQO0P",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0",
+        "labels": [
+          "Litigation Procedural Rules"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp",
+        "labels": [
+          "Litigation Remedies, Relief, and Penalties"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7g6hIlYwNHcKfQtP7NoXaO",
+        "labels": [
+          "Litigation Support Vendors Expense"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8KRPJpptKbBzyQalWni4Zv"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8KRPJpptKbBzyQalWni4Zv",
+          "http://lmss.sali.org/R9kmGZf5FSmFdouXWQ1Nndm",
+          "http://lmss.sali.org/R9rEOlPrMiUpUlQrMe18m1X",
+          "http://lmss.sali.org/R9szLiADV9YpQbQthSAE7bv",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RDbz1PVc6y57oOb9jAIl0eN",
+          "http://lmss.sali.org/RMDZKh0zTn6FdXzpYpbsle",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+          "http://lmss.sali.org/RsJ6DupkWKlUlCHH0Ycxvp",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/ROkZDnVdIp3LYIkTizMpjw",
+        "labels": [
+          "Motions Regarding Litigation Scope"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R79jXpStbWPIClnqZrLu4yP",
+          "http://lmss.sali.org/R7zvYKadqTXgMZV8ghLsloR",
+          "http://lmss.sali.org/R8zwKGkogGKIKWSVWb1ItRL",
+          "http://lmss.sali.org/RBkL8I5saFF7mqpLTI7GxSh",
+          "http://lmss.sali.org/RDt4vQCYDfY0R9fZ5FNnTbj",
+          "http://lmss.sali.org/Rjco9ohucVSJ0XxprM5Opb",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8lmmL3rdkaA4qJ31x3dMMu",
+        "labels": [
+          "Multi-District Litigation (MDL)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/R9sbuHkJC9aqDlHAgw58VSB"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R85OMPBjCJJv2cpg2RCwYim",
+          "http://lmss.sali.org/R9q7GJc1zsYT0P4Xdp6l9Oz",
+          "http://lmss.sali.org/R9sbuHkJC9aqDlHAgw58VSB",
+          "http://lmss.sali.org/RBDhSx7fl9qS0ezDVJuZHX4",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/Rafw4pSzJ3S3d8sq6quprG",
+          "http://lmss.sali.org/RlNFgB3TQfMzV26V4V7u4E",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R5Ke1kRNzBeyrIie2uqlMn",
+        "labels": [
+          "Retention and Litigation Hold Management"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R8zL0uhEOQuxBZcdYyS8ORn",
+          "http://lmss.sali.org/R9B8sRCK209t5Y8LlU4f62a",
+          "http://lmss.sali.org/R9O8DfnQ5nFlMiycGkJ0eDG"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R7d649KKGBfJyGpUlJw50Y1",
+        "labels": [
+          "Rules of the Judicial Panel on Multidistrict Litigation (MDL)"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDaNIjG3Bz5mnMEssDHDHwf"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RC1CZydjfH8oiM4W3rCkma3",
+          "http://lmss.sali.org/RDaNIjG3Bz5mnMEssDHDHwf",
+          "http://lmss.sali.org/RDahKqXGI4trE9V8iw0YfR0"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/RAC290aFF2f78179d840Baa4",
+        "labels": [
+          "Texas Judicial Panel on Multidistrict Litigation"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R2EC1c99BF7dfEC46b7E320f"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R1F4dbe4CD17b3B2a7f15b97",
+          "http://lmss.sali.org/R211876CC3565144782A52d8",
+          "http://lmss.sali.org/R2EC1c99BF7dfEC46b7E320f",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R6338ffFFE445685628A41b8",
+        "labels": [
+          "U.S. Judicial Panel on Multidistrict Litigation"
+        ],
+        "parents": [
+          "http://lmss.sali.org/R58Ea9fA3C655E9C742D17b3"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/R211876CC3565144782A52d8",
+          "http://lmss.sali.org/R58Ea9fA3C655E9C742D17b3",
+          "http://lmss.sali.org/R9v17ZYsnDkNSEZkvD36nhT",
+          "http://lmss.sali.org/RBjHwNNG2ASVmasLFU42otk",
+          "http://lmss.sali.org/RO1j8FWXas50yVNMQcEmtu",
+          "http://www.w3.org/2002/07/owl#Thing"
+        ]
+      },
+      {
+        "iri": "http://lmss.sali.org/R8QJDc8SCwsfsJARkyevIJ0",
+        "labels": [
+          "UTBMS Litigation"
+        ],
+        "parents": [
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe"
+        ],
+        "ancestors": [
+          "http://lmss.sali.org/RB4cFSLB4xvycDlKv73dOg6",
+          "http://lmss.sali.org/RDGDqe9RukedToMQPIHmwJe"
+        ]
+      }
+    ]
+  }
+}

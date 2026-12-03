@@ -1,0 +1,820 @@
+{
+ "note": [
+  "",
+  "Usage: python -E -B summarize.py <OUT dir>",
+  "The proposal expresses every holdout query by construction, so totals over all 30 queries",
+  "overstate it. Subset rows restrict to queries that every compared vocabulary can express."
+ ],
+ "subsets": {
+  "tags-only/all-three-express": {
+   "query_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q13",
+    "Q30"
+   ],
+   "base/supplied-gold": {
+    "queries": 11,
+    "hits": 45,
+    "relevant": 46,
+    "false_inclusions": 83,
+    "exact": 3,
+    "precision": 0.352,
+    "recall": 0.978
+   },
+   "base/blind-base": {
+    "queries": 11,
+    "hits": 42,
+    "relevant": 46,
+    "false_inclusions": 67,
+    "exact": 1,
+    "precision": 0.385,
+    "recall": 0.913
+   },
+   "preview/supplied-gold": {
+    "queries": 11,
+    "hits": 44,
+    "relevant": 46,
+    "false_inclusions": 10,
+    "exact": 5,
+    "precision": 0.815,
+    "recall": 0.957
+   },
+   "preview/blind-preview": {
+    "queries": 11,
+    "hits": 41,
+    "relevant": 46,
+    "false_inclusions": 10,
+    "exact": 4,
+    "precision": 0.804,
+    "recall": 0.891
+   },
+   "proposal/supplied-gold": {
+    "queries": 11,
+    "hits": 43,
+    "relevant": 46,
+    "false_inclusions": 4,
+    "exact": 6,
+    "precision": 0.915,
+    "recall": 0.935
+   },
+   "proposal/blind-proposal": {
+    "queries": 11,
+    "hits": 38,
+    "relevant": 46,
+    "false_inclusions": 3,
+    "exact": 3,
+    "precision": 0.927,
+    "recall": 0.826
+   }
+  },
+  "tags-only/preview-and-proposal-express": {
+   "query_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q13",
+    "Q15",
+    "Q16",
+    "Q19",
+    "Q20",
+    "Q23",
+    "Q26",
+    "Q29",
+    "Q30"
+   ],
+   "preview/supplied-gold": {
+    "queries": 18,
+    "hits": 55,
+    "relevant": 57,
+    "false_inclusions": 14,
+    "exact": 9,
+    "precision": 0.797,
+    "recall": 0.965
+   },
+   "preview/blind-preview": {
+    "queries": 18,
+    "hits": 50,
+    "relevant": 57,
+    "false_inclusions": 12,
+    "exact": 9,
+    "precision": 0.806,
+    "recall": 0.877
+   },
+   "proposal/supplied-gold": {
+    "queries": 18,
+    "hits": 54,
+    "relevant": 57,
+    "false_inclusions": 4,
+    "exact": 13,
+    "precision": 0.931,
+    "recall": 0.947
+   },
+   "proposal/blind-proposal": {
+    "queries": 18,
+    "hits": 49,
+    "relevant": 57,
+    "false_inclusions": 3,
+    "exact": 10,
+    "precision": 0.942,
+    "recall": 0.86
+   }
+  },
+  "proposed-schema/all-three-express": {
+   "query_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q13",
+    "Q14",
+    "Q30"
+   ],
+   "base/supplied-gold": {
+    "queries": 12,
+    "hits": 48,
+    "relevant": 48,
+    "false_inclusions": 54,
+    "exact": 6,
+    "precision": 0.471,
+    "recall": 1.0
+   },
+   "base/blind-base": {
+    "queries": 12,
+    "hits": 45,
+    "relevant": 48,
+    "false_inclusions": 42,
+    "exact": 4,
+    "precision": 0.517,
+    "recall": 0.938
+   },
+   "preview/supplied-gold": {
+    "queries": 12,
+    "hits": 47,
+    "relevant": 48,
+    "false_inclusions": 6,
+    "exact": 9,
+    "precision": 0.887,
+    "recall": 0.979
+   },
+   "preview/blind-preview": {
+    "queries": 12,
+    "hits": 44,
+    "relevant": 48,
+    "false_inclusions": 5,
+    "exact": 8,
+    "precision": 0.898,
+    "recall": 0.917
+   },
+   "proposal/supplied-gold": {
+    "queries": 12,
+    "hits": 46,
+    "relevant": 48,
+    "false_inclusions": 0,
+    "exact": 10,
+    "precision": 1.0,
+    "recall": 0.958
+   },
+   "proposal/blind-proposal": {
+    "queries": 12,
+    "hits": 41,
+    "relevant": 48,
+    "false_inclusions": 0,
+    "exact": 6,
+    "precision": 1.0,
+    "recall": 0.854
+   }
+  },
+  "proposed-schema/preview-and-proposal-express": {
+   "query_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q19",
+    "Q20",
+    "Q23",
+    "Q26",
+    "Q29",
+    "Q30"
+   ],
+   "preview/supplied-gold": {
+    "queries": 19,
+    "hits": 58,
+    "relevant": 59,
+    "false_inclusions": 10,
+    "exact": 13,
+    "precision": 0.853,
+    "recall": 0.983
+   },
+   "preview/blind-preview": {
+    "queries": 19,
+    "hits": 53,
+    "relevant": 59,
+    "false_inclusions": 7,
+    "exact": 13,
+    "precision": 0.883,
+    "recall": 0.898
+   },
+   "proposal/supplied-gold": {
+    "queries": 19,
+    "hits": 57,
+    "relevant": 59,
+    "false_inclusions": 0,
+    "exact": 17,
+    "precision": 1.0,
+    "recall": 0.966
+   },
+   "proposal/blind-proposal": {
+    "queries": 19,
+    "hits": 52,
+    "relevant": 59,
+    "false_inclusions": 0,
+    "exact": 13,
+    "precision": 1.0,
+    "recall": 0.881
+   }
+  }
+ },
+ "by_contrast": {
+  "base/supplied-gold": {
+   "selection-vs-hiring": {
+    "queries": 6,
+    "hits": 17,
+    "relevant": 18,
+    "false_inclusions": 37,
+    "exact": 1,
+    "precision": 0.315,
+    "recall": 0.944,
+    "expressible": 5
+   },
+   "broad-recall": {
+    "queries": 1,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 1
+   },
+   "premises-vs-property": {
+    "queries": 5,
+    "hits": 10,
+    "relevant": 13,
+    "false_inclusions": 17,
+    "exact": 1,
+    "precision": 0.37,
+    "recall": 0.769,
+    "expressible": 3
+   },
+   "payer-vs-client": {
+    "queries": 2,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "coverage-depth": {
+    "queries": 4,
+    "hits": 0,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "policy-vs-monitoring": {
+    "queries": 2,
+    "hits": 0,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "nonlitigation": {
+    "queries": 1,
+    "hits": 0,
+    "relevant": 1,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "gap-fill": {
+    "queries": 5,
+    "hits": 0,
+    "relevant": 6,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "control": {
+    "queries": 4,
+    "hits": 1,
+    "relevant": 4,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "expressible": 1
+   }
+  },
+  "base/blind-base": {
+   "selection-vs-hiring": {
+    "queries": 6,
+    "hits": 17,
+    "relevant": 18,
+    "false_inclusions": 29,
+    "exact": 1,
+    "precision": 0.37,
+    "recall": 0.944,
+    "expressible": 5
+   },
+   "broad-recall": {
+    "queries": 1,
+    "hits": 9,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": 1.0,
+    "recall": 0.9,
+    "expressible": 1
+   },
+   "premises-vs-property": {
+    "queries": 5,
+    "hits": 8,
+    "relevant": 13,
+    "false_inclusions": 13,
+    "exact": 0,
+    "precision": 0.381,
+    "recall": 0.615,
+    "expressible": 3
+   },
+   "payer-vs-client": {
+    "queries": 2,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "coverage-depth": {
+    "queries": 4,
+    "hits": 0,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "policy-vs-monitoring": {
+    "queries": 2,
+    "hits": 0,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "nonlitigation": {
+    "queries": 1,
+    "hits": 0,
+    "relevant": 1,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "gap-fill": {
+    "queries": 5,
+    "hits": 0,
+    "relevant": 6,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "control": {
+    "queries": 4,
+    "hits": 1,
+    "relevant": 4,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 0.25,
+    "expressible": 1
+   }
+  },
+  "preview/supplied-gold": {
+   "selection-vs-hiring": {
+    "queries": 6,
+    "hits": 16,
+    "relevant": 18,
+    "false_inclusions": 5,
+    "exact": 3,
+    "precision": 0.762,
+    "recall": 0.889,
+    "expressible": 5
+   },
+   "broad-recall": {
+    "queries": 1,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 1
+   },
+   "premises-vs-property": {
+    "queries": 5,
+    "hits": 10,
+    "relevant": 13,
+    "false_inclusions": 1,
+    "exact": 2,
+    "precision": 0.909,
+    "recall": 0.769,
+    "expressible": 3
+   },
+   "payer-vs-client": {
+    "queries": 2,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "coverage-depth": {
+    "queries": 4,
+    "hits": 3,
+    "relevant": 5,
+    "false_inclusions": 1,
+    "exact": 1,
+    "precision": 0.75,
+    "recall": 0.6,
+    "expressible": 2
+   },
+   "policy-vs-monitoring": {
+    "queries": 2,
+    "hits": 5,
+    "relevant": 5,
+    "false_inclusions": 3,
+    "exact": 0,
+    "precision": 0.625,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "nonlitigation": {
+    "queries": 1,
+    "hits": 0,
+    "relevant": 1,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "gap-fill": {
+    "queries": 5,
+    "hits": 0,
+    "relevant": 6,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "control": {
+    "queries": 4,
+    "hits": 4,
+    "relevant": 4,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 4
+   }
+  },
+  "preview/blind-preview": {
+   "selection-vs-hiring": {
+    "queries": 6,
+    "hits": 16,
+    "relevant": 18,
+    "false_inclusions": 5,
+    "exact": 3,
+    "precision": 0.762,
+    "recall": 0.889,
+    "expressible": 5
+   },
+   "broad-recall": {
+    "queries": 1,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 1
+   },
+   "premises-vs-property": {
+    "queries": 5,
+    "hits": 7,
+    "relevant": 13,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 0.538,
+    "expressible": 3
+   },
+   "payer-vs-client": {
+    "queries": 2,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "coverage-depth": {
+    "queries": 4,
+    "hits": 3,
+    "relevant": 5,
+    "false_inclusions": 1,
+    "exact": 1,
+    "precision": 0.75,
+    "recall": 0.6,
+    "expressible": 2
+   },
+   "policy-vs-monitoring": {
+    "queries": 2,
+    "hits": 3,
+    "relevant": 5,
+    "false_inclusions": 1,
+    "exact": 1,
+    "precision": 0.75,
+    "recall": 0.6,
+    "expressible": 2
+   },
+   "nonlitigation": {
+    "queries": 1,
+    "hits": 0,
+    "relevant": 1,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "gap-fill": {
+    "queries": 5,
+    "hits": 0,
+    "relevant": 6,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": null,
+    "recall": 0.0,
+    "expressible": 0
+   },
+   "control": {
+    "queries": 4,
+    "hits": 4,
+    "relevant": 4,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 4
+   }
+  },
+  "proposal/supplied-gold": {
+   "selection-vs-hiring": {
+    "queries": 6,
+    "hits": 17,
+    "relevant": 18,
+    "false_inclusions": 0,
+    "exact": 5,
+    "precision": 1.0,
+    "recall": 0.944,
+    "expressible": 6
+   },
+   "broad-recall": {
+    "queries": 1,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 1
+   },
+   "premises-vs-property": {
+    "queries": 5,
+    "hits": 12,
+    "relevant": 13,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 0.923,
+    "expressible": 5
+   },
+   "payer-vs-client": {
+    "queries": 2,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "coverage-depth": {
+    "queries": 4,
+    "hits": 5,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 4
+   },
+   "policy-vs-monitoring": {
+    "queries": 2,
+    "hits": 5,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "nonlitigation": {
+    "queries": 1,
+    "hits": 1,
+    "relevant": 1,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 1
+   },
+   "gap-fill": {
+    "queries": 5,
+    "hits": 6,
+    "relevant": 6,
+    "false_inclusions": 0,
+    "exact": 5,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 5
+   },
+   "control": {
+    "queries": 4,
+    "hits": 4,
+    "relevant": 4,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 4
+   }
+  },
+  "proposal/blind-proposal": {
+   "selection-vs-hiring": {
+    "queries": 6,
+    "hits": 14,
+    "relevant": 18,
+    "false_inclusions": 0,
+    "exact": 3,
+    "precision": 1.0,
+    "recall": 0.778,
+    "expressible": 6
+   },
+   "broad-recall": {
+    "queries": 1,
+    "hits": 9,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 0,
+    "precision": 1.0,
+    "recall": 0.9,
+    "expressible": 1
+   },
+   "premises-vs-property": {
+    "queries": 5,
+    "hits": 11,
+    "relevant": 13,
+    "false_inclusions": 0,
+    "exact": 3,
+    "precision": 1.0,
+    "recall": 0.846,
+    "expressible": 5
+   },
+   "payer-vs-client": {
+    "queries": 2,
+    "hits": 10,
+    "relevant": 10,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "coverage-depth": {
+    "queries": 4,
+    "hits": 5,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 4
+   },
+   "policy-vs-monitoring": {
+    "queries": 2,
+    "hits": 5,
+    "relevant": 5,
+    "false_inclusions": 0,
+    "exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 2
+   },
+   "nonlitigation": {
+    "queries": 1,
+    "hits": 1,
+    "relevant": 1,
+    "false_inclusions": 0,
+    "exact": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 1
+   },
+   "gap-fill": {
+    "queries": 5,
+    "hits": 6,
+    "relevant": 6,
+    "false_inclusions": 0,
+    "exact": 5,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 5
+   },
+   "control": {
+    "queries": 4,
+    "hits": 4,
+    "relevant": 4,
+    "false_inclusions": 0,
+    "exact": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expressible": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,107 @@
+import json
+import subprocess
+import sys
+import unittest
+
+from engagement import read_bundle
+from interop import Vocabulary
+from .option import HERE, load_vocabulary
+from .role_search import search
+
+
+class RoleSearchTests(unittest.TestCase):
+    def setUp(self):
+        self.path = HERE / "role-search.example.json"
+        self.packet = read_bundle(self.path)
+        self.model = Vocabulary(load_vocabulary(True))
+
+    def search(self):
+        return search(self.model, self.packet)
+
+    def test_cli_joins_same_party_engagement_proceeding_and_firm(self):
+        result = subprocess.run(
+            [sys.executable, "-B", "-m", "optional_depth.option", "--depth", "--role-search", str(self.path)],
+            cwd=HERE.parent, capture_output=True, text=True,
+        )
+        self.assertEqual(0, result.returncode, result.stderr)
+        rows = json.loads(result.stdout)
+        self.assertEqual(
+            [("actual-broker", "actual-trial", "broker")],
+            [(r["engagement"], r["proceeding"], r["party"]) for r in rows["our-broker-defense"]],
+        )
+        self.assertEqual(["co-clients"], [r["engagement"] for r in rows["our-carrier-defense"]])
+        self.assertEqual(["other-firm"], [r["engagement"] for r in rows["outside-broker-defense"]])
+        self.assertEqual([], rows["second-trial-only"])
+        self.assertEqual([], rows["historical-view"])
+        hit = rows["our-broker-defense"][0]
+        self.assertEqual(["actual-letter"], hit["representation_evidence"])
+        self.assertEqual(["actual-pleading"], hit["assertion_evidence"])
+        self.assertEqual(["actual-letter"], hit["client_evidence"])
+        self.assertEqual(["actual-letter"], hit["counsel_evidence"])
+        self.assertEqual(["actual-pleading"], hit["litigation_role_evidence"])
+
+    def test_payer_cannot_fill_client_relationship(self):
+        client = next(r for r in self.packet["bundle"]["roles"]
+                      if r["engagement"] == "actual-broker" and r["role"] == "client")
+        client["role"] = "payer"
+        client["evidence"] = "invoice"
+        self.assertEqual([], self.search()["our-broker-defense"])
+
+    def test_client_and_defendant_must_both_be_confirmed(self):
+        roles = self.packet["bundle"]["roles"]
+        for role in ("client", "counsel", "defendant"):
+            with self.subTest(role=role):
+                row = next(r for r in roles if r["engagement"] == "actual-broker" and r["role"] == role)
+                row["state"] = "disputed"
+                self.assertEqual([], self.search()["our-broker-defense"])
+                row["state"] = "affirmed"
+
+    def test_plaintiff_client_is_not_defense_experience(self):
+        row = next(r for r in self.packet["bundle"]["roles"]
+                   if r["engagement"] == "actual-broker" and r["role"] == "defendant")
+        row["role"] = "plaintiff"
+        self.assertEqual([], self.search()["our-broker-defense"])
+
+    def test_disputed_overlay_suppresses_affirmation_in_same_scope(self):
+        for collection in ("assertions", "representations"):
+            with self.subTest(collection=collection):
+                rows = self.packet[collection]
+                rows.append({**rows[0], "state": "disputed"})
+                self.assertEqual([], self.search()["our-broker-defense"])
+                rows.pop()
+
+    def test_known_by_and_effective_period_are_independent(self):
+        assertion = self.packet["assertions"][0]
+        assertion.update(evidence="late-confirmation", period={"from": "2026-01-02", "until": "2026-04-02"})
+        self.assertEqual([], self.search()["our-broker-defense"])
+        query = self.packet["queries"][0]
+        query["known_by"] = "2026-05-01"
+        self.assertEqual(["actual-broker"], [r["engagement"] for r in self.search()["our-broker-defense"]])
+        query["as_of"] = "2026-04-02"
+        self.assertEqual([], self.search()["our-broker-defense"])
+
+    def test_source_must_support_assertion(self):
+        self.packet["assertions"][0]["evidence"] = "invoice"
+        with self.assertRaisesRegex(ValueError, "unsupported evidence"):
+            self.search()
+
+    def test_invalid_party_and_scope_fail_closed(self):
+        row = self.packet["assertions"][0]
+        row["party"] = "unknown-party"
+        with self.assertRaisesRegex(ValueError, "unknown role-search party"):
+            self.search()
+        row["party"] = "broker"
+        row["proceeding"] = "shared-trial"
+        with self.assertRaisesRegex(ValueError, "proceeding is outside engagement"):
+            self.search()
+
+    def test_query_rejects_nonissue_and_invalid_dates(self):
+        query = self.packet["queries"][0]
+        issue = query["issue"]
+        query["issue"] = "practice-transport"
+        with self.assertRaisesRegex(ValueError, "not an active issue"):
+            self.search()
+        query["issue"] = issue
+        query["as_of"] = "2026-02-31"
+        with self.assertRaisesRegex(ValueError, "role-search schema"):
+            self.search()

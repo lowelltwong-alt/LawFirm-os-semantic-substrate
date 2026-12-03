@@ -1,0 +1,564 @@
+{
+  "review_type": "synthetic AI-reviewed candidate annotation overlay; not attorney approved",
+  "policy": "One conservative rubric across both corpora: assign only approved lexicon facets and labels explicitly supported by unique exact source quotes; no inferred representation, role, employment, outcome, or nonexistent work. Omit documents merely mentioned in a narrative rather than observed as the indexed document; omit ambiguous claims and roles. Quotes preserve allegations, not findings.",
+  "records": [
+    {
+      "id": "th-001",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Motor Vehicle Negligence",
+          "quote": "auto accident negligence"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Alder Courier",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Alder Courier"
+        }
+      ]
+    },
+    {
+      "id": "th-002",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-003",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Claims",
+          "quote": "insurance coverage action"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Harper Counsel",
+          "client": "Alder Mutual",
+          "status": "affirmed",
+          "quote": "Harper Counsel represented Alder Mutual"
+        }
+      ]
+    },
+    {
+      "id": "th-004",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Brook Service",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Brook Service"
+        }
+      ]
+    },
+    {
+      "id": "th-005",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North Counsel",
+          "client": "the injured pedestrian",
+          "status": "affirmed",
+          "quote": "North Counsel represented the injured pedestrian"
+        }
+      ]
+    },
+    {
+      "id": "th-006",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Flint Logistics",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Flint Logistics"
+        }
+      ]
+    },
+    {
+      "id": "th-007",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-008",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Trucking Negligence",
+          "quote": "truck driver negligence"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Barton Counsel",
+          "client": "Riverline Transport",
+          "status": "affirmed",
+          "quote": "Barton Counsel represented Riverline Transport and its driver"
+        },
+        {
+          "firm": "Barton Counsel",
+          "client": "its driver",
+          "status": "affirmed",
+          "quote": "Barton Counsel represented Riverline Transport and its driver"
+        }
+      ]
+    },
+    {
+      "id": "th-009",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-010",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-011",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Cedar Haul",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Cedar Haul"
+        }
+      ]
+    },
+    {
+      "id": "th-012",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Slip-and-Fall Negligence",
+          "quote": "slip and fall negligence"
+        },
+        {
+          "facet": "issue",
+          "label": "Property & Premises Liability Claims",
+          "quote": "slip and fall negligence allegation"
+        },
+        {
+          "facet": "issue",
+          "label": "Dangerous Condition of Premises",
+          "quote": "a spill was visible for twenty minutes"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Lantern Market",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Lantern Market"
+        }
+      ]
+    },
+    {
+      "id": "th-013",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-014",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Negligent Security on Property",
+          "quote": "negligent security on property"
+        },
+        {
+          "facet": "issue",
+          "label": "Property & Premises Liability Claims",
+          "quote": "negligent security on property"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Harbor Arcade",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Harbor Arcade"
+        }
+      ]
+    },
+    {
+      "id": "th-015",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-016",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North Counsel",
+          "client": "The landlord",
+          "status": "affirmed",
+          "quote": "The landlord retained North Counsel"
+        }
+      ]
+    },
+    {
+      "id": "th-017",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Medical Negligence Claims",
+          "quote": "medical negligence claim"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "an emergency physician",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented an emergency physician"
+        }
+      ]
+    },
+    {
+      "id": "th-018",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "th-019",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "a hospital",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented a hospital"
+        }
+      ]
+    },
+    {
+      "id": "th-020",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Atlas Counsel",
+          "client": "Willow Lodge",
+          "status": "affirmed",
+          "quote": "Atlas Counsel represented Willow Lodge"
+        }
+      ]
+    },
+    {
+      "id": "th-021",
+      "tags": [],
+      "representation": []
+    },
+    {
+      "id": "ce-001",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Insurance Policy Claim",
+          "quote": "insurance policy claim"
+        },
+        {
+          "facet": "issue",
+          "label": "Insurance Claims",
+          "quote": "insurance policy claim"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Aster Counsel",
+          "client": "Meridian Mutual",
+          "status": "affirmed",
+          "quote": "Aster Counsel represented Meridian Mutual"
+        }
+      ]
+    },
+    {
+      "id": "ce-002",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Aster Counsel",
+          "client": "Meridian Mutual",
+          "status": "affirmed",
+          "quote": "Aster Counsel represented Meridian Mutual"
+        }
+      ]
+    },
+    {
+      "id": "ce-003",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Birch Counsel",
+          "client": "Oak Wharf LLC",
+          "status": "affirmed",
+          "quote": "Birch Counsel represented Oak Wharf LLC"
+        }
+      ]
+    },
+    {
+      "id": "ce-004",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Aster Counsel",
+          "client": "Flint Harbor Insurance",
+          "status": "affirmed",
+          "quote": "Aster Counsel represented Flint Harbor Insurance"
+        }
+      ]
+    },
+    {
+      "id": "ce-005",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Birch Counsel",
+          "client": "Larch Plumbing",
+          "status": "affirmed",
+          "quote": "Birch Counsel represented Larch Plumbing"
+        }
+      ]
+    },
+    {
+      "id": "ce-006",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Cedar Counsel",
+          "client": "Alder Casualty",
+          "status": "affirmed",
+          "quote": "Cedar Counsel represented Alder Casualty"
+        }
+      ]
+    },
+    {
+      "id": "ce-007",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Cedar Counsel",
+          "client": "Alder Casualty",
+          "status": "affirmed",
+          "quote": "Cedar Counsel represented Alder Casualty"
+        }
+      ]
+    },
+    {
+      "id": "ce-008",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Dune Counsel",
+          "client": "Summit Builders",
+          "status": "affirmed",
+          "quote": "Dune Counsel represented Summit Builders"
+        }
+      ]
+    },
+    {
+      "id": "ce-009",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Cedar Counsel",
+          "client": "Lantern Insurance",
+          "status": "affirmed",
+          "quote": "Cedar Counsel represented Lantern Insurance"
+        }
+      ]
+    },
+    {
+      "id": "ce-010",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Elm Counsel",
+          "client": "Harbor Parcel",
+          "status": "affirmed",
+          "quote": "Elm Counsel represented Harbor Parcel"
+        }
+      ]
+    },
+    {
+      "id": "ce-011",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Bluefield Foods",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Bluefield Foods"
+        }
+      ]
+    },
+    {
+      "id": "ce-012",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Bluefield Foods",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Bluefield Foods"
+        }
+      ]
+    },
+    {
+      "id": "ce-013",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Quiet Mesa Clinics",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Quiet Mesa Clinics"
+        }
+      ]
+    },
+    {
+      "id": "ce-014",
+      "tags": [
+        {
+          "facet": "issue",
+          "label": "Employment Discrimination Claims",
+          "quote": "employment discrimination claims"
+        }
+      ],
+      "representation": [
+        {
+          "firm": "Grove Counsel",
+          "client": "Eastgate Transit",
+          "status": "affirmed",
+          "quote": "Grove Counsel represented Eastgate Transit"
+        }
+      ]
+    },
+    {
+      "id": "ce-015",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Fir Counsel",
+          "client": "Willow Markets",
+          "status": "affirmed",
+          "quote": "Fir Counsel represented Willow Markets"
+        }
+      ]
+    },
+    {
+      "id": "ce-016",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Grove Counsel",
+          "client": "Ash Payroll Systems",
+          "status": "affirmed",
+          "quote": "Grove Counsel represented Ash Payroll Systems"
+        }
+      ]
+    },
+    {
+      "id": "ce-017",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Hollow Counsel",
+          "client": "Reed Studio Architects",
+          "status": "affirmed",
+          "quote": "Hollow Counsel represented Reed Studio Architects"
+        }
+      ]
+    },
+    {
+      "id": "ce-018",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Iris Counsel",
+          "client": "Stoneway Construction",
+          "status": "affirmed",
+          "quote": "Iris Counsel represented Stoneway Construction"
+        }
+      ]
+    },
+    {
+      "id": "ce-019",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Juniper Counsel",
+          "client": "Maple Grove Health",
+          "status": "affirmed",
+          "quote": "Juniper Counsel represented Maple Grove Health"
+        }
+      ]
+    },
+    {
+      "id": "ce-020",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Kestrel Counsel",
+          "client": "Harborline Indemnity",
+          "status": "affirmed",
+          "quote": "Kestrel Counsel represented Harborline Indemnity"
+        }
+      ]
+    },
+    {
+      "id": "ce-021",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Linden Counsel",
+          "client": "Vale Legal Group",
+          "status": "affirmed",
+          "quote": "Linden Counsel represented Vale Legal Group"
+        }
+      ]
+    },
+    {
+      "id": "ce-022",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "Morrow Counsel",
+          "client": "Riverbend Retail",
+          "status": "affirmed",
+          "quote": "Morrow Counsel represented Riverbend Retail"
+        }
+      ]
+    },
+    {
+      "id": "ce-023",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North Counsel",
+          "client": "the fictional City of Bracken",
+          "status": "affirmed",
+          "quote": "North Counsel represented the fictional City of Bracken"
+        }
+      ]
+    },
+    {
+      "id": "ce-024",
+      "tags": [],
+      "representation": [
+        {
+          "firm": "North Counsel",
+          "client": "the fictional Town of Westmere",
+          "status": "affirmed",
+          "quote": "North Counsel represented the fictional Town of Westmere"
+        }
+      ]
+    }
+  ]
+}

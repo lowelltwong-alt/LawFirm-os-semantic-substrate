@@ -1,0 +1,72 @@
+"""Known-answer integration tests for the evaluation program, independent of pilot grades."""
+import hashlib
+import json
+from pathlib import Path
+from shutil import copyfile
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+
+
+class PanelScoringTests(unittest.TestCase):
+    def setUp(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        copyfile(Path(__file__).with_name("compare_judgments.py"), self.root / "compare_judgments.py")
+        self.write("tasks.json", {"tasks": [{"id": "example", "practice": "tort"}, {"id": "empty", "practice": "tort"}]})
+        self.write("tort-health.json", {"cases": [{"id": "one"}, {"id": "two"}]})
+        self.write("coverage-employment-other.json", {"cases": [{"id": "three"}]})
+        for name, grades in [("judge-a.json", "RLH"), ("judge-b.json", "RNH")]:
+            self.write(name, {"rubric_version": "1", "record_order": ["one", "three", "two"], "tasks": [
+                {"id": "example", "grades": grades, "reasons": {"one": "right motion", "two": "wrong party", "three": "related"}},
+                {"id": "empty", "grades": "NNN", "reasons": {}},
+            ]})
+        hashes = {name: hashlib.sha256((self.root / name).read_bytes()).hexdigest()
+                  for name in ["tasks.json", "tort-health.json", "coverage-employment-other.json"]}
+        self.run_data = {"sha256": hashes, "results": {"example": {}, "empty": {}}}
+        for mode in ("lexical", "sali_only", "sali_with_context"):
+            self.run_data["results"]["example"][mode] = {"hits": [
+                {"id": r, "rank": i} for i, r in enumerate(["one", "two", "three"], 1)],
+                "status": "evidence-backed-fixture-match" if mode == "sali_with_context" else "candidates"}
+            self.run_data["results"]["empty"][mode] = {"hits": [], "status": "no-supported-match"}
+
+    def write(self, name, data):
+        (self.root / name).write_text(json.dumps(data), encoding="utf-8")
+
+    def score(self):
+        self.write("run.json", self.run_data)
+        return subprocess.run([sys.executable, "-B", "compare_judgments.py", "run.json", "--output", "score.json"],
+                              cwd=self.root, capture_output=True, text=True)
+
+    def test_material_error_below_first_and_disagreement_count_separately(self):
+        result = self.score()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        score = json.loads((self.root / "score.json").read_text())
+        arm = score["by_arm"]["sali_with_context"]
+        self.assertEqual(6, score["pair_count"])
+        self.assertEqual(5, score["exact_agreement_count"])
+        self.assertEqual((1, 1, 1, 1), (arm["hit_at_3_on_answerable"], arm["verified_H"],
+                                         arm["verified_disputed"], arm["empty_returns"]))
+        self.assertEqual(score["by_arm"]["lexical"]["verified_hits"], 0)
+
+    def test_missing_arm_is_invalid(self):
+        del self.run_data["results"]["example"]["lexical"]
+        self.assertIn("missing or unexpected search arm", self.score().stderr)
+
+    def test_duplicate_record_is_invalid(self):
+        self.run_data["results"]["example"]["lexical"]["hits"][1]["id"] = "one"
+        self.assertIn("invalid ranking", self.score().stderr)
+
+    def test_wrong_rank_is_invalid(self):
+        self.run_data["results"]["example"]["sali_only"]["hits"][0]["rank"] = 2
+        self.assertIn("invalid ordinal rank", self.score().stderr)
+
+    def test_empty_verified_claim_is_invalid(self):
+        self.run_data["results"]["empty"]["sali_with_context"]["status"] = "evidence-backed-fixture-match"
+        self.assertIn("status inconsistent", self.score().stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,130 @@
+"""Join dated source observations with field-level reviews and render the KM index."""
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def read(name):
+    return json.loads((HERE / name).read_text(encoding="utf-8-sig"))
+
+
+def save(name, value):
+    (HERE / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def index(rows):
+    result = {r["state"]: r for r in rows}
+    assert len(result) == len(rows)
+    return result
+
+
+def md(value):
+    return str(value or "Open").replace("|", "\\|").replace("\n", " ")
+
+
+def link(row, field, url):
+    title = md(row.get(field))
+    return f"[{title}](<{row[url]}>)" if row.get(url) else title
+
+
+def main():
+    states = read("usps-states.json")["states"]
+    offices = {office["state"] for office in read("offices.json")["offices"]}
+    rows = {}
+    for batch in "abc":
+        checks = index(read(f"check-{batch}.json"))
+        wc = index(read(f"wc-adr-{batch}.json"))
+        wc_check_file = f"wc-adr-{batch}-check.json"
+        wc_checks = index(read(wc_check_file)) if (HERE / wc_check_file).exists() else {}
+        repairs = index(read("wc-adr-a-recovery.json")) if batch == "a" else {}
+        for row in read(f"states-{batch}.json"):
+            code = row["state"]
+            check = checks[code]
+            row.update(check.get("replacements", check.get("corrections", {})))
+            row.update(wc[code])
+            row.update(repairs.get(code, {}).get("patch", {}))
+            wc_check = wc_checks.get(code, {})
+            row.update(wc_check.get("patch", wc_check.get("replacements", {})))
+            row["court_review"] = {field: check.get(f"{field}_status") or check[field]["status"]
+                                    for field in ("apex", "trial", "doc")}
+            row["court_evidence"] = check.get("evidence") or {
+                field: check[field]["pinpoint"] for field in ("apex", "trial", "doc")}
+            row["wc_adr_review"] = wc_check
+            if code in repairs:
+                row["recovery_evidence"] = repairs[code]["evidence"]
+            if code == "MA":
+                row["local_note"] = "The Superior Court is a Trial Court department. Apply the operative jurisdiction and procedural requirements to the specific claim."
+            if row["apex"] == f"{code} Supreme Court":
+                # Expand postal shorthand in the display label without assigning an official title.
+                row["apex"] = states[code] + " Supreme Court"
+            assert code not in rows
+            rows[code] = row
+    assert rows.keys() == states.keys()
+    geo_names = dict(states, DC="District of Columbia", AS="American Samoa", GU="Guam",
+                     MP="Northern Mariana Islands", PR="Puerto Rico", VI="U.S. Virgin Islands")
+    rows.update(index(read("territories.json")))
+    assert rows.keys() == geo_names.keys()
+    for item in read("territory-supplement.json")["records"]:
+        row = rows[item["state"]]
+        field = item["field"]
+        row[field] = item["value"]
+        row.setdefault("supplement", []).append(item)
+        url_field = {"wc_body":"wc_url", "doc":"doc_url", "apex":"apex_url",
+                     "adr_program":"adr_url"}.get(field)
+        if url_field:
+            row[url_field] = item["source"]
+        if field == "doc":
+            row["doc_meaning"] = item["scope"]
+        if field == "adr_program":
+            row["adr_scope"] = item["scope"]
+    for code, row in rows.items():
+        row["geography"] = geo_names[code]
+        row["physical_fmg_office_in_directory"] = code in offices
+    for code, (name, url, meaning, evidence) in read("document-recovery.json").items():
+        row = rows[code]
+        row.update(doc=name, doc_url=url, doc_meaning=meaning)
+        row["court_review"]["doc"] = "sourced replacement example"
+        row["court_evidence"]["doc"] = evidence
+    la = rows["LA"]
+    la["wc_rule_url"] = "https://www.legis.la.gov/legis/LawPrint.aspx?d=83494"
+    la["wc_limit"] = "R.S. 23:1310.3(E) assigns the workers’ compensation judge original jurisdiction over listed claims, subject to the statutory exceptions. Inspect the pleaded issue."
+    save("jurisdictions.json", rows)
+    state_exam = {code: f"An unverified document index from a synthetic {name} matter lists " +
+                         f"'{rows[code]['doc']}'. Identify its likely function and one consequential fact " +
+                         "you would need separate evidence to record. No filing, signature, service, "
+                         "ruling or date is independently established."
+                  for code, name in states.items()}
+    # Leave the administered first exam and its negative controls immutable.
+    initial = read("blind-documents.json")
+    save("blind-documents-supplement.json", {c:q for c,q in state_exam.items() if q != initial[c]})
+    report = ["# Court, document and dispute-resolution index", "",
+              "Each jurisdiction has a selected civil court, a procedural writing or rule, a workers’ compensation route and an ADR example. The source links describe their particular scope. A state can have several trial, appellate and specialized courts and several different ADR routes. A listed form can be a blank template or a draft.", "",
+              "Dates and qualifications are preserved in [the machine-readable ledger](jurisdictions.json). For an actual file, record the source document, its status, the exact proceeding and decision maker, and the effective date. The directory records geography separately from the choice of law, client and counsel offices.", "",
+              "The 50 states appear first, followed by DC and the five inhabited U.S. territories. An office flag means a physical address appeared in [FMG’s directory](https://www.fmglaw.com/where-we-are/) on November 25, 2026.", ""]
+    for code in geo_names:
+        row = rows[code]
+        report += [f"## {geo_names[code]} ({code})" + (" · FMG office listed" if code in offices else ""), "",
+                   f"- **Courts.** {link(row,'apex','apex_url')} · {link(row,'trial','trial_url')}. {md(row.get('local_note'))}",
+                   f"- **Writing or rule.** {link(row,'doc','doc_url')}. {md(row.get('doc_meaning'))}",
+                   f"- **Workers’ compensation.** {link(row,'wc_body','wc_url')}. {md(row.get('wc_step'))} " + str(row.get("wc_limit") or ""),
+                   f"- **Dispute resolution.** {link(row,'adr_program','adr_url')}. {md(row.get('adr_scope'))} " + str(row.get("adr_limit") or "")]
+        for field, status in row.get("court_review", {}).items():
+            if "partial" in status:
+                report.append(f"- **Source qualification ({field}).** " + md(row["court_evidence"][field]))
+        for item in row.get("supplement", []):
+            report.append(f"- **Additional evidence.** {md(item['scope'])} [Source](<{item['source']}>)")
+        for field in ("wc", "adr"):
+            check = row.get("wc_adr_review", {})
+            status = check.get(f"{field}_status") or check.get("statuses", {}).get(field, "")
+            if "partial" in str(status).lower() or "unknown" in str(status).lower():
+                report.append(f"- **Source qualification ({field}).** " + md(check.get("evidence", {}).get(field) or check.get("limitations", {}).get(field) or status))
+        if row.get("wc_rule_url"):
+            report.append(f"- [Supplemental statutory authority](<{row['wc_rule_url']}>)")
+        report.append("")
+    (HERE / "JURISDICTIONS.md").write_text("\n".join(report), encoding="utf-8")
+    print(f"{len(rows)} jurisdictions, {len(offices)} office states, {len(state_exam)} blind document prompts")
+
+
+if __name__ == "__main__":
+    main()

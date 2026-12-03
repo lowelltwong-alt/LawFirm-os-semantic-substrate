@@ -1,0 +1,24 @@
+"""Diagnostic one-field ablations, independent reference predicate, not the adapter."""
+import json,pathlib,sys
+P=pathlib.Path(__file__).resolve().parent;sys.path.insert(0,str(P));from blind_score import score,sha,EXPECTED
+B=P.parent/'blind';data=json.loads((B/'input.json').read_text(encoding='utf-8'));key=json.loads((B/'KEY.json').read_text(encoding='utf-8'));assert sha(B/'KEY.json')==EXPECTED
+ids={r['id'] for r in data['records']}
+def valid(r,q,drop=None):
+ e=r['engagement'];v=r['representation'];a=r['allegation'];procs={x['id']:x for x in r['proceedings']};ev={x['id']:x for x in r['evidence']};day=q['as_of']
+ if r['practice']!=q['practice'] or e['firm_id']!=q['firm_id'] or a['issue']!=q['issue'] or ('claim_type' in q and a['claim_type']!=q['claim_type']):return False
+ if drop!='direction' and a['direction']!=q['direction']:return False
+ if drop!='scope' and (v['relationship']!='client' or v['state']!='affirmed' or a['state']!='affirmed' or v['firm_id']!=e['firm_id'] or a['target_party_id']!=v['client_id'] or v['engagement_id']!=e['id'] or a['engagement_id']!=e['id'] or v['proceeding_id']!=a['proceeding_id'] or a['proceeding_id'] not in procs or procs[a['proceeding_id']]['engagement_id']!=e['id']):return False
+ if drop!='proof' and any(x.get('evidence_id') not in ev or ev[x['evidence_id']]['known_on']>q['known_by'] for x in (v,a)):return False
+ if drop!='time':
+  if e['start']>day:return False
+  state='completed' if e['end_exclusive'] and e['end_exclusive']<=day else 'active'
+  if q['engagement_state']!='any' and state!=q['engagement_state']:return False
+  start=max(v['start'],a['start']); ends=[z['end_exclusive'] for z in (v,a) if z['end_exclusive']]; end=min(ends) if ends else None
+  if start>day or (end and start>=end):return False
+ return True
+out={}
+for drop in [None,'scope','direction','time','proof']:
+ pred={q['id']:sorted(r['id'] for r in data['records'] if valid(r,q,drop)) for q in data['queries']};out[drop or 'reference']=score(pred,key,ids)
+for name,s in out.items():
+ s.pop('queries');print(name,s)
+(P/'ablation-results.json').write_text(json.dumps({'note':'Independent diagnostic predicate, not production engine; one condition group removed at a time, all other groups retained. Compare with independently frozen key.','input_sha256':sha(B/'input.json'),'key_sha256':EXPECTED,'results':out},indent=2)+'\n',encoding='utf-8')

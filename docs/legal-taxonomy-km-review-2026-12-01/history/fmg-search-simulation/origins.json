@@ -1,0 +1,2232 @@
+{
+  "q82105f3": {
+    "group": 28,
+    "kind": "section",
+    "name": "Appellate Advocacy",
+    "intent": "routine",
+    "home_ids": [
+      "m3178fb0",
+      "m251221c",
+      "m5e26219",
+      "mff2bdc6"
+    ],
+    "author_expected": [
+      "m3178fb0"
+    ]
+  },
+  "qef5af30": {
+    "group": 28,
+    "kind": "section",
+    "name": "Appellate Advocacy",
+    "intent": "unusual",
+    "home_ids": [
+      "m3178fb0",
+      "m251221c",
+      "m5e26219",
+      "mff2bdc6"
+    ],
+    "author_expected": [
+      "m251221c"
+    ]
+  },
+  "q05e6050": {
+    "group": 28,
+    "kind": "section",
+    "name": "Appellate Advocacy",
+    "intent": "confusable",
+    "home_ids": [
+      "m3178fb0",
+      "m251221c",
+      "m5e26219",
+      "mff2bdc6"
+    ],
+    "author_expected": [
+      "m5e26219"
+    ]
+  },
+  "qbf48405": {
+    "group": 30,
+    "kind": "section",
+    "name": "Commercial Litigation / Directors & Officers",
+    "intent": "routine",
+    "home_ids": [
+      "m9145dd3",
+      "m59a7824",
+      "m4743a87",
+      "m765a8da"
+    ],
+    "author_expected": [
+      "m9145dd3"
+    ]
+  },
+  "qbaadb8b": {
+    "group": 30,
+    "kind": "section",
+    "name": "Commercial Litigation / Directors & Officers",
+    "intent": "unusual",
+    "home_ids": [
+      "m9145dd3",
+      "m59a7824",
+      "m4743a87",
+      "m765a8da"
+    ],
+    "author_expected": [
+      "m59a7824"
+    ]
+  },
+  "q8a8bda5": {
+    "group": 30,
+    "kind": "section",
+    "name": "Commercial Litigation / Directors & Officers",
+    "intent": "confusable",
+    "home_ids": [
+      "m9145dd3",
+      "m59a7824",
+      "m4743a87",
+      "m765a8da"
+    ],
+    "author_expected": [
+      "m4743a87"
+    ]
+  },
+  "q24dbc02": {
+    "group": 32,
+    "kind": "section",
+    "name": "Data Security, Privacy & Technology",
+    "intent": "routine",
+    "home_ids": [
+      "mdc5d658",
+      "m1863c70",
+      "mbe9890e",
+      "mf88d52d"
+    ],
+    "author_expected": [
+      "mdc5d658"
+    ]
+  },
+  "q868b8d8": {
+    "group": 32,
+    "kind": "section",
+    "name": "Data Security, Privacy & Technology",
+    "intent": "unusual",
+    "home_ids": [
+      "mdc5d658",
+      "m1863c70",
+      "mbe9890e",
+      "mf88d52d"
+    ],
+    "author_expected": [
+      "m1863c70"
+    ]
+  },
+  "q7f11834": {
+    "group": 32,
+    "kind": "section",
+    "name": "Data Security, Privacy & Technology",
+    "intent": "confusable",
+    "home_ids": [
+      "mdc5d658",
+      "m1863c70",
+      "mbe9890e",
+      "mf88d52d"
+    ],
+    "author_expected": [
+      "mbe9890e"
+    ]
+  },
+  "q209055b": {
+    "group": 34,
+    "kind": "section",
+    "name": "Government Relations – Freeman Mathis Decisions",
+    "intent": "routine",
+    "home_ids": [
+      "m5f86db1",
+      "m07378f8",
+      "m0a6778a",
+      "m5dde8e1"
+    ],
+    "author_expected": [
+      "m5f86db1"
+    ]
+  },
+  "q10d646c": {
+    "group": 34,
+    "kind": "section",
+    "name": "Government Relations – Freeman Mathis Decisions",
+    "intent": "unusual",
+    "home_ids": [
+      "m5f86db1",
+      "m07378f8",
+      "m0a6778a",
+      "m5dde8e1"
+    ],
+    "author_expected": [
+      "m07378f8"
+    ]
+  },
+  "q47515ef": {
+    "group": 34,
+    "kind": "section",
+    "name": "Government Relations – Freeman Mathis Decisions",
+    "intent": "confusable",
+    "home_ids": [
+      "m5f86db1",
+      "m07378f8",
+      "m0a6778a",
+      "m5dde8e1"
+    ],
+    "author_expected": [
+      "m5dde8e1"
+    ]
+  },
+  "qff1c845": {
+    "group": 36,
+    "kind": "section",
+    "name": "Insurance Coverage & Extra-Contractual Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m6d36b2b",
+      "m47893c9",
+      "m9f5cf60",
+      "mf2ba7c7"
+    ],
+    "author_expected": [
+      "m6d36b2b"
+    ]
+  },
+  "qea72787": {
+    "group": 36,
+    "kind": "section",
+    "name": "Insurance Coverage & Extra-Contractual Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m6d36b2b",
+      "m47893c9",
+      "m9f5cf60",
+      "mf2ba7c7"
+    ],
+    "author_expected": [
+      "m47893c9"
+    ]
+  },
+  "qfc3cb5d": {
+    "group": 36,
+    "kind": "section",
+    "name": "Insurance Coverage & Extra-Contractual Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m6d36b2b",
+      "m47893c9",
+      "m9f5cf60",
+      "mf2ba7c7"
+    ],
+    "author_expected": [
+      "mf2ba7c7"
+    ]
+  },
+  "q99ee504": {
+    "group": 38,
+    "kind": "section",
+    "name": "On-Call / Trial Advocacy",
+    "intent": "routine",
+    "home_ids": [
+      "m989d6fe",
+      "mc42a53e",
+      "m44c5434",
+      "m5184dcb"
+    ],
+    "author_expected": [
+      "m989d6fe"
+    ]
+  },
+  "qb858c99": {
+    "group": 38,
+    "kind": "section",
+    "name": "On-Call / Trial Advocacy",
+    "intent": "unusual",
+    "home_ids": [
+      "m989d6fe",
+      "mc42a53e",
+      "m44c5434",
+      "m5184dcb"
+    ],
+    "author_expected": [
+      "mc42a53e"
+    ]
+  },
+  "qd97a087": {
+    "group": 38,
+    "kind": "section",
+    "name": "On-Call / Trial Advocacy",
+    "intent": "confusable",
+    "home_ids": [
+      "m989d6fe",
+      "mc42a53e",
+      "m44c5434",
+      "m5184dcb"
+    ],
+    "author_expected": [
+      "m5184dcb"
+    ]
+  },
+  "q413cefc": {
+    "group": 40,
+    "kind": "section",
+    "name": "Tort & Catastrophic Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m50383ba",
+      "m9b2980d",
+      "m90ab934",
+      "md834cfb"
+    ],
+    "author_expected": [
+      "m50383ba"
+    ]
+  },
+  "qd8b2e43": {
+    "group": 40,
+    "kind": "section",
+    "name": "Tort & Catastrophic Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m50383ba",
+      "m9b2980d",
+      "m90ab934",
+      "md834cfb"
+    ],
+    "author_expected": [
+      "m9b2980d"
+    ]
+  },
+  "q107c3cb": {
+    "group": 40,
+    "kind": "section",
+    "name": "Tort & Catastrophic Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m50383ba",
+      "m9b2980d",
+      "m90ab934",
+      "md834cfb"
+    ],
+    "author_expected": [
+      "m50383ba",
+      "m9b2980d",
+      "md834cfb"
+    ]
+  },
+  "q6e56e82": {
+    "group": 42,
+    "kind": "team",
+    "name": "ADA & Accessibility",
+    "intent": "routine",
+    "home_ids": [
+      "m2cff243",
+      "m10f201a",
+      "m4f6bccf",
+      "md151086"
+    ],
+    "author_expected": [
+      "m2cff243"
+    ]
+  },
+  "q51e5e98": {
+    "group": 42,
+    "kind": "team",
+    "name": "ADA & Accessibility",
+    "intent": "unusual",
+    "home_ids": [
+      "m2cff243",
+      "m10f201a",
+      "m4f6bccf",
+      "md151086"
+    ],
+    "author_expected": [
+      "m10f201a"
+    ]
+  },
+  "qcf15dec": {
+    "group": 42,
+    "kind": "team",
+    "name": "ADA & Accessibility",
+    "intent": "confusable",
+    "home_ids": [
+      "m2cff243",
+      "m10f201a",
+      "m4f6bccf",
+      "md151086"
+    ],
+    "author_expected": [
+      "m10f201a",
+      "m2cff243"
+    ]
+  },
+  "q2d0c751": {
+    "group": 44,
+    "kind": "team",
+    "name": "Architects & Engineers Design Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m48a54c7",
+      "m9b0157e",
+      "m646b720",
+      "mbe052ca"
+    ],
+    "author_expected": [
+      "m48a54c7"
+    ]
+  },
+  "qea5ff74": {
+    "group": 44,
+    "kind": "team",
+    "name": "Architects & Engineers Design Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m48a54c7",
+      "m9b0157e",
+      "m646b720",
+      "mbe052ca"
+    ],
+    "author_expected": [
+      "m9b0157e"
+    ]
+  },
+  "qcde3247": {
+    "group": 44,
+    "kind": "team",
+    "name": "Architects & Engineers Design Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m48a54c7",
+      "m9b0157e",
+      "m646b720",
+      "mbe052ca"
+    ],
+    "author_expected": [
+      "m48a54c7",
+      "m9b0157e",
+      "mbe052ca"
+    ]
+  },
+  "qc9d2bc2": {
+    "group": 46,
+    "kind": "team",
+    "name": "Class Action",
+    "intent": "routine",
+    "home_ids": [
+      "m7b3dd30",
+      "mf9a227b",
+      "m77c6d50",
+      "m96ef0ba"
+    ],
+    "author_expected": [
+      "m7b3dd30"
+    ]
+  },
+  "qdc1f524": {
+    "group": 46,
+    "kind": "team",
+    "name": "Class Action",
+    "intent": "unusual",
+    "home_ids": [
+      "m7b3dd30",
+      "mf9a227b",
+      "m77c6d50",
+      "m96ef0ba"
+    ],
+    "author_expected": [
+      "m96ef0ba",
+      "mf9a227b"
+    ]
+  },
+  "q90c34c7": {
+    "group": 46,
+    "kind": "team",
+    "name": "Class Action",
+    "intent": "confusable",
+    "home_ids": [
+      "m7b3dd30",
+      "mf9a227b",
+      "m77c6d50",
+      "m96ef0ba"
+    ],
+    "author_expected": [
+      "m77c6d50"
+    ]
+  },
+  "q908ebd6": {
+    "group": 48,
+    "kind": "team",
+    "name": "Cyber Risk Insurance Coverage",
+    "intent": "routine",
+    "home_ids": [
+      "meec5fc7",
+      "m0a99e54",
+      "mb994152",
+      "me538ea5"
+    ],
+    "author_expected": [
+      "meec5fc7"
+    ]
+  },
+  "q9720101": {
+    "group": 48,
+    "kind": "team",
+    "name": "Cyber Risk Insurance Coverage",
+    "intent": "unusual",
+    "home_ids": [
+      "meec5fc7",
+      "m0a99e54",
+      "mb994152",
+      "me538ea5"
+    ],
+    "author_expected": [
+      "m0a99e54"
+    ]
+  },
+  "q866088e": {
+    "group": 48,
+    "kind": "team",
+    "name": "Cyber Risk Insurance Coverage",
+    "intent": "confusable",
+    "home_ids": [
+      "meec5fc7",
+      "m0a99e54",
+      "mb994152",
+      "me538ea5"
+    ],
+    "author_expected": [
+      "mb994152"
+    ]
+  },
+  "qf397e85": {
+    "group": 50,
+    "kind": "team",
+    "name": "Data Breach & Privacy",
+    "intent": "routine",
+    "home_ids": [
+      "m6529a20",
+      "m1e619f5",
+      "me5f18c8",
+      "m679aaba"
+    ],
+    "author_expected": [
+      "m6529a20"
+    ]
+  },
+  "q62b2d8a": {
+    "group": 50,
+    "kind": "team",
+    "name": "Data Breach & Privacy",
+    "intent": "unusual",
+    "home_ids": [
+      "m6529a20",
+      "m1e619f5",
+      "me5f18c8",
+      "m679aaba"
+    ],
+    "author_expected": [
+      "m1e619f5"
+    ]
+  },
+  "qdfe555e": {
+    "group": 50,
+    "kind": "team",
+    "name": "Data Breach & Privacy",
+    "intent": "confusable",
+    "home_ids": [
+      "m6529a20",
+      "m1e619f5",
+      "me5f18c8",
+      "m679aaba"
+    ],
+    "author_expected": [
+      "m6529a20"
+    ]
+  },
+  "qb46d586": {
+    "group": 52,
+    "kind": "team",
+    "name": "Education",
+    "intent": "routine",
+    "home_ids": [
+      "m6497919",
+      "m5f36a8c",
+      "m27af0ab",
+      "m1db70ce"
+    ],
+    "author_expected": [
+      "m6497919"
+    ]
+  },
+  "qab7665a": {
+    "group": 52,
+    "kind": "team",
+    "name": "Education",
+    "intent": "unusual",
+    "home_ids": [
+      "m6497919",
+      "m5f36a8c",
+      "m27af0ab",
+      "m1db70ce"
+    ],
+    "author_expected": [
+      "m5f36a8c"
+    ]
+  },
+  "qb16abce": {
+    "group": 52,
+    "kind": "team",
+    "name": "Education",
+    "intent": "confusable",
+    "home_ids": [
+      "m6497919",
+      "m5f36a8c",
+      "m27af0ab",
+      "m1db70ce"
+    ],
+    "author_expected": [
+      "m27af0ab"
+    ]
+  },
+  "q17bbacc": {
+    "group": 54,
+    "kind": "team",
+    "name": "Environment",
+    "intent": "routine",
+    "home_ids": [
+      "m629c6ad",
+      "m466d429",
+      "m084fc29",
+      "ma1f87d0"
+    ],
+    "author_expected": [
+      "m629c6ad"
+    ]
+  },
+  "q1c42bda": {
+    "group": 54,
+    "kind": "team",
+    "name": "Environment",
+    "intent": "unusual",
+    "home_ids": [
+      "m629c6ad",
+      "m466d429",
+      "m084fc29",
+      "ma1f87d0"
+    ],
+    "author_expected": [
+      "m466d429"
+    ]
+  },
+  "qebdcd75": {
+    "group": 54,
+    "kind": "team",
+    "name": "Environment",
+    "intent": "confusable",
+    "home_ids": [
+      "m629c6ad",
+      "m466d429",
+      "m084fc29",
+      "ma1f87d0"
+    ],
+    "author_expected": [
+      "m084fc29"
+    ]
+  },
+  "q786f63d": {
+    "group": 56,
+    "kind": "team",
+    "name": "Fair Housing",
+    "intent": "routine",
+    "home_ids": [
+      "mbee5cba",
+      "m09b4019",
+      "me0fd16c",
+      "mf7a7870"
+    ],
+    "author_expected": [
+      "mbee5cba"
+    ]
+  },
+  "qbe87039": {
+    "group": 56,
+    "kind": "team",
+    "name": "Fair Housing",
+    "intent": "unusual",
+    "home_ids": [
+      "mbee5cba",
+      "m09b4019",
+      "me0fd16c",
+      "mf7a7870"
+    ],
+    "author_expected": [
+      "m09b4019"
+    ]
+  },
+  "q3f1e349": {
+    "group": 56,
+    "kind": "team",
+    "name": "Fair Housing",
+    "intent": "confusable",
+    "home_ids": [
+      "mbee5cba",
+      "m09b4019",
+      "me0fd16c",
+      "mf7a7870"
+    ],
+    "author_expected": [
+      "m09b4019",
+      "mbee5cba",
+      "me0fd16c"
+    ]
+  },
+  "qb1838ab": {
+    "group": 58,
+    "kind": "team",
+    "name": "Healthcare Management Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m98322db",
+      "mc0de495",
+      "m8a11327",
+      "m2bd2423"
+    ],
+    "author_expected": [
+      "m98322db"
+    ]
+  },
+  "q83e5407": {
+    "group": 58,
+    "kind": "team",
+    "name": "Healthcare Management Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m98322db",
+      "mc0de495",
+      "m8a11327",
+      "m2bd2423"
+    ],
+    "author_expected": [
+      "m2bd2423",
+      "mc0de495"
+    ]
+  },
+  "q38eb7b4": {
+    "group": 58,
+    "kind": "team",
+    "name": "Healthcare Management Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m98322db",
+      "mc0de495",
+      "m8a11327",
+      "m2bd2423"
+    ],
+    "author_expected": [
+      "m2bd2423",
+      "m98322db",
+      "mc0de495"
+    ]
+  },
+  "q9cfdab5": {
+    "group": 60,
+    "kind": "team",
+    "name": "Insurance Premium & Deductible Collection",
+    "intent": "routine",
+    "home_ids": [
+      "m871c14e",
+      "ma5d9955",
+      "m38c93f1",
+      "m135c436"
+    ],
+    "author_expected": [
+      "m871c14e"
+    ]
+  },
+  "q962a4ca": {
+    "group": 60,
+    "kind": "team",
+    "name": "Insurance Premium & Deductible Collection",
+    "intent": "unusual",
+    "home_ids": [
+      "m871c14e",
+      "ma5d9955",
+      "m38c93f1",
+      "m135c436"
+    ],
+    "author_expected": [
+      "ma5d9955"
+    ]
+  },
+  "q12d9419": {
+    "group": 60,
+    "kind": "team",
+    "name": "Insurance Premium & Deductible Collection",
+    "intent": "confusable",
+    "home_ids": [
+      "m871c14e",
+      "ma5d9955",
+      "m38c93f1",
+      "m135c436"
+    ],
+    "author_expected": [
+      "m38c93f1",
+      "m871c14e",
+      "ma5d9955"
+    ]
+  },
+  "q5672be6": {
+    "group": 62,
+    "kind": "team",
+    "name": "Lawyers Professional Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m5dd3358",
+      "mfe7aa80",
+      "md92a3cf",
+      "m37d24b1"
+    ],
+    "author_expected": [
+      "m5dd3358"
+    ]
+  },
+  "q5b986b2": {
+    "group": 62,
+    "kind": "team",
+    "name": "Lawyers Professional Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m5dd3358",
+      "mfe7aa80",
+      "md92a3cf",
+      "m37d24b1"
+    ],
+    "author_expected": [
+      "mfe7aa80"
+    ]
+  },
+  "q705e047": {
+    "group": 62,
+    "kind": "team",
+    "name": "Lawyers Professional Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m5dd3358",
+      "mfe7aa80",
+      "md92a3cf",
+      "m37d24b1"
+    ],
+    "author_expected": [
+      "m5dd3358"
+    ]
+  },
+  "qa4c04c4": {
+    "group": 64,
+    "kind": "team",
+    "name": "Mass Tort Litigation",
+    "intent": "routine",
+    "home_ids": [
+      "m34013e2",
+      "m3e47238",
+      "meca4211",
+      "m6720f1a"
+    ],
+    "author_expected": [
+      "m34013e2"
+    ]
+  },
+  "q48621b0": {
+    "group": 64,
+    "kind": "team",
+    "name": "Mass Tort Litigation",
+    "intent": "unusual",
+    "home_ids": [
+      "m34013e2",
+      "m3e47238",
+      "meca4211",
+      "m6720f1a"
+    ],
+    "author_expected": [
+      "m3e47238",
+      "meca4211"
+    ]
+  },
+  "q18cd9cd": {
+    "group": 64,
+    "kind": "team",
+    "name": "Mass Tort Litigation",
+    "intent": "confusable",
+    "home_ids": [
+      "m34013e2",
+      "m3e47238",
+      "meca4211",
+      "m6720f1a"
+    ],
+    "author_expected": [
+      "m34013e2",
+      "m3e47238",
+      "meca4211"
+    ]
+  },
+  "q007ec8f": {
+    "group": 66,
+    "kind": "team",
+    "name": "Medical Malpractice",
+    "intent": "routine",
+    "home_ids": [
+      "me6aae6f",
+      "m3192dbb",
+      "m7269bee",
+      "m041cec5"
+    ],
+    "author_expected": [
+      "me6aae6f"
+    ]
+  },
+  "q127aa58": {
+    "group": 66,
+    "kind": "team",
+    "name": "Medical Malpractice",
+    "intent": "unusual",
+    "home_ids": [
+      "me6aae6f",
+      "m3192dbb",
+      "m7269bee",
+      "m041cec5"
+    ],
+    "author_expected": [
+      "m3192dbb"
+    ]
+  },
+  "q84a044d": {
+    "group": 66,
+    "kind": "team",
+    "name": "Medical Malpractice",
+    "intent": "confusable",
+    "home_ids": [
+      "me6aae6f",
+      "m3192dbb",
+      "m7269bee",
+      "m041cec5"
+    ],
+    "author_expected": [
+      "m3192dbb",
+      "me6aae6f"
+    ]
+  },
+  "q4bd16e9": {
+    "group": 68,
+    "kind": "team",
+    "name": "Property Insurance Coverage",
+    "intent": "routine",
+    "home_ids": [
+      "m0790ba3",
+      "m6589187",
+      "mfcbbb6f",
+      "m6ae5a8e"
+    ],
+    "author_expected": [
+      "m0790ba3"
+    ]
+  },
+  "q5d47aa4": {
+    "group": 68,
+    "kind": "team",
+    "name": "Property Insurance Coverage",
+    "intent": "unusual",
+    "home_ids": [
+      "m0790ba3",
+      "m6589187",
+      "mfcbbb6f",
+      "m6ae5a8e"
+    ],
+    "author_expected": [
+      "m6589187"
+    ]
+  },
+  "qab1f34d": {
+    "group": 68,
+    "kind": "team",
+    "name": "Property Insurance Coverage",
+    "intent": "confusable",
+    "home_ids": [
+      "m0790ba3",
+      "m6589187",
+      "mfcbbb6f",
+      "m6ae5a8e"
+    ],
+    "author_expected": [
+      "mfcbbb6f"
+    ]
+  },
+  "q0f94ad4": {
+    "group": 70,
+    "kind": "team",
+    "name": "Retail, Hospitality & Beverage",
+    "intent": "routine",
+    "home_ids": [
+      "mdf98953",
+      "m7b204a7",
+      "m85f502b",
+      "m8363321"
+    ],
+    "author_expected": [
+      "mdf98953"
+    ]
+  },
+  "q246cd66": {
+    "group": 70,
+    "kind": "team",
+    "name": "Retail, Hospitality & Beverage",
+    "intent": "unusual",
+    "home_ids": [
+      "mdf98953",
+      "m7b204a7",
+      "m85f502b",
+      "m8363321"
+    ],
+    "author_expected": [
+      "m7b204a7",
+      "m8363321"
+    ]
+  },
+  "q8361b04": {
+    "group": 70,
+    "kind": "team",
+    "name": "Retail, Hospitality & Beverage",
+    "intent": "confusable",
+    "home_ids": [
+      "mdf98953",
+      "m7b204a7",
+      "m85f502b",
+      "m8363321"
+    ],
+    "author_expected": [
+      "m7b204a7",
+      "m8363321"
+    ]
+  },
+  "qc9b6ecf": {
+    "group": 72,
+    "kind": "team",
+    "name": "Tech E&O Litigation",
+    "intent": "routine",
+    "home_ids": [
+      "m15b2612",
+      "m23d1982",
+      "md676911",
+      "md8f183f"
+    ],
+    "author_expected": [
+      "m15b2612"
+    ]
+  },
+  "q0bb5871": {
+    "group": 72,
+    "kind": "team",
+    "name": "Tech E&O Litigation",
+    "intent": "unusual",
+    "home_ids": [
+      "m15b2612",
+      "m23d1982",
+      "md676911",
+      "md8f183f"
+    ],
+    "author_expected": [
+      "m23d1982"
+    ]
+  },
+  "q44cca2e": {
+    "group": 72,
+    "kind": "team",
+    "name": "Tech E&O Litigation",
+    "intent": "confusable",
+    "home_ids": [
+      "m15b2612",
+      "m23d1982",
+      "md676911",
+      "md8f183f"
+    ],
+    "author_expected": [
+      "m15b2612"
+    ]
+  },
+  "q0b6c696": {
+    "group": 74,
+    "kind": "team",
+    "name": "Transportation",
+    "intent": "routine",
+    "home_ids": [
+      "m017d7d8",
+      "me9adb11",
+      "mf7fdf61",
+      "me1e2ce3"
+    ],
+    "author_expected": [
+      "m017d7d8"
+    ]
+  },
+  "q6984304": {
+    "group": 74,
+    "kind": "team",
+    "name": "Transportation",
+    "intent": "unusual",
+    "home_ids": [
+      "m017d7d8",
+      "me9adb11",
+      "mf7fdf61",
+      "me1e2ce3"
+    ],
+    "author_expected": [
+      "me9adb11"
+    ]
+  },
+  "q8a30e2e": {
+    "group": 74,
+    "kind": "team",
+    "name": "Transportation",
+    "intent": "confusable",
+    "home_ids": [
+      "m017d7d8",
+      "me9adb11",
+      "mf7fdf61",
+      "me1e2ce3"
+    ],
+    "author_expected": [
+      "mf7fdf61"
+    ]
+  },
+  "q9505597": {
+    "group": 76,
+    "kind": "team",
+    "name": "Workplace Health & Safety",
+    "intent": "routine",
+    "home_ids": [
+      "m160baee",
+      "m9d64840",
+      "m5ab040b",
+      "mf7d7e47"
+    ],
+    "author_expected": [
+      "m160baee"
+    ]
+  },
+  "q0b73003": {
+    "group": 76,
+    "kind": "team",
+    "name": "Workplace Health & Safety",
+    "intent": "unusual",
+    "home_ids": [
+      "m160baee",
+      "m9d64840",
+      "m5ab040b",
+      "mf7d7e47"
+    ],
+    "author_expected": [
+      "m9d64840"
+    ]
+  },
+  "q3858d2f": {
+    "group": 76,
+    "kind": "team",
+    "name": "Workplace Health & Safety",
+    "intent": "confusable",
+    "home_ids": [
+      "m160baee",
+      "m9d64840",
+      "m5ab040b",
+      "mf7d7e47"
+    ],
+    "author_expected": [
+      "m160baee",
+      "m9d64840",
+      "mf7d7e47"
+    ]
+  },
+  "q9cf6c59": {
+    "group": 29,
+    "kind": "section",
+    "name": "Banking & Financial Services",
+    "intent": "routine",
+    "home_ids": [
+      "m84a8ffe",
+      "m41ca140",
+      "m4044c32",
+      "m31c730e"
+    ],
+    "author_expected": [
+      "m4044c32"
+    ]
+  },
+  "q8bf7017": {
+    "group": 29,
+    "kind": "section",
+    "name": "Banking & Financial Services",
+    "intent": "unusual",
+    "home_ids": [
+      "m84a8ffe",
+      "m41ca140",
+      "m4044c32",
+      "m31c730e"
+    ],
+    "author_expected": [
+      "m41ca140"
+    ]
+  },
+  "q6c8dfe6": {
+    "group": 29,
+    "kind": "section",
+    "name": "Banking & Financial Services",
+    "intent": "confusable",
+    "home_ids": [
+      "m84a8ffe",
+      "m41ca140",
+      "m4044c32",
+      "m31c730e"
+    ],
+    "author_expected": [
+      "m31c730e"
+    ]
+  },
+  "q2df9c2a": {
+    "group": 31,
+    "kind": "section",
+    "name": "Construction & Design",
+    "intent": "routine",
+    "home_ids": [
+      "m8c8240d",
+      "ma344531",
+      "m1d20925",
+      "m500ea33"
+    ],
+    "author_expected": [
+      "ma344531"
+    ]
+  },
+  "q1f47b51": {
+    "group": 31,
+    "kind": "section",
+    "name": "Construction & Design",
+    "intent": "unusual",
+    "home_ids": [
+      "m8c8240d",
+      "ma344531",
+      "m1d20925",
+      "m500ea33"
+    ],
+    "author_expected": [
+      "m1d20925"
+    ]
+  },
+  "qf3fa6c7": {
+    "group": 31,
+    "kind": "section",
+    "name": "Construction & Design",
+    "intent": "confusable",
+    "home_ids": [
+      "m8c8240d",
+      "ma344531",
+      "m1d20925",
+      "m500ea33"
+    ],
+    "author_expected": [
+      "m500ea33"
+    ]
+  },
+  "q50e5346": {
+    "group": 33,
+    "kind": "section",
+    "name": "Government",
+    "intent": "routine",
+    "home_ids": [
+      "m8184ec0",
+      "m7ee6326",
+      "me59ffe7",
+      "m0706c13"
+    ],
+    "author_expected": [
+      "me59ffe7"
+    ]
+  },
+  "qa228a23": {
+    "group": 33,
+    "kind": "section",
+    "name": "Government",
+    "intent": "unusual",
+    "home_ids": [
+      "m8184ec0",
+      "m7ee6326",
+      "me59ffe7",
+      "m0706c13"
+    ],
+    "author_expected": [
+      "m0706c13"
+    ]
+  },
+  "qa39b684": {
+    "group": 33,
+    "kind": "section",
+    "name": "Government",
+    "intent": "confusable",
+    "home_ids": [
+      "m8184ec0",
+      "m7ee6326",
+      "me59ffe7",
+      "m0706c13"
+    ],
+    "author_expected": [
+      "m7ee6326"
+    ]
+  },
+  "q343465d": {
+    "group": 35,
+    "kind": "section",
+    "name": "Healthcare",
+    "intent": "routine",
+    "home_ids": [
+      "m881033f",
+      "m170f831",
+      "ma307548",
+      "mf045d9c"
+    ],
+    "author_expected": [
+      "m881033f"
+    ]
+  },
+  "qb7211eb": {
+    "group": 35,
+    "kind": "section",
+    "name": "Healthcare",
+    "intent": "unusual",
+    "home_ids": [
+      "m881033f",
+      "m170f831",
+      "ma307548",
+      "mf045d9c"
+    ],
+    "author_expected": [
+      "mf045d9c"
+    ]
+  },
+  "qf9a3773": {
+    "group": 35,
+    "kind": "section",
+    "name": "Healthcare",
+    "intent": "confusable",
+    "home_ids": [
+      "m881033f",
+      "m170f831",
+      "ma307548",
+      "mf045d9c"
+    ],
+    "author_expected": [
+      "m170f831"
+    ]
+  },
+  "q50acd80": {
+    "group": 37,
+    "kind": "section",
+    "name": "Labor & Employment",
+    "intent": "routine",
+    "home_ids": [
+      "m7721987",
+      "m788d2d7",
+      "m653efd2",
+      "m058c89e"
+    ],
+    "author_expected": [
+      "m7721987"
+    ]
+  },
+  "qe262049": {
+    "group": 37,
+    "kind": "section",
+    "name": "Labor & Employment",
+    "intent": "unusual",
+    "home_ids": [
+      "m7721987",
+      "m788d2d7",
+      "m653efd2",
+      "m058c89e"
+    ],
+    "author_expected": [
+      "m653efd2"
+    ]
+  },
+  "q41208e9": {
+    "group": 37,
+    "kind": "section",
+    "name": "Labor & Employment",
+    "intent": "confusable",
+    "home_ids": [
+      "m7721987",
+      "m788d2d7",
+      "m653efd2",
+      "m058c89e"
+    ],
+    "author_expected": [
+      "m788d2d7"
+    ]
+  },
+  "qef50d70": {
+    "group": 39,
+    "kind": "section",
+    "name": "Professional Liability / E&O",
+    "intent": "routine",
+    "home_ids": [
+      "m31d3879",
+      "m73b9d0d",
+      "mca25b93",
+      "m2badce8"
+    ],
+    "author_expected": [
+      "m2badce8"
+    ]
+  },
+  "qfcd354e": {
+    "group": 39,
+    "kind": "section",
+    "name": "Professional Liability / E&O",
+    "intent": "unusual",
+    "home_ids": [
+      "m31d3879",
+      "m73b9d0d",
+      "mca25b93",
+      "m2badce8"
+    ],
+    "author_expected": [
+      "m73b9d0d"
+    ]
+  },
+  "q908a928": {
+    "group": 39,
+    "kind": "section",
+    "name": "Professional Liability / E&O",
+    "intent": "confusable",
+    "home_ids": [
+      "m31d3879",
+      "m73b9d0d",
+      "mca25b93",
+      "m2badce8"
+    ],
+    "author_expected": [
+      "m31d3879"
+    ]
+  },
+  "qc59529d": {
+    "group": 41,
+    "kind": "team",
+    "name": "Accountants Professional Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m976aa09",
+      "m302be7a",
+      "m0a2757a",
+      "m1cb2cf7"
+    ],
+    "author_expected": [
+      "m302be7a"
+    ]
+  },
+  "qf5fc974": {
+    "group": 41,
+    "kind": "team",
+    "name": "Accountants Professional Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m976aa09",
+      "m302be7a",
+      "m0a2757a",
+      "m1cb2cf7"
+    ],
+    "author_expected": [
+      "m0a2757a"
+    ]
+  },
+  "q3676fc7": {
+    "group": 41,
+    "kind": "team",
+    "name": "Accountants Professional Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m976aa09",
+      "m302be7a",
+      "m0a2757a",
+      "m1cb2cf7"
+    ],
+    "author_expected": [
+      "m976aa09"
+    ]
+  },
+  "q89832c6": {
+    "group": 43,
+    "kind": "team",
+    "name": "Aging Services & Long-Term Care",
+    "intent": "routine",
+    "home_ids": [
+      "mf166f69",
+      "mdaa06e7",
+      "m75e33e7",
+      "m5497f3c"
+    ],
+    "author_expected": [
+      "m75e33e7"
+    ]
+  },
+  "q446c460": {
+    "group": 43,
+    "kind": "team",
+    "name": "Aging Services & Long-Term Care",
+    "intent": "unusual",
+    "home_ids": [
+      "mf166f69",
+      "mdaa06e7",
+      "m75e33e7",
+      "m5497f3c"
+    ],
+    "author_expected": [
+      "m5497f3c"
+    ]
+  },
+  "q96d4871": {
+    "group": 43,
+    "kind": "team",
+    "name": "Aging Services & Long-Term Care",
+    "intent": "confusable",
+    "home_ids": [
+      "mf166f69",
+      "mdaa06e7",
+      "m75e33e7",
+      "m5497f3c"
+    ],
+    "author_expected": [
+      "mdaa06e7"
+    ]
+  },
+  "q32b2426": {
+    "group": 45,
+    "kind": "team",
+    "name": "Aviation",
+    "intent": "routine",
+    "home_ids": [
+      "mda73d48",
+      "mb08f22c",
+      "me76b360",
+      "m50b2651"
+    ],
+    "author_expected": [
+      "m50b2651"
+    ]
+  },
+  "q618079a": {
+    "group": 45,
+    "kind": "team",
+    "name": "Aviation",
+    "intent": "unusual",
+    "home_ids": [
+      "mda73d48",
+      "mb08f22c",
+      "me76b360",
+      "m50b2651"
+    ],
+    "author_expected": [
+      "mda73d48"
+    ]
+  },
+  "q7d5736e": {
+    "group": 45,
+    "kind": "team",
+    "name": "Aviation",
+    "intent": "confusable",
+    "home_ids": [
+      "mda73d48",
+      "mb08f22c",
+      "me76b360",
+      "m50b2651"
+    ],
+    "author_expected": [
+      "me76b360"
+    ]
+  },
+  "qb4f7e65": {
+    "group": 47,
+    "kind": "team",
+    "name": "Compliance & Cyber Risk Management",
+    "intent": "routine",
+    "home_ids": [
+      "m9ebcd4a",
+      "m9f811f8",
+      "me00c0d6",
+      "m4550fb5"
+    ],
+    "author_expected": [
+      "m9ebcd4a"
+    ]
+  },
+  "qa241f87": {
+    "group": 47,
+    "kind": "team",
+    "name": "Compliance & Cyber Risk Management",
+    "intent": "unusual",
+    "home_ids": [
+      "m9ebcd4a",
+      "m9f811f8",
+      "me00c0d6",
+      "m4550fb5"
+    ],
+    "author_expected": [
+      "m4550fb5"
+    ]
+  },
+  "q6dba7bf": {
+    "group": 47,
+    "kind": "team",
+    "name": "Compliance & Cyber Risk Management",
+    "intent": "confusable",
+    "home_ids": [
+      "m9ebcd4a",
+      "m9f811f8",
+      "me00c0d6",
+      "m4550fb5"
+    ],
+    "author_expected": [
+      "me00c0d6"
+    ]
+  },
+  "qc7f90db": {
+    "group": 49,
+    "kind": "team",
+    "name": "Data Breach & Incident Response",
+    "intent": "routine",
+    "home_ids": [
+      "m87f48f7",
+      "m203a614",
+      "md972d2e",
+      "m0cf722a"
+    ],
+    "author_expected": [
+      "m0cf722a",
+      "m203a614"
+    ]
+  },
+  "q94c51f9": {
+    "group": 49,
+    "kind": "team",
+    "name": "Data Breach & Incident Response",
+    "intent": "unusual",
+    "home_ids": [
+      "m87f48f7",
+      "m203a614",
+      "md972d2e",
+      "m0cf722a"
+    ],
+    "author_expected": [
+      "m0cf722a"
+    ]
+  },
+  "qfa81c38": {
+    "group": 49,
+    "kind": "team",
+    "name": "Data Breach & Incident Response",
+    "intent": "confusable",
+    "home_ids": [
+      "m87f48f7",
+      "m203a614",
+      "md972d2e",
+      "m0cf722a"
+    ],
+    "author_expected": [
+      "m87f48f7"
+    ]
+  },
+  "q53769d4": {
+    "group": 51,
+    "kind": "team",
+    "name": "eDiscovery & Records Management",
+    "intent": "routine",
+    "home_ids": [
+      "mb4e628d",
+      "m60c3e1a",
+      "ma21f32f",
+      "m1b56ed8"
+    ],
+    "author_expected": [
+      "ma21f32f"
+    ]
+  },
+  "q61fc44f": {
+    "group": 51,
+    "kind": "team",
+    "name": "eDiscovery & Records Management",
+    "intent": "unusual",
+    "home_ids": [
+      "mb4e628d",
+      "m60c3e1a",
+      "ma21f32f",
+      "m1b56ed8"
+    ],
+    "author_expected": [
+      "m60c3e1a"
+    ]
+  },
+  "q462a0f8": {
+    "group": 51,
+    "kind": "team",
+    "name": "eDiscovery & Records Management",
+    "intent": "confusable",
+    "home_ids": [
+      "mb4e628d",
+      "m60c3e1a",
+      "ma21f32f",
+      "m1b56ed8"
+    ],
+    "author_expected": [
+      "m1b56ed8"
+    ]
+  },
+  "q89eaa19": {
+    "group": 53,
+    "kind": "team",
+    "name": "Employer Restrictive Covenants",
+    "intent": "routine",
+    "home_ids": [
+      "ma1d592a",
+      "mece8613",
+      "mb794910",
+      "m6b36075"
+    ],
+    "author_expected": [
+      "m6b36075"
+    ]
+  },
+  "qa5f850f": {
+    "group": 53,
+    "kind": "team",
+    "name": "Employer Restrictive Covenants",
+    "intent": "unusual",
+    "home_ids": [
+      "ma1d592a",
+      "mece8613",
+      "mb794910",
+      "m6b36075"
+    ],
+    "author_expected": [
+      "mb794910"
+    ]
+  },
+  "qe026810": {
+    "group": 53,
+    "kind": "team",
+    "name": "Employer Restrictive Covenants",
+    "intent": "confusable",
+    "home_ids": [
+      "ma1d592a",
+      "mece8613",
+      "mb794910",
+      "m6b36075"
+    ],
+    "author_expected": [
+      "mece8613"
+    ]
+  },
+  "q0846146": {
+    "group": 55,
+    "kind": "team",
+    "name": "ERISA & Employee Benefits",
+    "intent": "routine",
+    "home_ids": [
+      "me5ad8ff",
+      "m5051ee4",
+      "m5af43e5",
+      "ma533d04"
+    ],
+    "author_expected": [
+      "me5ad8ff"
+    ]
+  },
+  "q07cc3a7": {
+    "group": 55,
+    "kind": "team",
+    "name": "ERISA & Employee Benefits",
+    "intent": "unusual",
+    "home_ids": [
+      "me5ad8ff",
+      "m5051ee4",
+      "m5af43e5",
+      "ma533d04"
+    ],
+    "author_expected": [
+      "m5af43e5"
+    ]
+  },
+  "qb5a5238": {
+    "group": 55,
+    "kind": "team",
+    "name": "ERISA & Employee Benefits",
+    "intent": "confusable",
+    "home_ids": [
+      "me5ad8ff",
+      "m5051ee4",
+      "m5af43e5",
+      "ma533d04"
+    ],
+    "author_expected": [
+      "m5051ee4"
+    ]
+  },
+  "qd449d82": {
+    "group": 57,
+    "kind": "team",
+    "name": "Financial Services",
+    "intent": "routine",
+    "home_ids": [
+      "m47c88ff",
+      "m225aa6c",
+      "mbac6b9d",
+      "m89e90e3"
+    ],
+    "author_expected": [
+      "m225aa6c"
+    ]
+  },
+  "q25a1fed": {
+    "group": 57,
+    "kind": "team",
+    "name": "Financial Services",
+    "intent": "unusual",
+    "home_ids": [
+      "m47c88ff",
+      "m225aa6c",
+      "mbac6b9d",
+      "m89e90e3"
+    ],
+    "author_expected": [
+      "m47c88ff"
+    ]
+  },
+  "q7656c34": {
+    "group": 57,
+    "kind": "team",
+    "name": "Financial Services",
+    "intent": "confusable",
+    "home_ids": [
+      "m47c88ff",
+      "m225aa6c",
+      "mbac6b9d",
+      "m89e90e3"
+    ],
+    "author_expected": [
+      "m89e90e3"
+    ]
+  },
+  "qe1fefa1": {
+    "group": 59,
+    "kind": "team",
+    "name": "Homeowners Associations (HOA)",
+    "intent": "routine",
+    "home_ids": [
+      "m1b76207",
+      "mf051c43",
+      "mc003e5a",
+      "m883ddaf"
+    ],
+    "author_expected": [
+      "m1b76207"
+    ]
+  },
+  "qdc50e0f": {
+    "group": 59,
+    "kind": "team",
+    "name": "Homeowners Associations (HOA)",
+    "intent": "unusual",
+    "home_ids": [
+      "m1b76207",
+      "mf051c43",
+      "mc003e5a",
+      "m883ddaf"
+    ],
+    "author_expected": [
+      "mf051c43"
+    ]
+  },
+  "q19e82ef": {
+    "group": 59,
+    "kind": "team",
+    "name": "Homeowners Associations (HOA)",
+    "intent": "confusable",
+    "home_ids": [
+      "m1b76207",
+      "mf051c43",
+      "mc003e5a",
+      "m883ddaf"
+    ],
+    "author_expected": [
+      "m883ddaf"
+    ]
+  },
+  "q6d1981f": {
+    "group": 61,
+    "kind": "team",
+    "name": "Intellectual Property",
+    "intent": "routine",
+    "home_ids": [
+      "m23b246a",
+      "m058bcb5",
+      "mfba55f6",
+      "m19d4bc0"
+    ],
+    "author_expected": [
+      "m058bcb5",
+      "m19d4bc0"
+    ]
+  },
+  "q9635e34": {
+    "group": 61,
+    "kind": "team",
+    "name": "Intellectual Property",
+    "intent": "unusual",
+    "home_ids": [
+      "m23b246a",
+      "m058bcb5",
+      "mfba55f6",
+      "m19d4bc0"
+    ],
+    "author_expected": [
+      "m058bcb5"
+    ]
+  },
+  "q9bf58a2": {
+    "group": 61,
+    "kind": "team",
+    "name": "Intellectual Property",
+    "intent": "confusable",
+    "home_ids": [
+      "m23b246a",
+      "m058bcb5",
+      "mfba55f6",
+      "m19d4bc0"
+    ],
+    "author_expected": [
+      "mfba55f6"
+    ]
+  },
+  "qb55bddd": {
+    "group": 63,
+    "kind": "team",
+    "name": "Life Sciences",
+    "intent": "routine",
+    "home_ids": [
+      "mf0c866b",
+      "mbf505f9",
+      "m3326336",
+      "m224352e"
+    ],
+    "author_expected": [
+      "m224352e"
+    ]
+  },
+  "q6b1881c": {
+    "group": 63,
+    "kind": "team",
+    "name": "Life Sciences",
+    "intent": "unusual",
+    "home_ids": [
+      "mf0c866b",
+      "mbf505f9",
+      "m3326336",
+      "m224352e"
+    ],
+    "author_expected": [
+      "mbf505f9"
+    ]
+  },
+  "qef7c748": {
+    "group": 63,
+    "kind": "team",
+    "name": "Life Sciences",
+    "intent": "confusable",
+    "home_ids": [
+      "mf0c866b",
+      "mbf505f9",
+      "m3326336",
+      "m224352e"
+    ],
+    "author_expected": [
+      "m3326336"
+    ]
+  },
+  "qa5b0beb": {
+    "group": 65,
+    "kind": "team",
+    "name": "Media",
+    "intent": "routine",
+    "home_ids": [
+      "mf460c98",
+      "m5e997fe",
+      "m7b04167",
+      "m33aeb32"
+    ],
+    "author_expected": [
+      "m7b04167"
+    ]
+  },
+  "q1093ecf": {
+    "group": 65,
+    "kind": "team",
+    "name": "Media",
+    "intent": "unusual",
+    "home_ids": [
+      "mf460c98",
+      "m5e997fe",
+      "m7b04167",
+      "m33aeb32"
+    ],
+    "author_expected": [
+      "m33aeb32"
+    ]
+  },
+  "qed0a118": {
+    "group": 65,
+    "kind": "team",
+    "name": "Media",
+    "intent": "confusable",
+    "home_ids": [
+      "mf460c98",
+      "m5e997fe",
+      "m7b04167",
+      "m33aeb32"
+    ],
+    "author_expected": [
+      "mf460c98"
+    ]
+  },
+  "q062368b": {
+    "group": 67,
+    "kind": "team",
+    "name": "Products Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m094b7b2",
+      "mf1793c9",
+      "m81612fb",
+      "m1031dc0"
+    ],
+    "author_expected": [
+      "m81612fb"
+    ]
+  },
+  "q2cad78f": {
+    "group": 67,
+    "kind": "team",
+    "name": "Products Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m094b7b2",
+      "mf1793c9",
+      "m81612fb",
+      "m1031dc0"
+    ],
+    "author_expected": [
+      "m1031dc0",
+      "mf1793c9"
+    ]
+  },
+  "q1807754": {
+    "group": 67,
+    "kind": "team",
+    "name": "Products Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m094b7b2",
+      "mf1793c9",
+      "m81612fb",
+      "m1031dc0"
+    ],
+    "author_expected": [
+      "mf1793c9"
+    ]
+  },
+  "q3018bd8": {
+    "group": 69,
+    "kind": "team",
+    "name": "Real Estate Professional Liability",
+    "intent": "routine",
+    "home_ids": [
+      "m5666aaf",
+      "m84a1d4e",
+      "m4eb8250",
+      "me51e285"
+    ],
+    "author_expected": [
+      "m84a1d4e"
+    ]
+  },
+  "qa793bc9": {
+    "group": 69,
+    "kind": "team",
+    "name": "Real Estate Professional Liability",
+    "intent": "unusual",
+    "home_ids": [
+      "m5666aaf",
+      "m84a1d4e",
+      "m4eb8250",
+      "me51e285"
+    ],
+    "author_expected": [
+      "me51e285"
+    ]
+  },
+  "q5f21fc4": {
+    "group": 69,
+    "kind": "team",
+    "name": "Real Estate Professional Liability",
+    "intent": "confusable",
+    "home_ids": [
+      "m5666aaf",
+      "m84a1d4e",
+      "m4eb8250",
+      "me51e285"
+    ],
+    "author_expected": [
+      "m5666aaf"
+    ]
+  },
+  "q13f6fd8": {
+    "group": 71,
+    "kind": "team",
+    "name": "Sexual Misconduct & Human Trafficking",
+    "intent": "routine",
+    "home_ids": [
+      "me9af323",
+      "m5108ada",
+      "mfd0b631",
+      "meb7530d"
+    ],
+    "author_expected": [
+      "m5108ada",
+      "me9af323"
+    ]
+  },
+  "qb712ee6": {
+    "group": 71,
+    "kind": "team",
+    "name": "Sexual Misconduct & Human Trafficking",
+    "intent": "unusual",
+    "home_ids": [
+      "me9af323",
+      "m5108ada",
+      "mfd0b631",
+      "meb7530d"
+    ],
+    "author_expected": [
+      "mfd0b631"
+    ]
+  },
+  "q0c6288b": {
+    "group": 71,
+    "kind": "team",
+    "name": "Sexual Misconduct & Human Trafficking",
+    "intent": "confusable",
+    "home_ids": [
+      "me9af323",
+      "m5108ada",
+      "mfd0b631",
+      "meb7530d"
+    ],
+    "author_expected": [
+      "me9af323"
+    ]
+  },
+  "q124c477": {
+    "group": 73,
+    "kind": "team",
+    "name": "Transactional Risks / Representations & Warranties",
+    "intent": "routine",
+    "home_ids": [
+      "me72afba",
+      "me36981a",
+      "meca04a4",
+      "mab087da"
+    ],
+    "author_expected": [
+      "mab087da"
+    ]
+  },
+  "q275584b": {
+    "group": 73,
+    "kind": "team",
+    "name": "Transactional Risks / Representations & Warranties",
+    "intent": "unusual",
+    "home_ids": [
+      "me72afba",
+      "me36981a",
+      "meca04a4",
+      "mab087da"
+    ],
+    "author_expected": [
+      "meca04a4"
+    ]
+  },
+  "qceba15f": {
+    "group": 73,
+    "kind": "team",
+    "name": "Transactional Risks / Representations & Warranties",
+    "intent": "confusable",
+    "home_ids": [
+      "me72afba",
+      "me36981a",
+      "meca04a4",
+      "mab087da"
+    ],
+    "author_expected": [
+      "me36981a"
+    ]
+  },
+  "q8d380a8": {
+    "group": 75,
+    "kind": "team",
+    "name": "Wage & Hour",
+    "intent": "routine",
+    "home_ids": [
+      "mf94514d",
+      "madf6260",
+      "ma020aed",
+      "m7e68679"
+    ],
+    "author_expected": [
+      "mf94514d"
+    ]
+  },
+  "q999e76c": {
+    "group": 75,
+    "kind": "team",
+    "name": "Wage & Hour",
+    "intent": "unusual",
+    "home_ids": [
+      "mf94514d",
+      "madf6260",
+      "ma020aed",
+      "m7e68679"
+    ],
+    "author_expected": [
+      "madf6260"
+    ]
+  },
+  "qf0c3405": {
+    "group": 75,
+    "kind": "team",
+    "name": "Wage & Hour",
+    "intent": "confusable",
+    "home_ids": [
+      "mf94514d",
+      "madf6260",
+      "ma020aed",
+      "m7e68679"
+    ],
+    "author_expected": [
+      "m7e68679"
+    ]
+  }
+}

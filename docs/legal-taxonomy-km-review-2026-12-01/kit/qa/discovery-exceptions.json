@@ -1,0 +1,64 @@
+{
+  "revision": "local-sali-discovery-2026-12-01",
+  "data_class": "public practice names and synthetic source records",
+  "workflow": "Retain the query, source and version, scope, expected and observed results, cause or hypothesis and regression before changing a definition. Keep the original blind judgments frozen. A disputed interpretation stays open for human review.",
+  "exceptions": [
+    {
+      "id": "D-01", "stage": "query interpretation and grading", "status": "fixed and retested",
+      "case": "unknown-filing-date", "scope": "hotel transcript, requested pre-2020 filing",
+      "source": "reference/search-example.json", "evidence": "qa/discovery-probe-final.json",
+      "expected": "Provide filing evidence or identify the unsupported filing date.",
+      "observed_before": "Evidence-backed match in the original diagnostic. Later the grader accepted a refusal that simply repeated the question.",
+      "cause": "Date of observation and date of filing were insufficiently distinguished. The grader matched words echoed from the query.",
+      "action": "Require a supported positive query interpretation or a specific reason. Independently mutate the reason and verify the grader rejects an echo."
+    },
+    {
+      "id": "D-02", "stage": "role evidence join", "status": "fixed and retested",
+      "case": "role-on-related-record", "scope": "same firm, client, engagement and proceeding",
+      "source": "qa/probe_search_requirements.py", "evidence": "qa/discovery-probe-final.json",
+      "expected": "A separate letter can establish the relationship in this specific proceeding.",
+      "observed_before": "The supported transcript disappeared when representation evidence moved off its document.",
+      "cause": "Verification searched only one document for all facts.",
+      "action": "Join eligible evidence across sources and reject identically named parties in another scope."
+    },
+    {
+      "id": "D-03", "stage": "evidence selection and citation", "status": "fixed and independently retested",
+      "case": "synthetic A with secondary proof B", "scope": "two versioned sources in one offline session",
+      "source": "reference/test_ai_handoff.py", "evidence": "qa/discovery-handoff-review.md",
+      "expected": "Each returned proof dependency must still be authorized when used.",
+      "observed_before": "Revoking B or changing its version still allowed selecting and citing A.",
+      "cause": "The final check covered only the primary hit.",
+      "action": "Revalidate dependencies at export, selection and citation, including source identity, current access and canonical span."
+    },
+    {
+      "id": "D-04", "stage": "ranking", "status": "open after measured comparison",
+      "case": "T01", "scope": "trucking liability, defense verdict after collision, jurisdiction unspecified",
+      "source": "qa/discovery-holdout/inputs.json", "evidence": "qa/discovery-fresh-score-current.json",
+      "records": ["H03", "H01", "H26"],
+      "expected": "H01 is usable; a plaintiff award cannot answer a request for a defense win.",
+      "observed": "Discovery displayed H03 first, H01 second and H26 third as leads.",
+      "hypothesis": "Shared subject words retrieve similar disputes without establishing the beneficiary of the requested outcome.",
+      "action": "Evaluate a representation-plus-outcome relation on new blind matters, holding the practice and collision terms constant while changing the prevailing party."
+    },
+    {
+      "id": "D-05", "stage": "ranking and source sufficiency", "status": "open after independent trace",
+      "case": "Accountants Professional Liability directory query", "scope": "accountant, allegedly deficient audit, filing posture unspecified in closest record",
+      "source": "qa/synthetic-matters.json", "evidence": "qa/breadth-panel-audit.md",
+      "records": ["NEW-073", "NEW-071", "DEV-ODD-41-2"],
+      "expected": "A lead should identify the particular professional service and allegation. Filing remains unknown if the source is silent.",
+      "observed": "A backup service provider led discovery; the accounting-firm audit matter was outside the first five.",
+      "hypothesis": "Generic lawsuit vocabulary can outrank the professional-and-service relationship.",
+      "action": "Test jointly varying professional, service, asserted fault and filing status, including nonlitigation inquiries and same-word payer audits."
+    },
+    {
+      "id": "D-06", "stage": "selection of an authority for a particular proposition", "status": "fixed and independently retested on synthetic fixture",
+      "case": "Find the order on motion M1", "scope": "Shore Hotel, eng-hotel, trial-hotel, negligent-security issue",
+      "source": "reference/matter-proof-example.json", "evidence": "qa/discovery-proof-review.md",
+      "records": ["order-source", "motion-source", "rep-source"],
+      "expected": "Cite a span of the order which establishes its relationship to M1 and the requested disposition.",
+      "observed_before": "The first demo cited the motion. An intermediate repair linked the order to M1 but accepted outcome evidence found only on the other source.",
+      "cause": "An engagement-level conjunction allowed separate documents to establish a claim about the selected document itself.",
+      "action": "Require the order relationship and outcome on the selected source and version at the same reviewed span. Recheck a missing order outcome, opposing order evidence, motion M2 and secondary-source revocation. Cross-page reasoning remains pending."
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+"""Write proposal/kmr-decisions.json and render REPORT.md from scripts/report-body.md.
+
+Usage: python -E -B decide.py <OUT dir>
+
+The decision rows below were written AFTER the comparison runs; the proposal vocabulary, fixtures
+and relevance labels were sealed before them (fixtures/SEAL.json). Every evidence cell is computed
+from results/compare-results.json and results/summary.json, never typed by hand.
+"""
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+OUT, REF = Path(sys.argv[1]), Path(sys.argv[2])
+sys.path.insert(0, str(REF))
+from optional_depth.option import load_vocabulary  # noqa: E402
+
+load = lambda p: json.loads((OUT / p).read_text(encoding="utf-8"))
+option, research = load("proposal/kmr-option.json"), load("proposal/kmr-research.json")
+vocab = {c["id"]: c for c in load("proposal/kmr-composed-vocabulary.json")["concepts"]}
+_base_ids = {c["id"] for c in load_vocabulary(False)["concepts"]}
+codex_text = {c["id"]: c for c in load_vocabulary(True)["concepts"] if c["id"] not in _base_ids}
+results, summary, fixture = load("results/compare-results.json"), load("results/summary.json"), load("fixtures/holdout-v1.json")
+seal = load("fixtures/SEAL.json")
+queries = {q["id"]: q for q in fixture["queries"]}
+C = {(c["vocabulary"], c["tag_source"], c["schema"]): c for c in results["configs"]}
+SRC = {"base": "blind-base", "preview": "blind-preview", "proposal": "blind-proposal"}
+NEW_IDS = [c["id"] for c in option["concepts"] if c["id"] not in codex_text]
+
+BASIS = {
+    "executed": "Held-out query with 3+ relevant records or a measured false-inclusion difference.",
+    "executed-thin": "Held-out query with 1-2 relevant records: shows the search becomes expressible and one hard negative is excluded; not a ranking result.",
+    "observed": "Seen in blind-label behaviour; not a controlled contrast.",
+    "hypothesis": "Reasoned from sources or schema; not tested.",
+    "not-exercised": "No holdout query touches it; keep by default. Codex's own development evaluation covers it.",
+}
+
+# id: (recommendation, basis, queries, proposed change or None, rationale, overlaps, review)
+NEW = {
+    "issue-negligent-retention-supervision": ("adopt", "executed", ["Q04"],
+        "Settle scope first: this definition covers any worker or driver, but issue-negligent-driver-hiring covers driving work only. Either narrow this term to drivers or add the generic parent D01.",
+        "Without it the preview must widen Q04 to issue-negligence and returns 5 false inclusions; with it, none. The blind proposal miss (t-mixed-broker) comes from the mixed-matter tagging convention, not from this definition.",
+        "Sibling of issue-negligent-driver-hiring and issue-negligent-entrustment under issue-negligence. Vicarious liability (t-vicarious) is deliberately outside it.", ["km"]),
+    "issue-negligent-entrustment": ("adopt", "executed", ["Q04"], None,
+        "Same Q04 contrast. Otherwise t-entrust is reachable only through issue-negligence.",
+        "Sibling of driver hiring and retention.", []),
+    "issue-motor-carrier-preemption": ("adopt-after-review", "executed-thin", ["Q06"],
+        "Attorney to confirm the label and scope. The source discusses FAAAA preemption of claims against brokers and its safety exception; 'motor-carrier preemption' could be read more broadly.",
+        "The preview cannot express Q06; the proposal finds its one relevant record.",
+        "A defense issue that co-occurs with issue-negligent-carrier-selection (t-broker-sel); no hierarchy link.", ["attorney"]),
+    "issue-premises-condition": ("adopt", "executed", ["Q08"], None,
+        "Separates bodily injury from a premises condition from mere property damage on premises: the preview returns p-water for Q08 (1 false inclusion) and the proposal does not. Cost: the proposal misses p-fire-mixed, which carries only generic negligence (counterexample C3).",
+        "Sibling of issue-premises-security; practice-premises stays the practice facet.", []),
+    "issue-dram-shop": ("adopt-after-review", "executed-thin", ["Q12"],
+        "Attorney to decide whether a broader term fits. None is set because the liability basis (statute or negligence) varies by state.",
+        "The preview cannot express Q12; one relevant record.",
+        "Co-occurs with hospitality premises matters; no hierarchy link.", ["attorney"]),
+    "issue-trafficking-liability": ("adopt-after-review", "executed-thin", ["Q11"],
+        "Attorney to write or confirm the definition. The only public source names trafficking in a page title and gives no statute or elements.",
+        "The preview cannot express Q11; the proposal finds both records, including mixed p-traffick-mixed. Weak source.",
+        "Co-occurs with issue-premises-security (p-traffick-mixed); kept as a sibling, not a child.", ["attorney"]),
+    "issue-duty-indemnify": ("adopt", "executed-thin", ["Q17"],
+        "Pair with S5 so the tag and coverage.issue = indemnity cannot disagree.",
+        "The preview cannot express Q17. The base issue-duty-defend is a sibling, and c-indemnity is not a defense dispute.",
+        "Overlaps engagement.schema coverage.issue 'indemnity' (a structured position). Equivalence is uncertain: related, not exact.", ["schema"]),
+    "issue-failure-to-settle": ("adopt", "executed-thin", ["Q15", "Q16"], None,
+        "The preview falls back to issue-claims-handling-bad-faith and returns c-delay for Q15; the proposal does not. Q16 (any bad faith) still finds both records through the broader link.",
+        "Narrower than issue-claims-handling-bad-faith.", []),
+    "issue-insurance-producer-liability": ("adopt", "executed-thin", ["Q18"],
+        "KM to decide the practice placement (practice-professional or practice-insurance). Two of three blind labelers put c-producer under practice-insurance.",
+        "The preview cannot express Q18.",
+        "A professional-liability sibling of issue-legal-malpractice, not an insurer-obligation issue.", ["km"]),
+    "work-policy-advocacy": ("adopt-after-review", "executed", ["Q19", "Q20"],
+        "Attorney to confirm the label implies no lobbying-registration conclusion. The public source names legislative and executive relationships and policy tracking, not drafting or testimony, so those inclusion details are unsourced.",
+        "The preview has no advocacy term. Under my sealed fallback (advocacy -> monitoring), gold-tag preview runs return g-monitor for Q19 and g-advocacy and g-comment for Q20. The blind preview labeler did not apply that fallback: it left advocacy untagged, so Q19 found only 1 of 3. The proposal is exact on Q19 and Q20 with gold and blind labels.",
+        "Sibling of work-policy-monitoring; g-track-advocate carries both.", ["attorney"]),
+    "work-compliance-program": ("adopt", "executed-thin", ["Q21"],
+        "Map to an engagement service value (S4).",
+        "The preview cannot express Q21. Hard negative g-forensics (an actual incident) is excluded.",
+        "Distinct from work-incident-investigation and work-breach-notification, which require an actual incident.", ["schema"]),
+    "issue-sovereign-immunity": ("adopt", "executed-thin", ["Q22"], None,
+        "The preview cannot express Q22. Hard negative o-qi (qualified immunity) is excluded.",
+        "Sibling of issue-qualified-immunity. A shared immunity-defense parent is untested.", []),
+    "issue-employment-discrimination": ("adopt", "executed-thin", ["Q24"], None,
+        "The preview cannot express Q24. o-retaliation is excluded.",
+        "Sibling of issue-employment-retaliation and issue-wage-hour.", []),
+    "issue-employment-retaliation": ("adopt", "executed-thin", ["Q25"], None,
+        "The preview cannot express Q25. The proposal also finds o-wage-retal, a mixed wage-and-retaliation matter.",
+        "Co-occurs with issue-wage-hour; no hierarchy link.", []),
+    "issue-false-claims-act": ("adopt", "executed-thin", ["Q27"], None,
+        "The preview cannot express Q27. o-payor (a payor contract dispute) is excluded.",
+        "Not healthcare-only: public sources place it under both Healthcare and Commercial Litigation, so it has no practice-specific broader term.", []),
+    "issue-tracking-technology-privacy": ("adopt", "executed-thin", ["Q28"], None,
+        "The preview cannot express Q28. o-breach-class (a breach class action) is excluded.",
+        "Distinct from breach notification and incident work. Class posture belongs in S6.", []),
+}
+NOT_EX = ("keep", "not-exercised", [], None, "No holdout query targets it.", "", [])
+CODEX = {cid: NOT_EX for cid in codex_text}
+CODEX.update({
+    "issue-negligent-carrier-selection": ("keep (revision withdrawn)", "executed", ["Q01", "Q02"],
+        "None. I proposed new inclusion and exclusion text and now withdraw it.",
+        "The blind preview labeler, working from Codex's text, tagged the shipper and broker records and left the passenger-shuttle record untagged (Q01 exact). My text showed no measured gain, and the comparison did not isolate wording.", "", []),
+    "issue-negligent-driver-hiring": ("keep; conditional exclusion change", "executed", ["Q03", "Q04", "Q05"],
+        "If issue-negligent-retention-supervision is adopted, use the exclusion 'Carrier kept or supervised a driver after hiring, with no challenge to the hiring decision' to point at the new sibling. Otherwise keep Codex's text.",
+        "Q03 is exact in the preview and the proposal. Q05 (generic negligent hiring) misses t-staffing-hire in every preview and proposal run, because this term covers driving work only. See D01.", "", ["km"]),
+    "issue-premises-security": ("keep", "executed", ["Q08", "Q10"],
+        "Optional: add depth-tort as a second source. My composed proposal replaced depth-premises (a lawyer profile) with depth-tort (the section page); the definition is unchanged.",
+        "Q10 is exact in the preview and the proposal; the base floods.", "", []),
+    "issue-claims-handling-bad-faith": ("keep", "executed", ["Q15", "Q16"],
+        "Becomes the broader term of issue-failure-to-settle.", "Q16 is exact in the preview and the proposal.", "", []),
+    "issue-qualified-immunity": ("keep", "executed", ["Q23", "Q22"], None,
+        "Control Q23 is exact; it is the hard negative for Q22.", "", []),
+    "issue-wage-hour": ("keep", "executed", ["Q26"], None, "Control query is exact.", "", []),
+    "work-incident-investigation": ("keep", "executed", ["Q29", "Q21"], None,
+        "Control Q29 is exact; it is the hard negative for Q21.", "", []),
+    "work-policy-monitoring": ("keep (revision withdrawn)", "executed", ["Q20"],
+        "No change to the definition: my narrowing ('identified ... specific client') would change its meaning, so I withdraw it. Optional exclusion text: 'Internal compliance monitoring, or a general client alert with no client-specific analysis.'",
+        "All three blind labelers left g-internal and g-newsletter untagged, and the blind preview labeler was exact on Q20. The gold-tag preview false inclusions on Q20 come from my own fallback assumption, not from Codex's text.", "", []),
+    "issue-business-interruption": ("keep", "hypothesis", [], "Crosswalk to coverage.issue = business-interruption (S5).",
+        "No query targets it.", "", ["schema"]),
+    "practice-securities-arbitration": ("revise (scope note; keep ID)", "hypothesis", [],
+        "Record that it combines a forum (arbitration) with a practice (the securities industry), or move the forum to S6 and keep this concept as a precombined search label.",
+        "No query. FMG's Banking & Financial Services page separates arbitration, litigation and counseling.", "", ["km"]),
+    "issue-breach-contract": ("keep", "not-exercised", [], None, "Used only as the hard negative o-payor for Q27.", "", []),
+    "issue-legal-malpractice": ("keep", "not-exercised", [], None, "No query; sibling of issue-insurance-producer-liability.", "", []),
+})
+
+SCHEMA = [
+    ("S1", "Party subtype", "executed (jointly with S2)", "party.kind has no subtype. Add an optional subtype (for example freight-broker, motor-carrier, shipper) or a controlled organization-type list."),
+    ("S2", "Issue-assertion relation", "executed (jointly with S1) + observed", "Record which party each issue is asserted against, so 'we defended a broker against a carrier-selection claim' differs from 'carrier selection was pleaded against a co-defendant'. Pair it with a written tagging rule: tag every pleaded issue at matter level and record the target through S2."),
+    ("S3", "Role verification state", "executed", "role.state allows affirmed or disputed. Add unverified (or a record-level flag) so role-filtered searches withhold matters with unconfirmed roles instead of silently including or dropping them."),
+    ("S4", "Service values", "hypothesis", "engagement.service = underlying-defense, coverage-advice, coverage-litigation, appellate-advocacy, transactional-advice, regulatory-advice. Public-policy work, compliance programs and incident investigation fit only loosely under regulatory-advice. Add values, or document the mapping."),
+    ("S5", "coverage.issue crosswalk", "hypothesis", "Relate coverage.issue duty-to-defend, indemnity and business-interruption to issue-duty-defend, issue-duty-indemnify and issue-business-interruption, and property-loss to practice-property (most uncertain). The structured field records a position or outcome and the tag supports retrieval, so treat the equivalence as related, not exact."),
+    ("S6", "Forum and aggregation posture", "hypothesis", "proceeding.stage = trial, appeal, administrative. There is no arbitration forum and no class or collective posture, so practice-securities-arbitration and class cases (o-breach-class) must carry them in practice or issue terms."),
+    ("S7", "Policy-line values and extra-contractual position", "observed", "policy.line = commercial-liability, commercial-property, umbrella, cyber, professional-liability. It has no personal lines or auto, and c-delay is a homeowner's hail claim. All three blind labelers put the bad-faith records under practice-insurance rather than practice-coverage or practice-property. Consider policy-line values plus D02."),
+    ("S8", "Alternate and hidden labels", "hypothesis", "Concept records have id, facet, label, definition, inclusion, exclusion, broader, source and status, but no alternate-label field. Synonyms (inadequate security, liquor liability, qui tam, pixel tracking) would help free-text search, which these tests did not measure."),
+]
+DEFERRED = [
+    ("D01", "issue-negligent-hiring (generic parent of issue-negligent-driver-hiring)", "hypothesis", "depth-selection, depth-driver", "Would fix the Q05 miss (t-staffing-hire). It changes driver-hiring's broader link from issue-negligence to the new term; ancestors still include issue-negligence. KM review."),
+    ("D02", "practice-extra-contractual (under practice-insurance)", "observed", "depth-coverage", "FMG's public section pairs coverage with extra-contractual liability. c-delay: all three blind labelers avoided practice-coverage and practice-property. Attorney/KM review, with S7."),
+    ("D03", "issue-ante-litem-notice", "hypothesis", "depth-gov", "Procedural and state-specific. Attorney review."),
+    ("D04", "issue-insurer-contribution", "hypothesis", "depth-coverage", "Listed on the coverage section page."),
+    ("D05", "work-trial-roundtable", "hypothesis", "depth-trial", "Listed on the trial-advocacy page."),
+    ("D06", "long-term-care term (practice or issue)", "hypothesis", "depth-health", "Listed on the healthcare page; facet undecided."),
+    ("D07", "issue-construction-payment (payment or lien)", "hypothesis", "depth-build", "The page names payment work."),
+    ("D08", "R&W insurance claims; amicus briefs; accountant and real-estate E&O", "hypothesis", "not pinned", "Noted during the directory scan, but no page was recorded as a source. Re-verify before use."),
+]
+
+
+def cell(vocab_name, src, qid, schema="proposed-schema"):
+    r = next(x for x in C[(vocab_name, src, schema)]["queries"] if x["query"] == qid)
+    if not r["expressible"]:
+        return {"expressible": False, "short": "-"}
+    rel = len(r["hits"]) + len(r["missed"])
+    return {"expressible": True, "hits": r["hits"], "missed": r["missed"], "false_inclusions": r["false_inclusions"],
+            "unknown_returned": r["unknown_returned"], "short": f"{len(r['hits'])}/{rel} FI{len(r['false_inclusions'])}"}
+
+
+def evidence(qid):
+    return {f"{v}/{s}": cell(v, src, qid) for v in ("base", "preview", "proposal")
+            for s, src in (("gold", "supplied-gold"), ("blind", SRC[v]))}
+
+
+def short(ev):
+    return " · ".join(f"{v} {ev[v + '/gold']['short']} / {ev[v + '/blind']['short']}" for v in ("base", "preview", "proposal"))
+
+
+def source(cid, concept=None):
+    sid = (concept or vocab[cid]).get("source")
+    s = research["sources"].get(sid, {})
+    return {"id": sid, "url": s.get("url"), "title": s.get("title"), "accessed_on": s.get("accessed_on"),
+            "observation": s.get("reviewer_observation") or s.get("observation")}
+
+
+def row(cid, origin, d):
+    rec, basis, qs, change, why, overlaps, review = d
+    mine = vocab[cid]
+    c = codex_text.get(cid, mine)  # Codex terms show Codex's own text and source
+    out = {"id": cid, "origin": origin, "facet": c["facet"], "label": c["label"], "broader": c.get("broader"),
+           "definition": c["definition"], "inclusion": c.get("inclusion"), "exclusion": c.get("exclusion"),
+           "source": source(cid, c), "recommendation": rec, "basis": basis, "proposed_change": change,
+           "rationale": why, "overlaps": overlaps or None, "review": review,
+           "searches": [{"query": q, "need": queries[q]["need"], "evidence_proposed_schema": evidence(q)} for q in qs]}
+    diff = [k for k in ("definition", "inclusion", "exclusion", "source", "broader") if c.get(k) != mine.get(k)]
+    if origin == "codex-depth.2" and diff:
+        out["composed_proposal_text"] = {k: mine.get(k) for k in diff}
+        out["note"] = ("Fields above are Codex's. The sealed composed proposal used composed_proposal_text, so proposal-column "
+                       "evidence reflects that text; the recommendation says whether to keep it.")
+    return out
+
+
+def s_evidence():
+    """Computed evidence for S1-S3 from the proposal/gold and proposal/blind runs."""
+    lines = []
+    for src in ("supplied-gold", "blind-proposal"):
+        fi = {s: {q: next(x for x in C[("proposal", src, s)]["queries"] if x["query"] == q)["false_inclusions"]
+                  for q in ("Q02", "Q03")} for s in ("tags-only", "proposed-schema")}
+        lines.append(f"proposal/{src}: Q02/Q03 false inclusions tags-only {fi['tags-only']} -> proposed-schema {fi['proposed-schema']}")
+    t = C[("proposal", "supplied-gold", "proposed-schema")]["totals"]
+    w = {q: next(x for x in C[("proposal", "supplied-gold", "proposed-schema")]["queries"] if x["query"] == q)["withheld_unknown_roles"] for q in ("Q13", "Q14")}
+    lines.append(f"S3: proposal/gold proposed-schema withheld {t['withheld_unknown_roles']} record-query pairs with unconfirmed roles; Q13/Q14 withheld {w}")
+    return lines
+
+
+decisions = {
+    "decision_file": "kmr-decisions-1", "proposal_option": option["option_id"], "proposal_version": option["preview_version"],
+    "base_version": option["base_version"], "base_commit_as_recorded": option["base_commit"],
+    "written_after_comparison": True,
+    "sealed_inputs": {"sealed_at_utc": seal["sealed_at_utc"], "seal_file": "fixtures/SEAL.json"},
+    "authored_by": "Claude (claude-opus-5-5). No attorney, human KM reviewer or separate human labeler.",
+    "status": "Recommendations for Codex to adopt, revise, defer or reject. Nothing here is canon or adopted.",
+    "basis_legend": BASIS,
+    "evidence_format": "per search: '<vocabulary>/<gold|blind>' -> hits/relevant and false inclusions under the proposed-schema configuration; '-' = not expressible",
+    "new_terms": [row(cid, "claude-kmr.1", NEW[cid]) for cid in NEW_IDS],
+    "codex_terms": [row(cid, "codex-depth.2", CODEX[cid]) for cid in codex_text if cid in CODEX],
+    "schema_proposals": [{"id": i, "name": n, "basis": b, "proposal": p} for i, n, b, p in SCHEMA],
+    "schema_evidence_computed": s_evidence(),
+    "deferred_candidates": [{"id": i, "candidate": n, "basis": b, "source": s, "note": t} for i, n, b, s, t in DEFERRED],
+    "public_labels": [{"source_id": k, "public_label": s.get("title"), "url": s["url"], "accessed_on": s.get("accessed_on"),
+                       "observation": s.get("reviewer_observation") or s.get("observation"),
+                       "motivated_terms": sorted({cid for cid, c in vocab.items() if c.get("source") == k} |
+                                                 {cid for r in research["section_routes"] if r["section_source"] == k for cid in r["concepts"]})}
+                      for k, s in research["sources"].items()],
+    "public_label_caveat": "Public directory headings are marketing labels, not FMG's internal matter codes; FMG's internal codes and search habits are unknown.",
+}
+assert len(decisions["new_terms"]) == 16 and len(decisions["codex_terms"]) == 25, (len(decisions["new_terms"]), len(decisions["codex_terms"]))
+(OUT / "proposal" / "kmr-decisions.json").write_text(json.dumps(decisions, indent=1, ensure_ascii=False), encoding="utf-8")
+
+# ---------- render REPORT.md ----------
+def results_table():
+    rows = ["| Vocabulary / tags | Tags only | Base-schema roles | Proposed schema (S1-S3) |", "|---|---|---|---|"]
+    for v in ("base", "preview", "proposal"):
+        for s, src in (("supplied gold", "supplied-gold"), ("blind labels", SRC[v])):
+            cells = []
+            for sch in ("tags-only", "base-roles", "proposed-schema"):
+                t = C[(v, src, sch)]["totals"]
+                cells.append(f"expr {t['expressible']}/30 · {t['hits']}/{t['relevant']} · FI {t['false_inclusions']} · P {t['precision']} · R {t['recall']}")
+            rows.append(f"| {v} / {s} | " + " | ".join(cells) + " |")
+    return "\n".join(rows)
+
+
+def fair_table():
+    out = []
+    for key, block in summary["subsets"].items():
+        out.append(f"\n**{key}** (queries {', '.join(block['query_ids'])})\n")
+        out.append("| Vocabulary / tags | Hits / relevant | FI | Exact queries | P | R |\n|---|---|---|---|---|---|")
+        for name, a in block.items():
+            if name != "query_ids":
+                out.append(f"| {name.replace('supplied-gold', 'gold')} | {a['hits']}/{a['relevant']} | {a['false_inclusions']} | {a['exact']}/{a['queries']} | {a['precision']} | {a['recall']} |")
+    return "\n".join(out)
+
+
+def new_terms_md():
+    out = []
+    for r in decisions["new_terms"]:
+        s = r["source"]
+        out.append(f"#### `{r['id']}` — {r['recommendation']} ({r['basis']})\n")
+        out.append(f"- Facet `{r['facet']}` · label \"{r['label']}\" · broader `{r['broader'] or 'none'}` · source `{s['id']}` {s['url']} (accessed {s['accessed_on']})")
+        out.append(f"- Definition: {r['definition']}\n- Inclusion: {r['inclusion']}\n- Exclusion: {r['exclusion']}")
+        for q in r["searches"]:
+            out.append(f"- Search {q['query']} \"{q['need']}\" — gold / blind: {short(q['evidence_proposed_schema'])}")
+        out.append(f"- Why: {r['rationale']}")
+        if r["proposed_change"]:
+            out.append(f"- Before adopting: {r['proposed_change']}")
+        if r["overlaps"]:
+            out.append(f"- Overlaps: {r['overlaps']}")
+        out.append("")
+    return "\n".join(out)
+
+
+def codex_terms_md():
+    out = ["| Codex term | Recommendation | Basis | Search: preview gold / blind -> proposal gold / blind | Change and rationale |", "|---|---|---|---|---|"]
+    for r in decisions["codex_terms"]:
+        ev = "; ".join(f"{q['query']} {q['evidence_proposed_schema']['preview/gold']['short']} / {q['evidence_proposed_schema']['preview/blind']['short']} -> "
+                       f"{q['evidence_proposed_schema']['proposal/gold']['short']} / {q['evidence_proposed_schema']['proposal/blind']['short']}" for q in r["searches"]) or "-"
+        text = " ".join(x for x in (r["proposed_change"], r["rationale"]) if x)
+        out.append(f"| `{r['id']}` | {r['recommendation']} | {r['basis']} | {ev} | {text} |")
+    return "\n".join(out)
+
+
+def schema_md():
+    rows = ["| ID | Proposal | Basis | Detail |", "|---|---|---|---|"]
+    rows += [f"| {i} | {n} | {b} | {p} |" for i, n, b, p in SCHEMA]
+    return "\n".join(rows) + "\n\nComputed evidence:\n" + "\n".join(f"- {x}" for x in s_evidence())
+
+
+def deferred_md():
+    rows = ["| ID | Candidate | Basis | Source | Note |", "|---|---|---|---|---|"]
+    return "\n".join(rows + [f"| {i} | {n} | {b} | {s} | {t} |" for i, n, b, s, t in DEFERRED])
+
+
+def labels_md():
+    rows = ["| Public label (FMG page title) | URL path | What the page shows (observation) | Proposed or existing terms it motivated |", "|---|---|---|---|"]
+    for p in decisions["public_labels"]:
+        rows.append(f"| {p['public_label']} | {p['url'].replace('https://www.fmglaw.com', '')} | {p['observation']} | {', '.join(f'`{t}`' for t in p['motivated_terms']) or '-'} |")
+    return "\n".join(rows)
+
+
+def perquery_md():
+    out = []
+    for q in fixture["queries"]:
+        out.append(f"- **{q['id']}** ({q['contrast']}) {q['need']} Relevant: {', '.join(q['relevant'])}." + (f" Unknown: {', '.join(q['unknown'])}." if q["unknown"] else ""))
+        for v in ("base", "preview", "proposal"):
+            for s, src in (("gold", "supplied-gold"), ("blind", SRC[v])):
+                c = cell(v, src, q["id"])
+                if not c["expressible"]:
+                    continue
+                bad = [f"missed {', '.join(c['missed'])}" if c["missed"] else "", f"FI {', '.join(c['false_inclusions'])}" if c["false_inclusions"] else "",
+                       f"unknown returned {', '.join(c['unknown_returned'])}" if c["unknown_returned"] else ""]
+                bad = "; ".join(x for x in bad if x)
+                if bad:
+                    out.append(f"  - {v}/{s}: {bad}")
+    return "\n".join(out)
+
+
+def artifacts_md():
+    files = ["proposal/kmr-decisions.json", "proposal/kmr-option.json", "proposal/kmr-research.json", "proposal/kmr-composed-vocabulary.json",
+             "fixtures/holdout-v1.json", "fixtures/label-key.json", "fixtures/SEAL.json", "labeling/inputs/INSTRUCTIONS.md",
+             "labeling/inputs/summaries.json", "labeling/outputs/labels-base.json", "labeling/outputs/labels-preview.json",
+             "labeling/outputs/labels-proposal.json", "results/compare-results.json", "results/summary.json",
+             "results/reproduction/run-evaluate.json", "results/reproduction/run-test_depth.txt", "results/reproduction/run-full-suite.txt",
+             "scripts/build_proposal.py", "scripts/prepare.py", "scripts/compare.py", "scripts/summarize.py", "scripts/decide.py"]
+    return "\n".join(f"- `{f}` sha256 `{hashlib.sha256((OUT / f).read_bytes()).hexdigest()[:16]}...`" for f in files)
+
+
+body = (OUT / "scripts" / "report-body.md").read_text(encoding="utf-8")
+for k, fn in {"RESULTS": results_table, "FAIR": fair_table, "NEW_TERMS": new_terms_md, "CODEX_TERMS": codex_terms_md,
+              "SCHEMA": schema_md, "DEFERRED": deferred_md, "LABELS": labels_md, "PERQUERY": perquery_md, "ARTIFACTS": artifacts_md}.items():
+    assert "{{" + k + "}}" in body, k
+    body = body.replace("{{" + k + "}}", fn())
+assert "{{" not in body
+(OUT / "REPORT.md").write_text(body, encoding="utf-8")
+print("decisions:", len(decisions["new_terms"]), "new,", len(decisions["codex_terms"]), "codex; report chars", len(body))

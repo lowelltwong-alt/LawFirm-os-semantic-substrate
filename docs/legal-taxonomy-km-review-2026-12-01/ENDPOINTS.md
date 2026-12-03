@@ -1,0 +1,40 @@
+# Endpoint map
+
+An endpoint here is a file you can open. No account with an AI or graph vendor is required to read the examples. Start at the [human guide](README.md) or [AI entry point](AI_START_HERE.md). The archived guides under `kit/` describe the implementation at the time it was tested. Their “local” status and earlier GitHub links are historical observations.
+
+## Research
+
+| Question | Primary source | Project's interpretation or observation |
+| --- | --- | --- |
+| Which vocabulary did we test? | [Pinned SALI LMSS release](https://github.com/sali-legal/LMSS/releases/tag/v2.0.0) · [Included complete OWL](upstream/LMSS.owl) · [Release license](upstream/LICENSE) | [Exact commit and hash](kit/reference/sali-alignment.proposed.json) · [Inventory](kit/qa/discovery-lmss-inventory.json). SALI's [online viewer](https://sali.org/explore-the-standard/) can evolve independently. |
+| Why use graph standards? | [W3C RDF](https://www.w3.org/TR/rdf11-concepts/) · [SKOS](https://www.w3.org/TR/skos-reference/) · [SHACL](https://www.w3.org/TR/shacl/) · [PROV-O](https://www.w3.org/TR/prov-o/) | [Glossary](kit/KM_GLOSSARY.md) · [Graph design and boundaries](kit/GRAPH_VIEW.md) |
+| How are practice and jurisdiction represented? | [FMG service directory](https://www.fmglaw.com/service-areas/) · official URLs inside each inventory row | [Dated organization map](kit/coverage/fmg-directory.json) · [Practice-to-SALI candidates](kit/coverage/fmg-sali-candidates.json) · [State and territory profiles](kit/coverage/state-forums.json) · [Federal and ADR references](kit/coverage/federal-forums.json) |
+| Why did the project make these choices? | [Decisions and supporting evidence](DECISIONS.md) | [Earlier research, decisions and exceptions](history/README.md) · [Search product evidence and integration limits](kit/SEARCH_INTEROP.md) |
+
+## Meaning, mapping and evidence
+
+| To inspect | Open | Find |
+| --- | --- | --- |
+| Local terms, aliases and proposed dispositions | [Practice vocabulary](kit/reference/practice-vocabulary.json) · [Search lexicon](kit/reference/sali-search-lexicon.json) · [22 legacy dispositions](kit/coverage/legacy-migration-review.json) | Stable IDs, definitions, synonyms, and the status of proposed changes |
+| Firm codes across time | [Codebook](kit/reference/fictional-firm-crosswalk.json) · [Mapping contract](kit/reference/interop.schema.json) · [Rehearsal](kit/qa/synthetic-readiness/migration-results.json) | Definition, vintage, partial mapping, withdrawn mapping and historical totals |
+| Evidence for an affirmative answer | [Input facts](kit/reference/matter-proof-example.json) · [Worked output](kit/qa/discovery-demo.json) · [Source-level checker](kit/reference/matter_proof.py.txt) | Same firm, client and proceeding, motion, order, issue, result and source version |
+| Graph and AI exchange | [Turtle](kit/qa/km-review/shore-hotel-order.ttl) · [JSON-LD](kit/qa/km-review/shore-hotel-order.jsonld) · [Export hashes](kit/qa/km-review/graph-exports.json) · [Handoff source](kit/reference/ai_handoff.py.txt) | One synthetic proof graph in two formats, plus the rules for selecting and citing evidence |
+
+## Testing and receipts
+
+| Question | Inputs or protocol | Findings and limits |
+| --- | --- | --- |
+| Did the readers agree? | [Rubric](kit/qa/km-review/coding-rubric.json) · [Anonymous passages](kit/qa/km-review/federal-medical/blind-passages.json) | [Votes including unknown and disputed fields](kit/qa/km-review/federal-medical/fresh-coding-results.json) |
+| Did the right opinion come back? | [Tort and property appraisal queries](kit/qa/km-review/practice-a.json) · [Employment and original medical cases](kit/qa/km-review/practice-b.json) · [Federal medical replacement](kit/qa/km-review/practice-med-federal.json) · [Frozen protocol](kit/qa/km-review/federal-medical/scoring-protocol.json) | [Ranks and official source fingerprints](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Cross-practice key review](kit/qa/km-review/federal-medical/panel-review.md) · [Earlier blocked downloads](kit/qa/km-review/fresh-search-results.json) |
+| Can a firm undo a mapping? | [Before independent review](kit/qa/synthetic-readiness/migration-before-review-20261201.json) · [Migration test source](kit/qa/synthetic-readiness/migration_rehearsal.py.txt) | [After review and rollback](kit/qa/synthetic-readiness/migration-results.json) · [SALI comparison and withheld assignments](kit/qa/synthetic-readiness/migration-sali-results.json) |
+| What broke and what changed? | [Open search diagnostic](kit/qa/search-requirements-20261201.json) · [Tracked exceptions](kit/qa/discovery-exceptions.json) | [Repair and retest narrative](kit/DISCOVERY_BUILD.md) · [Final search probes](kit/qa/discovery-probe-final.json) |
+| What did broader testing establish? | [49-practice breadth results](kit/qa/breadth-first-results.json) · [Historical evidence](history/README.md) | [Technical coverage and gaps](kit/qa/discovery-completeness.json) · [Earlier test outcomes](history/INDEX.json) |
+| What can I reproduce? | [Replay instructions](REPLAY.md) · [Independent graph check](kit/qa/km-review/graph-ai-check.json) | [Five portable checks](kit/qa/km-review/three-test-replay.json) · [Full repository wrapper with failures](kit/qa/km-review/wrapper.json) · [Scorecard](kit/qa/km-review/README.md) |
+
+## Complete inventories
+
+- [Alphabetical SALI lookup](upstream/lookup/README.md) divides the named classes into pages small enough for a GitHub-reading assistant to inspect selectively. The [full source](upstream/LMSS.owl) is the authority for this pin.
+
+- [KIT_INDEX.json](KIT_INDEX.json) lists each current source artifact, its original hash, its distributable path and hash, and any presentation change. A source listing ending in `.py.txt` holds the Python code. The replay tool restores its original name.
+- [Historical inventory](history/INDEX.json) identifies selected prior tests, research, judgments and receipts. [History coverage](history/README.md) explains gaps and source rights. Official court files, commercial search products and a firm's internal codebook are separate sources.
+- [Package manifest](MANIFEST.json) lists the files supplied in this edition by relative path, byte count and SHA-256. Original hashed test receipts describe their own run. Some archived diagnostics have machine paths removed or only their public result summary retained.

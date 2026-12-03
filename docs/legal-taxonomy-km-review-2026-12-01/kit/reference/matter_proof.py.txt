@@ -1,0 +1,123 @@
+"""Scoped proof over caller-curated, reviewed synthetic assertions.
+
+This is not a fact extractor or a legal truth/authenticity verifier. The caller
+must authenticate sources, scope, identities, review and assertion semantics. Exact
+quotation checks only bind supplied text and literal fields to a source version.
+Term IDs are caller-reviewed local assertions, not validated SALI identities.
+"""
+from datetime import date
+from evidence_anchors import anchor_text
+
+TYPES = frozenset({'representation', 'lawyer_work', 'role', 'document',
+                   'motion_outcome', 'forum', 'date', 'term'})
+FIELDS = ('type', 'subject', 'resource', 'key', 'value')
+STATUSES = frozenset({'affirmed', 'denied', 'disputed', 'alleged', 'superseded'})
+
+
+def _day(value):
+    if not isinstance(value, str) or date.fromisoformat(value).isoformat() != value:
+        raise ValueError('dates must use YYYY-MM-DD')
+    return value
+
+
+def _valid_fields(row):
+    return (isinstance(row, dict) and row.get('type') in TYPES and
+            all(isinstance(row.get(k), str) and row[k].strip() for k in FIELDS))
+
+
+class MatterProof:
+    """Verify explicit AND/OR requirements within one engagement and proceeding."""
+    def __init__(self, cases):
+        self.cases = list(cases)
+        seen = set()
+        for row in self.cases:
+            if isinstance(row, dict) and isinstance(row.get('id'), str) and isinstance(row.get('version'), str):
+                identity = (row['id'], row['version'])
+                if identity in seen:
+                    raise ValueError('duplicate source identity and version')
+                seen.add(identity)
+
+    def verify(self, engagement, proceeding, requirements, *, as_of, known_by):
+        _day(as_of)
+        _day(known_by)
+        if not all(isinstance(x, str) and x for x in (engagement, proceeding)):
+            raise ValueError('engagement and proceeding must be nonempty IDs')
+        if not isinstance(requirements, dict) or requirements.get('op') not in ('AND', 'OR'):
+            raise ValueError('requirements must specify AND or OR')
+        subject = requirements.get('subject')
+        items = requirements.get('requirements')
+        if not isinstance(subject, str) or not subject or not isinstance(items, list) or not items:
+            raise ValueError('a subject and nonempty requirements list are required')
+        details = []
+        for req in items:
+            evidence = []
+            if (_valid_fields(req) and req['subject'] == subject and
+                req.get('cardinality', 'multi') in ('single', 'multi')):
+                single = req['type'] == 'motion_outcome' or req.get('cardinality') == 'single'
+                for row in self.cases:
+                    if not isinstance(row, dict) or (row.get('engagement'), row.get('proceeding')) != (engagement, proceeding):
+                        continue
+                    # Missing or invalid metadata cannot contribute evidence.
+                    try:
+                        effective, observed = _day(row.get('effective')), _day(row.get('observed'))
+                        until = _day(row['until']) if row.get('until') is not None else None
+                    except (ValueError, TypeError):
+                        continue
+                    if (effective > as_of or observed > known_by or
+                        (until is not None and (until <= effective or as_of >= until)) or
+                        row.get('access') != 'public-synthetic' or row.get('review') != 'reviewed' or
+                        row.get('synthetic') is not True or not isinstance(row.get('version'), str) or
+                        not row['version'] or not isinstance(row.get('id'), str) or not row['id'] or
+                        not isinstance(row.get('text'), str)):
+                        continue
+                    facts = row.get('assertions', [])
+                    if not isinstance(facts, list):
+                        continue
+                    for fact in facts:
+                        if (not _valid_fields(fact) or
+                            any(fact[k] != req[k] for k in FIELDS[:-1]) or
+                            (fact['value'] != req['value'] and not single) or
+                            fact.get('status') not in STATUSES or fact.get('review') != 'reviewed' or
+                            fact.get('source_version') != row['version']):
+                            continue
+                        quote = fact.get('quote')
+                        # Literal mention is necessary, but not sufficient, for semantic support.
+                        surfaces = fact.get('surfaces')
+                        if (not isinstance(quote, str) or not isinstance(surfaces, dict) or
+                            not all(isinstance(surfaces.get(k), str) and surfaces[k].strip() and
+                                    surfaces[k].casefold() in quote.casefold() for k in FIELDS[1:])):
+                            continue
+                        try:
+                            anchor = anchor_text(source_id=row['id'], text=row['text'], quote=quote,
+                                                 start=fact.get('start'))
+                        except (ValueError, TypeError):
+                            continue
+                        evidence.append({'source_id': row['id'], 'source_version': row['version'],
+                                         'engagement': engagement, 'proceeding': proceeding,
+                                         'effective': effective, 'until': until, 'observed': observed,
+                                         'access': row['access'], 'source_review': row['review'],
+                                         'synthetic': True, 'assertion_review': fact['review'],
+                                         'assertion': {k: fact[k] for k in FIELDS},
+                                         'assertion_status': fact['status'], 'surfaces': dict(surfaces), 'anchor': anchor,
+                                         'identity_basis': 'caller-reviewed local assertion'})
+            requested_value = req.get('value') if isinstance(req, dict) else None
+            matching = [e for e in evidence if e['assertion']['value'] == requested_value]
+            statuses = {e['assertion_status'] for e in matching}
+            opposing = any(e['assertion']['value'] != requested_value and
+                           e['assertion_status'] == 'affirmed' for e in evidence)
+            if 'disputed' in statuses or ('affirmed' in statuses and ('denied' in statuses or opposing)):
+                status = 'conflict'
+            elif 'affirmed' in statuses and not statuses.intersection({'alleged', 'superseded'}):
+                status = 'evidenced'
+            else:
+                status = 'unknown'
+            details.append({'requirement': req, 'status': status, 'evidence': evidence})
+        states = [item['status'] for item in details]
+        if requirements['op'] == 'AND':
+            overall = 'conflict' if 'conflict' in states else ('verified' if all(s == 'evidenced' for s in states) else 'unverified')
+        else:
+            overall = 'verified' if 'evidenced' in states else ('conflict' if 'conflict' in states else 'unverified')
+        return {'status': overall, 'engagement': engagement, 'proceeding': proceeding,
+                'as_of': as_of, 'known_by': known_by, 'op': requirements['op'],
+                'subject': subject, 'requirements': details,
+                'trust_boundary': 'Caller-reviewed synthetic assertions and source identity are trusted; anchors establish exact text integrity, not truth, authenticity, or SALI identity.'}

@@ -1,0 +1,15 @@
+
+{
+  "triples": 148,
+  "assignments": 6,
+  "turtle_roundtrip": true,
+  "json_ld_roundtrip": true,
+  "shacl_clean": true,
+  "shacl_missing_provenance_rejected": true,
+  "missing_source_fingerprint_rejected": true,
+  "sparql_hotel_transcript_match": true,
+  "sparql_payer_excluded": true,
+  "known_by_cutoff_preserved": true,
+  "unobserved_graph_memberships_withheld": true,
+  "scope": "synthetic graph projection only"
+}

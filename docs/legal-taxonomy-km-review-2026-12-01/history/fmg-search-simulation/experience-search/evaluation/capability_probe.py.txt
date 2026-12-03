@@ -1,0 +1,25 @@
+"""Capture normal CLI smoke and a one-field unsupported-source control."""
+import hashlib,json,subprocess,sys,tempfile
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+candidate=HERE.parent/'candidate'
+example=candidate/'optional_depth'/'experience.example.json'
+def run(path):
+    p=subprocess.run([sys.executable,'-m','optional_depth.experience_search',str(path)],cwd=candidate,text=True,capture_output=True)
+    return {'exit_code':p.returncode,'stdout':p.stdout,'stderr':p.stderr}
+data=json.loads(example.read_text(encoding='utf8'))
+positive=run(example)
+source=data['packet']['bundle']['evidence'][0]
+source['kind']='engagement-record'
+with tempfile.TemporaryDirectory() as tmp:
+    path=Path(tmp)/'control.json';path.write_text(json.dumps(data),encoding='utf8')
+    negative=run(path)
+summary={'fixture':'candidate/optional_depth/experience.example.json (development smoke; not blind benchmark)',
+ 'fixture_sha256':hashlib.sha256(example.read_bytes()).hexdigest(),
+ 'positive_exit':positive['exit_code'],'positive_results':json.loads(positive['stdout']) if positive['exit_code']==0 else None,
+ 'negative_changed_field':'first evidence kind engagement-letter to engagement-record',
+ 'negative_exit':negative['exit_code'],'negative_error':negative['stderr'].strip(),
+ 'meaning':'The unsupported evidence-kind control tests schema compatibility, not truth or falsehood of the neutral facts.'}
+Path(__file__).with_name('capability-receipt.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf8')
+print(json.dumps({'positive_exit':positive['exit_code'],'negative_exit':negative['exit_code'],'negative_error':negative['stderr'].strip()},indent=2))
+if positive['exit_code']!=0 or negative['exit_code']==0: raise SystemExit(1)
