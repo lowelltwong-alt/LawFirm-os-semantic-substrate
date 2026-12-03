@@ -1,16 +1,37 @@
 # Start here with your AI
 
-**Edition: December 1, 2026. Purpose: help a knowledge management director understand, challenge and adapt a SALI-first reference for finding prior work.** The package contains the complete pinned standard, a smaller worked implementation, the research that shaped it and the evidence from testing it. FMG's internal taxonomy is unknown.
-
-Give your AI the link to this page. Read the [browser guide for the director](README.md) for a quick overview or check the [research and decision record](DECISIONS.md) for the reasons behind the design.
-
-**Open the full taxonomy.** Start with the [browser index of all 10,487 named SALI classes](upstream/lookup/README.md). It has 53 linked pages with labels, definitions where supplied, and direct named parents. Open the [complete original OWL source instructions](ENDPOINTS.md#full-taxonomy-files) for formal restrictions and other relationships. GitHub cannot preview that large source file. The [full local reference vocabulary](kit/reference/practice-vocabulary.json) is a separate file.
+**December 1, 2026 review edition.** A reference taxonomy for finding prior legal work and evaluating what a search result can support.
 
 ## A first answer for the KM director
 
-**If you are answering the review prompt, start here.** Use this as a short, source-linked first response. Open the evidence next to any claim you expand. Say whether you read a saved receipt, independently checked a result, or reran a test. Ask which example the reader wants to explore before expanding the full tree.
+### What we built and what we propose
 
-**What you can borrow.** Use this as a reference for finding prior work. Start with the lawyer's question, give the important facts their own fields, and link any answer to the source. The complete pinned SALI LMSS v2.0.0 file contains **10,487 named classes**. The worked search uses **37 curated SALI concepts**. Local terms, dated public practice observations, and the fictional firm's codes each have their own files. [Human guide](README.md) · [Browse SALI without downloading](upstream/lookup/README.md) · [Local vocabulary](kit/reference/practice-vocabulary.json) · [Architecture and reasons](DECISIONS.md)
+**What we built.** A legal reference vocabulary, a versioned crosswalk, and a worked search example. The design tracks practice, client role, issue, document type, and outcome separately. The worked search links the answer to the supporting order. Open our [full local vocabulary](kit/reference/practice-vocabulary.json), [proposed SALI mappings](kit/reference/sali-alignment.proposed.json), [fictional firm crosswalk](kit/reference/fictional-firm-crosswalk.json), and [worked search result](kit/qa/discovery-demo.json).
+
+**What we propose.** Use a pinned SALI release wherever its concepts fit. Keep the firm's own codes, definitions, and history. Map the parts that support a real search need. Propose a local term when the existing standard cannot express a useful distinction. Start with one read-only test and use the results to decide what to adopt. [Design decisions and reasons](DECISIONS.md)
+
+### What we tested and what to test next
+
+**Completed.** The focused software suite recorded **110 passing tests**. In the eight-opinion public search experiment, the practice filter reduced displayed leads from **60 to 24**. Both methods put a usable opinion first on **7 of 8** answerable questions and offered leads on all **4** questions with no qualifying result in the test set. Of **26 fictional code assignments** tested against the local reference vocabulary, 12 mapped, seven mapped partly, and seven needed review. [QA scorecard](kit/qa/km-review/README.md) · [Saved rankings](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Migration results](kit/qa/synthetic-readiness/migration-results.json)
+
+**Proposed.** Compare current search with a reviewed document-type filter. Ask for the served responses to a request for production. Verify who was represented and what establishes service. Use the same authorized corpus and result limit for both methods. Include a verified response, the original request, a draft, and a motion that quotes a response. Include a separate query with no supported answer. Set expected results before ranking. Record usable rank, missed matches, wrong matches, correct no-match responses, and time to the supporting source. Have a practice reviewer judge the results on unseen examples. [Discovery search exercise](#finding-discovery-documents-across-folders)
+
+### Complete taxonomy files
+
+[Browse all 10,487 named SALI classes](upstream/lookup/README.md) across 53 GitHub pages. These pages show labels, supplied definitions, and direct named parents. The [complete original OWL file and source instructions](ENDPOINTS.md#full-taxonomy-files) cover the formal axioms and restrictions.[^owl-axioms] The [local vocabulary](kit/reference/practice-vocabulary.json) and [37-concept search lexicon](kit/reference/sali-search-lexicon.json) show what this implementation adds and uses.
+
+### How to govern and maintain it
+
+1. **Name the reviewers.** KM maintains definitions, mappings, and an exception log. A practice reviewer checks the legal meaning. The relevant system owner checks field behavior, source access, and reporting.
+2. **Keep definitions and versions.** Record the original code, definition, effective dates, target vocabulary and version, mapping strength, rationale, and reviewer. When a meaning changes, preserve the original and add a dated replacement or new code with a crosswalk.
+3. **Review before approval.** Turn a recurring search failure or a new SALI release into a documented proposal. Check the target definition and scope. Add a positive, a plausible wrong match, and an unknown to the tests. Leave ambiguous mappings partial or unresolved until a reviewer records the evidence. Publish only approved changes with their effective dates.
+4. **Retest and keep a way back.** Before release, check search and confirm that revoked sources can no longer be cited. Reproduce and reconcile a historical report using the archived codebook, mapping version, and pinned standard. Rehearse withdrawing the new mapping and restoring the prior report. Record failures and unresolved items for the next review.
+
+[Review decisions and open questions](DECISIONS.md) · [Mapping record format](kit/reference/interop.schema.json) · [Withdrawal and restoration rehearsal](kit/qa/synthetic-readiness/migration-results.json) · [QA replay](REPLAY.md)
+
+### Worked example and evidence
+
+Use this page for a short, source-linked first response. Open the evidence for any claim you expand. Distinguish saved results you read from checks you ran. The [browser guide for the director](README.md) gives a quick human overview.
 
 **See what a result has to prove.** In the fictional Shore Hotel matter, the request is for the order granting the hotel's motion on negligent security. A representation record ties the firm to the hotel. Order O1 decides motion M1. The returned citation points to `order-source`, version `v1`, at the passage recording the grant. An earlier repair could accept a grant from another record while the selected order recorded a denial. The revised selection requires the selected order's own outcome evidence. The retests challenged a denial, a missing outcome, and a different motion. [Example inputs](kit/reference/matter-proof-example.json) · [Answer and citation](kit/qa/discovery-demo.json) · [Repair and retests](kit/qa/discovery-proof-review.md)
 
@@ -18,7 +39,7 @@ Give your AI the link to this page. Read the [browser guide for the director](RE
 
 **How to keep your own codes.** In the fictional dictionary, `DOC-17` means a written deposition transcript. It maps to the local document concept, with a separate proposed match to SALI's *Deposition Transcript*. `WORK-DEP` records a billed or logged event. The event code leaves the existence of a transcript unknown. Start with your own definition, effective date, proposed target and mapping strength, evidence, reviewer, and approval status. Keep the original code and historical totals as you revise or withdraw mappings. Firm owners decide which changes to approve. [Fictional dictionary](kit/reference/fictional-firm-crosswalk.json) · [Proposed SALI targets](kit/reference/sali-alignment.proposed.json) · [Reversal and historical reporting test](kit/qa/synthetic-readiness/migration-results.json)
 
-**What the tests found.** The public-opinion practice filter reduced the reading list from **60 leads to 24**. Both methods put a usable result first on **7 of 8** answerable questions and offered leads on **all 4** questions with no supported result in the test set. In QC3 both ranked *Monestime* first for a damages cap covering every relevant count. The judge granted the cap on V–VI and denied it on III–IV. The structured example above demonstrates an evidence check on reviewed fictional inputs. Attorney relevance and live firm search performance remain open. [Coding, search, and migration scorecard](kit/qa/km-review/README.md) · [QC3 rankings and expected results](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Official order, p. 15](https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_21-cv-10403/pdf/USCOURTS-mad-1_21-cv-10403-1.pdf#page=15)
+**What a misleading result looked like.** In QC3 both methods ranked *Monestime* first for a damages cap covering every relevant count. The judge granted it on V–VI and denied it on III–IV. The structured Shore Hotel example demonstrates the evidence check on reviewed fictional inputs. Attorney relevance and live firm search performance remain open. [QC3 rankings and expected results](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Official order, p. 15](https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_21-cv-10403/pdf/USCOURTS-mad-1_21-cv-10403-1.pdf#page=15)
 
 **Try one search next.** Compare today's search with a proposed approach on unseen premises cases. Ask for a signed defense summary-judgment order on notice. Include a correct order, a plausible ruling on a different issue, and a case with only a motion requesting relief. Set expected results before either run. Record usable rank, missed matches, wrong-side or wrong-outcome hits, correct “no supported match” responses, and time to the relevant passage. [Audit one search](kit/qa/km-review/search-audit.md) · [Test review and replay](REPLAY.md)
 
@@ -46,6 +67,9 @@ For a first pass, track matter ID, file link and version, folder, reviewed type,
 
 | If the question is… | Start here | Then inspect |
 | --- | --- | --- |
+| What did we build and what are we proposing? | [Our reference and proposal](#what-we-built-and-what-we-propose) | [Full local vocabulary](kit/reference/practice-vocabulary.json) · [Design decisions](DECISIONS.md) |
+| What have we tested and what should we test next? | [Completed and proposed tests](#what-we-tested-and-what-to-test-next) | [QA scorecard](kit/qa/km-review/README.md) · [Discovery search exercise](#finding-discovery-documents-across-folders) |
+| Who owns updates and approvals? | [Governance and maintenance](#how-to-govern-and-maintain-it) | [Mapping and rollback rehearsal](kit/qa/synthetic-readiness/migration-results.json) |
 | What should I tell a KM director first? | [A first answer for the KM director](#a-first-answer-for-the-km-director) | [Recommended routes](ENDPOINTS.md#read-these-first-for-the-km-walkthrough) |
 | Why was the reference designed this way? | [Decisions, alternatives and change triggers](DECISIONS.md) | [Glossary](kit/KM_GLOSSARY.md) and [dated research sources](ENDPOINTS.md#research) |
 | Where is the entire taxonomy? | [Browse all 10,487 named SALI classes](upstream/lookup/README.md) · [Complete original OWL and how to open it](ENDPOINTS.md#full-taxonomy-files) | [Full local reference vocabulary](kit/reference/practice-vocabulary.json) · [37-term search lexicon](kit/reference/sali-search-lexicon.json) · [SALI count and method](kit/qa/discovery-lmss-inventory.json) |
@@ -79,3 +103,5 @@ For a first pass, track matter ID, file link and version, folder, reviewed type,
 **Explore my practice.** “Pick a public FMG practice entry. Follow the relevant court, administrative or ADR source from the endpoint map. Propose a plausible search, a misleading result and a true unknown. Identify which fields could use SALI, which would need local review and what the public sources cannot tell us.”
 
 When reporting back, give the edition, a file link and record ID or page for each material conclusion. Use the [browser-friendly SALI class index](upstream/lookup/README.md) for concept lookups and the [full-source route](ENDPOINTS.md#full-taxonomy-files) for formal OWL restrictions. Say which source material you could inspect and what remains open.
+
+[^owl-axioms]: An OWL axiom is a formal statement software can interpret, such as a relationship between classes. In the pinned SALI release, *Deposition Transcript* is a subclass of *Transcripts and Recordings*. In software that applies that axiom, a document already classified as a deposition transcript also fits the broader category. This helps tools apply the same meaning when broadening a search or sharing tags. A reviewer still checks how the individual document was classified and what it proves. [SALI transcript class](upstream/lookup/classes-012.md#deposition-transcript) · [SALI parent class](upstream/lookup/classes-047.md#transcripts-and-recordings) · [W3C rule for subclasses](https://www.w3.org/TR/owl2-syntax/#Subclass_Axioms)
