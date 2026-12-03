@@ -47,10 +47,11 @@ jobs:
         run: |
           python -m pip install pytest
           git fetch --no-tags --depth=1 origin fb93265d8ecfed077c33454084f942259d4bb068
-          git worktree add --detach "$RUNNER_TEMP/albert-base" fb93265d8ecfed077c33454084f942259d4bb068
+          mkdir -p "$RUNNER_TEMP/albert-base"
+          git worktree add --detach "$RUNNER_TEMP/albert-base/LawFirm-os-semantic-substrate" fb93265d8ecfed077c33454084f942259d4bb068
           python - <<'PY'
           import os, pathlib, subprocess, sys
-          base = pathlib.Path(os.environ["RUNNER_TEMP"]) / "albert-base"
+          base = pathlib.Path(os.environ["RUNNER_TEMP"]) / "albert-base" / "LawFirm-os-semantic-substrate"
           failed = []
           for label, cwd in [("base", base), ("candidate", pathlib.Path.cwd())]:
               for check in ("run_full_pytest", "validate_ai_front_door"):
