@@ -2,6 +2,16 @@
 
 An endpoint here is a file you can open. No account with an AI or graph vendor is required to read the examples. Start at the [human guide](README.md) or [AI entry point](AI_START_HERE.md). The archived guides under `kit/` describe the implementation at the time it was tested. Their “local” status and earlier GitHub links are historical observations.
 
+## Read these first for the KM walkthrough
+
+| What the reader wants | Read first | Open next |
+| --- | --- | --- |
+| What can I borrow today? | [Source-linked first answer](AI_START_HERE.md#a-first-answer-for-the-km-director) | [Human guide](README.md) · [Decision record](DECISIONS.md) |
+| How does a result support its claim? | [Shore Hotel answer and cited passage](kit/qa/discovery-demo.json) | [Source facts](kit/reference/matter-proof-example.json) · [Independent repair tests](kit/qa/discovery-proof-review.md) · [Graph walkthrough](kit/GRAPH_VIEW.md) |
+| How do I keep my firm's codes? | [Fictional codebook](kit/reference/fictional-firm-crosswalk.json) | [Proposed SALI links](kit/reference/sali-alignment.proposed.json) · [What changed when a mapping was withdrawn](kit/qa/synthetic-readiness/migration-results.json) |
+| Did search actually improve? | [QA scorecard](kit/qa/km-review/README.md) | [Questions, expected answers, and both rankings](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Independent recount and worked no-match example](kit/qa/km-review/search-audit.md) |
+| Can I explore everything in a browser? | [Complete file inventory](MANIFEST.json) · [SALI class index](upstream/lookup/README.md) | [Original and published artifact index](KIT_INDEX.json) · [Earlier research and tests](history/README.md) |
+
 ## Research
 
 | Question | Primary source | Project's interpretation or observation |
