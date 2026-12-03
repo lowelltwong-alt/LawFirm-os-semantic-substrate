@@ -10,8 +10,8 @@
     },
     {
       "path": "AI_START_HERE.md",
-      "bytes": 20525,
-      "sha256": "99300e8c96ce7f75d5d14873d3f11aa38e6cc521c8c3b109b56be0482a849b44"
+      "bytes": 20628,
+      "sha256": "3366d23082d8d337a1e19eb609d1914f18834ff429324c0f00bd0466a3ceec28"
     },
     {
       "path": "DECISIONS.md",
@@ -3740,8 +3740,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3290,
-      "sha256": "e62768e0787e95de808fc004ce63c452a37abd20cdd467e6a1fe23b89b569452"
+      "bytes": 3777,
+      "sha256": "f2531a8442f8124708febd8722883fdb7763a472ed4dc381571bcbf56573b1e3"
     },
     {
       "path": "REPLAY.md",
@@ -4042,6 +4042,16 @@
       "path": "upstream/lookup/README.md",
       "bytes": 5880,
       "sha256": "96de043e7be82e6ebe13a65e51d9def7166950374c83e53b090620ac97b9ec06"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 2492,
+      "sha256": "567b70ecec055cba03cc8eeb974cb835972bde743f98d2564d662c4d61f97523"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 835,
+      "sha256": "86b57d0ce0f97a0e7f3ccd8fa065f85f0431cf364ac4fbc9e07ed068cb43ad85"
     }
   ]
 }

@@ -21,6 +21,10 @@ Except as may be required by applicable law (for example, limitations on the sco
 
 from this repository, in whole or in part, **without prior written permission** from the copyright holder.
 
+## Albert Taxonomy exception
+
+For the original materials expressly listed in the [Albert Taxonomy package notice](docs/legal-taxonomy-km-review-2026-12-01/LICENSE.md), Lowell Wong grants the stated CC BY 4.0 license. The scope and exclusions in that notice apply.
+
 ## Inquiries
 
 For **licensing**, **partnership**, or **commercial-use** inquiries, contact **Lowell Wong** via the contact methods provided on the repository host profile or in repository metadata.
