@@ -2,6 +2,8 @@
 
 **December 1, 2026 review edition.** A reference taxonomy for finding prior legal work and evaluating what a search result can support, part of the [Albert project family](https://github.com/lowelltwong-alt/albert-copilot-studio-design).
 
+[License and attribution for the original materials](LICENSE.md) · [Citation metadata](CITATION.cff)
+
 ## A first answer for the KM director
 
 ### What we built and what we propose

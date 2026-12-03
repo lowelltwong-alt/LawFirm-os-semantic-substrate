@@ -4,6 +4,10 @@
 
 Part of the [Albert project family](https://github.com/lowelltwong-alt/albert-copilot-studio-design).
 
+Albert Taxonomy is a SALI-first reference for law-firm knowledge management. It shows how a firm can keep its existing matter codes, map selected meanings to SALI, and help lawyers find prior work by client role, legal issue, document type, and outcome. It includes a worked crosswalk, documented search tests and their limitations, and practical rules for reviewing, versioning, and maintaining the taxonomy.
+
+[License and attribution](LICENSE.md) · [Citation metadata](CITATION.cff)
+
 When a lawyer asks for a prior order, keywords alone can return the wrong side's brief or a ruling with the wrong outcome. This reference shows how a firm can describe the client, issue, motion and actual decision separately, then trace a result to its source.
 
 [Read the two-page director's guide](KM-directors-guide.pdf) | [See the test scorecard](kit/qa/km-review/README.md) | [Explore the fictional example](kit/reference/matter-proof-example.json)

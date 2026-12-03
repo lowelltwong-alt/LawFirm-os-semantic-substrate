@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite Albert Taxonomy using this metadata. The package license notice identifies the original materials covered by CC BY 4.0."
+title: "Albert Taxonomy"
+type: dataset
+authors:
+  - given-names: Lowell
+    family-names: Wong
+version: "December 2026 review edition"
+url: "https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/tree/main/docs/legal-taxonomy-km-review-2026-12-01"
+abstract: "Albert Taxonomy is a SALI-first reference for law-firm knowledge management. It shows how a firm can keep its existing matter codes, map selected meanings to SALI, and help lawyers find prior work by client role, legal issue, document type, and outcome. It includes a worked crosswalk, documented search tests and their limitations, and practical rules for reviewing, versioning, and maintaining the taxonomy."
