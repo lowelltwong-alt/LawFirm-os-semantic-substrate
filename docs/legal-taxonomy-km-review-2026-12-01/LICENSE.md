@@ -20,7 +20,7 @@ The grant covers Lowell Wong’s original contributions within these files. Upst
 
 ## Crediting an adaptation
 
-When you share covered material or an adaptation of it, give appropriate credit, link to the source and license where practicable, and indicate whether you made changes. Use any reasonable attribution that meets the [CC BY 4.0 attribution conditions](https://creativecommons.org/licenses/by/4.0/legalcode.en#s3).
+When you share covered material or an adaptation of it, give appropriate credit, link to the source where reasonably practicable, and include the CC BY 4.0 notice and license text or link. If you modified the material, identify that fact and retain any indication of previous modifications. Use any reasonable attribution that meets the [CC BY 4.0 attribution conditions](https://creativecommons.org/licenses/by/4.0/legalcode.en#s3).
 
 Suggested credit for reuse
 
