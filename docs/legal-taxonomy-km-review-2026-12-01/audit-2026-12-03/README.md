@@ -6,6 +6,8 @@
 2. Open [the results](receipt.json) and find **D1**. A document-wide filter combines the requested remedy with the grant of discovery and returns Viera. Requiring the issue, remedy and outcome to occur in one coded ruling gives an empty qualifying set. **D2** and **D3** still find the two genuine rulings.
 3. Try **T89** in [the fresh questions](heldout.json). In *Ames*, did the Court reject Ohio’s alternative merits arguments? No. The Court left those arguments for remand. A search for opinions *rejecting* those arguments should exclude Ames. An answer explaining *why* should cite it. The [source passage](https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf#page=11) and [regression checks](replay.cjs) show both uses.
 
+**Follow-up using untagged opinions.** In a new full-text experiment, passage plus keyword search found a qualifying decision in the first three for 16/16 answerable queries. Boosting any recognized SALI label found 15/16. Read the [worked failure and seven missing inputs](raw-search/README.md), or the [classifier test design](raw-search/classifier.md).
+
 ## Results readers can reproduce
 
 | Evidence | Result | What the comparison measures |

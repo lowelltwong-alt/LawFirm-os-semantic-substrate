@@ -1,0 +1,74 @@
+{
+  "scope": "Both runs scored the same available 16 decisions and 24 questions. Count them once. All qualifying sets judged across the 24 locked sources before readers saw ranks.",
+  "runs": [
+    {
+      "file": "first-run.json",
+      "job": "https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/47170650470/job/144482771065",
+      "allPooled": {
+        "bm25": {
+          "answerable": 16,
+          "firstUsable": 14,
+          "usableInThree": 15,
+          "emptyTasks": 8,
+          "leadOnEmpty": 8
+        },
+        "bm25_document_passage": {
+          "answerable": 16,
+          "firstUsable": 14,
+          "usableInThree": 16,
+          "emptyTasks": 8,
+          "leadOnEmpty": 8
+        },
+        "sali_plus_document_passage": {
+          "answerable": 16,
+          "firstUsable": 13,
+          "usableInThree": 15,
+          "emptyTasks": 8,
+          "leadOnEmpty": 8
+        }
+      }
+    },
+    {
+      "file": "reporter-retry.json",
+      "job": "https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/47171814356/job/144486899432",
+      "allPooled": {
+        "bm25": {
+          "answerable": 16,
+          "firstUsable": 14,
+          "usableInThree": 15,
+          "emptyTasks": 8,
+          "leadOnEmpty": 8
+        },
+        "bm25_document_passage": {
+          "answerable": 16,
+          "firstUsable": 14,
+          "usableInThree": 16,
+          "emptyTasks": 8,
+          "leadOnEmpty": 8
+        },
+        "sali_plus_document_passage": {
+          "answerable": 16,
+          "firstUsable": 13,
+          "usableInThree": 15,
+          "emptyTasks": 8,
+          "leadOnEmpty": 8
+        }
+      }
+    }
+  ],
+  "unavailable": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "secondEdition": "Independent Harvard CAP reporter retrieval returned HTTP 403 for all seven, no alternate text scored.",
+  "verifiedSources": 17,
+  "rankedSources": 16,
+  "judgedPairs": 864,
+  "rankedPairs": 384,
+  "digestOnlyJudgments": 36
+}

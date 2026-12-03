@@ -7,6 +7,45 @@
   "central_router_authority": "../LawFirm-os-semantic-substrate/registry/ci-test-route-registry.json",
   "test_artifacts": [
     {
+      "test_id": "LawFirm-os-semantic-substrate.scripts.validation.tests.test_albert_crosswalk_origins.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "scripts/validation/tests/test_albert_crosswalk_origins.py",
+      "runner_command": "python scripts/run_full_pytest.py scripts/validation/tests/test_albert_crosswalk_origins.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "semantic_substrate_control_plane",
+        "repo_local_regression"
+      ],
+      "risk_tier": "medium",
+      "change_classes_covered": [
+        "test_artifact_change",
+        "source_code_change"
+      ],
+      "trigger_patterns": [
+        "scripts/validation/tests/test_albert_crosswalk_origins.py",
+        "examples/slices/04-legal-taxonomy-reference/interop.py",
+        "docs/legal-taxonomy-km-review-2026-12-01/audit-2026-12-03/second-codebook.json"
+      ],
+      "markers": [
+        "pytest",
+        "semantic_substrate"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [],
+      "must_run_when": [
+        "The example crosswalk, second dictionary or origin regression changes"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 5,
+      "full_regression_required": false
+    },
+    {
       "test_id": "LawFirm-os-semantic-substrate.scripts.validation.tests.test_check_registry_refs.v1",
       "language": "python",
       "framework": "pytest",

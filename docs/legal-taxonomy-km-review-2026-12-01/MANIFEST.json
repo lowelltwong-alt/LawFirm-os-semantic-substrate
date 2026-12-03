@@ -4055,8 +4055,8 @@
     },
     {
       "path": "audit-2026-12-03/README.md",
-      "bytes": 11773,
-      "sha256": "57fa5d5091904bf4c07b7253ec69d65bdd319f858b154d0889f9b1119bbbd358"
+      "bytes": 12130,
+      "sha256": "0581da58c3b52d608c971802e27b46adbb9771de73ea2a2be1c4324cea214e94"
     },
     {
       "path": "audit-2026-12-03/orders.cjs",
@@ -4115,8 +4115,8 @@
     },
     {
       "path": "audit-2026-12-03/raw-search/README.md",
-      "bytes": 2168,
-      "sha256": "f85defb55f6b03aa1b9a6e299e4f283b5b06697d48ba6e049ae17d3d84dcd947"
+      "bytes": 4517,
+      "sha256": "d7e298574e60a111b3522e48e200b5eeb6c8c800dffb11c2ce1db4cb495a82e6"
     },
     {
       "path": "audit-2026-12-03/raw-search/blinded-judgments.json",
@@ -4125,8 +4125,8 @@
     },
     {
       "path": "audit-2026-12-03/raw-search/lead_preview.py",
-      "bytes": 576,
-      "sha256": "8729307aafea1cac376322d6313ea57c6019e592e51ea859cab72a481c7d61ff"
+      "bytes": 801,
+      "sha256": "d91b4534f4a2ad25aa876f59d14fb64be67d3db609f94b3eeb1def471ca32aad"
     },
     {
       "path": "audit-2026-12-03/raw-search/first-run.json",
@@ -4137,6 +4137,26 @@
       "path": "audit-2026-12-03/raw-search/first-run-sources.json",
       "bytes": 824,
       "sha256": "95ea74087e1ff3ae96ad30faf6a6b42cd0c775f544f527e88eb2e24b736651ff"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/reporter-retry.json",
+      "bytes": 42129,
+      "sha256": "8908795718af357d2c64289412d5dfcfdd78f847be384bbc2db6f745c9ce2526"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/comparison.json",
+      "bytes": 2038,
+      "sha256": "322d016ff71e54e909d1cc66ab446f3ed012c7a11b6524dfc8ba19af26fe5e78"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/recount.py",
+      "bytes": 4110,
+      "sha256": "a8b9e1bdf116a779e7aea9821fce7fc86785d81f50ea8303b52a473c45a7eeec"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/classifier.md",
+      "bytes": 1825,
+      "sha256": "0d0a92debf206e93d78fa47ee0798a720d46bb4548c3d89d1d0c1f4fc5bcc1ed"
     }
   ]
 }
