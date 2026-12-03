@@ -24,6 +24,43 @@ jobs:
         run: |
           python -B restore_review.py
           node audit-2026-12-03/replay.cjs
+      - name: Run the sealed public-source experiment on its research branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
+        working-directory: docs/legal-taxonomy-km-review-2026-12-01
+        run: |
+          python -m pip install 'pypdf==6.12.1'
+          python -B restore_review.py --restore "${{ runner.temp }}/albert-sealed-kit"
+          python - <<'PY'
+          import json, pathlib, urllib.request, urllib.parse
+          panel = json.loads(pathlib.Path("audit-2026-12-03/raw-search/panel.json").read_text())
+          docs = pathlib.Path(r"${{ runner.temp }}") / "albert-public-inputs"
+          docs.mkdir()
+          for group in panel["groups"]:
+              for row in group["documents"]:
+                  url = row["url"]
+                  parts = urllib.parse.urlsplit(url)
+                  if parts.scheme != "https" or not parts.hostname.endswith(".gov"):
+                      raise ValueError("unexpected source host")
+                  try:
+                      with urllib.request.urlopen(url, timeout=18) as response:
+                          if not urllib.parse.urlsplit(response.geturl()).hostname.endswith(".gov"):
+                              raise ValueError("off-government redirect")
+                          data = response.read(20 * 1024 * 1024 + 1)
+                      if len(data) > 20 * 1024 * 1024:
+                          raise ValueError("oversized input")
+                      if row["format"] == "pdf" and not data.startswith(b"%PDF-"):
+                          raise ValueError("response is not a PDF")
+                      if row["format"] == "html" and b"<html" not in data.lower():
+                          raise ValueError("response is not HTML")
+                      (docs / (row["id"] + "." + row["format"])).write_bytes(data)
+                  except Exception as exc:
+                      print("SOURCE_RETRIEVAL", row["id"], type(exc).__name__, str(exc))
+          PY
+          python -B audit-2026-12-03/raw-search/run.py --reference "${{ runner.temp }}/albert-sealed-kit/reference" --documents "${{ runner.temp }}/albert-public-inputs" --out "${{ runner.temp }}/albert-fulltext-receipt.json"
+      - name: Record the measured public search receipt
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
+        run: |
+          python -c "import json,os,pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'albert-fulltext-receipt.json'; print('ALBERT_SEARCH_MEASURED=' + json.dumps(json.loads(p.read_bytes()),separators=(',',':')))"
       - name: Validate governance dependency map
         run: python scripts/validate_governance_dependency_map.py --map-updated true
       - name: Validate source-of-truth coherence

@@ -4092,6 +4092,31 @@
       "path": "audit-2026-12-03/second-codebook.json",
       "bytes": 1042,
       "sha256": "3efbb37520004e041fa56ce58f26c33965c7dd12382ac4e25123585459fe1670"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/ranker.py",
+      "bytes": 2720,
+      "sha256": "626c9352d3cefd18677d011e95438cbf9129a6a3d85cf45e6ec3b91f2edac3b7"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/run.py",
+      "bytes": 7226,
+      "sha256": "a22e71c2ad7862c2f3103b4e40ae6f9f31aebf7227444db00a367618a0dce41e"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/panel.json",
+      "bytes": 25203,
+      "sha256": "e431d4ee23f116772edfef40270567c036b6f84755cbe393207bb0007bef6cd1"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/blind-inputs.json",
+      "bytes": 13287,
+      "sha256": "fa3c207497bbe99c1fdb9b8846b1ea2a6838f0ebe07a7c58d5c9484ce5ae1cfe"
+    },
+    {
+      "path": "audit-2026-12-03/raw-search/README.md",
+      "bytes": 2168,
+      "sha256": "f85defb55f6b03aa1b9a6e299e4f283b5b06697d48ba6e049ae17d3d84dcd947"
     }
   ]
 }
