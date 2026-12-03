@@ -3,16 +3,15 @@ from copy import deepcopy
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import json
-import os
 import subprocess
 import sys
 import unittest
 
 from engagement import EngagementView, read_bundle
-from interop import Crosswalk, Vocabulary, inputs, run, verify_sali
+from interop import Crosswalk, Vocabulary, default_sali_owl, inputs, run, verify_sali
 
 HERE = Path(__file__).resolve().parent
-OWL = Path(os.environ.get("LAWFIRM_TAXONOMY_SALI_OWL", "LMSS.owl"))
+OWL = default_sali_owl()
 DATE = "2026-06-20"
 
 
