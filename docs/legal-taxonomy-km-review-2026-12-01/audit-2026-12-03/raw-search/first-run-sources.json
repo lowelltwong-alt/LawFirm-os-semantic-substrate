@@ -1,0 +1,38 @@
+{
+  "commit": "383a3fd317a697c1489dc9110ea6d9faa5b059f5",
+  "job": "https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/47170650470/job/144482771065",
+  "httpFailures": [
+    {
+      "id": "B1",
+      "httpStatus": 403
+    },
+    {
+      "id": "B2",
+      "httpStatus": 403
+    },
+    {
+      "id": "B3",
+      "httpStatus": 403
+    },
+    {
+      "id": "B4",
+      "httpStatus": 403
+    },
+    {
+      "id": "D1",
+      "httpStatus": 403
+    },
+    {
+      "id": "D2",
+      "httpStatus": 403
+    },
+    {
+      "id": "D3",
+      "httpStatus": 403
+    }
+  ],
+  "fetched": 17,
+  "declared": 24,
+  "eligibleForRanking": 16,
+  "scope": "Only complete four-decision strata scored. The independent publisher replay keeps the original cases and uses alternate bytes only where explicitly identified."
+}

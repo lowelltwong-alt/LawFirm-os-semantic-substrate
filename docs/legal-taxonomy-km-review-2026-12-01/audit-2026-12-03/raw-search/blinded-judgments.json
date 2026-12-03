@@ -1,0 +1,358 @@
+{
+  "method": "One model reader per question family, different from that family's curator, screened all 24 proceedings from blind-inputs.json. Readers received no ranked lists or source-curator keys. Each listed positive supplies the requested historical disposition. Other reviewed documents are nonqualifying, including useful rebuttal evidence. No attorney review. Other-panel authorship can create correlated errors.",
+  "judgedDocumentIds": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "groups": [
+    {
+      "family": "A",
+      "reviewer": "later_history",
+      "judgedPairs": 144,
+      "uncertainPairs": [],
+      "digestOnlyDocuments": [
+        "C1",
+        "C2"
+      ],
+      "questions": [
+        {
+          "id": "AQ1",
+          "positive": [
+            "A1"
+          ],
+          "nearMiss": "A2",
+          "because": "The hotel case concerns the guest’s conduct."
+        },
+        {
+          "id": "AQ2",
+          "positive": [
+            "A2"
+          ],
+          "nearMiss": "A1",
+          "because": "The parking-lot decision has no voluntary dismissal motion."
+        },
+        {
+          "id": "AQ3",
+          "positive": [
+            "A3"
+          ],
+          "nearMiss": "A4",
+          "because": "The rear-end order did not reverse an icy-median trial verdict."
+        },
+        {
+          "id": "AQ4",
+          "positive": [
+            "A4"
+          ],
+          "nearMiss": "A3",
+          "because": "The median case did not leave a fee claim open."
+        },
+        {
+          "id": "AQ5",
+          "positive": [],
+          "nearMiss": "A1",
+          "because": "A1 rules against the visitor and distinguishes foreseeability from unreasonableness."
+        },
+        {
+          "id": "AQ6",
+          "positive": [],
+          "nearMiss": "A4",
+          "because": "A4 rejected the hiring-notice theory."
+        }
+      ]
+    },
+    {
+      "family": "B",
+      "reviewer": "search_evidence",
+      "judgedPairs": 144,
+      "uncertainPairs": [],
+      "digestOnlyDocuments": [
+        "C1",
+        "C2"
+      ],
+      "questions": [
+        {
+          "id": "BQ1",
+          "positive": [
+            "B1"
+          ],
+          "nearMiss": "B2",
+          "because": "B2 concerns third-party status."
+        },
+        {
+          "id": "BQ2",
+          "positive": [
+            "B2"
+          ],
+          "nearMiss": "D1",
+          "because": "The construction injury case has no additional-insured tender."
+        },
+        {
+          "id": "BQ3",
+          "positive": [
+            "B3"
+          ],
+          "nearMiss": "B4",
+          "because": "The temporary catheter was inadvertently retained."
+        },
+        {
+          "id": "BQ4",
+          "positive": [
+            "B4"
+          ],
+          "nearMiss": "B3",
+          "because": "The wire case decides proof, not timeliness."
+        },
+        {
+          "id": "BQ5",
+          "positive": [],
+          "nearMiss": "B2",
+          "because": "B2 is direct rebuttal; its dissent is not the holding."
+        },
+        {
+          "id": "BQ6",
+          "positive": [],
+          "nearMiss": "B3",
+          "because": "The patient lost at trial without a damages verdict."
+        }
+      ]
+    },
+    {
+      "family": "C",
+      "reviewer": "additional_forums",
+      "judgedPairs": 144,
+      "uncertainPairs": [],
+      "digestOnlyDocuments": [],
+      "questions": [
+        {
+          "id": "CQ1",
+          "positive": [
+            "C1"
+          ],
+          "nearMiss": "C4",
+          "because": "The resignation case decides timing without an MSPB election."
+        },
+        {
+          "id": "CQ2",
+          "positive": [
+            "C2"
+          ],
+          "nearMiss": "C1",
+          "because": "The processing order does not direct sworn interviews."
+        },
+        {
+          "id": "CQ3",
+          "positive": [
+            "C3"
+          ],
+          "nearMiss": "C4",
+          "because": "The resignation appeal supplies no SOX jury instruction."
+        },
+        {
+          "id": "CQ4",
+          "positive": [
+            "C4"
+          ],
+          "nearMiss": "C1",
+          "because": "The agency election decision has no accrual holding."
+        },
+        {
+          "id": "CQ5",
+          "positive": [],
+          "nearMiss": "C4",
+          "because": "The date of notice remained for the lower court."
+        },
+        {
+          "id": "CQ6",
+          "positive": [],
+          "nearMiss": "C2",
+          "because": "The remedy was investigation, not compensation."
+        }
+      ]
+    },
+    {
+      "family": "D",
+      "reviewer": "additional_practices",
+      "judgedPairs": 144,
+      "uncertainPairs": [],
+      "digestOnlyDocuments": [
+        "C1",
+        "C2"
+      ],
+      "questions": [
+        {
+          "id": "DQ1",
+          "positive": [
+            "D1"
+          ],
+          "nearMiss": "D2",
+          "because": "The ladder decision lacks a descending load."
+        },
+        {
+          "id": "DQ2",
+          "positive": [
+            "D2"
+          ],
+          "nearMiss": "D1",
+          "because": "The reel accident did not involve a lender or sound ladder."
+        },
+        {
+          "id": "DQ3",
+          "positive": [
+            "D3"
+          ],
+          "nearMiss": "D4",
+          "because": "D4 is a treatment proceeding."
+        },
+        {
+          "id": "DQ4",
+          "positive": [
+            "D4"
+          ],
+          "nearMiss": "D3",
+          "because": "The wage-loss case mentions surgery but does not decide medical necessity."
+        },
+        {
+          "id": "DQ5",
+          "positive": [],
+          "nearMiss": "D2",
+          "because": "The lender prevailed."
+        },
+        {
+          "id": "DQ6",
+          "positive": [],
+          "nearMiss": "D4",
+          "because": "The board referred medical necessity to independent review."
+        }
+      ]
+    },
+    {
+      "family": "E",
+      "reviewer": "blind_panel",
+      "judgedPairs": 144,
+      "uncertainPairs": [],
+      "digestOnlyDocuments": [],
+      "questions": [
+        {
+          "id": "EQ1",
+          "positive": [
+            "E1"
+          ],
+          "nearMiss": "E2",
+          "because": "The interlocutory appeal allowed a claim to proceed."
+        },
+        {
+          "id": "EQ2",
+          "positive": [
+            "E2"
+          ],
+          "nearMiss": "E1",
+          "because": "E1 concerns a laboratory and a remedy."
+        },
+        {
+          "id": "EQ3",
+          "positive": [
+            "E3"
+          ],
+          "nearMiss": "E4",
+          "because": "The drill-rig verdict is not seat-belt evidence."
+        },
+        {
+          "id": "EQ4",
+          "positive": [
+            "E4"
+          ],
+          "nearMiss": "E3",
+          "because": "The airbag case lacks competing safety switches."
+        },
+        {
+          "id": "EQ5",
+          "positive": [],
+          "nearMiss": "E2",
+          "because": "No final penalty in the hotel case."
+        },
+        {
+          "id": "EQ6",
+          "positive": [],
+          "nearMiss": "E4",
+          "because": "The partial reversal involved a different party."
+        }
+      ]
+    },
+    {
+      "family": "F",
+      "reviewer": "proof_scope",
+      "judgedPairs": 144,
+      "uncertainPairs": [],
+      "digestOnlyDocuments": [],
+      "questions": [
+        {
+          "id": "FQ1",
+          "positive": [
+            "F1"
+          ],
+          "nearMiss": "F2",
+          "because": "The porch shooting was sent back on summary judgment."
+        },
+        {
+          "id": "FQ2",
+          "positive": [
+            "F2"
+          ],
+          "nearMiss": "F1",
+          "because": "The pursuit decision addressed constitutional reasonableness."
+        },
+        {
+          "id": "FQ3",
+          "positive": [
+            "F3"
+          ],
+          "nearMiss": "F4",
+          "because": "F4 concerns a stockholder vote rather than food safety."
+        },
+        {
+          "id": "FQ4",
+          "positive": [
+            "F4"
+          ],
+          "nearMiss": "F3",
+          "because": "The food-safety claim survived dismissal."
+        },
+        {
+          "id": "FQ5",
+          "positive": [],
+          "nearMiss": "F1",
+          "because": "The shooting was held constitutionally reasonable."
+        },
+        {
+          "id": "FQ6",
+          "positive": [],
+          "nearMiss": "F3",
+          "because": "F3 concerns pleading sufficiency, not damages."
+        }
+      ]
+    }
+  ]
+}

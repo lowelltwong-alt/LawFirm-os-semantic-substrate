@@ -31,32 +31,55 @@ jobs:
           python -m pip install 'pypdf==6.12.1'
           python -B restore_review.py --restore "${{ runner.temp }}/albert-sealed-kit"
           python - <<'PY'
-          import json, pathlib, urllib.request, urllib.parse
-          panel = json.loads(pathlib.Path("audit-2026-12-03/raw-search/panel.json").read_text())
-          docs = pathlib.Path(r"${{ runner.temp }}") / "albert-public-inputs"
+          import json, os, pathlib, urllib.request, urllib.parse
+          panel = json.loads(pathlib.Path("audit-2026-12-03/raw-search/panel.json").read_bytes())
+          reporters = {"B1":[24,688,"platek"],"B2":[31,131,"gilbane"],"B3":[21,540,"wormuth"],"B4":[25,554,"walton"],"D1":[13,599,"runner"],"D2":[1,280,"blake"],"D3":[19,186,"zamora"]}
+          temp = pathlib.Path(os.environ["RUNNER_TEMP"])
+          docs = temp / "albert-public-inputs"
           docs.mkdir()
+          editions = {}
+          def get(url, allowed):
+              with urllib.request.urlopen(url, timeout=18) as response:
+                  if urllib.parse.urlsplit(response.geturl()).hostname != allowed:
+                      raise ValueError("unexpected publication host")
+                  data = response.read(20 * 1024 * 1024 + 1)
+              if len(data) > 20 * 1024 * 1024:
+                  raise ValueError("oversized response")
+              return data
           for group in panel["groups"]:
               for row in group["documents"]:
-                  url = row["url"]
-                  parts = urllib.parse.urlsplit(url)
-                  if parts.scheme != "https" or not parts.hostname.endswith(".gov"):
-                      raise ValueError("unexpected source host")
+                  ident, url, ext = row["id"], row["url"], row["format"]
                   try:
-                      with urllib.request.urlopen(url, timeout=18) as response:
-                          if not urllib.parse.urlsplit(response.geturl()).hostname.endswith(".gov"):
-                              raise ValueError("off-government redirect")
-                          data = response.read(20 * 1024 * 1024 + 1)
-                      if len(data) > 20 * 1024 * 1024:
-                          raise ValueError("oversized input")
-                      if row["format"] == "pdf" and not data.startswith(b"%PDF-"):
+                      if ident in reporters:
+                          vol, start, key = reporters[ident]
+                          host = "static.case.law"
+                          root = f"https://{host}/ny3d/{vol}"
+                          stem = f"{start:04d}-01"
+                          item = json.loads(get(root + "/cases/" + stem + ".json", host))
+                          if (str(item.get("first_page")) != str(start) or item.get("decision_date") != row["date"]
+                              or key not in item.get("name", "").lower()):
+                              raise ValueError("reporter case, first page or date mismatch")
+                          url, ext = root + "/html/" + stem + ".html", "html"
+                          data = get(url, host)
+                          if key.encode() not in data.lower():
+                              raise ValueError("case caption absent")
+                          editions[ident] = {"format":ext,"url":url,"publisher":"Harvard Caselaw Access Project",
+                                             "reporter":f"{vol} NY3d {start}","caseId":item["id"]}
+                      else:
+                          host = urllib.parse.urlsplit(url).hostname
+                          if not host.endswith(".gov") or not url.startswith("https://"):
+                              raise ValueError("unexpected public source")
+                          data = get(url, host)
+                      if ext == "pdf" and not data.startswith(b"%PDF-"):
                           raise ValueError("response is not a PDF")
-                      if row["format"] == "html" and b"<html" not in data.lower():
+                      if ext == "html" and b"<" not in data:
                           raise ValueError("response is not HTML")
-                      (docs / (row["id"] + "." + row["format"])).write_bytes(data)
+                      (docs / (ident + "." + ext)).write_bytes(data)
                   except Exception as exc:
-                      print("SOURCE_RETRIEVAL", row["id"], type(exc).__name__, str(exc))
+                      print("SOURCE_RETRIEVAL", ident, type(exc).__name__, str(exc))
+          (temp / "albert-source-edition.json").write_text(json.dumps(editions))
           PY
-          python -B audit-2026-12-03/raw-search/run.py --reference "${{ runner.temp }}/albert-sealed-kit/reference" --documents "${{ runner.temp }}/albert-public-inputs" --out "${{ runner.temp }}/albert-fulltext-receipt.json"
+          python -B audit-2026-12-03/raw-search/run.py --reference "${{ runner.temp }}/albert-sealed-kit/reference" --documents "${{ runner.temp }}/albert-public-inputs" --source-edition "${{ runner.temp }}/albert-source-edition.json" --out "${{ runner.temp }}/albert-fulltext-receipt.json"
       - name: Record the measured public search receipt
         if: always() && github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
         run: |
@@ -75,3 +98,11 @@ jobs:
         with:
           name: fmg-release-snapshot-0.1.0-poc
           path: release-snapshots/0.1.0-poc
+      - name: Measure the repository wrapper in this isolated checkout
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
+        run: |
+          python -m pip install pytest
+          python scripts/run_full_pytest.py
+      - name: Measure the machine front door in this isolated checkout
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
+        run: python scripts/validate_ai_front_door.py

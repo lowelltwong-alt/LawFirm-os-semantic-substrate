@@ -104,6 +104,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--documents", required=True, type=Path)
     parser.add_argument("--reference", required=True, type=Path, help="reference directory from the restored review kit")
+    parser.add_argument("--source-edition", type=Path, help="optional identity-verified edition manifest keyed by document ID")
     parser.add_argument("--out", required=True, type=Path, help="a new JSON file")
     args = parser.parse_args()
     if args.out.exists():
@@ -113,20 +114,22 @@ def main():
     here = Path(__file__).resolve().parent
     panel = json.loads((here / "panel.json").read_text(encoding="utf-8"))
     lexicon = json.loads((args.reference / "sali-search-lexicon.json").read_text(encoding="utf-8-sig"))
+    editions = json.loads(args.source_edition.read_text(encoding="utf-8")) if args.source_edition else {}
     records, manifest, failures = [], {}, {}
     for group in panel["groups"]:
         for doc in group["documents"]:
             ident = doc["id"]
             if not re.fullmatch(r"[A-F][1-4]", ident) or ident in manifest or ident in failures:
                 raise ValueError("invalid or duplicate document ID")
-            if doc["format"] not in {"pdf", "html"}:
+            edition = editions.get(ident, doc)
+            if edition["format"] not in {"pdf", "html"}:
                 raise ValueError("unknown media type")
-            path = args.documents / (ident + "." + doc["format"])
+            path = args.documents / (ident + "." + edition["format"])
             try:
                 text, pages = read_text(path)
                 if len(text.split()) < 80:
                     raise ValueError("insufficient machine-readable decision text")
-                manifest[ident] = {"url": doc["url"], "bytesSha256": digest(path.read_bytes()),
+                manifest[ident] = {"url": edition["url"], "officialUrl": doc["url"], "bytesSha256": digest(path.read_bytes()),
                                    "textSha256": digest(text.encode()), "words": len(text.split()),
                                    "pdfPages": pages}
                 records.append({"id": ident, "text": text})
@@ -136,6 +139,8 @@ def main():
               "rankerSha256": digest((here / "ranker.py").read_bytes()),
               "lexiconSha256": digest((args.reference / "sali-search-lexicon.json").read_bytes()),
               "documents": manifest, "sourceFailures": failures}
+    if editions:
+        result["alternateEditions"] = editions
     complete = [g for g in panel["groups"] if all(d["id"] in manifest for d in g["documents"])]
     result["completeGroups"] = [g["name"] for g in complete]
     # Incomplete strata produce source receipts only. Complete strata remain separately usable.
