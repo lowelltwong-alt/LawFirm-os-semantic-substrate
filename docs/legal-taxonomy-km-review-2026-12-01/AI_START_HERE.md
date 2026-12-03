@@ -6,7 +6,7 @@
 
 ## A first answer for the KM director
 
-**Read the [December 3 audit and worked example](audit-2026-12-03/README.md) first.** It explains what a shorter list did for the lawyer, where the first test could not distinguish the search methods, and how later orders change the answer in the same case. Its fresh panel checks already coded rulings. A correct result on that panel says nothing about how well an AI extracts the facts from raw text.
+**Search value remains an open question.** In the 49-question development test, Albert gained two usable first results and lost one compared with keyword search. In a separate public-opinion trial, keyword plus passage search found a qualifying decision in the first three on 16/16 answerable questions, versus 15/16 for whole-document keyword search. Both offered leads on all eight empty queries. The readers were AI models. For a practical example, see the court order that granted discovery while denying the requested relief. [Paired comparisons and next test](audit-2026-12-03/raw-search/README.md#how-to-test-a-search-improvement) · [Worked order](audit-2026-12-03/README.md)
 
 ### What we built and what we propose
 
@@ -16,13 +16,13 @@
 
 ### What we tested and what to test next
 
-**Completed.** The focused software suite recorded **110 passing tests**. In the eight-opinion public search experiment, the practice filter reduced displayed leads from **60 to 24**. Both methods put a usable opinion first on **7 of 8** answerable questions and offered leads on all **4** questions with no qualifying result in the test set. Of **26 fictional code assignments** tested against the local reference vocabulary, 12 mapped, seven mapped partly, and seven needed review. [QA scorecard](kit/qa/km-review/README.md) · [Saved rankings](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Migration results](kit/qa/synthetic-readiness/migration-results.json)
+**December 1 results.** The original practice filter reduced 60 displayed leads to 24 across 12 queries. Both methods placed the same two opinions first in the same order on all 12. The focused software suite passed 110 tests. The repository wrapper recorded 24 failures, also present on its clean comparator. The fictional crosswalk rehearsal mapped 12 of 26 assignments fully, seven partly and sent seven to review. [Original ranks](kit/qa/km-review/federal-medical/fresh-search-results.json) · [Wrapper receipt](kit/qa/km-review/wrapper.json) · [Migration results](kit/qa/synthetic-readiness/migration-results.json)
 
 **Proposed.** Compare current search with a reviewed document-type filter. Ask for the served responses to a request for production. Verify who was represented and what establishes service. Use the same authorized corpus and result limit for both methods. Include a verified response, the original request, a draft, and a motion that quotes a response. Include a separate query with no supported answer. Set expected results before ranking. Record usable rank, missed matches, wrong matches, correct no-match responses, and time to the supporting source. Have a practice reviewer judge the results on unseen examples. [Discovery search exercise](#finding-discovery-documents-across-folders)
 
 ### Complete taxonomy files
 
-[Browse all 10,487 named SALI classes](upstream/lookup/README.md) across 53 GitHub pages. These pages show labels, supplied definitions, and direct named parents. The [complete original OWL file and source instructions](ENDPOINTS.md#full-taxonomy-files) cover the formal axioms and restrictions.[^owl-axioms] The [local vocabulary](kit/reference/practice-vocabulary.json) and [37-concept search lexicon](kit/reference/sali-search-lexicon.json) show what this implementation adds and uses.
+[Browse all 10,487 named SALI classes](upstream/lookup/README.md) across 53 GitHub pages. Seven classes appear under [unlabelled in the first lookup page](upstream/lookup/classes-001.md). All entries have identifiers. Labels, definitions and direct named parents appear where supplied. The [complete original OWL file and source instructions](ENDPOINTS.md#full-taxonomy-files) cover the formal axioms and restrictions.[^owl-axioms] The [local vocabulary](kit/reference/practice-vocabulary.json) and [37-concept search lexicon](kit/reference/sali-search-lexicon.json) show what this implementation adds and uses.
 
 ### How to govern and maintain it
 
@@ -30,6 +30,14 @@
 2. **Keep definitions and versions.** Record the original code, definition, effective dates, target vocabulary and version, mapping strength, rationale, and reviewer. When a meaning changes, preserve the original and add a dated replacement or new code with a crosswalk.
 3. **Review before approval.** Turn a recurring search failure or a new SALI release into a documented proposal. Check the target definition and scope. Add a positive, a plausible wrong match, and an unknown to the tests. Leave ambiguous mappings partial or unresolved until a reviewer records the evidence. Publish only approved changes with their effective dates.
 4. **Retest and keep a way back.** Before release, check search and confirm that revoked sources can no longer be cited. Reproduce and reconcile a historical report using the archived codebook, mapping version, and pinned standard. Rehearse withdrawing the new mapping and restoring the prior report. Record failures and unresolved items for the next review.
+
+**Budget and ownership.** Start with one workflow. KM logs minutes for each new term, mapping exception and retired code. A practice reviewer approves meaning, a data owner reconciles historical reports, and the access owner approves visibility. Estimate monthly effort from actual volumes times the median time for each activity, plus the observed time for release checks. Staffing and cost remain unmeasured. When SALI changes, compare the two pinned releases by identifier, definition, parents and deprecations. Retest affected searches and retain both pins for rollback.
+
+**Ethical walls and privilege.** Before any firm trial, test with two synthetic users who have different matter permissions. Revoking access must also remove passages, autocomplete, counts, cached answers and graph neighbors that expose restricted material. A privilege decision belongs to the firm's designated reviewer. A taxonomy label cannot authorize disclosure. Stop the trial if any restricted content or its existence leaks.
+
+**Billing.** UTBMS classifies work on a bill. LEDES specifies how e-billing records travel. A fictional L330 line for preparing a witness supports a billing-task search. It does not establish that testimony occurred or that the file contains a transcript. Preserve the source code, schedule, version and client-specific rules. Confirm each dictionary's use with its owner. The repository has an alignment scaffold; a real billing crosswalk still needs that review. [Pinned L330 class](upstream/lookup/classes-025.md#R7KLFf3gPDu1CcoHKnJjwpQ) · [UTBMS scaffold](../../ontology/alignments/utbms-alignment.ttl) · [LEDES 98B format](https://ledes.org/ledes-98b-format/)
+
+**SALI equivalence.** The archived alignment proposes exact matches for the deposition event and transcript, and a close match for acquisition due diligence. Each has a verified identifier and parent but lacks definition text in this pin. Before using either exact match for expansion, record an owner-approved scope, one qualifying example and one exclusion. Keep the proposal available for review. [Mapping rationales](kit/reference/sali-alignment.proposed.json) · [Deposition classes](upstream/lookup/classes-012.md#R9lGDb8R7BEFaHDwz4Qe1vB) · [Due diligence](upstream/lookup/classes-013.md#RXAOdy7NJAxWjMtDJP9Bw6)
 
 [Review decisions and open questions](DECISIONS.md) · [Mapping record format](kit/reference/interop.schema.json) · [Withdrawal and restoration rehearsal](kit/qa/synthetic-readiness/migration-results.json) · [QA replay](REPLAY.md)
 

@@ -53,3 +53,22 @@ for (const [first, second, expected] of [["granted", "denied", "X04"], ["denied"
 }
 console.log("Exact document sets: development " + dev.sameRulingExact + "/" + dev.tasks +
   ", held-out " + fresh.sameRulingExact + "/" + fresh.tasks + ". Citation and no-match regressions passed.");
+
+const breadth = require("../kit/qa/breadth-first-results.json").tasks;
+assert.equal(breadth.length, 49);
+assert.equal(new Set(breadth.map(row => row.id)).size, breadth.length);
+const groups = {both: 0, neither: 0, gains: [], losses: []};
+let sameFirst = 0;
+for (const row of breadth) {
+  const lexical = row.lexical.grade === "usable";
+  const discovery = row.discovery.grade === "usable";
+  if (lexical && discovery) groups.both++;
+  else if (lexical) groups.losses.push(row.id);
+  else if (discovery) groups.gains.push(row.id);
+  else groups.neither++;
+  if (row.lexical.record_id && row.lexical.record_id === row.discovery.record_id) sameFirst++;
+}
+assert.deepEqual(groups, {both: 11, neither: 35,
+  gains: ["team-education", "team-tech-e-o-litigation"], losses: ["section-healthcare"]});
+assert.equal(sameFirst, 37);
+console.log("49 paired first results: 11 both usable, 2 gains, 1 loss, 35 neither; 37 identical first documents.");
