@@ -8,7 +8,7 @@ When a lawyer asks for a prior order, keywords alone can return the wrong side's
 
 ## What this offers
 
-SALI's Legal Matter Specification Standard is a shared vocabulary for legal work. A firm can keep its own codes and record where their meaning matches, partly matches, or needs review against that vocabulary. The [pinned standard](upstream/LMSS.owl) and its [license](upstream/LICENSE) are included. The [SALI Alliance explains the standard](https://sali.org/explore-the-standard/).
+SALI's Legal Matter Specification Standard is a shared vocabulary for legal work. A firm can keep its own codes and record where their meaning matches, partly matches, or needs review against that vocabulary. [Browse all 10,487 named classes](upstream/lookup/README.md) in GitHub, or see [how to open the complete OWL and local vocabulary](ENDPOINTS.md#full-taxonomy-files). The [pinned release license](upstream/LICENSE) is included. The [SALI Alliance explains the standard](https://sali.org/explore-the-standard/).
 
 The example also contains a working local knowledge graph: linked records show which party the firm represented and which order supports a motion's outcome. It runs in local files; no blockchain or public ledger is needed. [Graph and citation checks](kit/qa/km-review/graph-ai-check.json).
 

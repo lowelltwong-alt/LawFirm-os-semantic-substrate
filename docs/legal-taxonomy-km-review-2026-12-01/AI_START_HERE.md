@@ -4,7 +4,7 @@
 
 Give your AI the link to this page. Read the [browser guide for the director](README.md) for a quick overview or check the [research and decision record](DECISIONS.md) for the reasons behind the design.
 
-To look up one SALI concept, use the [alphabetical class index](upstream/lookup/README.md). It splits the pinned ontology into small reading sections. Use the full OWL when the question depends on formal restrictions or other relationships outside that index.
+**Open the full taxonomy.** Start with the [browser index of all 10,487 named SALI classes](upstream/lookup/README.md). It has 53 linked pages with labels, definitions where supplied, and direct named parents. Open the [complete original OWL source instructions](ENDPOINTS.md#full-taxonomy-files) for formal restrictions and other relationships. GitHub cannot preview that large source file. The [full local reference vocabulary](kit/reference/practice-vocabulary.json) is a separate file.
 
 ## A first answer for the KM director
 
@@ -48,7 +48,7 @@ For a first pass, track matter ID, file link and version, folder, reviewed type,
 | --- | --- | --- |
 | What should I tell a KM director first? | [A first answer for the KM director](#a-first-answer-for-the-km-director) | [Recommended routes](ENDPOINTS.md#read-these-first-for-the-km-walkthrough) |
 | Why was the reference designed this way? | [Decisions, alternatives and change triggers](DECISIONS.md) | [Glossary](kit/KM_GLOSSARY.md) and [dated research sources](ENDPOINTS.md#research) |
-| Where is the entire taxonomy? | [Full official release file included here](upstream/LMSS.owl) and [license](upstream/LICENSE) | [SALI count and method](kit/qa/discovery-lmss-inventory.json), [local vocabulary](kit/reference/practice-vocabulary.json), [37-term search lexicon](kit/reference/sali-search-lexicon.json) |
+| Where is the entire taxonomy? | [Browse all 10,487 named SALI classes](upstream/lookup/README.md) · [Complete original OWL and how to open it](ENDPOINTS.md#full-taxonomy-files) | [Full local reference vocabulary](kit/reference/practice-vocabulary.json) · [37-term search lexicon](kit/reference/sali-search-lexicon.json) · [SALI count and method](kit/qa/discovery-lmss-inventory.json) |
 | Can we find discovery documents across folders? | [Discovery search exercise](#finding-discovery-documents-across-folders) | [SALI Discovery Documents](upstream/lookup/classes-012.md#discovery-documents) · [Existing QA method](kit/qa/km-review/README.md) |
 | How could this fit our current tools? | [System workflow examples](#how-this-could-fit-existing-systems) | [Search and integration evidence](kit/SEARCH_INTEROP.md) · [Access and citation tests](kit/qa/km-review/graph-ai-check.json) |
 | How would we map a custom code? | [Worked codebook](kit/reference/fictional-firm-crosswalk.json) | [Proposed SALI alignments](kit/reference/sali-alignment.proposed.json), [withdrawal/rollback receipt](kit/qa/synthetic-readiness/migration-results.json) |
@@ -78,4 +78,4 @@ For a first pass, track matter ID, file link and version, folder, reviewed type,
 
 **Explore my practice.** “Pick a public FMG practice entry. Follow the relevant court, administrative or ADR source from the endpoint map. Propose a plausible search, a misleading result and a true unknown. Identify which fields could use SALI, which would need local review and what the public sources cannot tell us.”
 
-When reporting back, give the edition, a file link and record ID or page for each material conclusion. Use the [browser-friendly SALI class index](upstream/lookup/README.md) for concept lookups. If a question depends on formal OWL restrictions beyond the index, say which source material you could inspect and what remains open.
+When reporting back, give the edition, a file link and record ID or page for each material conclusion. Use the [browser-friendly SALI class index](upstream/lookup/README.md) for concept lookups and the [full-source route](ENDPOINTS.md#full-taxonomy-files) for formal OWL restrictions. Say which source material you could inspect and what remains open.

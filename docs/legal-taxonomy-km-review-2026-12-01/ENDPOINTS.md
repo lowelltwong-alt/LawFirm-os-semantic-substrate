@@ -14,11 +14,21 @@ An endpoint here is a file you can open. No account with an AI or graph vendor i
 | Can we find discovery documents across folders? | [Proposed discovery search exercise](AI_START_HERE.md#finding-discovery-documents-across-folders) | [SALI Discovery Documents](upstream/lookup/classes-012.md#discovery-documents) · [SALI Interrogatories](upstream/lookup/classes-021.md#interrogatories) · [Existing test methodology](kit/qa/km-review/README.md) |
 | Can I explore everything in a browser? | [Complete file inventory](MANIFEST.json) · [SALI class index](upstream/lookup/README.md) | [Original and published artifact index](KIT_INDEX.json) · [Earlier research and tests](history/README.md) |
 
+## Full taxonomy files
+
+| What you want to see | Where to open it |
+| --- | --- |
+| Every named SALI class in the pinned edition | [Browse all 10,487 classes](upstream/lookup/README.md). Choose one of the 53 GitHub pages by label range. Each page shows up to 200 classes, their source labels, any supplied definitions and their direct named parents. Try [Interrogatories](upstream/lookup/classes-021.md#interrogatories) or [Responses to Requests for Production](upstream/lookup/classes-041.md#responses-to-requests-for-production). |
+| The complete original SALI ontology, including formal axioms and restrictions | Open the [bundled LMSS.owl file](upstream/LMSS.owl) and choose **View raw**. GitHub's normal preview does not display this 5.71 MiB file. The archived file matches the [original at SALI's pinned revision](https://github.com/sali-legal/LMSS/blob/3f14749f5f24b207d6e8314443f02f6409ae8547/LMSS.owl). [Pin and SHA-256](kit/reference/sali-alignment.proposed.json) · [License supplied with this revision](upstream/LICENSE) |
+| Every term in the local reference vocabulary and the terms used by the search example | [Full local vocabulary](kit/reference/practice-vocabulary.json) · [37-concept search lexicon](kit/reference/sali-search-lexicon.json) · [Local legacy dispositions](kit/coverage/legacy-migration-review.json) |
+
+For a browser-only review, use the linked class pages. They cover the complete set of named classes. Use the OWL source to inspect axioms and restrictions omitted from those pages.
+
 ## Research
 
 | Question | Primary source | Project's interpretation or observation |
 | --- | --- | --- |
-| Which vocabulary did we test? | [Pinned SALI LMSS release](https://github.com/sali-legal/LMSS/releases/tag/v2.0.0) · [Included complete OWL](upstream/LMSS.owl) · [Release license](upstream/LICENSE) | [Exact commit and hash](kit/reference/sali-alignment.proposed.json) · [Inventory](kit/qa/discovery-lmss-inventory.json). SALI's [online viewer](https://sali.org/explore-the-standard/) can evolve independently. |
+| Which vocabulary did we test? | [Pinned SALI LMSS release](https://github.com/sali-legal/LMSS/releases/tag/v2.0.0) · [Browse the classes or open the complete OWL](#full-taxonomy-files) · [Release license](upstream/LICENSE) | [Exact commit and hash](kit/reference/sali-alignment.proposed.json) · [Inventory](kit/qa/discovery-lmss-inventory.json). SALI's [online viewer](https://sali.org/explore-the-standard/) can evolve independently. |
 | Why use graph standards? | [W3C RDF](https://www.w3.org/TR/rdf11-concepts/) · [SKOS](https://www.w3.org/TR/skos-reference/) · [SHACL](https://www.w3.org/TR/shacl/) · [PROV-O](https://www.w3.org/TR/prov-o/) | [Glossary](kit/KM_GLOSSARY.md) · [Graph design and boundaries](kit/GRAPH_VIEW.md) |
 | How are practice and jurisdiction represented? | [FMG service directory](https://www.fmglaw.com/service-areas/) · official URLs inside each inventory row | [Dated organization map](kit/coverage/fmg-directory.json) · [Practice-to-SALI candidates](kit/coverage/fmg-sali-candidates.json) · [State and territory profiles](kit/coverage/state-forums.json) · [Federal and ADR references](kit/coverage/federal-forums.json) |
 | Why did the project make these choices? | [Decisions and supporting evidence](DECISIONS.md) | [Earlier research, decisions and exceptions](history/README.md) · [Search product evidence and integration limits](kit/SEARCH_INTEROP.md) |
@@ -45,7 +55,7 @@ An endpoint here is a file you can open. No account with an AI or graph vendor i
 
 ## Complete inventories
 
-- [Alphabetical SALI lookup](upstream/lookup/README.md) divides the named classes into pages small enough for a GitHub-reading assistant to inspect selectively. The [full source](upstream/LMSS.owl) is the authority for this pin.
+- [Alphabetical SALI lookup](upstream/lookup/README.md) divides the named classes into pages small enough for a GitHub-reading assistant to inspect selectively. The [complete OWL source](#full-taxonomy-files) is the authority for this pin.
 
 - [KIT_INDEX.json](KIT_INDEX.json) lists each current source artifact, its original hash, its distributable path and hash, and any presentation change. A source listing ending in `.py.txt` holds the Python code. The replay tool restores its original name.
 - [Historical inventory](history/INDEX.json) identifies selected prior tests, research, judgments and receipts. [History coverage](history/README.md) explains gaps and source rights. Official court files, commercial search products and a firm's internal codebook are separate sources.
