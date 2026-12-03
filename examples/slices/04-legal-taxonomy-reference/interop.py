@@ -147,6 +147,14 @@ class Crosswalk:
                 if concept["status"] != "active" and rule["review_status"] == "synthetic-verified":
                     raise ValueError(f"active mapping targets deprecated concept: {row['target']}")
 
+    def derive_from(self, source_scheme, assignment):
+        """Translate an import whose source dictionary was identified by the caller."""
+        if not isinstance(source_scheme, str) or not source_scheme.strip():
+            raise ValueError("source scheme is required")
+        if source_scheme != self.data["id"]:
+            raise ValueError("source scheme differs from the selected dictionary")
+        return self.derive(assignment)
+
     def derive(self, assignment):
         result = {
             "assignment": dict(assignment),

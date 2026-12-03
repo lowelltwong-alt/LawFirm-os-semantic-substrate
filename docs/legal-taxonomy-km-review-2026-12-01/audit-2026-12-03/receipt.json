@@ -1,0 +1,335 @@
+{
+  "method": "Exact match of document sets in a fully coded panel. Both methods receive identical manually supplied facets. The source is cited at the level of each ruling. PDF pages are physical one-based pages.",
+  "development": {
+    "documents": 4,
+    "tasks": 7,
+    "judgedPairs": 28,
+    "baselineExact": 6,
+    "sameRulingExact": 7,
+    "rows": [
+      {
+        "task": "D1",
+        "expected": [],
+        "documentBaseline": [
+          "V80"
+        ],
+        "qualifications": [],
+        "status": "no_supported_match_in_collection",
+        "citations": [],
+        "baselineExact": false,
+        "sameRulingExact": true
+      },
+      {
+        "task": "D2",
+        "expected": [
+          "V80"
+        ],
+        "documentBaseline": [
+          "V80"
+        ],
+        "qualifications": [
+          "V80"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "V80",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf#page=16",
+            "excerpt": "request to set aside the appraisal award is DENIED without prejudice"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "D3",
+        "expected": [
+          "V80"
+        ],
+        "documentBaseline": [
+          "V80"
+        ],
+        "qualifications": [
+          "V80"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "V80",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf#page=16",
+            "excerpt": "request to reopen discovery is GRANTED"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "D4",
+        "expected": [
+          "R114"
+        ],
+        "documentBaseline": [
+          "R114"
+        ],
+        "qualifications": [
+          "R114"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "R114",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-1.pdf#page=1",
+            "excerpt": "The appraisal panel must clarify its award"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "D5",
+        "expected": [],
+        "documentBaseline": [],
+        "qualifications": [],
+        "status": "no_supported_match_in_collection",
+        "citations": [],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "D6",
+        "expected": [
+          "R143"
+        ],
+        "documentBaseline": [
+          "R143"
+        ],
+        "qualifications": [
+          "R143"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "R143",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-2.pdf#page=9",
+            "excerpt": "Plaintiff’s Motion to Confirm Arbitration Award [ECF No. 137] is GRANTED."
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "D7",
+        "expected": [
+          "R3356"
+        ],
+        "documentBaseline": [
+          "R3356"
+        ],
+        "qualifications": [
+          "R3356"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "R3356",
+            "url": "https://ecf.ca8.uscourts.gov/opndir/26/03/243356P.pdf#page=8",
+            "excerpt": "We accordingly affirm the judgment of the district court"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      }
+    ]
+  },
+  "heldout": {
+    "documents": 4,
+    "tasks": 10,
+    "judgedPairs": 40,
+    "baselineExact": 9,
+    "sameRulingExact": 10,
+    "rows": [
+      {
+        "task": "T11",
+        "expected": [
+          "P17"
+        ],
+        "documentBaseline": [
+          "P17"
+        ],
+        "qualifications": [
+          "P17"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "P17",
+            "url": "https://www.supremecourt.gov/opinions/20pdf/19-368_febh.pdf#page=21",
+            "excerpt": "close enough to support specific jurisdiction"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T72",
+        "expected": [
+          "P42"
+        ],
+        "documentBaseline": [
+          "P42"
+        ],
+        "qualifications": [
+          "P42"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "P42",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-582/pdf/USREPORTS-582-255.pdf#page=11",
+            "excerpt": "California courts cannot claim specific jurisdiction"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T28",
+        "expected": [
+          "P08"
+        ],
+        "documentBaseline": [
+          "P08"
+        ],
+        "qualifications": [
+          "P08"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "P08",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf#page=10",
+            "excerpt": "matters of that sort for remand"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T34",
+        "expected": [
+          "P61"
+        ],
+        "documentBaseline": [
+          "P61"
+        ],
+        "qualifications": [
+          "P61"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "P61",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf#page=11",
+            "excerpt": "we reject that rule"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T89",
+        "expected": [],
+        "documentBaseline": [
+          "P61"
+        ],
+        "qualifications": [],
+        "status": "no_supported_match_in_collection",
+        "citations": [],
+        "baselineExact": false,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T55",
+        "expected": [],
+        "documentBaseline": [],
+        "qualifications": [],
+        "status": "no_supported_match_in_collection",
+        "citations": [],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T02",
+        "expected": [
+          "P08"
+        ],
+        "documentBaseline": [
+          "P08"
+        ],
+        "qualifications": [
+          "P08"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "P08",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf#page=10",
+            "excerpt": "We hold that the preponderance-of-the-evidence standard applies"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T66",
+        "expected": [],
+        "documentBaseline": [],
+        "qualifications": [],
+        "status": "no_supported_match_in_collection",
+        "citations": [],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T90",
+        "expected": [
+          "P08",
+          "P42"
+        ],
+        "documentBaseline": [
+          "P08",
+          "P42"
+        ],
+        "qualifications": [
+          "P08",
+          "P42"
+        ],
+        "status": "supported",
+        "citations": [
+          {
+            "id": "P42",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-582/pdf/USREPORTS-582-255.pdf#page=15",
+            "excerpt": "the case is remanded for further proceedings"
+          },
+          {
+            "id": "P08",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf#page=10",
+            "excerpt": "reverse the judgment of the Court of Appeals and remand"
+          }
+        ],
+        "baselineExact": true,
+        "sameRulingExact": true
+      },
+      {
+        "task": "T47",
+        "expected": [],
+        "documentBaseline": [],
+        "qualifications": [],
+        "status": "no_supported_match_in_collection",
+        "citations": [],
+        "baselineExact": true,
+        "sameRulingExact": true
+      }
+    ]
+  }
+}

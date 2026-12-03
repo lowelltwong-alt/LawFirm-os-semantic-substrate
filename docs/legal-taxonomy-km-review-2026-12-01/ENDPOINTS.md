@@ -6,6 +6,7 @@ An endpoint here is a file you can open. No account with an AI or graph vendor i
 
 | What the reader wants | Read first | Open next |
 | --- | --- | --- |
+| What did the December 3 review find? | [One question, source page and finding list](audit-2026-12-03/README.md) | [Fresh panel](audit-2026-12-03/heldout.json) · [Both methods’ results](audit-2026-12-03/receipt.json) · [Collision between two fictional dictionaries](audit-2026-12-03/second-codebook.json) |
 | What can I borrow today? | [Source-linked first answer](AI_START_HERE.md#a-first-answer-for-the-km-director) | [Human guide](README.md) · [Decision record](DECISIONS.md) |
 | How does a result support its claim? | [Shore Hotel answer and cited passage](kit/qa/discovery-demo.json) | [Source facts](kit/reference/matter-proof-example.json) · [Independent repair tests](kit/qa/discovery-proof-review.md) · [Graph walkthrough](kit/GRAPH_VIEW.md) |
 | How do I keep my firm's codes? | [Fictional codebook](kit/reference/fictional-firm-crosswalk.json) | [Proposed SALI links](kit/reference/sali-alignment.proposed.json) · [What changed when a mapping was withdrawn](kit/qa/synthetic-readiness/migration-results.json) |

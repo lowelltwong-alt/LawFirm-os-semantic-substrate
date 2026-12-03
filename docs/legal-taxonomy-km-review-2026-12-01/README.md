@@ -12,6 +12,8 @@ When a lawyer asks for a prior order, keywords alone can return the wrong side's
 
 [Read the two-page director's guide](KM-directors-guide.pdf) | [See the test scorecard](kit/qa/km-review/README.md) | [Explore the fictional example](kit/reference/matter-proof-example.json)
 
+**Try one search in three minutes.** Could a lawyer cite an order as setting aside an appraisal award when the court only allowed more discovery? Trace the answer from the question to the court’s own words. [Worked example and December 3 audit](audit-2026-12-03/README.md)
+
 ## What this offers
 
 SALI's Legal Matter Specification Standard is a shared vocabulary for legal work. A firm can keep its own codes and record where their meaning matches, partly matches, or needs review against that vocabulary. [Browse all 10,487 named classes](upstream/lookup/README.md) in GitHub, or see [how to open the complete OWL and local vocabulary](ENDPOINTS.md#full-taxonomy-files). The [pinned release license](upstream/LICENSE) is included. The [SALI Alliance explains the standard](https://sali.org/explore-the-standard/).

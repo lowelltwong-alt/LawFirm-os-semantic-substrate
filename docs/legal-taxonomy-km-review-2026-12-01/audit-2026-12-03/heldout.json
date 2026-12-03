@@ -1,0 +1,227 @@
+{
+  "purpose": "Independent model-authored structured panel. Keys withheld until exact ruling matcher freeze. Excerpts normalize whitespace. PDF page is physical one-based. Structured inputs are provided by a reader, not extracted by the matcher.",
+  "documents": [
+    {
+      "id": "P17",
+      "caseId": "19-368+19-369",
+      "date": "2021-03-25",
+      "url": "https://www.supremecourt.gov/opinions/20pdf/19-368_febh.pdf",
+      "facts": [
+        {
+          "issue": "specific-jurisdiction",
+          "action": "exercise-by-forum",
+          "outcome": "permitted",
+          "page": 21,
+          "excerpt": "close enough to support specific jurisdiction"
+        },
+        {
+          "issue": "appellate-disposition",
+          "action": "review-judgment",
+          "outcome": "affirmed",
+          "page": 21,
+          "excerpt": "Minnesota Supreme Courts are therefore affirmed"
+        }
+      ]
+    },
+    {
+      "id": "P42",
+      "caseId": "16-466",
+      "date": "2017-06-19",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-582/pdf/USREPORTS-582-255.pdf",
+      "facts": [
+        {
+          "issue": "specific-jurisdiction",
+          "action": "exercise-by-forum",
+          "outcome": "rejected",
+          "page": 11,
+          "excerpt": "California courts cannot claim specific jurisdiction"
+        },
+        {
+          "issue": "appellate-disposition",
+          "action": "review-judgment",
+          "outcome": "reversed-and-remanded",
+          "page": 15,
+          "excerpt": "the case is remanded for further proceedings"
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "caseId": "23-217",
+      "date": "2025-01-15",
+      "url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf",
+      "facts": [
+        {
+          "issue": "flsa-exemption-proof",
+          "action": "set-employer-burden",
+          "outcome": "preponderance",
+          "page": 10,
+          "excerpt": "We hold that the preponderance-of-the-evidence standard applies"
+        },
+        {
+          "issue": "appellate-disposition",
+          "action": "review-judgment",
+          "outcome": "reversed-and-remanded",
+          "page": 10,
+          "excerpt": "reverse the judgment of the Court of Appeals and remand"
+        },
+        {
+          "issue": "outside-sales-exemption",
+          "action": "decide-employee-eligibility",
+          "outcome": "left-on-remand",
+          "page": 10,
+          "excerpt": "matters of that sort for remand"
+        }
+      ]
+    },
+    {
+      "id": "P61",
+      "caseId": "23-1039",
+      "date": "2025-06-05",
+      "url": "https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf",
+      "facts": [
+        {
+          "issue": "title-vii-extra-burden",
+          "action": "require-background-circumstances",
+          "outcome": "rejected",
+          "page": 11,
+          "excerpt": "we reject that rule"
+        },
+        {
+          "issue": "appellate-disposition",
+          "action": "review-judgment",
+          "outcome": "vacated-and-remanded",
+          "page": 11,
+          "excerpt": "the judgment below is vacated"
+        },
+        {
+          "issue": "title-vii-merits",
+          "action": "resolve-alternative-arguments",
+          "outcome": "left-on-remand",
+          "page": 11,
+          "excerpt": "address any of Ohio's remaining arguments on remand"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T11",
+      "prompt": "Our automaker sold the particular vehicle outside the forum. Which opinion still allowed the forum to hear its resident’s crash case?",
+      "query": {
+        "issue": "specific-jurisdiction",
+        "action": "exercise-by-forum",
+        "outcome": "permitted"
+      },
+      "expected": [
+        "P17"
+      ]
+    },
+    {
+      "id": "T72",
+      "prompt": "Find the ruling rejecting state jurisdiction over the nonresidents’ mass-tort claims despite the manufacturer’s local sales.",
+      "query": {
+        "issue": "specific-jurisdiction",
+        "action": "exercise-by-forum",
+        "outcome": "rejected"
+      },
+      "expected": [
+        "P42"
+      ]
+    },
+    {
+      "id": "T28",
+      "prompt": "In this wage-hour appeal, did the Court leave the sales employees’ actual exempt status for the lower court?",
+      "query": {
+        "issue": "outside-sales-exemption",
+        "action": "decide-employee-eligibility",
+        "outcome": "left-on-remand",
+        "caseId": "23-217"
+      },
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "id": "T34",
+      "prompt": "Which employment opinion rejects the extra first-step showing the court of appeals required of majority-group plaintiffs?",
+      "query": {
+        "issue": "title-vii-extra-burden",
+        "action": "require-background-circumstances",
+        "outcome": "rejected"
+      },
+      "expected": [
+        "P61"
+      ]
+    },
+    {
+      "id": "T89",
+      "prompt": "Did the Court reject Ohio’s alternative merits defenses in that discrimination appeal? I need an actual merits ruling.",
+      "query": {
+        "issue": "title-vii-merits",
+        "action": "resolve-alternative-arguments",
+        "outcome": "rejected",
+        "caseId": "23-1039"
+      },
+      "expected": []
+    },
+    {
+      "id": "T55",
+      "prompt": "As of the end of 2024, did this collection already contain a Supreme Court ruling setting preponderance as the employer’s exemption burden?",
+      "query": {
+        "issue": "flsa-exemption-proof",
+        "action": "set-employer-burden",
+        "outcome": "preponderance",
+        "asOf": "2024-12-31"
+      },
+      "expected": []
+    },
+    {
+      "id": "T02",
+      "prompt": "On January 15, 2025, was there an opinion applying the ordinary civil proof standard to the employer’s FLSA exemption defense?",
+      "query": {
+        "issue": "flsa-exemption-proof",
+        "action": "set-employer-burden",
+        "outcome": "preponderance",
+        "asOf": "2025-01-15"
+      },
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "id": "T66",
+      "prompt": "In the nonresident pharmaceutical cases, did the Court affirm the California Supreme Court judgment allowing jurisdiction?",
+      "query": {
+        "issue": "appellate-disposition",
+        "action": "review-judgment",
+        "outcome": "affirmed",
+        "caseId": "16-466"
+      },
+      "expected": []
+    },
+    {
+      "id": "T90",
+      "prompt": "Which appeals ended in reversal and remand? I need the opinions, not an assumption that liability was decided.",
+      "query": {
+        "issue": "appellate-disposition",
+        "action": "review-judgment",
+        "outcome": "reversed-and-remanded"
+      },
+      "expected": [
+        "P08",
+        "P42"
+      ]
+    },
+    {
+      "id": "T47",
+      "prompt": "Find an order compelling an employer to arbitrate these employees’ FLSA exemption claims.",
+      "query": {
+        "issue": "wage-hour-arbitration",
+        "action": "compel-arbitration",
+        "outcome": "granted"
+      },
+      "expected": []
+    }
+  ]
+}

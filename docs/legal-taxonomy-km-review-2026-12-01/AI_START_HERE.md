@@ -6,6 +6,8 @@
 
 ## A first answer for the KM director
 
+**Read the [December 3 audit and worked example](audit-2026-12-03/README.md) first.** It explains what a shorter list did for the lawyer, where the first test could not distinguish the search methods, and how later orders change the answer in the same case. Its fresh panel checks already coded rulings. A correct result on that panel says nothing about how well an AI extracts the facts from raw text.
+
 ### What we built and what we propose
 
 **What we built.** A legal reference vocabulary, a versioned crosswalk, and a worked search example. The design tracks practice, client role, issue, document type, and outcome separately. The worked search links the answer to the supporting order. Open our [full local vocabulary](kit/reference/practice-vocabulary.json), [proposed SALI mappings](kit/reference/sali-alignment.proposed.json), [fictional firm crosswalk](kit/reference/fictional-firm-crosswalk.json), and [worked search result](kit/qa/discovery-demo.json).

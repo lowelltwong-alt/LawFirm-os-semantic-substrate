@@ -2,6 +2,8 @@
 
 **Reading the evidence requires only GitHub.** Open the [scorecard](kit/qa/km-review/README.md), follow its source and search-result links, and compare the expected answer with the actual ranking. The instructions below are optional for someone with a local Python environment.
 
+The [December 3 audit supplement](audit-2026-12-03/README.md) has an offline check of coded court rulings. With Node.js installed, run `node audit-2026-12-03/replay.cjs` from this edition’s directory. The archived December 1 runs below retain their original inputs and result files.
+
 ## Check the package
 
 From a checkout of this edition's directory, run the following with Python 3.12. The first command uses the standard library and reads only local files. It verifies the SHA-256 values in the package manifest. Use GitHub's commit history to establish which version of the manifest you trust.
