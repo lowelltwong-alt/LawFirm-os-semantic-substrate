@@ -1,6 +1,6 @@
-# Start here with your AI
+# Albert Taxonomy
 
-**December 1, 2026 review edition.** A reference taxonomy for finding prior legal work and evaluating what a search result can support.
+**December 1, 2026 review edition.** A reference taxonomy for finding prior legal work and evaluating what a search result can support, part of the [Albert project family](https://github.com/lowelltwong-alt/albert-copilot-studio-design).
 
 ## A first answer for the KM director
 
