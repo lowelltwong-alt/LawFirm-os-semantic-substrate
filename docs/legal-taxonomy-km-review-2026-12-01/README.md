@@ -1,6 +1,8 @@
-# A practical guide to finding prior legal work
+# Albert Taxonomy
 
-**For a knowledge management director | December 2026**
+**A practical guide to finding prior legal work | December 2026**
+
+Part of the [Albert project family](https://github.com/lowelltwong-alt/albert-copilot-studio-design).
 
 When a lawyer asks for a prior order, keywords alone can return the wrong side's brief or a ruling with the wrong outcome. This reference shows how a firm can describe the client, issue, motion and actual decision separately, then trace a result to its source.
 
