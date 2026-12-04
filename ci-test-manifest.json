@@ -1207,6 +1207,324 @@
       ],
       "expected_runtime_seconds": 10,
       "full_regression_required": false
+    },
+    {
+      "test_id": "LawFirm-os-semantic-substrate.scripts.validation.tests.test_validate_governance_dependency_map.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "scripts/validation/tests/test_validate_governance_dependency_map.py",
+      "runner_command": "python scripts/run_full_pytest.py scripts/validation/tests/test_validate_governance_dependency_map.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "semantic_substrate_control_plane",
+        "repo_local_regression",
+        "governance_boundary"
+      ],
+      "risk_tier": "protected",
+      "change_classes_covered": [
+        "test_artifact_change",
+        "source_code_change",
+        "governance_doc_change"
+      ],
+      "trigger_patterns": [
+        ".github/workflows/governance-dependency-map.yml",
+        "registry/governance-dependency-map.json",
+        "scripts/validate_governance_dependency_map.py",
+        "scripts/validation/tests/test_validate_governance_dependency_map.py",
+        "src/**/*.py"
+      ],
+      "markers": [
+        "protected",
+        "pytest",
+        "semantic_substrate"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [
+        "LawFirm-os-orchestrator",
+        "LawFirm-os-exceptions-lake-runtime",
+        "LawFirm-os-legal-knowledge-runtime",
+        "LawFirm-os-skills-registry"
+      ],
+      "must_run_when": [
+        "LawFirm-os-semantic-substrate scripts/validation/tests/test_validate_governance_dependency_map.py changes",
+        "router selects matching architecture surface"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 10,
+      "full_regression_required": true
+    },
+    {
+      "test_id": "LawFirm-os-semantic-substrate.tests.test_architecture_object_coverage.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "tests/test_architecture_object_coverage.py",
+      "runner_command": "python scripts/run_full_pytest.py tests/test_architecture_object_coverage.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "cross_repo_integration",
+        "governance_boundary",
+        "repo_local_regression",
+        "semantic_substrate_control_plane"
+      ],
+      "risk_tier": "protected",
+      "change_classes_covered": [
+        "governance_doc_change",
+        "registry_change",
+        "source_code_change",
+        "test_artifact_change"
+      ],
+      "trigger_patterns": [
+        "config/architecture-object-coverage*",
+        "registry/architecture-object-coverage-registry.json",
+        "registry/lawfirm-os-repo-registry.json",
+        "scripts/validate_architecture_object_coverage.py",
+        "scripts/validate_contract_surface_lock.py",
+        "scripts/validate_new_repo_ci_onboarding.py",
+        "scripts/validate_test_artifact_registration.py",
+        "src/**/*.py",
+        "tests/test_architecture_object_coverage.py"
+      ],
+      "markers": [
+        "cross_repo",
+        "protected",
+        "pytest",
+        "semantic_substrate"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [
+        "LawFirm-os-orchestrator",
+        "LawFirm-os-exceptions-lake-runtime",
+        "LawFirm-os-legal-knowledge-runtime",
+        "LawFirm-os-skills-registry"
+      ],
+      "must_run_when": [
+        "LawFirm-os-semantic-substrate tests/test_architecture_object_coverage.py changes",
+        "router selects matching architecture surface"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 5,
+      "full_regression_required": true
+    },
+    {
+      "test_id": "LawFirm-os-semantic-substrate.tests.test_contract_surface_spine.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "tests/test_contract_surface_spine.py",
+      "runner_command": "python scripts/run_full_pytest.py tests/test_contract_surface_spine.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "semantic_substrate_control_plane",
+        "repo_local_regression",
+        "contract_lock",
+        "cross_repo_integration"
+      ],
+      "risk_tier": "protected",
+      "change_classes_covered": [
+        "test_artifact_change",
+        "source_code_change",
+        "contract_lock_change",
+        "cross_repo_integration_change"
+      ],
+      "trigger_patterns": [
+        "registry/contract-surface-registry.json",
+        "schemas/contract-surface-lock.schema.json",
+        "scripts/contract_surface.py",
+        "scripts/validate_contract_surface_lock.py",
+        "scripts/validate_contract_surface_provenance_modes.py",
+        "src/**/*.py",
+        "tests/test_contract_surface_spine.py"
+      ],
+      "markers": [
+        "contract_lock",
+        "cross_repo",
+        "protected",
+        "pytest",
+        "semantic_substrate"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [
+        "LawFirm-os-orchestrator",
+        "LawFirm-os-exceptions-lake-runtime",
+        "LawFirm-os-legal-knowledge-runtime",
+        "LawFirm-os-skills-registry"
+      ],
+      "must_run_when": [
+        "LawFirm-os-semantic-substrate tests/test_contract_surface_spine.py changes",
+        "router selects matching architecture surface"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 10,
+      "full_regression_required": true
+    },
+    {
+      "test_id": "LawFirm-os-semantic-substrate.tests.test_cross_repo_os_smoke.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "tests/test_cross_repo_os_smoke.py",
+      "runner_command": "python scripts/run_full_pytest.py tests/test_cross_repo_os_smoke.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "semantic_substrate_control_plane",
+        "repo_local_regression",
+        "contract_lock",
+        "cross_repo_integration"
+      ],
+      "risk_tier": "protected",
+      "change_classes_covered": [
+        "test_artifact_change",
+        "source_code_change",
+        "contract_lock_change",
+        "cross_repo_integration_change"
+      ],
+      "trigger_patterns": [
+        "manifests/contract_manifest.v1.json",
+        "registry/lawfirm-os-repo-registry.json",
+        "scripts/cross_repo_os_smoke_test.py",
+        "src/**/*.py",
+        "tests/test_cross_repo_os_smoke.py"
+      ],
+      "markers": [
+        "contract_lock",
+        "cross_repo",
+        "protected",
+        "pytest",
+        "semantic_substrate"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [
+        "LawFirm-os-orchestrator",
+        "LawFirm-os-exceptions-lake-runtime",
+        "LawFirm-os-legal-knowledge-runtime",
+        "LawFirm-os-skills-registry"
+      ],
+      "must_run_when": [
+        "LawFirm-os-semantic-substrate tests/test_cross_repo_os_smoke.py changes",
+        "router selects matching architecture surface"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 10,
+      "full_regression_required": true
+    },
+    {
+      "test_id": "LawFirm-os-semantic-substrate.tests.test_real_work_and_simulation_boundaries.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "tests/test_real_work_and_simulation_boundaries.py",
+      "runner_command": "python scripts/run_full_pytest.py tests/test_real_work_and_simulation_boundaries.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "governance_boundary",
+        "repo_local_regression",
+        "semantic_substrate_control_plane"
+      ],
+      "risk_tier": "protected",
+      "change_classes_covered": [
+        "governance_doc_change",
+        "registry_change",
+        "source_code_change",
+        "test_artifact_change"
+      ],
+      "trigger_patterns": [
+        "governance/**",
+        "registry/governance-dependency-map.json",
+        "scripts/validate_real_work_and_simulation_boundaries.py",
+        "scripts/validation/tests/test_validate_governance_dependency_map.py",
+        "src/**/*.py"
+      ],
+      "markers": [
+        "protected",
+        "pytest",
+        "semantic_substrate"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [
+        "LawFirm-os-orchestrator",
+        "LawFirm-os-exceptions-lake-runtime",
+        "LawFirm-os-legal-knowledge-runtime",
+        "LawFirm-os-skills-registry"
+      ],
+      "must_run_when": [
+        "LawFirm-os-semantic-substrate tests/test_real_work_and_simulation_boundaries.py changes",
+        "router selects the real-work/simulation governance boundary"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 10,
+      "full_regression_required": true
+    },
+    {
+      "test_id": "LawFirm-os-semantic-substrate.tests.test_runtime_reason_codes.v1",
+      "language": "python",
+      "framework": "pytest",
+      "artifact_type": "pytest_file",
+      "path": "tests/test_runtime_reason_codes.py",
+      "runner_command": "python scripts/run_full_pytest.py tests/test_runtime_reason_codes.py -q",
+      "owning_repo": "LawFirm-os-semantic-substrate",
+      "owning_plane": "semantic_substrate",
+      "architecture_surface": [
+        "semantic_substrate_control_plane",
+        "repo_local_regression",
+        "evidence_boundary"
+      ],
+      "risk_tier": "high",
+      "change_classes_covered": [
+        "test_artifact_change",
+        "source_code_change",
+        "evidence_boundary_change"
+      ],
+      "trigger_patterns": [
+        "registry/runtime-reason-codes*",
+        "schemas/*event*",
+        "scripts/validate_runtime_reason_codes.py",
+        "src/**/*.py",
+        "tests/test_runtime_reason_codes.py"
+      ],
+      "markers": [
+        "pytest",
+        "semantic_substrate",
+        "high"
+      ],
+      "upstream_dependencies": [],
+      "downstream_dependencies": [
+        "LawFirm-os-orchestrator",
+        "LawFirm-os-exceptions-lake-runtime",
+        "LawFirm-os-legal-knowledge-runtime",
+        "LawFirm-os-skills-registry"
+      ],
+      "must_run_when": [
+        "LawFirm-os-semantic-substrate tests/test_runtime_reason_codes.py changes",
+        "router selects matching architecture surface"
+      ],
+      "must_not_validate": [
+        "runtime evidence or execution side effects",
+        "promotion authority without governance decision"
+      ],
+      "expected_runtime_seconds": 5,
+      "full_regression_required": false
     }
   ],
   "explicit_test_artifact_exclusions": [
