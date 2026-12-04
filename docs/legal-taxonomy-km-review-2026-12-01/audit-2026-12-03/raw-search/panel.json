@@ -1,0 +1,629 @@
+{
+  "asOf": "2026-12-03",
+  "questionScope": "Qualifying court or agency decision in the author's four-document panel, judged as issued. A decision stating the opposite may help explain a negative answer.",
+  "frozenRankerSha256": "626c9352d3cefd18677d011e95438cbf9129a6a3d85cf45e6ec3b91f2edac3b7",
+  "groups": [
+    {
+      "name": "A · premises and transportation",
+      "documents": [
+        {
+          "id": "A1",
+          "name": "UDR Texas Properties v. Petrie",
+          "court": "Texas Supreme Court",
+          "date": "2017-01-27",
+          "url": "https://www.txcourts.gov/media/1437044/150197.pdf",
+          "format": "pdf",
+          "pinpoint": "1, 10–11",
+          "ruling": "Reversed and rendered for the apartment owner. The visitor suing over a robbery offered no evidence of the burden of additional precautions."
+        },
+        {
+          "id": "A2",
+          "name": "Joyner v. Drury Hotels",
+          "court": "N.D. Georgia",
+          "date": "2024-07-29",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-gand-1_23-cv-02350/pdf/USCOURTS-gand-1_23-cv-02350-0.pdf",
+          "format": "pdf",
+          "pinpoint": "5–7",
+          "ruling": "The court denied voluntary dismissal without prejudice and entered summary judgment for the hotel over a guest’s pool injury."
+        },
+        {
+          "id": "A3",
+          "name": "Werner Enterprises v. Blake",
+          "court": "Texas Supreme Court",
+          "date": "2025-06-27",
+          "url": "https://www.txcourts.gov/media/1460821/230493.pdf",
+          "format": "pdf",
+          "pinpoint": "2–4, 28",
+          "ruling": "The court reversed and rendered for carrier and driver. Unsafe speed evidence did not establish the required causal connection when a pickup crossed the median on ice."
+        },
+        {
+          "id": "A4",
+          "name": "Todd v. Capella Logistics",
+          "court": "N.D. Georgia",
+          "date": "2024-07-17",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-gand-1_22-cv-00108/pdf/USCOURTS-gand-1_22-cv-00108-1.pdf",
+          "format": "pdf",
+          "pinpoint": "4–7",
+          "ruling": "The carrier won summary judgment on direct negligence claims in a rear-end collision. Attorney fees survived the motion."
+        }
+      ],
+      "questions": [
+        {
+          "id": "AQ1",
+          "text": "Defending the property owner after a visitor was robbed in the parking lot. Find an appeal the owner won because the plaintiff offered nothing about the burden of taking precautions against crime.",
+          "positive": [
+            "A1"
+          ],
+          "nearMiss": [
+            "A2"
+          ]
+        },
+        {
+          "id": "AQ2",
+          "text": "A guest hurt jumping into a shallow pool wants to drop the case after the hotel moved for summary judgment. Find an order refusing dismissal without prejudice and entering judgment for the hotel.",
+          "positive": [
+            "A2"
+          ],
+          "nearMiss": [
+            "A1"
+          ]
+        },
+        {
+          "id": "AQ3",
+          "text": "Our trucker stayed in his lane when a pickup skidded across the median on an icy highway. Find an appeal that threw out the verdict on causation despite evidence the rig should have slowed down.",
+          "positive": [
+            "A3"
+          ],
+          "nearMiss": [
+            "A4"
+          ]
+        },
+        {
+          "id": "AQ4",
+          "text": "Our motor carrier faces direct negligence and fee claims after a chain-reaction rear-end crash. Find an order throwing out negligent hiring and supervision but leaving the attorney fees claim alive.",
+          "positive": [
+            "A4"
+          ],
+          "nearMiss": [
+            "A3"
+          ]
+        },
+        {
+          "id": "AQ5",
+          "text": "Find an apartment parking-lot robbery case that upheld a judgment for the visitor on the ground that evidence of foreseeable crime alone established a duty to provide more security.",
+          "positive": [],
+          "nearMiss": [
+            "A1"
+          ]
+        },
+        {
+          "id": "AQ6",
+          "text": "Did any court let a negligent-hiring claim against a trucking company go forward because a driver's older hours-of-service or equipment citations put it on notice he would rear-end another truck?",
+          "positive": [],
+          "nearMiss": [
+            "A4",
+            "A3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "B · coverage and malpractice",
+      "documents": [
+        {
+          "id": "B1",
+          "name": "Platek v. Town of Hamburg",
+          "court": "New York Court of Appeals",
+          "date": "2015-02-19",
+          "url": "https://www.nycourts.gov/CTAPPs/Decisions/2015/Feb15/21opn15-Decision.pdf",
+          "format": "pdf",
+          "pinpoint": "majority 9–12",
+          "ruling": "The underground-water exclusion applied to flooding from a municipal water main. The record did not establish a separate ensuing explosion."
+        },
+        {
+          "id": "B2",
+          "name": "Gilbane Building Co./TDX Construction Corp. v. St. Paul",
+          "court": "New York Court of Appeals",
+          "date": "2018-03-27",
+          "url": "https://www.nycourts.gov/ctappS/Decisions/2018/Mar18/22opn18-Decision.pdf",
+          "format": "pdf",
+          "pinpoint": "majority 2–6",
+          "ruling": "The contractor’s agreement with the owner could not satisfy an additional-insured endorsement requiring a written agreement with the construction manager."
+        },
+        {
+          "id": "B3",
+          "name": "James v. Wormuth",
+          "court": "New York Court of Appeals",
+          "date": "2013-06-27",
+          "url": "https://www.nycourts.gov/ctapps/Decisions/2013/Jun13/126opn13-Decision.pdf",
+          "format": "pdf",
+          "pinpoint": "7–10",
+          "ruling": "Trial dismissal affirmed. Challenging the surgeon’s deliberate decision to leave a dislodged wire required expert proof."
+        },
+        {
+          "id": "B4",
+          "name": "Walton v. Strong Memorial Hospital",
+          "court": "New York Court of Appeals",
+          "date": "2015-06-10",
+          "url": "https://www.nycourts.gov/ctapps/Decisions/2015/Jun15/67opn15-Decision.pdf",
+          "format": "pdf",
+          "pinpoint": "23–27",
+          "ruling": "The retained piece of a temporary monitoring catheter came within the foreign-object discovery rule. The limitations dismissal was reversed."
+        }
+      ],
+      "questions": [
+        {
+          "id": "BQ1",
+          "text": "We represent a homeowners carrier. Find a win on summary judgment where water from a burst municipal main entered a basement and the insured tried to use an explosion exception to overcome the exclusion.",
+          "positive": [
+            "B1"
+          ],
+          "nearMiss": []
+        },
+        {
+          "id": "BQ2",
+          "text": "Our client is a construction manager tendering a third-party property-damage claim. Find adverse authority where the prime contractor promised the owner to procure insurance, but the manager lacked the direct written agreement the additional-insured endorsement required.",
+          "positive": [
+            "B2"
+          ],
+          "nearMiss": []
+        },
+        {
+          "id": "BQ3",
+          "text": "For the surgeon’s defense, find a retained-device trial dismissal upheld because leaving an item inside was a deliberate medical choice and the patient lacked expert proof about that choice.",
+          "positive": [
+            "B3"
+          ],
+          "nearMiss": [
+            "B4"
+          ]
+        },
+        {
+          "id": "BQ4",
+          "text": "Can a patient beat a limitations motion after finding a remnant of a temporary monitoring device long after surgery? Find an appellate order reinstating the suit under the foreign-object discovery rule.",
+          "positive": [
+            "B4"
+          ],
+          "nearMiss": [
+            "B3"
+          ]
+        },
+        {
+          "id": "BQ5",
+          "text": "Find a ruling requiring the contractor’s carrier to defend a construction manager under an additional-insured clause even though those two construction parties never signed an agreement with each other.",
+          "positive": [],
+          "nearMiss": [
+            "B2"
+          ]
+        },
+        {
+          "id": "BQ6",
+          "text": "Find a malpractice decision upholding a patient’s damages verdict because a surgical wire was left in the patient, without expert testimony on the decision to leave it there.",
+          "positive": [],
+          "nearMiss": [
+            "B3",
+            "B4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C · employment and federal agency review",
+      "documents": [
+        {
+          "id": "C1",
+          "name": "Sheila D. v. Department of Veterans Affairs",
+          "court": "EEOC Office of Federal Operations",
+          "date": "2021-02-24",
+          "url": "https://www.eeoc.gov/sites/default/files/decisions/2021_06_08/2021001103.pdf",
+          "format": "pdf",
+          "pinpoint": "2",
+          "ruling": "After the MSPB dismissed for lack of jurisdiction, the agency owed the employee a choice of an administrative hearing or an immediate final decision under the non-mixed procedure."
+        },
+        {
+          "id": "C2",
+          "name": "Cristen T. v. United States Postal Service",
+          "court": "EEOC Office of Federal Operations",
+          "date": "2020-07-07",
+          "url": "https://www.eeoc.gov/sites/default/files/decisions/2020_08_11/2019002523.pdf",
+          "format": "pdf",
+          "pinpoint": "12",
+          "ruling": "An incomplete investigation required remand for sworn witness testimony. The decision did not award compensation."
+        },
+        {
+          "id": "C3",
+          "name": "Murray v. UBS Securities",
+          "court": "U.S. Supreme Court",
+          "date": "2024-02-08",
+          "url": "https://www.supremecourt.gov/opinions/23pdf/22-660_7648.pdf",
+          "format": "pdf",
+          "pinpoint": "17",
+          "ruling": "SOX retaliation requires protected activity to contribute to the adverse action. A separate showing of retaliatory animus is unnecessary."
+        },
+        {
+          "id": "C4",
+          "name": "Green v. Brennan",
+          "court": "U.S. Supreme Court",
+          "date": "2016-05-23",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-578/pdf/USREPORTS-578-547.pdf",
+          "format": "pdf",
+          "pinpoint": "18",
+          "ruling": "Definite notice of resignation starts the constructive-discharge counseling period. The lower court had to determine the date notice was actually given."
+        }
+      ],
+      "questions": [
+        {
+          "id": "CQ1",
+          "text": "Find the federal-sector decision requiring the employer to give the employee a hearing-or-final-decision choice after the personnel board threw out a resignation appeal for lack of jurisdiction.",
+          "positive": [
+            "C1"
+          ],
+          "nearMiss": [
+            "C4",
+            "C2"
+          ]
+        },
+        {
+          "id": "CQ2",
+          "text": "Our investigator missed the alleged harasser and the employee's coworkers. Find an administrative order sending the harassment complaint back for sworn witness statements.",
+          "positive": [
+            "C2"
+          ],
+          "nearMiss": [
+            "C1"
+          ]
+        },
+        {
+          "id": "CQ3",
+          "text": "For a securities whistleblower retaliation jury charge, find the appeal rejecting a separate requirement to prove the employer's animus when protected reporting contributed to the adverse action.",
+          "positive": [
+            "C3"
+          ],
+          "nearMiss": [
+            "C2",
+            "C4"
+          ]
+        },
+        {
+          "id": "CQ4",
+          "text": "A federal employee announced a resignation weeks before leaving. Which decision starts the constructive-discharge counseling clock when the employee gives definite notice?",
+          "positive": [
+            "C4"
+          ],
+          "nearMiss": [
+            "C1"
+          ]
+        },
+        {
+          "id": "CQ5",
+          "text": "Find a decision resolving that the employee actually met the federal counseling deadline after the court determined the exact date of resignation notice.",
+          "positive": [],
+          "nearMiss": [
+            "C4"
+          ]
+        },
+        {
+          "id": "CQ6",
+          "text": "Find an administrative decision awarding compensatory damages for harassment because the agency investigator failed to interview the alleged harasser and coworkers.",
+          "positive": [],
+          "nearMiss": [
+            "C2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D · construction and workers’ compensation",
+      "documents": [
+        {
+          "id": "D1",
+          "name": "Runner v. New York Stock Exchange",
+          "court": "New York Court of Appeals",
+          "date": "2009-12-17",
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2009/2009_09310.htm",
+          "format": "html",
+          "pinpoint": "13 NY3d 599, 604–05",
+          "ruling": "An inadequately controlled descending reel pulled the worker into a bar. The first certified question, as recast, was answered affirmatively."
+        },
+        {
+          "id": "D2",
+          "name": "Blake v. Neighborhood Housing Services",
+          "court": "New York Court of Appeals",
+          "date": "2003-12-23",
+          "url": "https://www.nycourts.gov/REPORTER/3dseries/2003/2003_19690.htm",
+          "format": "html",
+          "pinpoint": "1 NY3d 280, 291–93",
+          "ruling": "The jury could find the unlocked ladder caused the accident solely through its user’s conduct. The lender lacked supervisory authority."
+        },
+        {
+          "id": "D3",
+          "name": "Matter of Zamora v. New York Neurologic Associates",
+          "court": "New York Court of Appeals",
+          "date": "2012-05-01",
+          "url": "https://www.nycourts.gov/reporter/3dseries/2012/2012_03357.htm",
+          "format": "html",
+          "pinpoint": "19 NY3d 186, 192–93",
+          "ruling": "Board denial of later wage benefits reinstated. Historical ruling; later changes to the statute require a current-law check."
+        },
+        {
+          "id": "D4",
+          "name": "Dubon v. World Restoration",
+          "court": "California Workers’ Compensation Appeals Board",
+          "date": "2014-10-06",
+          "url": "https://www.dir.ca.gov/wcab/EnBancdecisions2014/JoseDubonIII.pdf",
+          "format": "pdf",
+          "pinpoint": "1–2",
+          "ruling": "After timely utilization review, independent medical review decides the medical necessity of the surgery. The board did not authorize surgery."
+        }
+      ],
+      "questions": [
+        {
+          "id": "DQ1",
+          "text": "Find a construction-site ruling where the worker never fell and the load never hit him, but the court still treated the way the crew lowered that load as an elevation hazard.",
+          "positive": [
+            "D1"
+          ],
+          "nearMiss": [
+            "D2"
+          ]
+        },
+        {
+          "id": "DQ2",
+          "text": "We defend a renovation lender. Find a decision upholding a defense verdict after a tradesman used a sound extension ladder with its locks disengaged.",
+          "positive": [
+            "D2"
+          ],
+          "nearMiss": [
+            "D1"
+          ]
+        },
+        {
+          "id": "DQ3",
+          "text": "Find a compensation appeal reinstating the board's denial of later wage-loss benefits even though the worker initially left the job because of an industrial injury.",
+          "positive": [
+            "D3"
+          ],
+          "nearMiss": [
+            "D4"
+          ]
+        },
+        {
+          "id": "DQ4",
+          "text": "On a disputed back-surgery request, which board decision sent medical necessity to independent review despite objections to how the insurer conducted its timely review?",
+          "positive": [
+            "D4"
+          ],
+          "nearMiss": [
+            "D3"
+          ]
+        },
+        {
+          "id": "DQ5",
+          "text": "Find a decision that held the lender liable for a renovation ladder accident because its staff prepared an estimate and provided a contractor list.",
+          "positive": [],
+          "nearMiss": [
+            "D2",
+            "D1"
+          ]
+        },
+        {
+          "id": "DQ6",
+          "text": "Find an actual award authorizing the worker's back surgery on the merits after the insurer's timely utilization review was challenged for procedural defects.",
+          "positive": [],
+          "nearMiss": [
+            "D4",
+            "D3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E · cyber and product liability",
+      "documents": [
+        {
+          "id": "E1",
+          "name": "LabMD v. Federal Trade Commission",
+          "court": "U.S. Court of Appeals for the Eleventh Circuit",
+          "date": "2018-06-06",
+          "url": "https://media.ca11.uscourts.gov/opinions/pub/files/201616270.pdf",
+          "format": "pdf",
+          "pinpoint": "30–31",
+          "ruling": "The agency’s order failed to specify enforceable data-security obligations. The court vacated it."
+        },
+        {
+          "id": "E2",
+          "name": "Federal Trade Commission v. Wyndham Worldwide",
+          "court": "U.S. Court of Appeals for the Third Circuit",
+          "date": "2015-08-24",
+          "url": "https://www2.ca3.uscourts.gov/opinarch/143514p.pdf",
+          "format": "pdf",
+          "pinpoint": "7, 47",
+          "ruling": "The court affirmed an interlocutory denial of dismissal. The unfairness claim could proceed despite the notice objection."
+        },
+        {
+          "id": "E3",
+          "name": "Gable v. Gates Mills",
+          "court": "Supreme Court of Ohio",
+          "date": "2004-11-10",
+          "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2004/2004-ohio-5719.pdf",
+          "format": "pdf",
+          "pinpoint": "14",
+          "ruling": "Failure to wear a seat belt could be admitted in an enhanced-injury claim subject to evidentiary rules. The defense verdict was reinstated."
+        },
+        {
+          "id": "E4",
+          "name": "Jordan v. Dayton Testing Laboratory",
+          "court": "Ohio Court of Appeals, Second District",
+          "date": "2004-05-14",
+          "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/2/2004/2004-Ohio-2425.pdf",
+          "format": "pdf",
+          "pinpoint": "29, ¶¶108–111",
+          "ruling": "Evidence supported the equipment maker’s verdict on alternative safety switches. The decision also addressed separate claims against other parties."
+        }
+      ],
+      "questions": [
+        {
+          "id": "EQ1",
+          "text": "Find an appellate decision vacating a data-security regulator’s remediation order because the company could not tell what changes would satisfy it.",
+          "positive": [
+            "E1"
+          ],
+          "nearMiss": [
+            "E2"
+          ]
+        },
+        {
+          "id": "EQ2",
+          "text": "We represent a hotel business facing a federal unfair-practices claim after intruders stole customer card data. Find the appeal allowing the regulator to proceed despite the company’s notice argument.",
+          "positive": [
+            "E2"
+          ],
+          "nearMiss": [
+            "E1"
+          ]
+        },
+        {
+          "id": "EQ3",
+          "text": "Find the Ohio airbag case where the manufacturer could tell the jury the passenger was unbelted because the claim was that the impact injuries were made worse.",
+          "positive": [
+            "E3"
+          ],
+          "nearMiss": [
+            "E4"
+          ]
+        },
+        {
+          "id": "EQ4",
+          "text": "We defend an industrial equipment maker. Find an opinion upholding its jury verdict despite an expert saying different emergency-stop switches would have prevented an auger injury.",
+          "positive": [
+            "E4"
+          ],
+          "nearMiss": [
+            "E3"
+          ]
+        },
+        {
+          "id": "EQ5",
+          "text": "Find a final judgment imposing a civil monetary penalty on a hotel for inadequate card-data security under the federal unfairness statute.",
+          "positive": [],
+          "nearMiss": [
+            "E2",
+            "E1"
+          ]
+        },
+        {
+          "id": "EQ6",
+          "text": "Find an Ohio appellate opinion ordering a new trial against the drill-rig manufacturer because the jury’s product-defect interrogatory answers were inconsistent with the defense verdict.",
+          "positive": [],
+          "nearMiss": [
+            "E4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F · public entity and corporate litigation",
+      "documents": [
+        {
+          "id": "F1",
+          "name": "Plumhoff v. Rickard",
+          "court": "U.S. Supreme Court",
+          "date": "2014-05-27",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-572/pdf/USREPORTS-572-765.pdf",
+          "format": "pdf",
+          "pinpoint": "17",
+          "ruling": "Shooting to end the still-dangerous flight was constitutional. The Court also addressed clearly established law and reversed."
+        },
+        {
+          "id": "F2",
+          "name": "Tolan v. Cotton",
+          "court": "U.S. Supreme Court",
+          "date": "2014-05-05",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-572/pdf/USREPORTS-572-650.pdf",
+          "format": "pdf",
+          "pinpoint": "11",
+          "ruling": "The Court vacated summary judgment after the lower court resolved contested facts in the officer’s favor. The clearly established law question remained open."
+        },
+        {
+          "id": "F3",
+          "name": "Marchand v. Barnhill",
+          "court": "Supreme Court of Delaware",
+          "date": "2019-06-18",
+          "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=291200",
+          "format": "pdf",
+          "pinpoint": "39",
+          "ruling": "Board-level food-safety oversight allegations survived dismissal. The Court did not determine damages or liability at trial."
+        },
+        {
+          "id": "F4",
+          "name": "Corwin v. KKR Financial Holdings",
+          "court": "Supreme Court of Delaware",
+          "date": "2015-10-02",
+          "url": "https://courts.delaware.gov/opinions/download.aspx?ID=230530",
+          "format": "pdf",
+          "pinpoint": "3, 15",
+          "ruling": "Informed and uncoerced approval by disinterested stockholders invoked business-judgment review of the noncontroller merger. Dismissal affirmed."
+        }
+      ],
+      "questions": [
+        {
+          "id": "FQ1",
+          "text": "Find a police-pursuit decision where the officers won on the constitutional merits for shooting at a driver who was still trying to escape after a dangerous chase.",
+          "positive": [
+            "F1"
+          ],
+          "nearMiss": [
+            "F2"
+          ]
+        },
+        {
+          "id": "FQ2",
+          "text": "We are evaluating an immunity motion after a shooting outside a home. Which appellate decision sent the case back because the lower court credited the officer's account of disputed lighting and the man's movements?",
+          "positive": [
+            "F2"
+          ],
+          "nearMiss": [
+            "F1"
+          ]
+        },
+        {
+          "id": "FQ3",
+          "text": "Can a shareholder get past dismissal of an oversight claim by alleging the directors had no board-level system for monitoring food safety in a single-product business?",
+          "positive": [
+            "F3"
+          ],
+          "nearMiss": [
+            "F4"
+          ]
+        },
+        {
+          "id": "FQ4",
+          "text": "Find the merger defense decision that upheld dismissal of a post-closing damages suit after informed, uncoerced approval by disinterested shareholders, where the buyer was not a controller.",
+          "positive": [
+            "F4"
+          ],
+          "nearMiss": [
+            "F3"
+          ]
+        },
+        {
+          "id": "FQ5",
+          "text": "Find an appellate decision holding that the officer's fatal shooting during the vehicle pursuit violated the Fourth Amendment but awarding qualified immunity anyway.",
+          "positive": [],
+          "nearMiss": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "id": "FQ6",
+          "text": "Find a judgment after a trial holding the directors personally liable in damages for failing to monitor food safety at board level.",
+          "positive": [],
+          "nearMiss": [
+            "F3"
+          ]
+        }
+      ]
+    }
+  ]
+}

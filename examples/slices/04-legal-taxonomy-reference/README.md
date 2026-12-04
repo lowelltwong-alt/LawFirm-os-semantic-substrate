@@ -13,13 +13,13 @@ existence of an identifier and its parent does not validate legal equivalence.
 
 ## Run the example
 
-Use Python 3.12 with `jsonschema` installed. From this directory:
+Use Python 3.12 with `jsonschema` installed. From this directory in the checkout, run the offline review.
 
 ```text
-python -B verify_review.py --sali-owl /path/to/LMSS.owl
+python -B verify_review.py
 ```
 
-Or run `python -B verify_review.py --download` to fetch the official immutable revision for this run. The runner checks the SHA-256, then runs the example suite and prints the demonstration results. See [SALI pin and upstream license](sali-alignment.proposed.json). If `jsonschema` is missing, install it with `python -m pip install jsonschema` in your Python environment.
+The runner uses `--sali-owl PATH` if supplied, then `LAWFIRM_TAXONOMY_SALI_OWL`, then `LMSS.owl` in the working directory, then the copy in the repository’s [review package](../../../docs/legal-taxonomy-km-review-2026-12-01/upstream/). It checks the selected file’s SHA-256 before running the example suite. A missing explicit path or wrong digest fails the review. For a standalone copy, supply the pinned file or explicitly use `--download`. See [SALI pin and upstream license](sali-alignment.proposed.json). If `jsonschema` is missing, install it with `python -m pip install jsonschema` in your Python environment.
 
 Candidate version 0.1.0 keeps a fictional transcript mapping. Version 0.1.1 is
 a rollback exercise that withdraws that mapping. It preserves source codes and

@@ -78,6 +78,21 @@ class Vocabulary:
             parent = self.concepts[parent].get("broader")
 
 
+def default_sali_owl():
+    """Locate the offline ontology. Callers verify its pinned digest before use."""
+    configured = os.environ.get("LAWFIRM_TAXONOMY_SALI_OWL")
+    if configured is not None:
+        return Path(configured).absolute()
+    local = Path.cwd() / "LMSS.owl"
+    if local.exists():
+        return local
+    if HERE.parts[-3:] == ("examples", "slices", "04-legal-taxonomy-reference"):
+        bundled = HERE.parents[2] / "docs/legal-taxonomy-km-review-2026-12-01/upstream/LMSS.owl"
+        if bundled.is_file():
+            return bundled
+    return local
+
+
 def ontology_entities(path, expected_hash):
     raw = Path(path).read_bytes()
     if sha256(raw).hexdigest() != expected_hash:
@@ -146,6 +161,14 @@ class Crosswalk:
                     raise ValueError(f"invalid target facet for {code}/{part}: {row['target']}")
                 if concept["status"] != "active" and rule["review_status"] == "synthetic-verified":
                     raise ValueError(f"active mapping targets deprecated concept: {row['target']}")
+
+    def derive_from(self, source_scheme, assignment):
+        """Translate an import whose source dictionary was identified by the caller."""
+        if not isinstance(source_scheme, str) or not source_scheme.strip():
+            raise ValueError("source scheme is required")
+        if source_scheme != self.data["id"]:
+            raise ValueError("source scheme differs from the selected dictionary")
+        return self.derive(assignment)
 
     def derive(self, assignment):
         result = {
@@ -264,10 +287,10 @@ def run(as_of, owl_path):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", default="2026-06-20")
-    parser.add_argument("--sali-owl", type=Path, default=Path(os.environ.get("LAWFIRM_TAXONOMY_SALI_OWL", "LMSS.owl")))
+    parser.add_argument("--sali-owl", type=Path)
     options = parser.parse_args()
     try:
-        print(json.dumps(run(options.as_of, options.sali_owl), indent=2, ensure_ascii=True))
+        print(json.dumps(run(options.as_of, options.sali_owl or default_sali_owl()), indent=2, ensure_ascii=True))
     except (OSError, ValueError, ET.ParseError) as error:
         parser.exit(1, f"{error}\n")
 

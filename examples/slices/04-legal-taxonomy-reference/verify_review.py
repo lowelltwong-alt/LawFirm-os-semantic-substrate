@@ -35,9 +35,13 @@ def download_owl(path, commit):
 
 
 def run_review(owl, pin):
-    verify_owl(owl, pin["sha256"])
     if find_spec("jsonschema") is None:
         raise ValueError("Install the review dependency first: python -m pip install jsonschema")
+    if owl is None:
+        from interop import default_sali_owl
+        owl = default_sali_owl()
+    owl = Path(owl).resolve()
+    verify_owl(owl, pin["sha256"])
     env = dict(os.environ, LAWFIRM_TAXONOMY_SALI_OWL=str(owl))
     subprocess.run(
         [sys.executable, "-B", "-m", "unittest", "discover", "-s", ".", "-q"],
@@ -71,10 +75,7 @@ def main():
                 download_owl(owl, pin["commit"])
                 run_review(owl, pin)
         else:
-            source_path = args.sali_owl or os.environ.get("LAWFIRM_TAXONOMY_SALI_OWL")
-            if not source_path:
-                parser.error("Supply --sali-owl PATH for offline review or use --download for the pinned public file.")
-            run_review(Path(source_path).resolve(), pin)
+            run_review(args.sali_owl, pin)
     except (OSError, URLError, ValueError, subprocess.CalledProcessError) as exc:
         parser.exit(1, f"Review verification failed: {exc}\n")
     return 0

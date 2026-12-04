@@ -4,14 +4,14 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 import json
-import os
 import subprocess
 import sys
 import unittest
 
+from interop import default_sali_owl
 from release import HERE, freeze, read_archive, strict_json, verify
 
-OWL = Path(os.environ.get("LAWFIRM_TAXONOMY_SALI_OWL", "LMSS.owl"))
+OWL = default_sali_owl()
 
 
 def simulation_payload(base, source, bumped=True):

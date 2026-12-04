@@ -1,0 +1,43 @@
+{
+  "id": "fictional-event-ledger",
+  "version": "2026-11-demo",
+  "mapping_version": "0.1.0",
+  "target_scheme": "lawfirm-reference-demo",
+  "target_version": "0.1.1",
+  "synthetic": true,
+  "codes": [
+    {
+      "code": "DOC-17",
+      "definition": "Completed witness deposition recorded as a billed event. A transcript need not have been received.",
+      "components": [
+        "event-kind"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "map-billed-event",
+      "code": "DOC-17",
+      "components": [
+        {
+          "part": "event-kind",
+          "target": "work-deposition",
+          "relation": "exact"
+        }
+      ],
+      "unmapped": [],
+      "review_status": "synthetic-verified",
+      "rationale": "The fictional billing dictionary records completed events only."
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a-transcript",
+      "engagement": "underlying-defense",
+      "code": "DOC-17",
+      "source_revision": "2026-11-demo",
+      "effective": "2026-06-01",
+      "observed": "2026-06-05"
+    }
+  ]
+}

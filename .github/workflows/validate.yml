@@ -7,6 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -19,6 +21,15 @@ jobs:
           python -m pip install -e . --no-build-isolation
       - name: Run unit tests
         run: python -m unittest discover -s scripts/validation/tests -p 'test_*.py'
+      - name: Run the reference reviewer with the bundled ontology offline
+        run: python -B examples/slices/04-legal-taxonomy-reference/verify_review.py
+      - name: Check Albert reference package and replay the public-order comparison
+        working-directory: docs/legal-taxonomy-km-review-2026-12-01
+        run: |
+          python -B restore_review.py
+          node audit-2026-12-03/replay.cjs
+          python -B restore_review.py --restore "${{ runner.temp }}/albert-offline-replay"
+          python -B audit-2026-12-03/raw-search/recount.py --reference "${{ runner.temp }}/albert-offline-replay/reference"
       - name: Validate governance dependency map
         run: python scripts/validate_governance_dependency_map.py --map-updated true
       - name: Validate source-of-truth coherence
@@ -33,3 +44,93 @@ jobs:
         with:
           name: fmg-release-snapshot-0.1.0-poc
           path: release-snapshots/0.1.0-poc
+      - name: Compare the dated base and candidate with identical pinned SALI inputs
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
+        env:
+          LAWFIRM_TAXONOMY_SALI_OWL: ${{ github.workspace }}/docs/legal-taxonomy-km-review-2026-12-01/upstream/LMSS.owl
+        run: |
+          python -m pip install 'pytest==8.4.2'
+          base_sha=fb93265d8ecfed077c33454084f942259d4bb068
+          review_sha=801b376e3034d76eaa9239d134873b487398ac2f
+          comparison="$RUNNER_TEMP/albert-comparison"
+          mkdir -p "$comparison"/{base,candidate,home}
+          git fetch --no-tags --depth=1 origin "$base_sha" "$review_sha" 8b0129eafcb8558b71d2d54e5f4a4dc6e922caeb
+          base="$comparison/base/LawFirm-os-semantic-substrate"
+          candidate="$comparison/candidate/LawFirm-os-semantic-substrate"
+          git worktree add --detach "$base" "$base_sha"
+          git worktree add --detach "$candidate" HEAD
+          # Apply just the six common, already-present test registrations to
+          # the dated base; do not carry over Albert-only registrations or tests.
+          python - "$base" "$candidate" "$review_sha" <<'PY'
+          import json, pathlib, subprocess, sys
+          base, candidate = map(pathlib.Path, sys.argv[1:3])
+          name = "ci-test-manifest.json"
+          review = json.loads(subprocess.check_output(["git", "show", f"{sys.argv[3]}:{name}"]))
+          updated = json.loads((candidate / name).read_text())
+          key = "test_artifacts"
+          old, new = review.pop(key), updated.pop(key)
+          assert review == updated and new[:len(old)] == old
+          added = new[len(old):]
+          assert {entry["path"] for entry in added} == {
+              "scripts/validation/tests/test_validate_governance_dependency_map.py",
+              "tests/test_architecture_object_coverage.py",
+              "tests/test_contract_surface_spine.py",
+              "tests/test_cross_repo_os_smoke.py",
+              "tests/test_real_work_and_simulation_boundaries.py",
+              "tests/test_runtime_reason_codes.py",
+          } and len(added) == 6
+          manifest = base / name
+          dated = json.loads(manifest.read_text())
+          existing = {entry["path"] for entry in dated[key]}
+          assert all((base / entry["path"]).is_file() and entry["path"] not in existing for entry in added)
+          dated[key].extend(added)
+          manifest.write_text(json.dumps(dated, ensure_ascii=False, indent=2) + "\n")
+          PY
+          test "$(git -C "$base" diff --name-only)" = ci-test-manifest.json
+          echo "ALBERT_SETUP baseline=$base_sha candidate=$(git rev-parse HEAD) baseline_overlay=ci-test-manifest.json"
+          sha256sum "$base/ci-test-manifest.json" "$candidate/ci-test-manifest.json"
+          printf '%s  %s\n' 6bf82a7b85f0ff6863e86e912fff54918303381413cb330217a46742e76d9a04 \
+            "$LAWFIRM_TAXONOMY_SALI_OWL" | sha256sum -c -
+          while read -r repo revision; do
+            target="$comparison/base/$repo"
+            git init -q "$target"
+            git -C "$target" fetch -q --no-tags --depth=1 "https://github.com/lowelltwong-alt/$repo.git" "$revision"
+            git -C "$target" checkout --quiet --detach FETCH_HEAD
+            test "$(git -C "$target" rev-parse HEAD)" = "$revision"
+            cp -a "$target" "$comparison/candidate/$repo"
+            test "$(git -C "$comparison/candidate/$repo" rev-parse HEAD)" = "$revision"
+            echo "ALBERT_SETUP $repo=$revision"
+          done <<'PINS'
+          LawFirm-os-orchestrator ba5289fb8c8ea935ae5968de0cc091c19ab5e356
+          LawFirm-os-exceptions-lake-runtime 1c81d5c5b177a224e63832e86707d0496b2a81c9
+          LawFirm-os-legal-knowledge-runtime ae00ae61c9b3e90681c7545d9e091b043ed8285c
+          LawFirm-os-skills-registry 3761de65dfcedc4d1b9e5f6d0a08e3d554f15ebc
+          LawFirm-os-intake d426efd715bc3e0bfdff5f28a1e3b93ba3777d96
+          PINS
+          # Prepare public inputs above; run tests with no external network or
+          # inherited credentials. Do not skip a failed check on either arm.
+          sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" \
+            env -i "PATH=$PATH" "HOME=$comparison/home" "LANG=C.UTF-8" \
+            "LAWFIRM_TAXONOMY_SALI_OWL=$LAWFIRM_TAXONOMY_SALI_OWL" LFOS_INTEGRATED_WORKSPACE=1 \
+            "$(command -v python)" - "$base" "$candidate" <<'PY'
+          import os, pathlib, socket, subprocess, sys
+          interfaces = {name for _, name in socket.if_nameindex()}
+          routes = pathlib.Path("/proc/net/route").read_text().splitlines()
+          caps = next(line.split()[1] for line in pathlib.Path("/proc/self/status").read_text().splitlines() if line.startswith("CapEff:"))
+          print(f"ALBERT_ISOLATION interfaces={sorted(interfaces)} IPv4_routes={routes[1:]} effective_caps={caps} euid={os.geteuid()}", flush=True)
+          if interfaces - {"lo"} or any(line.split() and line.split()[0] != "lo" for line in routes[1:]) or int(caps, 16) or os.geteuid() == 0:
+              raise SystemExit("Comparison did not enter the required offline, unprivileged namespace")
+          failed = []
+          for label, path in zip(("base", "candidate"), sys.argv[1:], strict=True):
+              for check in ("run_full_pytest", "validate_ai_front_door"):
+                  result = subprocess.run([sys.executable, "scripts/" + check + ".py"], cwd=path, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+                  print(f"ALBERT_GATE {label} {check} exit={result.returncode}", flush=True)
+                  for line in result.stdout.splitlines():
+                      if line.startswith(("FAILED ", "ERROR ", "- ")) or ("passed" in line and ("failed" in line or "skipped" in line or " in " in line)):
+                          print(line, flush=True)
+                  if result.returncode:
+                      print(result.stdout, flush=True)
+                      failed.append((label, check))
+          if failed:
+              raise SystemExit(1)
+          PY

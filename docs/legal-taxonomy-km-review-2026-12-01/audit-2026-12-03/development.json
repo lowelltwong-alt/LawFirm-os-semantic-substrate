@@ -1,0 +1,176 @@
+{
+  "purpose": "Source-checked development panel. Historical order scope. The list is partial case history.",
+  "documents": [
+    {
+      "id": "V80",
+      "caseId": "Viera",
+      "date": "2023-02-13",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf",
+      "facts": [
+        {
+          "issue": "appraiser-bias",
+          "action": "set-aside-award",
+          "outcome": "denied-without-prejudice",
+          "page": 16,
+          "excerpt": "request to set aside the appraisal award is DENIED without prejudice"
+        },
+        {
+          "issue": "appraiser-bias",
+          "action": "reopen-discovery",
+          "outcome": "granted",
+          "page": 16,
+          "excerpt": "request to reopen discovery is GRANTED"
+        }
+      ]
+    },
+    {
+      "id": "R114",
+      "caseId": "Rymer",
+      "date": "2023-06-20",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-1.pdf",
+      "facts": [
+        {
+          "issue": "roof-award",
+          "action": "clarify-award",
+          "outcome": "required",
+          "page": 1,
+          "excerpt": "The appraisal panel must clarify its award"
+        },
+        {
+          "issue": "roof-award",
+          "action": "cross-motions-for-summary-judgment",
+          "outcome": "denied",
+          "page": 1,
+          "excerpt": "summary judgment in either party’s favor is not warranted"
+        }
+      ]
+    },
+    {
+      "id": "R143",
+      "caseId": "Rymer",
+      "date": "2024-10-21",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_19-cv-01025/pdf/USCOURTS-mnd-0_19-cv-01025-2.pdf",
+      "facts": [
+        {
+          "issue": "roof-award",
+          "action": "confirm-award",
+          "outcome": "granted",
+          "page": 9,
+          "excerpt": "Plaintiff’s Motion to Confirm Arbitration Award [ECF No. 137] is GRANTED."
+        },
+        {
+          "issue": "roof-award",
+          "action": "dismiss-action",
+          "outcome": "with-prejudice",
+          "page": 9,
+          "excerpt": "The action is DISMISSED with prejudice."
+        }
+      ]
+    },
+    {
+      "id": "R3356",
+      "caseId": "Rymer",
+      "date": "2026-03-27",
+      "url": "https://ecf.ca8.uscourts.gov/opndir/26/03/243356P.pdf",
+      "facts": [
+        {
+          "issue": "roof-award",
+          "action": "review-judgment",
+          "outcome": "affirmed",
+          "page": 8,
+          "excerpt": "We accordingly affirm the judgment of the district court"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "D1",
+      "prompt": "Show an order actually setting aside an appraisal award for appraiser bias.",
+      "query": {
+        "issue": "appraiser-bias",
+        "action": "set-aside-award",
+        "outcome": "granted"
+      },
+      "expected": []
+    },
+    {
+      "id": "D2",
+      "prompt": "Was the bias challenge denied without prejudice?",
+      "query": {
+        "issue": "appraiser-bias",
+        "action": "set-aside-award",
+        "outcome": "denied-without-prejudice"
+      },
+      "expected": [
+        "V80"
+      ]
+    },
+    {
+      "id": "D3",
+      "prompt": "Find discovery reopened to investigate the appraiser.",
+      "query": {
+        "issue": "appraiser-bias",
+        "action": "reopen-discovery",
+        "outcome": "granted"
+      },
+      "expected": [
+        "V80"
+      ]
+    },
+    {
+      "id": "D4",
+      "prompt": "Which order required clarification of the roof award in 2023?",
+      "query": {
+        "issue": "roof-award",
+        "action": "clarify-award",
+        "outcome": "required",
+        "caseId": "Rymer",
+        "asOf": "2023-12-31"
+      },
+      "expected": [
+        "R114"
+      ]
+    },
+    {
+      "id": "D5",
+      "prompt": "Had the clarified award already been confirmed by the end of 2023?",
+      "query": {
+        "issue": "roof-award",
+        "action": "confirm-award",
+        "outcome": "granted",
+        "caseId": "Rymer",
+        "asOf": "2023-12-31"
+      },
+      "expected": []
+    },
+    {
+      "id": "D6",
+      "prompt": "Find the district court confirmation of the clarified roof award.",
+      "query": {
+        "issue": "roof-award",
+        "action": "confirm-award",
+        "outcome": "granted",
+        "caseId": "Rymer",
+        "asOf": "2024-10-21"
+      },
+      "expected": [
+        "R143"
+      ]
+    },
+    {
+      "id": "D7",
+      "prompt": "Which reviewed judgment had been affirmed by March 27, 2026?",
+      "query": {
+        "issue": "roof-award",
+        "action": "review-judgment",
+        "outcome": "affirmed",
+        "caseId": "Rymer",
+        "asOf": "2026-03-27"
+      },
+      "expected": [
+        "R3356"
+      ]
+    }
+  ]
+}

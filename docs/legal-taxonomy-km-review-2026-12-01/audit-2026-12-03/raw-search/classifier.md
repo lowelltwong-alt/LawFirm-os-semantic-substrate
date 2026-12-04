@@ -1,0 +1,9 @@
+# Testing an automatic labeler
+
+Albert could use a multi-label text classifier to suggest stable taxonomy IDs on individual passages. Pin the model, preprocessing, vocabulary and decision thresholds. Keep the source passage and the input version with every suggestion. Include an unknown option for missing or ambiguous evidence.
+
+In Viera the judge denied the request to set aside the award but granted limited discovery. Test whether the labeler connects each outcome to the right request. A document-wide “granted” tag would mislead a lawyer looking for successful vacatur. [Court order, p. 16](https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_20-cv-00495/pdf/USCOURTS-cod-1_20-cv-00495-0.pdf#page=16) · [Existing structured regressions](../replay.cjs)
+
+A locally hosted classifier such as a fixed encoder and one prediction head per facet can select several approved labels. OpenAI also offers a fixed-choice Decisions API. Constraining the output to the label list does not certify its legal meaning or calibrate a probability for a particular firm. [SetFit multi-label guide](https://huggingface.co/docs/setfit/en/how_to/multilabel) · [OpenAI Decisions](https://developers.openai.com/api/docs/guides/decisions)
+
+Start with public or fictional records. Hold out entire proceedings before training. Include grants, denials, partial grants, quoted requests, mixed orders, silence, a changed party and an amended order. Compare a simple rule and a frozen classifier on exactly the same passages. Measure precision, recall and abstention separately by facet and record every wrong-side and wrong-outcome result. Then compare whether adding the predicted labels improves retrieval on unseen cases. Confidential passages require an environment approved for that data. No model was trained or called for this proposal.

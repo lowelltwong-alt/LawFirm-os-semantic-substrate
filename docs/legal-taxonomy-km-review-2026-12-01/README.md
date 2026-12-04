@@ -8,13 +8,15 @@ Albert Taxonomy is a SALI-first reference for law-firm knowledge management. It 
 
 [License and attribution](LICENSE.md) · [Citation metadata](CITATION.cff)
 
-When a lawyer asks for a prior order, keywords alone can return the wrong side's brief or a ruling with the wrong outcome. This reference shows how a firm can describe the client, issue, motion and actual decision separately, then trace a result to its source.
+**Does it beat keyword search?** On 49 practice-inspired questions, reviewers found the first result usable on 13 for Albert and 12 for keyword. Albert gained two and lost one. On 35 questions neither first result earned a usable grade. The reviewers were AI models. We have yet to measure lawyer time saved. [Paired results and next test](audit-2026-12-03/raw-search/README.md#how-to-test-a-search-improvement)
 
-[Read the two-page director's guide](KM-directors-guide.pdf) | [See the test scorecard](kit/qa/km-review/README.md) | [Explore the fictional example](kit/reference/matter-proof-example.json)
+[December 1 printable overview](KM-directors-guide.pdf) | [See the test scorecard](kit/qa/km-review/README.md) | [Explore the fictional example](kit/reference/matter-proof-example.json)
+
+**Try one search in three minutes.** Could a lawyer cite an order as setting aside an appraisal award when the court only allowed more discovery? Trace the answer from the question to the court’s own words. [Worked example and December 3 audit](audit-2026-12-03/README.md)
 
 ## What this offers
 
-SALI's Legal Matter Specification Standard is a shared vocabulary for legal work. A firm can keep its own codes and record where their meaning matches, partly matches, or needs review against that vocabulary. [Browse all 10,487 named classes](upstream/lookup/README.md) in GitHub, or see [how to open the complete OWL and local vocabulary](ENDPOINTS.md#full-taxonomy-files). The [pinned release license](upstream/LICENSE) is included. The [SALI Alliance explains the standard](https://sali.org/explore-the-standard/).
+SALI's Legal Matter Specification Standard is a shared vocabulary for legal work. A firm can keep its own codes and record where their meaning matches, partly matches, or needs review against that vocabulary. [Browse all 10,487 class identifiers](upstream/lookup/README.md) in GitHub, or see [how to open the complete OWL and local vocabulary](ENDPOINTS.md#full-taxonomy-files). The [pinned release license](upstream/LICENSE) is included. The [SALI Alliance explains the standard](https://sali.org/explore-the-standard/).
 
 The example also contains a working local knowledge graph: linked records show which party the firm represented and which order supports a motion's outcome. It runs in local files; no blockchain or public ledger is needed. [Graph and citation checks](kit/qa/km-review/graph-ai-check.json).
 
