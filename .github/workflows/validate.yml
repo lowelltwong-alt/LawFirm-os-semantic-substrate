@@ -113,9 +113,13 @@ jobs:
             env -i "PATH=$PATH" "HOME=$comparison/home" "LANG=C.UTF-8" \
             "LAWFIRM_TAXONOMY_SALI_OWL=$LAWFIRM_TAXONOMY_SALI_OWL" LFOS_INTEGRATED_WORKSPACE=1 \
             "$(command -v python)" - "$base" "$candidate" <<'PY'
-          import pathlib, subprocess, sys
-          assert len(pathlib.Path("/proc/net/dev").read_text().splitlines()) == 3
-          assert len(pathlib.Path("/proc/net/route").read_text().splitlines()) == 1
+          import os, pathlib, socket, subprocess, sys
+          interfaces = {name for _, name in socket.if_nameindex()}
+          routes = pathlib.Path("/proc/net/route").read_text().splitlines()
+          caps = next(line.split()[1] for line in pathlib.Path("/proc/self/status").read_text().splitlines() if line.startswith("CapEff:"))
+          print(f"ALBERT_ISOLATION interfaces={sorted(interfaces)} IPv4_routes={routes[1:]} effective_caps={caps} euid={os.geteuid()}", flush=True)
+          if interfaces - {"lo"} or any(line.split() and line.split()[0] != "lo" for line in routes[1:]) or int(caps, 16) or os.geteuid() == 0:
+              raise SystemExit("Comparison did not enter the required offline, unprivileged namespace")
           failed = []
           for label, path in zip(("base", "candidate"), sys.argv[1:], strict=True):
               for check in ("run_full_pytest", "validate_ai_front_door"):
