@@ -8,7 +8,7 @@ Albert Taxonomy is a SALI-first reference for law-firm knowledge management. It 
 
 [License and attribution](LICENSE.md) · [Citation metadata](CITATION.cff)
 
-**Does it beat keyword search?** On 49 practice-inspired questions, reviewers found the first result usable on 13 for Albert and 12 for keyword. Albert gained two and lost one. On 35 questions neither first result earned a usable grade. The reviewers were AI models. We have yet to measure lawyer time saved. [Paired results and next test](audit-2026-12-03/raw-search/README.md#how-to-test-a-search-improvement)
+**Start with the [Albert reference vocabulary](kit/reference/practice-vocabulary.json), [SALI base vocabulary](upstream/lookup/README.md), and [hosted QA receipt](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/47383452660/job/145217400521).** Albert’s local reference file contains 22 concepts. The separate [proposed SALI alignment](kit/reference/sali-alignment.proposed.json) describes 10 possible mappings. The pinned SALI release has 10,487 named classes.
 
 [December 1 printable overview](KM-directors-guide.pdf) | [See the test scorecard](kit/qa/km-review/README.md) | [Explore the fictional example](kit/reference/matter-proof-example.json)
 
@@ -22,9 +22,13 @@ The example also contains a working local knowledge graph: linked records show w
 
 ## What the tests actually show
 
+**December 4 software validation.** The hosted offline comparison passed 221 tests for Albert and 217 on the dated baseline after registering six existing baseline tests in the isolated checkout. Both AI front-door checks passed. [Hosted QA receipt](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/47383452660/job/145217400521)
+
+**Historical search comparison.** Model reviewers found a usable first result in 13 of 49 queries for Albert and 12 for keyword search. All 300 synthetic search records had empty tags. This comparison leaves the value of taxonomy tags unmeasured. [Archived rankings and limits](audit-2026-12-03/raw-search/README.md#how-to-test-a-search-improvement)
+
 In a small public-opinion search exercise, a practice filter reduced displayed leads from **60 to 24** across 12 questions. Both approaches placed a useful opinion first on **7 of 8** answerable questions; both offered leads on **all 4** questions with no qualifying opinion in the test set. The filter did not eliminate the named misleading results. In one, *Monestime* appeared to answer a question about a damages cap on every count, but the court did not apply the cap to the nurse-related counts. [Official order, pp. 14-15](https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_21-cv-10403/pdf/USCOURTS-mad-1_21-cv-10403-1.pdf#page=14).
 
-A rehearsal of **26 fictional code assignments** left 12 mapped, seven partly mapped and seven needing review. The focused software suite passed **110 tests**; the wider repository run had **24 failures**, matching the recorded baseline. [Mapping results](kit/qa/km-review/portable-results.md) | [Test comparison](kit/qa/km-review/wrapper.json).
+A rehearsal of **26 fictional code assignments** left 12 mapped, seven partly mapped and seven needing review. The December 1 software logs remain available for historical comparison. [Mapping results](kit/qa/km-review/portable-results.md) · [December 1 test receipt](kit/qa/km-review/wrapper.json).
 
 ## How to use it
 

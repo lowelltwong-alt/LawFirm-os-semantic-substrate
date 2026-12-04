@@ -6,7 +6,7 @@
 
 ## A first answer for the KM director
 
-**Search value remains an open question.** In the 49-question development test, Albert gained two usable first results and lost one compared with keyword search. In a separate public-opinion trial, keyword plus passage search found a qualifying decision in the first three on 16/16 answerable questions, versus 15/16 for whole-document keyword search. Both offered leads on all eight empty queries. The readers were AI models. For a practical example, see the court order that granted discovery while denying the requested relief. [Paired comparisons and next test](audit-2026-12-03/raw-search/README.md#how-to-test-a-search-improvement) · [Worked order](audit-2026-12-03/README.md)
+**Start with the [Albert reference vocabulary](kit/reference/practice-vocabulary.json), [pinned SALI base](upstream/lookup/README.md), and [hosted QA receipt](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/47383452660/job/145217400521).** The December 4 software comparison passed 221 Albert tests and 217 tests on the dated baseline after six existing baseline tests were registered in the isolated checkout. Both AI front-door checks passed. The historical 49-question search trial supplied zero tagged records, so the benefit of taxonomy tags remains unmeasured. [Historical rankings](audit-2026-12-03/raw-search/README.md#how-to-test-a-search-improvement) · [Worked order](audit-2026-12-03/README.md)
 
 ### What we built and what we propose
 
@@ -66,6 +66,8 @@ Treat these as examples of where evidence may already live. Confirm the authorit
 | **SharePoint** | Where the firm already uses an approved SharePoint library for KM, consider publishing approved playbooks, mapping decisions, or a pilot worksheet there. Identify the owner and how version history and access work in that library. [Microsoft versioning guidance](https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/enable-and-configure-versioning-for-a-list-or-library) |
 
 A first trial can use a spreadsheet with a matter ID, source link and version, proposed tag, and observed test result. For the Shore Hotel example that means starting at the matter, locating the authorized order, and recording the passage proving the disposition. Treat product-to-product relationships and access as questions to test in the firm's approved environment. The public review uses fictional records and public decisions. [Search and integration evidence](kit/SEARCH_INTEROP.md) · [Saved access and citation tests](kit/qa/km-review/graph-ai-check.json)
+
+**Optional DeepJudge pilot.** DeepJudge could be where lawyers use a reviewed document-type label to search, with iManage supplying the source document and access permissions. Confirm with the firm’s administrator whether a suitable existing category, custom filter, or indexed field is available. Compare the current DeepJudge search for a served discovery response with the same search using the reviewed mapping. [DeepJudge product overview](https://www.deepjudge.ai/product) · [Discovery search exercise](#finding-discovery-documents-across-folders)
 
 ## Finding discovery documents across folders
 
