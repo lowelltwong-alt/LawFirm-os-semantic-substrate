@@ -4,6 +4,44 @@ Canonical machine name: `LawFirm-os-semantic-substrate`. Human label: Law Firm O
 
 Law Firm is the semantic-governance substrate and Innovation OS contract repository for this project.
 
+## In Plain Terms
+
+**When several AI systems work inside a law firm, they have to agree on what words mean and who is allowed to change the rules. This repository is that agreement, written so machines can check it.**
+
+An intake tool, a workflow engine, and a retrieval system will each invent their own idea of a "matter", a "citation", or an "approved skill" unless something stops them. Then their outputs cannot be compared, audited, or trusted together. This repository holds the shared definitions and the rules for changing them:
+
+- **Meaning.** An ontology and controlled vocabularies for legal work, with stable identifiers.
+- **Evidence.** Contracts for documents, text spans, citations, and traces, so every AI answer can point back to its source.
+- **Governance.** Who may change what, how a proposal becomes canon, and what an AI agent may do without a human.
+- **Runtime contracts.** More than 130 JSON Schemas and about 60 registries that the other repositories load and validate against.
+
+It contains no model calls, no client data, and no production system. It is a design-grade reference built on synthetic and public-data-style examples. See [EXAMPLE_USE_AND_LIMITATIONS.md](EXAMPLE_USE_AND_LIMITATIONS.md).
+
+To check the repository against its own rules, with Python 3.11 or newer:
+
+```bash
+git clone https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate.git
+cd LawFirm-os-semantic-substrate
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s scripts/validation/tests -p 'test_*.py'
+python scripts/check_repo_drift.py
+```
+
+## Where This Fits
+
+This is the hub of seven repositories that together sketch an operating system for a law firm that uses AI under supervision. The others pin to a specific commit of this one, so a contract cannot change underneath them unnoticed.
+
+| Repository | What it does |
+| --- | --- |
+| [LawFirm-os-semantic-substrate](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate) | The shared contracts: schemas, vocabularies, and governance rules the others pin to |
+| [LawFirm-os-intake](https://github.com/lowelltwong-alt/LawFirm-os-intake) | Reads a new case package and prepares a budget proposal for human review |
+| [LawFirm-os-orchestrator](https://github.com/lowelltwong-alt/LawFirm-os-orchestrator) | Runs gated AI workflows and writes an evidence packet for every run |
+| [LawFirm-os-legal-knowledge-runtime](https://github.com/lowelltwong-alt/LawFirm-os-legal-knowledge-runtime) | Checks documents before indexing and assembles context bundles with provenance |
+| [LawFirm-os-exceptions-lake-runtime](https://github.com/lowelltwong-alt/LawFirm-os-exceptions-lake-runtime) | Stores the moments a workflow fails or escalates, as evidence that can be trusted |
+| [LawFirm-os-skills-registry](https://github.com/lowelltwong-alt/LawFirm-os-skills-registry) | Screens agent skills for security problems before they can be installed |
+| [law-firm-digital-twin](https://github.com/lowelltwong-alt/law-firm-digital-twin) | Simulates a traditional firm and an AI-first firm on the same lawsuit, blind |
+
 It is the canonical home for machine-readable meaning, evidence structure, change policy, and governed operating contracts. It is not a production runtime, a system-of-record deployment, or the canonical store for embeddings, indexes, OCR model specifics, GraphRAG summaries, or answer caches.
 
 ## What Lives Here
