@@ -7,7 +7,7 @@ function read(name) {
   return fs.readFileSync(path.join(__dirname,name),"utf8");
 }
 const source = ["proof.js","graph.js","panel.js","ranking.js","independent.js","matrix.js","projection.js","evaluate.js"].map(read).join("\n");
-const run = Function(source + "\nconst result=evaluateAlbert(); return {results:result.rows,summary:summarize(result),checks:verifyAlbert(),graph:answerGraph(fixture(1).query,fixture(1).ledger,()=>true)};");
+const run = Function(source + "\nconst result=evaluateAlbert(); return {results:{rows:result.rows},summary:summarize(result),checks:verifyAlbert(),graph:answerGraph(fixture(1).query,fixture(1).ledger,()=>true)};");
 const output = run();
 for (const [name,value] of Object.entries(output)) {
   const expected = JSON.parse(read(name+".json"));
