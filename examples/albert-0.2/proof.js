@@ -51,26 +51,51 @@ function admissible(query, fact, sources, allow) {
       s.authority !== "operative" || !Object.hasOwn(outcomePairs, fact.outcome)) return false;
   return suggest(fact.quote)?.outcome === fact.outcome;
 }
+function effectiveChange(change, fact, query, sources, allow) {
+  const role = fact.type === "representation";
+  if (change.relation !== fact.id || !sameScope(change, fact) || !current(change,query) ||
+      change.effective < fact.effective || change.state !== "reviewed" ||
+      ![change.id,change.source,change.version,change.author,change.reviewer].every(nonempty) ||
+      change.author === change.reviewer ||
+      !(role ? ["withdrawn","superseded"] : ["vacated","superseded"]).includes(change.action)) return false;
+  const matches = sources.filter(s=>s.id === change.source && s.version === change.version);
+  const source = matches[0];
+  const actor = role ? fact.firm : "Court";
+  const sentence = actor + " " + change.action + " " + fact.id + " on " + fact.target +
+    " for " + fact.client + " in " + fact.proceeding + ".";
+  return matches.length === 1 && source.synthetic === true && source.kind === "change" &&
+    source.authority === "operative" && source.speaker === (role ? fact.firm : "court") &&
+    source.access === "allowed" && current(source,query) && sameScope(source,fact) &&
+    source.effective === change.effective && nonempty(source.text) &&
+    allow(source,query) === true && change.quote === sentence && exactClause(source,change);
+}
 function prove(query, ledger, allow = () => false) {
   const unknown = {status:"unverified", evidence:[]};
   if (!query || !day(query.asOf) || !day(query.knownBy) || !nonempty(query.user) ||
       !Object.hasOwn(outcomePairs,query.outcome) || !["defendant","plaintiff","respondent","petitioner"].includes(query.role) ||
       !Array.isArray(ledger?.facts) || !Array.isArray(ledger?.sources) || !Array.isArray(ledger?.changes)) return unknown;
+  if ([...ledger.sources,...ledger.facts,...ledger.changes].some(row=>!row || typeof row !== "object")) return unknown;
   const valid = ledger.facts.filter(f => admissible(query,f,ledger.sources,allow));
   if (new Set(valid.map(f=>f.id)).size !== valid.length) return unknown;
-  const active = valid.filter(f => !ledger.changes.some(change =>
-    change.relation === f.id && sameScope(change,f) && current(change,query) &&
-    change.state === "reviewed" && ["withdrawn","superseded","vacated"].includes(change.action)));
+  const applied = [];
+  const active = valid.filter(f => {
+    const changes = ledger.changes.filter(c=>effectiveChange(c,f,query,ledger.sources,allow));
+    applied.push(...changes);
+    return changes.length === 0;
+  });
+  if (new Set([...valid,...applied].map(row=>row.id)).size !== valid.length+applied.length) return unknown;
   const roles = active.filter(f=>f.type === "representation");
   const rulings = active.filter(f=>f.type === "ruling");
   if (!roles.length || !rulings.some(f=>f.outcome === query.outcome)) return unknown;
-  const relied = [...roles,...rulings].sort((a,b)=>a.id.localeCompare(b.id));
+  const relied = [...roles,...rulings,...applied].sort((a,b)=>a.id.localeCompare(b.id));
   for (const fact of relied) {
     const source = ledger.sources.find(s=>s.id === fact.source && s.version === fact.version);
     if (allow(source,query) !== true) return unknown;
   }
   if (rulings.some(f=>f.outcome !== query.outcome)) return {status:"conflict", evidence:[]};
-  return {status:"supported", evidence:relied.map(f=>({
+  const citation = f=>({
     relation:f.id, source:f.source, version:f.version, start:f.start, quote:f.quote
-  }))};
+  });
+  return {status:"supported", evidence:relied.filter(f=>!applied.includes(f)).map(citation),
+    history:applied.map(citation)};
 }

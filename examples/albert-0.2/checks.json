@@ -1,0 +1,282 @@
+{
+  "matrix": {
+    "role": 250,
+    "evidence": 250,
+    "authority": 200,
+    "time": 200,
+    "discovery": 200,
+    "access": 200
+  },
+  "independent": [
+    {
+      "name": "aligned representation and operative ruling",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "ruling alone",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "representation alone",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "source identity: different ID has the precise line",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "source identity: different revision has the precise line",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "source identity: ambiguous duplicate source revision",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "wrong span offset",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "speaker: counsel repeats controlled court wording",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "speaker: another firm repeats representation wording",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "co-client shares engagement",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "role and proceeding cannot be recombined",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "ruling in another proceeding",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "withdrawal limited to co-client or other proceeding",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "same-scope withdrawal is effective on its date",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "same-scope withdrawal is prospective",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "backdated withdrawal remains unknown before recording",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "fact was learned after cutoff",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "fact is known at later cutoff",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "fact was known but not yet effective",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "source was learned after cutoff",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "source is known at later cutoff",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "source was known but not yet effective",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "public stub does not transfer access",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "independent access callback denies the ruling",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "quote embedded in counsel's sentence",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "court order merely recites a prior ruling",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "controlled text alone cannot promote candidate",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "suggest only controlled whole-clause candidates",
+      "expected": "candidate/null",
+      "actual": "candidate/null",
+      "pass": true
+    },
+    {
+      "name": "accessible opposing ruling",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true
+    },
+    {
+      "name": "accessible opposing ruling in reverse order",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true
+    },
+    {
+      "name": "contradiction confined to different proceeding",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "contradiction learned after cutoff",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "contradiction arrives on new cutoff",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true
+    },
+    {
+      "name": "inaccessible opposing evidence does not disclose a conflict",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "opposing ruling alone cannot establish requested outcome",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true
+    },
+    {
+      "name": "court vacatur with exact provenance removes an opposing ruling",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "probe: bare reviewed action cannot erase independently reviewed opposing evidence",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true,
+      "probe": true
+    },
+    {
+      "name": "probe: withdrawal action does not apply to a court ruling",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true,
+      "probe": true
+    },
+    {
+      "name": "probe: opposing counsel cannot authenticate a court vacatur",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true,
+      "probe": true
+    },
+    {
+      "name": "probe: restricted vacatur cannot silently clear a visible conflict",
+      "expected": "conflict",
+      "actual": "conflict",
+      "pass": true,
+      "probe": true
+    },
+    {
+      "name": "probe: malformed register row fails closed without throwing",
+      "expected": "unverified",
+      "actual": "unverified",
+      "pass": true,
+      "probe": true
+    }
+  ],
+  "graph": {
+    "graphChecks": 150,
+    "mappingChecks": 195,
+    "fixtures": 15,
+    "graphDesigns": 10,
+    "mappingDesigns": 13
+  },
+  "projection": [
+    "one role and one ruling",
+    "revocation removes both nodes",
+    "deny without a policy",
+    "suggested fact is provisional",
+    "reject quoted or attributed ruling",
+    "no candidate promotion",
+    "earlier vacatur cannot erase conflict",
+    "sourced change retained",
+    "change in graph",
+    "duplicate change ID"
+  ]
+}

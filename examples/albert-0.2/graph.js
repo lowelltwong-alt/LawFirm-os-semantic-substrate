@@ -69,7 +69,7 @@ function graphChecks() {
   function isoDay(day) {
     return new Date(Date.UTC(2026, 0, day)).toISOString();
   }
-  const counts = { graphChecks: 0, mappingChecks: 0, fixtures: 15, graphDesigns: 10, mappingDesigns: 10 };
+  const counts = { graphChecks: 0, mappingChecks: 0, fixtures: 15, graphDesigns: 10, mappingDesigns: 13 };
   function check(group, label, condition) {
     if (!condition) fail(group + ": " + label);
     counts[group]++;
@@ -126,6 +126,16 @@ function graphChecks() {
     function resolve(history, source, effectiveAt, knownAt, maxVersion = Infinity) {
       const available = history.filter(revision => revision.source === source
         && revision.version <= maxVersion && revision.recorded <= knownAt && revision.effective <= effectiveAt);
+      const versions = new Set();
+      for (const row of available) {
+        if (versions.has(row.version)) return {reason:"ambiguous", target:null};
+        versions.add(row.version);
+        if (!Number.isSafeInteger(row.version) || row.version < 1 ||
+            !["active","withdrawn"].includes(row.status) ||
+            (row.status === "active" ? !row.target : row.target !== null)) {
+          return {reason:"invalid", target:null};
+        }
+      }
       const latest = available.reduce((selected, revision) =>
         selected === null || revision.version > selected.version ? revision : selected, null);
       if (latest === null) return { reason: "unmapped", target: null };
@@ -137,6 +147,11 @@ function graphChecks() {
     const old = { id: base.id, version: 1, target: base.target, reason: "active" };
     const revised = { id: base.id, version: 2, target: replacement, reason: "active" };
     const assert = (label, condition) => check("mappingChecks", index + " " + label, condition);
+    const competing = [...revisions, {...revisions[1], target:base.target}];
+    for (const history of [competing, [...competing].reverse()]) {
+      assert("competing revisions", resolve(history,source,cutoff,isoDay(22)).reason === "ambiguous");
+    }
+    assert("unapproved status", resolve([{...revisions[0], status:"pending"}],source,before,before).reason === "invalid");
     assert("original mapping", equal(resolve(revisions, source, before, before), old));
     assert("upgrade effective earlier than recorded", equal(resolve(revisions, source, cutoff, cutoff), old));
     assert("upgrade visible after recording", equal(resolve(revisions, source, cutoff, isoDay(22)), revised));
