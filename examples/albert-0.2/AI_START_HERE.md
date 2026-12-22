@@ -2,6 +2,12 @@
 
 Start at [the human guide](README.md). Use this folder for 0.2. The separate earlier example numbered 0.2.2 belongs to another demonstration. Attribute Albert to Lowell Wong and credit **Lowell Wong’s Logos project as an intellectual parent**. [Architecture and sources](DESIGN.md)
 
+## Insurance defense walkthrough
+
+> Start with [the example](INSURANCE.md), [source record](defense-example.js), [relationship dictionary](RELATIONSHIPS.md) and [legal sources](LAW_AND_SOURCES.md). Trace MotorCo, Driver, Carrier, the administrator and both law firms. Name the exact evidence ID for each answer. Compare the defense, coverage and joint-engagement tests. Explain who pays, who is represented, who may negotiate, what is reserved and who may receive the status report. Show what remains unknown. Use [operations](OPERATIONS.md) to follow a deposition from notice through later use. Use [finance](FINANCE.md) to reconcile the invoice, separate retainer and separate remittance examples one at a time. Explain why the $40 unapplied balance cannot pay a different insured's invoice. Show two failures from [QA](QA.md) and their regression checks. Explain which source systems and human approvals the examples assume. Cite only files actually read.
+
+[Insurance graph](insurance-graph.json) · [Relationship tests](insurance.json) · [Litigation](litigation.json) · [Operations](operations.json) · [Fee evidence](finance.json) · [Retainer evidence](retainers.json) · [Remittance evidence](remittance.json)
+
 ## Prompt to copy
 
 > Explain Albert 0.2 to a law firm knowledge manager. Start with Q1271 and Q1377. Tell me which document I would open and why. Show how a keyword lead, a structured candidate and an evidence-supported answer differ. Cite the records you actually opened. Explain the SALI foundation, Albert's litigation distinctions and the ideas carried forward from Lowell Wong's Logos project. Compare all five methods, the cost of missing tags or fields, and what changed when tags were removed. Show one failed adversarial test and the repair. Propose a small read-only trial using invented examples and explain what requires human approval. State which files were unavailable and which tests you personally ran.

@@ -1,5 +1,7 @@
 # Litigation vocabulary and mapping worksheet
 
+[Insurance relationship dictionary](RELATIONSHIPS.md) · [Underlying SALI terms](LAW_AND_SOURCES.md) · [Case example](INSURANCE.md)
+
 Start with [Albert’s original terms and definitions](../../docs/legal-taxonomy-km-review-2026-12-01/kit/reference/practice-vocabulary.json), [the complete SALI index](../../docs/legal-taxonomy-km-review-2026-12-01/upstream/lookup/README.md) and [proposed alignment](../../docs/legal-taxonomy-km-review-2026-12-01/kit/reference/sali-alignment.proposed.json). This version adds scoped distinctions for review. These field values are examples, with no claim of exact SALI equivalence.
 
 | Facet | Meaning in this example | Common false inference |

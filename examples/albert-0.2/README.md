@@ -4,6 +4,12 @@
 
 [Explore with an AI](AI_START_HERE.md) · [Vocabulary and roles](VOCABULARY.md) · [QA and blind comparison](QA.md) · [Browse four worked examples](examples.json)
 
+## Who is the client when the carrier pays?
+
+[Follow a trucking defense](INSURANCE.md) from appointment to settlement review. Compare two firms, an employee and a disputed additional insured. Then [trace the bill and retainer](FINANCE.md). See how $40 of unapplied carrier cash can coexist with a $40 open invoice.
+
+[84 candidate relationships](RELATIONSHIPS.md) · [17 litigation stages and 25 firm functions](OPERATIONS.md) · [Legal sources and SALI anchors](LAW_AND_SOURCES.md) · [340 additional synthetic checks](QA.md)
+
 ## Start with a real search problem
 
 Imagine asking for orders granting a motion to exclude fire origin testimony. The first order denied it. On renewal the court granted it. A keyword search ranked the denial first. Matching the party, issue, requested result, document type and party's role **within the same ruling** selected the grant. See Q1271 in the [synthetic examples](examples.json).

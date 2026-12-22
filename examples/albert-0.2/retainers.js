@@ -8,6 +8,25 @@ function exampleAdvance(method="card",kind="advanceFees") {
     route:kind==="availability"?"operating":"trust",thirdPartyReview:"approved",
     availabilityDisclosure:kind==="availability",processorDebits:"operating"};
   const events=[];
+  // Synthetic independent corroboration, authored separately from the event stream.
+  const authorities=[];
+  function witness(action,reference,cents) {
+    authorities.push({...terms,action,reference,cents,review:"reviewed",revoked:false});
+  }
+  witness("earned","Inv1",125000);
+  witness("transfer","Release1",125000);
+  witness("dispute","Dispute1",50000);
+  witness("refund","Release2",325000);
+  witness("expense","Receipt",300);
+  witness("refund","Release3",1);
+  witness("earned","SmallInvoice",100);
+  witness("transfer","Ok",100);
+  witness("expense","CostVoucher",100);
+  witness("earned","Inv",400);
+  witness("expense","V",400);
+  witness("dispute","Case",400);
+  witness("refund","Ok",400);
+  if (method==="check" && kind==="replenishingAdvance") witness("returned","R",1000);
   // Fixture writer only. Production would require separate, authenticated records and adjudication.
   const register=new Map([[terms.agreement,JSON.stringify(terms)]]);
   function record(id,action,cents,options={}) {
@@ -16,7 +35,7 @@ function exampleAdvance(method="card",kind="advanceFees") {
     register.set(row.source,JSON.stringify(row));
     return row;
   }
-  return {terms,events,record,register};
+  return {terms,events,record,register,authorities};
 }
 function reconcileLot(lot,allow) {
   const review=reason=>({status:"review",reason});
@@ -39,6 +58,8 @@ function reconcileLot(lot,allow) {
   if (card && t.processorDebits!=="operating") return review("processor-risk");
   let authorized=0,captured=0,received=0,cleared=0,earned=0,transferred=0,expenses=0;
   let refunded=0,disputed=0,fees=0,returned=0,sequence=0;
+  if (!Array.isArray(lot.authorities)) return review("missing-register");
+  const relied=[];
   let receipt=null;
   const ids=new Set(),sources=new Set(),references=new Set();
   const fields={authorized:[],captured:[],received:[],cleared:[],processorFee:["debitAccount"],
@@ -58,6 +79,14 @@ function reconcileLot(lot,allow) {
       const token=name+"-"+e[name];
       if (references.has(token)) return review("duplicate-reference");
       references.add(token);
+    }
+    if (["refund","transfer","dispute","expense","earned","returned"].includes(e.action)) {
+      const reference=e.approval??e.objection??e.voucher??e.invoice??e.reverses;
+      const proofs=lot.authorities.filter(a=>a && a.action===e.action && a.reference===reference &&
+        keys.every(k=>a[k]===t[k]));
+      if (proofs.length!==1 || proofs[0].revoked!==false || proofs[0].review!=="reviewed" ||
+          proofs[0].cents!==e.cents || allow(proofs[0])!==true) return review("missing-authority");
+      relied.push(proofs[0]);
     }
     ids.add(e.id);
     sources.add(e.source);
@@ -108,7 +137,7 @@ function reconcileLot(lot,allow) {
       default: return review("unknown-event");
     }
   }
-  if (allow(t)!==true || lot.events.some(e=>allow(e)!==true)) return review("unavailable");
+  if (relied.some(a=>allow(a)!==true) || allow(t)!==true || lot.events.some(e=>allow(e)!==true)) return review("unavailable");
   if (returned && card) return review("chargeback-reconcile-both-accounts");
   return {status:"illustrative",authorized,captured,received,cleared,earned,transferred,expenses,disputed,
     refunded,fees,returned,held:availability?0:cleared-transferred-expenses-refunded-returned,
@@ -140,10 +169,10 @@ function fundsChecks() {
     test(method+" disputed balance retained",result.held===50000 && result.transferred===125000);
     examples[method]={terms:x.terms,result};
     x.record("U2","refund",1,{...destination,recipient:"MotorCo",approval:"Release3"});
-    test(method+" no use of disputed cents",run(x).status==="review");
+    test(method+" no use of disputed cents",run(x).reason==="refund");
   }
   for (const [label,action] of Object.entries({
-    "chargeback after transfer":x=>{x.record("I","earned",100,{invoice:"Inv"});x.record("T","transfer",100,{approval:"Ok"});x.record("Z","chargeback",1000,{debitAccount:"operating",reverses:"C"});},
+    "chargeback after transfer":x=>{x.record("I","earned",100,{invoice:"SmallInvoice"});x.record("T","transfer",100,{approval:"Ok"});x.record("Z","chargeback",1000,{debitAccount:"operating",reverses:"C"});},
     "processor targets trust":x=>x.terms.processorDebits="trust",
     "gross amount reduced by processor":x=>x.events[2].cents=970,
     "wrong refund payee":x=>x.record("R","refund",1000,{recipient:"Parent",approval:"Ok"}),
@@ -152,13 +181,13 @@ function fundsChecks() {
     "unknown source lot":x=>x.events[2].lot="Lot2",
     "duplicate receipt":x=>x.record("B","cleared",1000),
     "unearned draw":x=>x.record("T","transfer",100,{approval:"Ok"}),
-    "cost payment from fee advance":x=>x.record("E","expense",100,{voucher:"V"}),
+    "cost payment from fee advance":x=>x.record("E","expense",100,{voucher:"CostVoucher"}),
     "carrier pays claimant directly":x=>x.record("S","settlement",1000)
   })) {
     const x=exampleAdvance();
     x.record("A","authorized",1000);x.record("C","captured",1000);x.record("B","cleared",1000);
     action(x);
-    test(label,run(x).status==="review");
+    test(label,run(x).status==="review" && run(x).reason!=="missing-authority");
   }
   for (const kind of ["availability","advanceCosts","replenishingAdvance","flatFee","retainer"]) {
     const x=exampleAdvance("check",kind);
@@ -211,6 +240,17 @@ function fundsChecks() {
   card.record("A","authorized",1000);card.record("C","captured",1000);
   card.record("F","processorFee",50000,{debitAccount:"operating"});
   test("fee exceeds capture",run(card).reason==="fee-routing");
+  for (const [key,action,options] of [["unrecorded refund","refund",{...refund,approval:"Nonexistent"}],
+      ["unknown dispute","dispute",{objection:"OtherLot"}],["unreviewed invoice","earned",{invoice:"Ghost"}]]) {
+    const x=exampleAdvance();
+    x.record("A","authorized",1000);x.record("C","captured",1000);x.record("B","cleared",1000);
+    x.record("X",action,400,options);
+    test(key,run(x).reason==="missing-authority");
+  }
+  const returned=exampleAdvance("ACH");
+  returned.record("R","received",1000);returned.record("B","cleared",1000);
+  returned.record("X","returned",1000,{debitAccount:"trust",reverses:"R"});
+  test("bank return without independent entry",run(returned).reason==="missing-authority");
   const lot=exampleAdvance("wire");
   lot.record("wire-in","received",5000);
   lot.record("clearing","cleared",5000);
@@ -222,6 +262,10 @@ function fundsChecks() {
   test("lot payer is not automatically owner",tripEvidence({...asks[1],from:"Parent"},ex.book,()=>true).status==="unknown");
   test("no inference across lots",tripEvidence({...asks[0],to:"Lot2"},ex.book,()=>true).status==="unknown");
   test("lot roles confirmed separately",reviewLot(lot,ex,()=>true).status==="illustrative");
+  const changed=exampleAdvance();
+  changed.terms.instrument="OtherInstrument";
+  changed.register.set(changed.terms.agreement,JSON.stringify(changed.terms));
+  test("instrument outside approved fixture",reviewLot(changed,ex,()=>true).status==="review");
   const row=ex.book.rows.find(r=>r.id==="refund-direction");
   row.state="disputed";
   ex.book.sources.find(s=>s.id===row.source).text=tripLine(row);
@@ -238,6 +282,7 @@ function reviewLot(lot,example,allow) {
   const q={...example.query,tenant:t.tenant,firm:t.firm,matter:t.matter,engagement:t.engagement,
     proceeding:t.proceeding,issue:t.issue,claim:t.claim,policy:t.policy,
     purpose:"Finance",jurisdiction:t.jurisdiction,item:t.lot};
+  if (t.agreement!=="Agreement-v1" || t.instrument!=="Instrument1") return stop;
   const queries=[[t.payer,"fundedLot",t.lot],[t.owner,"ownsBalance",t.lot],
     [t.refundRecipient,"refundRecipient",t.lot],[t.lot,"heldFor",t.client]];
   const verified=()=>queries.every(([from,predicate,to])=>

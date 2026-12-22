@@ -32,7 +32,9 @@
         "engagement": "Company-defense",
         "principal": "Carrier",
         "cents": 8000,
-        "source": "Split-A"
+        "source": "Split-A",
+        "review": "reviewed",
+        "revoked": false
       },
       {
         "tenant": "Demo",
@@ -46,7 +48,9 @@
         "engagement": "Driver-defense",
         "principal": "SecondInsurer",
         "cents": 4000,
-        "source": "Split-B"
+        "source": "Split-B",
+        "review": "reviewed",
+        "revoked": false
       }
     ],
     "receipts": [
@@ -62,7 +66,10 @@
         "destination": "Defense",
         "kind": "earnedInvoice",
         "cents": 10000,
-        "source": "Advice1"
+        "source": "Advice1",
+        "bankTrace": "Trace-0",
+        "review": "reviewed",
+        "revoked": false
       },
       {
         "tenant": "Demo",
@@ -76,7 +83,10 @@
         "destination": "MotorCo",
         "kind": "insuredReimbursement",
         "cents": 4000,
-        "source": "Advice2"
+        "source": "Advice2",
+        "bankTrace": "Trace-1",
+        "review": "reviewed",
+        "revoked": false
       },
       {
         "tenant": "Demo",
@@ -90,7 +100,10 @@
         "destination": "Defense",
         "kind": "clientAdvance",
         "cents": 100000,
-        "source": "Advice3"
+        "source": "Advice3",
+        "bankTrace": "Trace-2",
+        "review": "reviewed",
+        "revoked": false
       }
     ],
     "mandates": [
@@ -103,7 +116,9 @@
         "agent": "TPA",
         "principal": "Carrier",
         "transaction": "Bank1",
-        "source": "Instruction"
+        "source": "Instruction",
+        "review": "reviewed",
+        "revoked": false
       }
     ],
     "applications": [
@@ -120,9 +135,42 @@
         "principal": "Carrier",
         "cents": 6000,
         "source": "Direction1",
-        "transaction": "Bank1"
+        "allocationId": "A1",
+        "transaction": "Bank1",
+        "review": "reviewed",
+        "revoked": false
       }
-    ]
+    ],
+    "register": {
+      "Split-A": {
+        "kind": "bills",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"invoice\":\"Company\",\"client\":\"MotorCo\",\"policy\":\"Primary\",\"engagement\":\"Company-defense\",\"principal\":\"Carrier\",\"cents\":8000,\"source\":\"Split-A\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Split-B": {
+        "kind": "bills",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"invoice\":\"Individual\",\"client\":\"Driver\",\"policy\":\"Other\",\"engagement\":\"Driver-defense\",\"principal\":\"SecondInsurer\",\"cents\":4000,\"source\":\"Split-B\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Advice1": {
+        "kind": "receipts",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"transaction\":\"Bank1\",\"remitter\":\"TPA\",\"principal\":\"Carrier\",\"destination\":\"Defense\",\"kind\":\"earnedInvoice\",\"cents\":10000,\"source\":\"Advice1\",\"bankTrace\":\"Trace-0\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Advice2": {
+        "kind": "receipts",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"transaction\":\"Bank2\",\"remitter\":\"Carrier\",\"principal\":\"Carrier\",\"destination\":\"MotorCo\",\"kind\":\"insuredReimbursement\",\"cents\":4000,\"source\":\"Advice2\",\"bankTrace\":\"Trace-1\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Advice3": {
+        "kind": "receipts",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"transaction\":\"Bank3\",\"remitter\":\"Carrier\",\"principal\":\"Carrier\",\"destination\":\"Defense\",\"kind\":\"clientAdvance\",\"cents\":100000,\"source\":\"Advice3\",\"bankTrace\":\"Trace-2\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Instruction": {
+        "kind": "mandates",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"agent\":\"TPA\",\"principal\":\"Carrier\",\"transaction\":\"Bank1\",\"source\":\"Instruction\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Direction1": {
+        "kind": "applications",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"invoice\":\"Company\",\"client\":\"MotorCo\",\"policy\":\"Primary\",\"engagement\":\"Company-defense\",\"principal\":\"Carrier\",\"cents\":6000,\"source\":\"Direction1\",\"allocationId\":\"A1\",\"transaction\":\"Bank1\",\"review\":\"reviewed\",\"revoked\":false}"
+      }
+    }
   },
   "report": {
     "status": "illustrative",
@@ -142,6 +190,10 @@
     "do not double count reimbursement",
     "separate advance",
     "idempotent import",
+    "disputed direction",
+    "revoked mandate",
+    "relabeled bank trace",
+    "relabeled direction",
     "conflicting import",
     "wrong policy",
     "wrong insured",
@@ -157,6 +209,10 @@
     "settlement proceeds",
     "wrong destination",
     "overdraw",
+    "unauthenticated applications",
+    "unauthenticated receipts",
+    "unauthenticated mandates",
+    "unauthenticated bills",
     "restricted direction",
     "June service",
     "July service late entry",

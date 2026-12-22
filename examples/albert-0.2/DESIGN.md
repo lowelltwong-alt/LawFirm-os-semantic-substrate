@@ -33,3 +33,11 @@ Reuse SALI LMSS identifiers when reviewed definitions fit. Keep the firm's code,
 ### Decision record
 
 Route: retrieval and access reference example. Owner: Lowell Wong. Next reviewers: practice counsel, KM and access owner. Status: separate candidate branch. Escalate before any production integration or promotion. The prior edition supplies reference material. No canonical identifier changes are proposed. For rollback, use the previous edition and retain this branch for audit. This file is the lessons handoff for DAD. The build used direct project sources and synthetic data. DAD delivery is pending.
+
+## Lessons from insurance defense
+
+A single client field loses the difference between engagement, coverage, payment and economic responsibility. A single payment field loses the difference between a remitter, principal, owner and authorized recipient. Keep the evidence on each relationship, with its dates and purpose. Link reviewed events by scoped identity. Expose only a permission-checked projection.
+
+A controlled label alone cannot establish evidence. The red team changed payment and approval identifiers without changing amounts. Independent references and stable transaction identities caught cases where arithmetic still reconciled. Treat the demonstration registers as synthetic inputs. Authentication, atomic updates, immutable source ownership, policy review, segregation of duties and access enforcement belong outside this example.
+
+[Read the case](INSURANCE.md) · [Review the failures](QA.md) · [Inspect the replay](insurance-review.js)

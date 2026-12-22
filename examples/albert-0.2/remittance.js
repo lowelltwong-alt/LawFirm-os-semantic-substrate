@@ -13,8 +13,22 @@ function remittanceExample() {
     {...scope,transaction:"Bank3",remitter:"Carrier",principal:"Carrier",destination:"Defense",
       kind:"clientAdvance",cents:100000,source:"Advice3"}];
   const mandates=[{...scope,agent:"TPA",principal:"Carrier",transaction:"Bank1",source:"Instruction"}];
-  const applications=[{...bills[0],cents:6000,transaction:"Bank1",source:"Direction1"}];
-  return {scope,total:12000,bills,receipts,mandates,applications};
+  const applications=[{...bills[0],allocationId:"A1",cents:6000,transaction:"Bank1",source:"Direction1"}];
+  receipts.forEach((r,i)=>r.bankTrace="Trace-"+i);
+  for (const r of [...receipts,...bills,...mandates,...applications]) {
+    r.review="reviewed";
+    r.revoked=false;
+  }
+  const batch={scope,total:12000,bills,receipts,mandates,applications};
+  return {...batch,register:remittanceRegister(batch)};
+}
+// Fixture authoring only. The caller must independently control the register.
+function remittanceRegister(batch) {
+  const records={};
+  for (const kind of ["bills","receipts","mandates","applications"]) {
+    for (const r of batch[kind]) records[r.source]={kind,snapshot:JSON.stringify(r)};
+  }
+  return records;
 }
 function applyRemittance(batch,allow) {
   const stop={status:"review"};
@@ -24,6 +38,14 @@ function applyRemittance(batch,allow) {
   if (!scope || scope.currency!=="USD" || !valid(total) || typeof allow!=="function" ||
       ![bills,receipts,mandates,applications].every(Array.isArray)) return stop;
   const all=[...bills,...receipts,...mandates,...applications];
+  for (const kind of ["bills","receipts","mandates","applications"]) {
+    for (const row of batch[kind]) {
+      const ref=batch.register?.[row?.source];
+      if (!row || row.review!=="reviewed" || row.revoked!==false ||
+          ref?.kind!==kind || ref.snapshot!==JSON.stringify(row)) return stop;
+    }
+  }
+  const traces=new Set(),allocations=new Set();
   const visible=()=>all.every(r=>r && fields.every(k=>tripId(scope[k])&&r[k]===scope[k]) &&
     tripId(r.source) && allow(r)===true);
   if (!visible()) return stop;
@@ -46,7 +68,8 @@ function applyRemittance(batch,allow) {
       if (JSON.stringify(seen.get(r.transaction))!==JSON.stringify(r)) return stop;
       continue;
     }
-    if (sources.has(r.source)) return stop;
+    if (!tripId(r.bankTrace) || traces.has(r.bankTrace) || sources.has(r.source)) return stop;
+    traces.add(r.bankTrace);
     sources.add(r.source);
     seen.set(r.transaction,r);
     if (r.remitter!==r.principal && mandates.filter(m=>m.agent===r.remitter &&
@@ -60,6 +83,8 @@ function applyRemittance(batch,allow) {
     else return stop;
   }
   for (const a of applications) {
+    if (!tripId(a.allocationId) || allocations.has(a.allocationId)) return stop;
+    allocations.add(a.allocationId);
     const r=seen.get(a.transaction);
     if (!valid(a.cents) || !cash.has(a.transaction) || r.principal!==a.principal ||
         !bills.some(b=>keys.every(k=>b[k]===a[k])) ||
@@ -85,6 +110,16 @@ function cashChecks() {
   replay.receipts.push({...replay.receipts[0]});
   check("idempotent import",JSON.stringify(run(replay))===JSON.stringify(report));
   for (const [name,change] of Object.entries({
+    "disputed direction":x=>x.applications[0].review="disputed",
+    "revoked mandate":x=>x.mandates[0].revoked=true,
+    "relabeled bank trace":x=>{
+      x.receipts.push({...x.receipts[0],transaction:"Copy",source:"NewAdvice"});
+      x.mandates.push({...x.mandates[0],transaction:"Copy",source:"NewMandate"});
+    },
+    "relabeled direction":x=>{
+      x.applications[0].cents=3000;
+      x.applications.push({...x.applications[0],source:"NewDirection"});
+    },
     "conflicting import":x=>x.receipts.push({...x.receipts[0],cents:9000}),
     "wrong policy":x=>x.applications[0].policy="Other",
     "wrong insured":x=>x.applications[0].client="Driver",
@@ -101,8 +136,13 @@ function cashChecks() {
     "wrong destination":x=>x.receipts[0].destination="Carrier",
     "overdraw":x=>x.applications[0].cents=8001
   })) {
-    const x=remittanceExample(); change(x);
+    const x=remittanceExample(); change(x); x.register=remittanceRegister(x);
     check(name,run(x).status==="review");
+  }
+  for (const kind of ["applications","receipts","mandates","bills"]) {
+    const x=remittanceExample();
+    x[kind][0].source="Invented";
+    check("unauthenticated "+kind,run(x).status==="review");
   }
   check("restricted direction",applyRemittance(example,r=>r.source!=="Direction1").status==="review");
   // Two dated schedules for the same synthetic assignment. No fallback when evidence is late.

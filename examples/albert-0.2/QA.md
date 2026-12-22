@@ -2,6 +2,30 @@
 
 The [panel](panel.js) was [frozen](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/commit/b89e915d94687b0d3e15431a4b37a065c9fade83) by a separate agent. The ranking developer received the interface only. [The five methods were locked](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/commit/e90627dc4cb930652c8a3a63fdb9db855a5eaf13) before the evaluator opened the panel. The custodian independently recounted results. Future runs on these public keys are regressions. Use unseen families to measure future improvements.
 
+## Insurance defense and firm operations
+
+**340 additional synthetic checks** replay separately from the search comparison. These are assertions, including repeated variations, rather than 340 different matters or lawyer judgments. No new rankings were measured.
+
+| Count | Receipt | What was exercised |
+|---:|---|---|
+| 51 | [Evidence checks](insurance.json) | Role scope, settlement review, controlled assertion content, dated graphs, revocation, linkage to litigation proof |
+| 20 | [Independent challenge set](independent-insurance.js) | A different agent specified adversarial cases for the relationship API. Its limitation notes describe that interface at test design time. |
+| 50 | [Litigation](litigation.json) | Exact event evidence, including holds, deposition records, judgments and appeal |
+| 50 + 12 | [Operations](operations.json) | Paired evidence lookups across 25 functions and additional relationship and access checks |
+| 48 | [Finance](finance.json) | Time, adjustments, role separation, split receipts, reversals and credit |
+| 68 | [Retainers](retainers.json) | Card, check, ACH and wire examples, classification, custody, disputes and refund controls |
+| 41 | [Remittance](remittance.json) | Split invoices, delegation, duplicate imports, rates and interparty transfers |
+
+### What broke and what changed
+
+* **A carrier relationship could appear in the wrong context.** Added exact policy, item and issue checks and separated graph identifiers by engagement and snapshot. A positive representation requires its own source.
+* **A correctly named payee could be attached to the wrong refund.** A separate reviewer demonstrated a mismatched instrument and unrelated receipt. Require a matching destination, account and original receipt plus a scoped approval. Test reuse of the same invoice, voucher and objection.
+* **A valid-looking reference could point nowhere.** Retest found missing refund approvals and unsupported return entries. The lot now checks a separate fixture authority list. Missing or disputed support stops review calculations.
+* **An administrator's revoked instruction could apply cash, and renamed imports could duplicate it.** Check record status, a separate source snapshot, bank trace and allocation identity. Replay the original receipt, a conflicting copy and a relabeled copy.
+* **Same-day reversals could be ordered by arbitrary names.** Use recorded sequence and reject overpayment at each step. Keep a remaining reduction separate from a write-off.
+
+A separate agent reproduced the initial retainer repairs, then found the second set of authority and remittance gaps. The primary implementer added those regressions. Replay tests the fixtures with known answers. Authenticated evidence, durable idempotency across batches, privilege, conflicts, ethics, actual billing policies and lawyer usefulness remain unverified. Require independent legal, finance and access review before operational use.
+
 ## 400 synthetic questions
 
 Twenty litigation families × ten fact patterns × two questions. Each fact pattern has five documents. Florida, Georgia, Texas, Illinois and Ohio are context labels, with no jurisdiction-specific procedural validation. Of 1,400 facts, 342 lack one field by design. The 400 queries have 80 empty keys, 260 single-document keys and 60 two-document keys. The author supplied the structured request and keyed documents. The answers were model-authored. No firm data or attorney grading was involved.
@@ -33,6 +57,6 @@ Removing the two tags changed two hybrid top-five lists, zero first hits and zer
 
 ## Reproduce
 
-From this directory with modern Node.js run `node replay.cjs`. The script loads the local modules, regenerates all rows, and compares the four saved JSON receipts. No package installation or network service is required. The implementation and checks ran in hosted V8. The [first GitHub native run](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/51071427916/job/157692720636) matched all four receipts, with 221 candidate and 217 dated baseline pytest passes and one warning each. Both AI entry checks passed. The separate repository drift check failed on two top-level JSON arrays. We wrapped both in a rows object and updated the replay. Verify the latest branch run for the final result. Earlier edition CI results belong to their own commits.
+From this directory with modern Node.js run `node replay.cjs`. The script loads the local modules, regenerates all rows, and compares eleven saved JSON receipts. No package installation or network service is required. The implementation and checks ran in hosted V8. The [first GitHub native run](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/51071427916/job/157692720636) matched all four receipts, with 221 candidate and 217 dated baseline pytest passes and one warning each. Both AI entry checks passed. The separate repository drift check failed on two top-level JSON arrays. We wrapped both in a rows object and updated the replay. Verify the latest branch run for the final result. Earlier edition CI results belong to their own commits.
 
 For the next blind trial, hold out new case families and writers, include unrelated high-overlap documents, missing roles, appealed decisions and access restrictions. Freeze an equally tuned keyword abstention comparator. Record first usable passage, missed matches, review time and exposure violations. Have practice counsel grade unseen results before deployment.
