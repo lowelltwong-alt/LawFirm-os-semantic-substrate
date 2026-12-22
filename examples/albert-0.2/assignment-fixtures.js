@@ -114,5 +114,9 @@ function assignmentFixture(variant="A") {
       "2026-07-01","2027-01-01",45,{recorded:variant==="late"?"2026-07-06":"2026-07-01",
       review:variant==="unapproved"?"proposed":"reviewed",replaces:variant==="overlap"?null:"Road2"});
   }
+  for (const f of facts) {
+    if (["delegation","instruction","instructionRequest","objective"].includes(f.id)) f.occurrence="InitialRequest";
+  }
+  if (variant==="mixedInstruction") facts.find(f=>f.id==="delegation").occurrence="DifferentRequest";
   return {variant,request,book:{parties,rows,sources},facts};
 }

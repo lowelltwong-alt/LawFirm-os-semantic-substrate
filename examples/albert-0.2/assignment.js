@@ -12,11 +12,12 @@ function assignmentOrdered(x) {
 function assignmentExhibits(variant,hash) {
   const x=assignmentFixture(variant);
   x.exhibits=[];
+  const page=x.facts.filter(f=>["order","otherOrder"].includes(f.id)).map(f=>assignmentString(f));
   for (const f of x.facts) {
     const source="Exhibit-"+f.id;
     const quote=assignmentString(f);
     const header=source+" / "+f.revision+"\n";
-    const text=header+quote+"\n";
+    const text=header+quote+"\n"+(f.id==="order"?page[1]+"\n":"");
     const sha256=hash(text);
     x.exhibits.push({id:source,revision:f.revision,text,sha256});
     f.span={source,sha256,start:header.length,end:header.length+quote.length};
@@ -51,7 +52,9 @@ function assignmentOnce(input,authority,context,hash,allow) {
     if (!required.every(access)) return closed();
     const x=JSON.parse(JSON.stringify(input));
     if (x.variant!==authority.variant || !Array.isArray(x.exhibits) || !Array.isArray(x.facts)) return closed();
-    const visible=f=>f.recorded<=q.knownBy && (f.id!=="lead" || access(f));
+    const showLead=x.facts.some(f=>f.id==="lead") && x.exhibits.some(e=>e.id==="Exhibit-lead") &&
+      access(trusted.facts.find(f=>f.id==="lead"));
+    const visible=f=>f.recorded<=q.knownBy && (f.id!=="lead" || showLead);
     const filter=y=>{
       const facts=y.facts.filter(visible);
       const ids=new Set(facts.map(f=>f.span.source));
@@ -62,6 +65,7 @@ function assignmentOnce(input,authority,context,hash,allow) {
     const view=filter(x),reference=filter(trusted);
     const ids=new Set(view.facts.map(f=>f.id));
     if (required.some(f=>!ids.has(f.id) || !view.exhibits.some(e=>e.id===f.span.source))) return closed();
+    if (reference.book.sources.some(s=>!view.book.sources.some(r=>r.id===s.id))) return closed();
     if (ids.size!==view.facts.length) return stop("duplicate-occurrence");
     for (const f of view.facts) {
       const {span,...claim}=f;
@@ -93,7 +97,7 @@ function assignmentOnce(input,authority,context,hash,allow) {
       for (const id of [...f.support,f.qualifies,f.objectsTo].filter(Boolean)) {
         const parent=get(id);
         if (!parent || !same(f,parent) ||
-            (f.kind!=="instruction" && f.occurrence!==parent.occurrence)) return stop("mixed-occurrence");
+            f.occurrence!==parent.occurrence) return stop("mixed-occurrence");
         if (!live.has(id)) invalid.add(f.id);
       }
       if (f.kind==="quotation" && (get(f.origin)?.speaker!==f.speaker || get(f.origin)?.object!==f.object))
@@ -129,13 +133,14 @@ function assignmentOnce(input,authority,context,hash,allow) {
       s=>allow(s.id,q)===true).status;
     const unresolved={driverClient:ask(q.firm,"represents","Driver"),settlement:ask("Admin","maySettle","Alder"),
       privilege:ask(q.firm,"privilegeReview","Meridian"),retention:ask("Meridian","retains",q.firm)};
+    const escalate=reason=>stop(reason,{observations,approvalNeeded:["practice counsel","conflicts and access","finance"]});
     if (roleResults.tender) return stop("expanded-scope",{observations,reopen:["client identity","conflicts","opening",
       "coverage and instructions","evidence and access","chronology assumptions","budget and approval"]});
-    if (roleResults.counter) return stop("competing-instructions");
-    if (roleResults.limit) return stop("exhaustion-review");
-    if (roleResults.layer) return stop("unknown-layer");
-    if (roleResults.retention) return stop("retention-review");
-    if (roleResults.client?.status!=="supported") return stop("counsel-review");
+    if (roleResults.counter) return escalate("competing-instructions");
+    if (roleResults.limit) return escalate("exhaustion-review");
+    if (roleResults.layer) return escalate("unknown-layer");
+    if (roleResults.retention) return escalate("retention-review");
+    if (roleResults.client?.status!=="supported") return escalate("counsel-review");
     if (roleResults.delegation?.status!=="supported") return stop("delegation-review");
     for (const id of ["client","other","coverage","appointment","funding","paid","issuer","insured","driver",
         "delegation","instruction","report","recipient","memo"]) {
@@ -145,7 +150,7 @@ function assignmentOnce(input,authority,context,hash,allow) {
     for (const [id,owner] of [["clearance","ConflictsOwner"],["opening","OpeningOwner"]]) {
       const r=get(id);
       if (!live.has(id) || r.reviewer!==owner || r.actor!==owner || r.stance!=="approved" ||
-          r.object!==a.client || !same(r,get("assignment"))) return stop("approval-required");
+          r.object!==a.client || !same(r,get("assignment"))) return escalate("approval-required");
     }
     const terms=records.filter(f=>f.kind==="guideline");
     const reason=f=>{
@@ -171,14 +176,14 @@ function assignmentOnce(input,authority,context,hash,allow) {
         old.reason="superseded";
       }
     }
-    const details={options:options.map(({minutes,...rest})=>rest),assignment:cite(get("assignment")),
+    const details={asOf:q.asOf,knownBy:q.knownBy,options:options.map(({minutes,...rest})=>rest),assignment:cite(get("assignment")),
       scope:a,observations,approvalNeeded:["practice counsel","conflicts and access","finance","KM"]};
     const blocker=options.find(o=>["unapproved","unknown-revision","unverified-date","missing-program"].includes(o.reason));
     if (blocker) return stop(blocker.reason,details);
     const eligible=options.filter(o=>o.reason==="eligible");
     if (eligible.length!==1) return stop(eligible.length?"overlap":"no-match",details);
     const term=eligible[0];
-    const selected={...cite(get(term.id)),clause:term.clause,program:term.program,minutes:term.minutes,
+    const selected={...cite(get(term.id)),forum:a.jurisdiction,task:a.task,grade:a.grade,carrier:a.carrier,clause:term.clause,program:term.program,minutes:term.minutes,
       dateBasis:a.dateBasis,effective:a.verifiedDate,claim:a.claim,policy:a.policy,assignmentHash:get("assignment").span.sha256};
     const work={objective:get("objective").object,matter:a.matter,phase:"initial assessment",
       deliverables:["draft chronology","budget proposal"],task:a.task,requestedBy:"Admin",
@@ -193,7 +198,7 @@ function assignmentOnce(input,authority,context,hash,allow) {
     const leads=live.has("lead")?[{...cite(get("lead")),label:get("lead").object,use:"investigation only"}]:[];
     return {revision:assignmentRevision,state:"comparison",authorization:"none",selected,...details,
       asOf:q.asOf,knownBy:q.knownBy,roleResults,unresolved,work,findings,leads,
-      expiresExclusive:term.until,invalidateOn:"changed source, approval, access, assignment, tender, terms or snapshot"};
+      applicabilityEndExclusive:term.until,expires:"end of this synthetic read",invalidateOn:"changed source, approval, access, assignment, tender, terms or snapshot"};
   } catch { return closed(); }
 }
 
