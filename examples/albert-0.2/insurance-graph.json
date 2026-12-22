@@ -1,0 +1,741 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-insurance-graph/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-insurance-graph",
+    "version": "v1"
+  },
+  "@graph": [
+    {
+      "@id": "urn:albert:insurance:Demo:relation:rep",
+      "@type": [
+        "urn:albert:insurance:RelationshipAssertion"
+      ],
+      "urn:albert:insurance:field:tenant": [
+        {
+          "@id": "urn:albert:insurance:Demo:tenant:Demo"
+        }
+      ],
+      "urn:albert:insurance:field:firm": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:matter": [
+        {
+          "@id": "urn:albert:insurance:Demo:matter:Collision"
+        }
+      ],
+      "urn:albert:insurance:field:engagement": [
+        {
+          "@id": "urn:albert:insurance:Demo:engagement:Truck-defense"
+        }
+      ],
+      "urn:albert:insurance:field:proceeding": [
+        {
+          "@id": "urn:albert:insurance:Demo:proceeding:Tort"
+        }
+      ],
+      "urn:albert:insurance:field:jurisdiction": [
+        {
+          "@id": "urn:albert:insurance:Demo:jurisdiction:FL"
+        }
+      ],
+      "urn:albert:insurance:field:policy": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:claim": [
+        {
+          "@id": "urn:albert:insurance:Demo:claim:Injury"
+        }
+      ],
+      "urn:albert:insurance:field:issue": [
+        {
+          "@id": "urn:albert:insurance:Demo:issue:Liability"
+        }
+      ],
+      "urn:albert:insurance:field:purpose": [
+        {
+          "@id": "urn:albert:insurance:Demo:purpose:KM"
+        }
+      ],
+      "urn:albert:insurance:field:item": [
+        {
+          "@id": "urn:albert:insurance:Demo:item:Assignment"
+        }
+      ],
+      "urn:albert:insurance:field:from": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:predicate": [
+        {
+          "@id": "urn:albert:insurance:Demo:predicate:represents"
+        }
+      ],
+      "urn:albert:insurance:field:to": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:insurance:Demo:source:S-rep:v1"
+        }
+      ],
+      "urn:albert:insurance:field:id": [
+        {
+          "@value": "rep"
+        }
+      ],
+      "urn:albert:insurance:field:source": [
+        {
+          "@value": "S-rep"
+        }
+      ],
+      "urn:albert:insurance:field:version": [
+        {
+          "@value": "v1"
+        }
+      ],
+      "urn:albert:insurance:field:quote": [
+        {
+          "@value": "rep | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | KM | Assignment | Defense | represents | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+        }
+      ],
+      "urn:albert:insurance:field:effective": [
+        {
+          "@value": "2026-01-01"
+        }
+      ],
+      "urn:albert:insurance:field:recorded": [
+        {
+          "@value": "2026-01-02"
+        }
+      ],
+      "urn:albert:insurance:field:reviewer": [
+        {
+          "@value": "Partner"
+        }
+      ],
+      "urn:albert:insurance:field:status": [
+        {
+          "@value": "supported"
+        }
+      ]
+    },
+    {
+      "@id": "urn:albert:insurance:Demo:relation:nonclient",
+      "@type": [
+        "urn:albert:insurance:RelationshipAssertion"
+      ],
+      "urn:albert:insurance:field:tenant": [
+        {
+          "@id": "urn:albert:insurance:Demo:tenant:Demo"
+        }
+      ],
+      "urn:albert:insurance:field:firm": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:matter": [
+        {
+          "@id": "urn:albert:insurance:Demo:matter:Collision"
+        }
+      ],
+      "urn:albert:insurance:field:engagement": [
+        {
+          "@id": "urn:albert:insurance:Demo:engagement:Truck-defense"
+        }
+      ],
+      "urn:albert:insurance:field:proceeding": [
+        {
+          "@id": "urn:albert:insurance:Demo:proceeding:Tort"
+        }
+      ],
+      "urn:albert:insurance:field:jurisdiction": [
+        {
+          "@id": "urn:albert:insurance:Demo:jurisdiction:FL"
+        }
+      ],
+      "urn:albert:insurance:field:policy": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:claim": [
+        {
+          "@id": "urn:albert:insurance:Demo:claim:Injury"
+        }
+      ],
+      "urn:albert:insurance:field:issue": [
+        {
+          "@id": "urn:albert:insurance:Demo:issue:Liability"
+        }
+      ],
+      "urn:albert:insurance:field:purpose": [
+        {
+          "@id": "urn:albert:insurance:Demo:purpose:KM"
+        }
+      ],
+      "urn:albert:insurance:field:item": [
+        {
+          "@id": "urn:albert:insurance:Demo:item:Assignment"
+        }
+      ],
+      "urn:albert:insurance:field:from": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:predicate": [
+        {
+          "@id": "urn:albert:insurance:Demo:predicate:represents"
+        }
+      ],
+      "urn:albert:insurance:field:to": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Carrier"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:insurance:Demo:source:S-nonclient:v1"
+        }
+      ],
+      "urn:albert:insurance:field:id": [
+        {
+          "@value": "nonclient"
+        }
+      ],
+      "urn:albert:insurance:field:source": [
+        {
+          "@value": "S-nonclient"
+        }
+      ],
+      "urn:albert:insurance:field:version": [
+        {
+          "@value": "v1"
+        }
+      ],
+      "urn:albert:insurance:field:quote": [
+        {
+          "@value": "nonclient | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | KM | Assignment | Defense | represents | Carrier | no | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+        }
+      ],
+      "urn:albert:insurance:field:effective": [
+        {
+          "@value": "2026-01-01"
+        }
+      ],
+      "urn:albert:insurance:field:recorded": [
+        {
+          "@value": "2026-01-02"
+        }
+      ],
+      "urn:albert:insurance:field:reviewer": [
+        {
+          "@value": "Partner"
+        }
+      ],
+      "urn:albert:insurance:field:status": [
+        {
+          "@value": "negated"
+        }
+      ]
+    },
+    {
+      "@id": "urn:albert:insurance:Demo:relation:issuer",
+      "@type": [
+        "urn:albert:insurance:RelationshipAssertion"
+      ],
+      "urn:albert:insurance:field:tenant": [
+        {
+          "@id": "urn:albert:insurance:Demo:tenant:Demo"
+        }
+      ],
+      "urn:albert:insurance:field:firm": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:matter": [
+        {
+          "@id": "urn:albert:insurance:Demo:matter:Collision"
+        }
+      ],
+      "urn:albert:insurance:field:engagement": [
+        {
+          "@id": "urn:albert:insurance:Demo:engagement:Truck-defense"
+        }
+      ],
+      "urn:albert:insurance:field:proceeding": [
+        {
+          "@id": "urn:albert:insurance:Demo:proceeding:Tort"
+        }
+      ],
+      "urn:albert:insurance:field:jurisdiction": [
+        {
+          "@id": "urn:albert:insurance:Demo:jurisdiction:FL"
+        }
+      ],
+      "urn:albert:insurance:field:policy": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:claim": [
+        {
+          "@id": "urn:albert:insurance:Demo:claim:Injury"
+        }
+      ],
+      "urn:albert:insurance:field:issue": [
+        {
+          "@id": "urn:albert:insurance:Demo:issue:Liability"
+        }
+      ],
+      "urn:albert:insurance:field:purpose": [
+        {
+          "@id": "urn:albert:insurance:Demo:purpose:KM"
+        }
+      ],
+      "urn:albert:insurance:field:item": [
+        {
+          "@id": "urn:albert:insurance:Demo:item:Assignment"
+        }
+      ],
+      "urn:albert:insurance:field:from": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:predicate": [
+        {
+          "@id": "urn:albert:insurance:Demo:predicate:issuedBy"
+        }
+      ],
+      "urn:albert:insurance:field:to": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Carrier"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:insurance:Demo:source:S-issuer:v1"
+        }
+      ],
+      "urn:albert:insurance:field:id": [
+        {
+          "@value": "issuer"
+        }
+      ],
+      "urn:albert:insurance:field:source": [
+        {
+          "@value": "S-issuer"
+        }
+      ],
+      "urn:albert:insurance:field:version": [
+        {
+          "@value": "v1"
+        }
+      ],
+      "urn:albert:insurance:field:quote": [
+        {
+          "@value": "issuer | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | KM | Assignment | Primary | issuedBy | Carrier | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+        }
+      ],
+      "urn:albert:insurance:field:effective": [
+        {
+          "@value": "2026-01-01"
+        }
+      ],
+      "urn:albert:insurance:field:recorded": [
+        {
+          "@value": "2026-01-02"
+        }
+      ],
+      "urn:albert:insurance:field:reviewer": [
+        {
+          "@value": "Partner"
+        }
+      ],
+      "urn:albert:insurance:field:status": [
+        {
+          "@value": "supported"
+        }
+      ]
+    },
+    {
+      "@id": "urn:albert:insurance:Demo:relation:named",
+      "@type": [
+        "urn:albert:insurance:RelationshipAssertion"
+      ],
+      "urn:albert:insurance:field:tenant": [
+        {
+          "@id": "urn:albert:insurance:Demo:tenant:Demo"
+        }
+      ],
+      "urn:albert:insurance:field:firm": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:matter": [
+        {
+          "@id": "urn:albert:insurance:Demo:matter:Collision"
+        }
+      ],
+      "urn:albert:insurance:field:engagement": [
+        {
+          "@id": "urn:albert:insurance:Demo:engagement:Truck-defense"
+        }
+      ],
+      "urn:albert:insurance:field:proceeding": [
+        {
+          "@id": "urn:albert:insurance:Demo:proceeding:Tort"
+        }
+      ],
+      "urn:albert:insurance:field:jurisdiction": [
+        {
+          "@id": "urn:albert:insurance:Demo:jurisdiction:FL"
+        }
+      ],
+      "urn:albert:insurance:field:policy": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:claim": [
+        {
+          "@id": "urn:albert:insurance:Demo:claim:Injury"
+        }
+      ],
+      "urn:albert:insurance:field:issue": [
+        {
+          "@id": "urn:albert:insurance:Demo:issue:Liability"
+        }
+      ],
+      "urn:albert:insurance:field:purpose": [
+        {
+          "@id": "urn:albert:insurance:Demo:purpose:KM"
+        }
+      ],
+      "urn:albert:insurance:field:item": [
+        {
+          "@id": "urn:albert:insurance:Demo:item:Assignment"
+        }
+      ],
+      "urn:albert:insurance:field:from": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+        }
+      ],
+      "urn:albert:insurance:field:predicate": [
+        {
+          "@id": "urn:albert:insurance:Demo:predicate:namedInsured"
+        }
+      ],
+      "urn:albert:insurance:field:to": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:insurance:Demo:source:S-named:v1"
+        }
+      ],
+      "urn:albert:insurance:field:id": [
+        {
+          "@value": "named"
+        }
+      ],
+      "urn:albert:insurance:field:source": [
+        {
+          "@value": "S-named"
+        }
+      ],
+      "urn:albert:insurance:field:version": [
+        {
+          "@value": "v1"
+        }
+      ],
+      "urn:albert:insurance:field:quote": [
+        {
+          "@value": "named | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | KM | Assignment | MotorCo | namedInsured | Primary | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+        }
+      ],
+      "urn:albert:insurance:field:effective": [
+        {
+          "@value": "2026-01-01"
+        }
+      ],
+      "urn:albert:insurance:field:recorded": [
+        {
+          "@value": "2026-01-02"
+        }
+      ],
+      "urn:albert:insurance:field:reviewer": [
+        {
+          "@value": "Partner"
+        }
+      ],
+      "urn:albert:insurance:field:status": [
+        {
+          "@value": "supported"
+        }
+      ]
+    },
+    {
+      "@id": "urn:albert:insurance:Demo:relation:funding",
+      "@type": [
+        "urn:albert:insurance:RelationshipAssertion"
+      ],
+      "urn:albert:insurance:field:tenant": [
+        {
+          "@id": "urn:albert:insurance:Demo:tenant:Demo"
+        }
+      ],
+      "urn:albert:insurance:field:firm": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:matter": [
+        {
+          "@id": "urn:albert:insurance:Demo:matter:Collision"
+        }
+      ],
+      "urn:albert:insurance:field:engagement": [
+        {
+          "@id": "urn:albert:insurance:Demo:engagement:Truck-defense"
+        }
+      ],
+      "urn:albert:insurance:field:proceeding": [
+        {
+          "@id": "urn:albert:insurance:Demo:proceeding:Tort"
+        }
+      ],
+      "urn:albert:insurance:field:jurisdiction": [
+        {
+          "@id": "urn:albert:insurance:Demo:jurisdiction:FL"
+        }
+      ],
+      "urn:albert:insurance:field:policy": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:claim": [
+        {
+          "@id": "urn:albert:insurance:Demo:claim:Injury"
+        }
+      ],
+      "urn:albert:insurance:field:issue": [
+        {
+          "@id": "urn:albert:insurance:Demo:issue:Liability"
+        }
+      ],
+      "urn:albert:insurance:field:purpose": [
+        {
+          "@id": "urn:albert:insurance:Demo:purpose:KM"
+        }
+      ],
+      "urn:albert:insurance:field:item": [
+        {
+          "@id": "urn:albert:insurance:Demo:item:Assignment"
+        }
+      ],
+      "urn:albert:insurance:field:from": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Carrier"
+        }
+      ],
+      "urn:albert:insurance:field:predicate": [
+        {
+          "@id": "urn:albert:insurance:Demo:predicate:fundsDefense"
+        }
+      ],
+      "urn:albert:insurance:field:to": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:insurance:Demo:source:S-funding:v1"
+        }
+      ],
+      "urn:albert:insurance:field:id": [
+        {
+          "@value": "funding"
+        }
+      ],
+      "urn:albert:insurance:field:source": [
+        {
+          "@value": "S-funding"
+        }
+      ],
+      "urn:albert:insurance:field:version": [
+        {
+          "@value": "v1"
+        }
+      ],
+      "urn:albert:insurance:field:quote": [
+        {
+          "@value": "funding | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | KM | Assignment | Carrier | fundsDefense | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+        }
+      ],
+      "urn:albert:insurance:field:effective": [
+        {
+          "@value": "2026-01-01"
+        }
+      ],
+      "urn:albert:insurance:field:recorded": [
+        {
+          "@value": "2026-01-02"
+        }
+      ],
+      "urn:albert:insurance:field:reviewer": [
+        {
+          "@value": "Partner"
+        }
+      ],
+      "urn:albert:insurance:field:status": [
+        {
+          "@value": "supported"
+        }
+      ]
+    },
+    {
+      "@id": "urn:albert:insurance:Demo:relation:appointment",
+      "@type": [
+        "urn:albert:insurance:RelationshipAssertion"
+      ],
+      "urn:albert:insurance:field:tenant": [
+        {
+          "@id": "urn:albert:insurance:Demo:tenant:Demo"
+        }
+      ],
+      "urn:albert:insurance:field:firm": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "urn:albert:insurance:field:matter": [
+        {
+          "@id": "urn:albert:insurance:Demo:matter:Collision"
+        }
+      ],
+      "urn:albert:insurance:field:engagement": [
+        {
+          "@id": "urn:albert:insurance:Demo:engagement:Truck-defense"
+        }
+      ],
+      "urn:albert:insurance:field:proceeding": [
+        {
+          "@id": "urn:albert:insurance:Demo:proceeding:Tort"
+        }
+      ],
+      "urn:albert:insurance:field:jurisdiction": [
+        {
+          "@id": "urn:albert:insurance:Demo:jurisdiction:FL"
+        }
+      ],
+      "urn:albert:insurance:field:policy": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Primary"
+        }
+      ],
+      "urn:albert:insurance:field:claim": [
+        {
+          "@id": "urn:albert:insurance:Demo:claim:Injury"
+        }
+      ],
+      "urn:albert:insurance:field:issue": [
+        {
+          "@id": "urn:albert:insurance:Demo:issue:Liability"
+        }
+      ],
+      "urn:albert:insurance:field:purpose": [
+        {
+          "@id": "urn:albert:insurance:Demo:purpose:KM"
+        }
+      ],
+      "urn:albert:insurance:field:item": [
+        {
+          "@id": "urn:albert:insurance:Demo:item:Assignment"
+        }
+      ],
+      "urn:albert:insurance:field:from": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Carrier"
+        }
+      ],
+      "urn:albert:insurance:field:predicate": [
+        {
+          "@id": "urn:albert:insurance:Demo:predicate:appoints"
+        }
+      ],
+      "urn:albert:insurance:field:to": [
+        {
+          "@id": "urn:albert:insurance:Demo:entity:Defense"
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:insurance:Demo:source:S-appointment:v1"
+        }
+      ],
+      "urn:albert:insurance:field:id": [
+        {
+          "@value": "appointment"
+        }
+      ],
+      "urn:albert:insurance:field:source": [
+        {
+          "@value": "S-appointment"
+        }
+      ],
+      "urn:albert:insurance:field:version": [
+        {
+          "@value": "v1"
+        }
+      ],
+      "urn:albert:insurance:field:quote": [
+        {
+          "@value": "appointment | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | KM | Assignment | Carrier | appoints | Defense | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+        }
+      ],
+      "urn:albert:insurance:field:effective": [
+        {
+          "@value": "2026-01-01"
+        }
+      ],
+      "urn:albert:insurance:field:recorded": [
+        {
+          "@value": "2026-01-02"
+        }
+      ],
+      "urn:albert:insurance:field:reviewer": [
+        {
+          "@value": "Partner"
+        }
+      ],
+      "urn:albert:insurance:field:status": [
+        {
+          "@value": "supported"
+        }
+      ]
+    }
+  ]
+}

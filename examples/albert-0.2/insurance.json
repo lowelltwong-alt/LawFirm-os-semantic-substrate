@@ -1,0 +1,818 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-insurance/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-insurance",
+    "version": "v1"
+  },
+  "relationships": {
+    "clientOriginator": [
+      "person",
+      "party",
+      "creditPlan"
+    ],
+    "matterOriginator": [
+      "person",
+      "party",
+      "creditPlan"
+    ],
+    "relationshipPartner": [
+      "person",
+      "party",
+      "staffing"
+    ],
+    "supervises": [
+      "person",
+      "person",
+      "staffing"
+    ],
+    "billingLawyer": [
+      "person",
+      "party",
+      "staffing"
+    ],
+    "responsibleLawyer": [
+      "person",
+      "party",
+      "staffing"
+    ],
+    "timekeeperFor": [
+      "person",
+      "party",
+      "timeRecord"
+    ],
+    "researchFor": [
+      "person",
+      "party",
+      "workRecord"
+    ],
+    "carrierPanelMember": [
+      "firm",
+      "organization",
+      "panel"
+    ],
+    "policyBrokerFor": [
+      "organization",
+      "party",
+      "brokerRecord"
+    ],
+    "owesDeductible": [
+      "party",
+      "organization",
+      "policy"
+    ],
+    "retentionSatisfied": [
+      "party",
+      "policy",
+      "funding"
+    ],
+    "layerExhausted": [
+      "party",
+      "policy",
+      "determination"
+    ],
+    "defenseErodesLimit": [
+      "party",
+      "policy",
+      "policy"
+    ],
+    "subrogationAgainst": [
+      "party",
+      "party",
+      "recovery"
+    ],
+    "conflictClearedFor": [
+      "firm",
+      "party",
+      "conflictReview"
+    ],
+    "ethicalWallFor": [
+      "firm",
+      "party",
+      "accessReview"
+    ],
+    "jointDefenseMember": [
+      "party",
+      "party",
+      "agreement"
+    ],
+    "assignedCounsel": [
+      "person",
+      "firm",
+      "assignment"
+    ],
+    "representsOrganization": [
+      "person",
+      "organization",
+      "engagement"
+    ],
+    "officerOf": [
+      "person",
+      "organization",
+      "corporateRecord"
+    ],
+    "affiliatedWith": [
+      "organization",
+      "organization",
+      "corporateRecord"
+    ],
+    "claimantAgainst": [
+      "party",
+      "party",
+      "pleading"
+    ],
+    "seeksAdditionalStatus": [
+      "party",
+      "policy",
+      "tender"
+    ],
+    "defendsUnderReservation": [
+      "organization",
+      "party",
+      "response"
+    ],
+    "dutyToCooperate": [
+      "party",
+      "organization",
+      "determination"
+    ],
+    "settlementDemand": [
+      "party",
+      "party",
+      "demand"
+    ],
+    "exposureAboveLimits": [
+      "party",
+      "policy",
+      "assessment"
+    ],
+    "positionAdverse": [
+      "party",
+      "party",
+      "assessment"
+    ],
+    "jointDefenseReview": [
+      "firm",
+      "party",
+      "conflictReview"
+    ],
+    "mayInstruct": [
+      "party",
+      "firm",
+      "authority"
+    ],
+    "disputedCoverageIssue": [
+      "organization",
+      "party",
+      "reservation"
+    ],
+    "controlsReservedIssue": [
+      "firm",
+      "party",
+      "assessment"
+    ],
+    "insuredPreference": [
+      "party",
+      "firm",
+      "instructions"
+    ],
+    "settlementOffered": [
+      "party",
+      "party",
+      "offer"
+    ],
+    "issuedBy": [
+      "policy",
+      "organization",
+      "policy"
+    ],
+    "policyholder": [
+      "party",
+      "policy",
+      "policy"
+    ],
+    "namedInsured": [
+      "party",
+      "policy",
+      "policy"
+    ],
+    "additionalInsured": [
+      "party",
+      "policy",
+      "endorsement"
+    ],
+    "insuredForClaim": [
+      "party",
+      "policy",
+      "coverageDecision"
+    ],
+    "requestedDefense": [
+      "party",
+      "organization",
+      "tender"
+    ],
+    "acceptedDefense": [
+      "organization",
+      "party",
+      "response"
+    ],
+    "reservedRights": [
+      "organization",
+      "party",
+      "reservation"
+    ],
+    "deniedCoverage": [
+      "organization",
+      "party",
+      "coverageDecision"
+    ],
+    "dutyToDefend": [
+      "organization",
+      "party",
+      "determination"
+    ],
+    "dutyToIndemnify": [
+      "organization",
+      "party",
+      "determination"
+    ],
+    "primaryTo": [
+      "policy",
+      "policy",
+      "priority"
+    ],
+    "excessOf": [
+      "policy",
+      "policy",
+      "priority"
+    ],
+    "reimburses": [
+      "party",
+      "party",
+      "funding"
+    ],
+    "fundsDefense": [
+      "party",
+      "party",
+      "funding"
+    ],
+    "paidInvoice": [
+      "party",
+      "firm",
+      "invoice"
+    ],
+    "appoints": [
+      "party",
+      "firm",
+      "appointment"
+    ],
+    "retains": [
+      "party",
+      "firm",
+      "engagement"
+    ],
+    "represents": [
+      "firm",
+      "party",
+      "engagement"
+    ],
+    "formerClient": [
+      "firm",
+      "party",
+      "history"
+    ],
+    "counselFor": [
+      "person",
+      "party",
+      "engagement"
+    ],
+    "independentCounsel": [
+      "firm",
+      "party",
+      "engagement"
+    ],
+    "coverageCounsel": [
+      "firm",
+      "party",
+      "engagement"
+    ],
+    "personalCounsel": [
+      "firm",
+      "party",
+      "engagement"
+    ],
+    "employedBy": [
+      "person",
+      "organization",
+      "employment"
+    ],
+    "actsFor": [
+      "party",
+      "party",
+      "delegation"
+    ],
+    "adjustsFor": [
+      "person",
+      "organization",
+      "delegation"
+    ],
+    "administersFor": [
+      "organization",
+      "organization",
+      "delegation"
+    ],
+    "indemnifiesByContract": [
+      "party",
+      "party",
+      "contract"
+    ],
+    "adverseTo": [
+      "party",
+      "party",
+      "pleading"
+    ],
+    "directsDefense": [
+      "party",
+      "firm",
+      "authority"
+    ],
+    "mayNegotiate": [
+      "party",
+      "party",
+      "authority"
+    ],
+    "maySettle": [
+      "party",
+      "party",
+      "authority"
+    ],
+    "mustConsent": [
+      "party",
+      "party",
+      "authority"
+    ],
+    "consentGiven": [
+      "party",
+      "party",
+      "consent"
+    ],
+    "mustReportTo": [
+      "firm",
+      "party",
+      "reporting"
+    ],
+    "mayReceive": [
+      "party",
+      "firm",
+      "releaseReview"
+    ],
+    "privilegeReview": [
+      "firm",
+      "party",
+      "privilegeReview"
+    ],
+    "conflictsWith": [
+      "party",
+      "party",
+      "conflictReview"
+    ],
+    "independentReviewRequired": [
+      "party",
+      "party",
+      "conflictReview"
+    ],
+    "informedConsent": [
+      "party",
+      "firm",
+      "consent"
+    ],
+    "waiver": [
+      "party",
+      "firm",
+      "waiver"
+    ]
+  },
+  "checks": [
+    "explicit insured counsel",
+    "carrier appointed and paid",
+    "express nonclient",
+    "coverage engagement distinct",
+    "employee coverage does not prove representation",
+    "parent policyholder is not presumed named insured",
+    "tender with disputed endorsement",
+    "TPA authority does not flow to adjuster",
+    "reservation separate from denial",
+    "funding does not imply indemnity",
+    "excess attachment unproved",
+    "status report and coverage memo differ",
+    "auditor is separate",
+    "research does not establish client origination",
+    "different tenant",
+    "different firm",
+    "different matter",
+    "different engagement",
+    "different proceeding",
+    "different jurisdiction",
+    "different policy",
+    "different claim",
+    "different issue",
+    "different purpose",
+    "different item",
+    "consent required but missing",
+    "exact limit stays in review",
+    "one cent over",
+    "expired offer",
+    "unmatched demand currency",
+    "unmatched demand release",
+    "unmatched demand item",
+    "unmatched demand party",
+    "unmatched demand actor",
+    "joint clients represented independently",
+    "other work and adverse party flagged",
+    "no restricted signals",
+    "negative edge retains polarity",
+    "mixed principal query rejected",
+    "revocation removes graph and counts",
+    "reviewed engagement and order",
+    "prevent cross-claim order"
+  ],
+  "flags": [
+    "adverseTo",
+    "client-in-scope",
+    "formerClient",
+    "human-conflict-review",
+    "other-representation",
+    "reservedRights"
+  ],
+  "independent": [
+    {
+      "id": "A01",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "No comprehensive party discovery or insured-status inference."
+    },
+    {
+      "id": "A02",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "Only exact source assertions. Privilege review is a separate issue."
+    },
+    {
+      "id": "A03",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "unknown"
+      ],
+      "limitation": "No decisions about execution or representative mandate."
+    },
+    {
+      "id": "A04",
+      "pass": true,
+      "expected": [
+        "supported",
+        100000,
+        "USD",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        100000,
+        "USD",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "Limit amount, currency, and exclusive end date are exposed. No demand comparison or mixed release handling."
+    },
+    {
+      "id": "A05",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "supported",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "supported",
+        "unknown"
+      ],
+      "limitation": "Replacement across actor identities requires ending the old edge and recording a new edge separately."
+    },
+    {
+      "id": "A06",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "Cross-engagement conflict detection is outside this read-only proof. Explicit conflicting engagements can be represented."
+    },
+    {
+      "id": "A07",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "No inference of waiver, conflict clearance, or representation outside the signed scope."
+    },
+    {
+      "id": "A08",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "Former-client history is queryable by exact scope. Relatedness and conflict review need separate evidence."
+    },
+    {
+      "id": "A09",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "unknown",
+        "unknown",
+        0
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "unknown",
+        "unknown",
+        0
+      ],
+      "limitation": "Entitlement supplied by caller. A mayReceive relationship does not itself grant access to any source."
+    },
+    {
+      "id": "A10",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "unknown",
+        0,
+        0
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "unknown",
+        0,
+        0
+      ],
+      "limitation": "Day-level effective dates revoke evidence for the whole day. Intraday queries fail closed and cannot express the expected pre-revocation window."
+    },
+    {
+      "id": "A11",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "unknown",
+        "unknown",
+        0
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "unknown",
+        "unknown",
+        0
+      ],
+      "limitation": "Exact identity and mixed-tenant request isolation are verified. Documented alias resolution is outside this API."
+    },
+    {
+      "id": "A12",
+      "pass": true,
+      "expected": [
+        "unknown",
+        "conflict",
+        0,
+        0
+      ],
+      "actual": [
+        "unknown",
+        "conflict",
+        0,
+        0
+      ],
+      "limitation": "Conflict emits a signal without provenance references. The API cannot facilitate authorized-source comparison through this response."
+    },
+    {
+      "id": "A13",
+      "pass": true,
+      "expected": [
+        "unknown",
+        "supported",
+        "2026-05-01",
+        "2026-05-20"
+      ],
+      "actual": [
+        "unknown",
+        "supported",
+        "2026-05-01",
+        "2026-05-20"
+      ],
+      "limitation": "Day-level boundaries only."
+    },
+    {
+      "id": "A14",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "The source register and reviewer identities are fixture inputs."
+    },
+    {
+      "id": "A15",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "limitation": "Termination of funding obligation here is distinct from a record of historical invoices."
+    },
+    {
+      "id": "A16",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "An explicit review qualifies as evidence of the review. There is no JDA-membership edge or screening across engagements."
+    },
+    {
+      "id": "A17",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "Scope comparison is exact, with no inherited grant."
+    },
+    {
+      "id": "A18",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        0,
+        0,
+        1
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        0,
+        0,
+        1
+      ],
+      "limitation": "Tests response and derived graph content, with the caller as the trusted ACL provider. No timing claim."
+    },
+    {
+      "id": "A19",
+      "pass": true,
+      "expected": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "actual": [
+        "supported",
+        "supported",
+        "supported",
+        "unknown",
+        "unknown"
+      ],
+      "limitation": "No office-level relationship or automatic firm conflict or ethical-wall state model."
+    },
+    {
+      "id": "A20",
+      "pass": true,
+      "expected": [
+        "supported",
+        "unknown",
+        "unknown",
+        -1
+      ],
+      "actual": [
+        "supported",
+        "unknown",
+        "unknown",
+        -1
+      ],
+      "limitation": "Rejects unbound content and invalid review. Actor authentication and transaction execution are outside the API."
+    }
+  ]
+}

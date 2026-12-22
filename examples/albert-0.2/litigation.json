@@ -1,0 +1,446 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-litigation/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-litigation",
+    "version": "v1"
+  },
+  "catalog": [
+    {
+      "stage": "Pre-suit tender",
+      "actor": "Insured risk manager; carrier claims examiner; counsel",
+      "evidence": "Dated tender and separately logged carrier response",
+      "falseInference": "Tender establishes acceptance or filing",
+      "authority": null
+    },
+    {
+      "stage": "Assignment and coverage",
+      "actor": "Carrier claims examiner; insured risk manager; defense and coverage counsel",
+      "evidence": "Engagement identifying the client, policy terms, and any reservation letter",
+      "falseInference": "Carrier paying counsel resolves client identity, privilege, or coverage",
+      "authority": null
+    },
+    {
+      "stage": "Legal hold",
+      "actor": "Defense counsel; insured records manager and IT; carrier records owner",
+      "evidence": "Trigger assessment, custodian/source-specific hold, acknowledgment and preservation record",
+      "falseInference": "Issuing a hold proves data was preserved or releases other custodians",
+      "authority": "FRCP 37(e)"
+    },
+    {
+      "stage": "Pleadings and forum",
+      "actor": "Defense counsel; docketing coordinator; insured service contact",
+      "evidence": "Service receipt, filed answer or motion, and any notice of removal",
+      "falseInference": "Service, filing, and removal are one event",
+      "authority": "FRCP 4, 8, 12; 28 USC 1446"
+    },
+    {
+      "stage": "Case scheduling",
+      "actor": "Counsel; litigation paralegal; court",
+      "evidence": "Entered scheduling order, operative amendments and stated deadlines",
+      "falseInference": "Proposed dates have been ordered",
+      "authority": "FRCP 16, 26(f)"
+    },
+    {
+      "stage": "Written discovery",
+      "actor": "Counsel; paralegal; insured fact owner; nonparty records custodian",
+      "evidence": "Served itemized requests and responses, verification where required, production or subpoena return",
+      "falseInference": "An objection to one item covers other items or the entire matter",
+      "authority": "FRCP 33–37, 45"
+    },
+    {
+      "stage": "Electronic discovery",
+      "actor": "Insured IT; e-discovery vendor; counsel; carrier records owner",
+      "evidence": "Collection log, agreed or ordered protocol, and production manifest",
+      "falseInference": "A collection log proves production or completeness",
+      "authority": "FRCP 26, 34, 37(e)"
+    },
+    {
+      "stage": "Privilege and protection",
+      "actor": "Counsel; review-team lead",
+      "evidence": "Item-level privilege claim and separately entered protective or Rule 502(d) order",
+      "falseInference": "A privilege log establishes a ruling, or a protective order establishes a clawback order",
+      "authority": "FRCP 26; FRE 501–502"
+    },
+    {
+      "stage": "Deposition",
+      "actor": "Counsel; organization designee; court reporter; deposition coordinator",
+      "evidence": "Notice or subpoena, capacity, topics for an entity deposition, and transcript or equivalent record",
+      "falseInference": "A notice establishes testimony, or personal testimony establishes entity testimony",
+      "authority": "FRCP 30, 32, 45"
+    },
+    {
+      "stage": "Expert work",
+      "actor": "Defense counsel; consulting or testifying expert; carrier expense reviewer",
+      "evidence": "Expert role, served report or summary if required, and any admissibility ruling",
+      "falseInference": "Retention establishes disclosure or admissibility",
+      "authority": "FRCP 26(a)(2), 26(b)(4); FRE 702"
+    },
+    {
+      "stage": "Motion practice",
+      "actor": "Counsel; docketing coordinator; court",
+      "evidence": "Filed motion, party or claim scope, and linked order with item-specific rulings",
+      "falseInference": "Filing, withdrawal of a request, and a court ruling have the same effect",
+      "authority": "FRCP 12, 26, 37, 56"
+    },
+    {
+      "stage": "ADR and settlement",
+      "actor": "Mediator; counsel; insured decision-maker; carrier adjuster or authority holder",
+      "evidence": "Mediation event, documented authority or consent, executed terms and separately filed disposition",
+      "falseInference": "Attendance, an offer, or agreement establishes dismissal or payment",
+      "authority": "FRCP 16, 41"
+    },
+    {
+      "stage": "Trial",
+      "actor": "Trial counsel; insured witnesses; trial support specialist; court",
+      "evidence": "Trial record, exhibits, objections, verdict or findings",
+      "falseInference": "A verdict establishes entry of judgment",
+      "authority": "FRCP 49–52, 58; FRE 103"
+    },
+    {
+      "stage": "Disposition",
+      "actor": "Court or filing party; docketing coordinator; counsel",
+      "evidence": "Judgment, dismissal, or disposition instrument with party and claim scope",
+      "falseInference": "Resolution of one claim or party closes the entire action",
+      "authority": "FRCP 41, 54, 58"
+    },
+    {
+      "stage": "Post-trial and enforcement",
+      "actor": "Counsel; docketing coordinator; carrier claims examiner; bond provider",
+      "evidence": "Filed post-trial motion, entry of order, and any applicable stay or security instrument",
+      "falseInference": "Entry of judgment or a post-trial filing establishes a separately entered stay order",
+      "authority": "FRCP 50, 59, 60, 62"
+    },
+    {
+      "stage": "Appeal",
+      "actor": "Appellate counsel; docketing coordinator; insured; carrier",
+      "evidence": "Filed notice, designated appealed order, record and disposition, with separately documented stay",
+      "falseInference": "An intent to appeal proves filing, or notice proves a stay",
+      "authority": "FRAP 4, 8, 10"
+    },
+    {
+      "stage": "Closeout or remand",
+      "actor": "Counsel; insured records manager; carrier claims examiner",
+      "evidence": "Mandate or remand order, or scope-specific closeout authorization and independent hold/payment records",
+      "falseInference": "Disposition establishes payment, files closed, or permission to release holds",
+      "authority": null
+    }
+  ],
+  "sources": {
+    "civil": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+    "evidenceRules": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+    "appellate": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-appellate-procedure.pdf",
+    "removal": "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-partIV-chap89-sec1446.htm"
+  },
+  "checks": [
+    {
+      "name": "Tender receipt supports sending",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Tender receipt leaves defense acceptance unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Service proof is event-specific",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Docket entry supports filing the answer",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Initial answer does not prove amended answer",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Proposed scheduling order does not establish deadline",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Entered scheduling order establishes its deadline",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Hold and acknowledgment are distinct events",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Acknowledgment does not prove preservation",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Hold acknowledgment does not travel across custodians",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Another custodian can have its own preservation record",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Withdrawal applies to its named objection",
+      "expected": "withdrawn",
+      "actual": "withdrawn",
+      "pass": true
+    },
+    {
+      "name": "The same objection was pending before withdrawal",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Partial withdrawal leaves the other objection pending",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Partial withdrawal does not establish whole request status",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Withdrawal does not apply to another request",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Withdrawal does not apply to another party",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Withdrawal does not apply to another matter",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Withdrawal does not apply to a coverage proceeding",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Withdrawal does not apply to another forum",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Collection log supports collection",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Collection log leaves production unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Manifest supports production",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Privilege log supports assertion",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Protective order does not establish a Rule 502(d) order",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Certified personal transcript proves personal testimony",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Notice and personal testimony leave entity testimony unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Consulting retention leaves testifying disclosure unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Entered order supports a grant for the named claim",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Motion filing alone leaves ruling unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Ruling does not apply to another claim",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Ruling does not apply to another motion",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "ADR record supports mediation occurrence",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Mediation leaves settlement authority unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Executed settlement can be verified separately",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Settlement execution leaves payment unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Settlement and verdict leave whole-action disposition unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Entered judgment supports claim disposition",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Claim disposition does not transfer to another party",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Post-trial motion has its own docket event",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Appeal intent alone does not establish filing",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Notice establishes filing for the identified judgment",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Notice leaves another order's appeal unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Appeal filing does not establish a stay order",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Stay order is recorded independently",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Judgment and appeal leave closeout unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Closeout authorization does not release the custodian hold",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "name": "Separate closeout authorization supports closure",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "Mandate supports remand",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true
+    },
+    {
+      "name": "A missing record identifier leaves the assertion unknown",
+      "expected": "unknown",
+      "actual": "unknown",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 50,
+    "passed": 50
+  }
+}

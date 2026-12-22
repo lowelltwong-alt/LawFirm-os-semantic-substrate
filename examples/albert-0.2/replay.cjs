@@ -6,8 +6,8 @@ const assert = require("node:assert/strict");
 function read(name) {
   return fs.readFileSync(path.join(__dirname,name),"utf8");
 }
-const source = ["proof.js","graph.js","panel.js","ranking.js","independent.js","matrix.js","projection.js","evaluate.js"].map(read).join("\n");
-const run = Function(source + "\nconst result=evaluateAlbert(); return {results:{rows:result.rows},summary:summarize(result),checks:verifyAlbert(),graph:answerGraph(fixture(1).query,fixture(1).ledger,()=>true)};");
+const source = ["proof.js","graph.js","panel.js","ranking.js","independent.js","matrix.js","projection.js","evaluate.js","relationships.js","defense-example.js","insurance-checks.js","independent-insurance.js","litigation.js","finance.js","insurance-review.js"].map(read).join("\n");
+const run = Function(source + "\nconst result=evaluateAlbert(); return {...insuranceReview(),results:{rows:result.rows},summary:summarize(result),checks:verifyAlbert(),graph:answerGraph(fixture(1).query,fixture(1).ledger,()=>true)};");
 function addressFor(name) {
   const address_struct = {environment:"example",authority_zone:"public",layer:"retrieval",
     domain:"legal_taxonomy",module:"albert_02",object_type:"artifact",object_id:"ART-albert-02-"+name,version:"v1"};
