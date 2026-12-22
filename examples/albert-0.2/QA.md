@@ -1,0 +1,38 @@
+# What Albert 0.2 tested
+
+The [panel](panel.js) was [frozen](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/commit/b89e915d94687b0d3e15431a4b37a065c9fade83) by a separate agent. The ranking developer received the interface only. [The five methods were locked](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/commit/e90627dc4cb930652c8a3a63fdb9db855a5eaf13) before the evaluator opened the panel. The custodian independently recounted results. Future runs on these public keys are regressions. Use unseen families to measure future improvements.
+
+## 400 synthetic questions
+
+Twenty litigation families × ten fact patterns × two questions. Each fact pattern has five documents. Florida, Georgia, Texas, Illinois and Ohio are context labels, with no jurisdiction-specific procedural validation. Of 1,400 facts, 342 lack one field by design. The 400 queries have 80 empty keys, 260 single-document keys and 60 two-document keys. The author supplied the structured request and keyed documents. The answers were model-authored. No firm data or attorney grading was involved.
+
+| Method | Correct first of 320 | Recall at 5 | Precision at 5 | Mean reciprocal rank | Correct empty of 80 | False empty |
+|---|---:|---:|---:|---:|---:|---:|
+| Document BM25 | 241 | 100% | 23.75% | .855 | 0 | 0 |
+| Document and passage BM25 | 237 | 100% | 23.75% | .849 | 0 | 0 |
+| Local word co-occurrence | 97 | 86.72% | 20.50% | .500 | 0 | 0 |
+| Hybrid with practice and location tags | 202 | 100% | 23.75% | .768 | 0 | 0 |
+| Hybrid with same-fact constraint | 259 | 77.81% | 18.44% | .809 | 80 | 61 |
+
+[Per-practice metrics and tag ablation](summary.json) · [All keys and top-five lists](results.json) · [Worked documents](examples.json)
+
+Ranking averages use 320 answerable questions, counting five slots for precision even when fewer candidates return. Reciprocal rank uses the first qualifying document across the full list. Empty means no candidates. The four ranking baselines produce leads without a calibrated abstention threshold. Only the fifth arm uses structured requests and facts. It returned zero wrong documents on this fixture and missed 85 relevant ones across 81 searches. Repeated wording and small clusters make lexical recall unusually easy. These observations do not establish better live search, AI extraction or performance against commercial systems.
+
+Removing the two tags changed two hybrid top-five lists, zero first hits and zero grounded lists. The evidence favors testing same-ruling constraints. It gives no reason to boost all SALI labels. The distributional comparator learns from the synthetic corpus and represents no commercial embedding model.
+
+**Follow-up after opening the keys.** A separate review list in [evaluate.js](evaluate.js) retained the missed 85 documents from the original BM25 top five, including 20 incomplete answers where a partial result already existed. A long list can add noise. Among the 141 empty structured results, 640 of 705 keyword leads were irrelevant. Keep those leads optional. The five documents sharing each scenario make this recovery rate optimistic.
+
+## Evidence, role and graph QA
+
+- [1,300 checks](matrix.js) use 52 assertions across 25 synthetic scopes. Each has two ten-check groups for role and evidence and four eight-check groups for authority, dates, discovery and access. These are controlled variations.
+- [41 independent checks](independent.js) include 36 controls and five challenges. The first verifier failed all five challenges. An unsourced change, an inapplicable withdrawal, invalid speaker and restricted change could suppress an opposing ruling. A malformed source could throw. The revised checker requires scoped change evidence and handles null records.
+- [Graph and migration](graph.js) exercise 10 and 15 assertion designs across 15 fixtures for 150 and 225 checks. Independent review exposed input-order dependence, unapproved states, blank dates and Boolean mapping targets. Those inputs now yield diagnostics.
+- [14 projection and evidence checks](projection.js) cover candidate suggestions, blocked sources, change dates, reviewer identity and graph rendering. Independent review found a duplicate candidate could replace the reviewed fact during projection. The graph now uses scalars returned by the verifier. A vacatur is a change node without an inherited ruling outcome.
+
+**1,730 checks plus 400 search questions.** The [QA receipt](checks.json) records test outcomes. These counts describe different forms of evidence and include repetitions. The 400 questions have measured misses. The proof tests use controlled English, reviewed metadata and an illustrative permission callback. Natural-language attribution, full docket history, identity authentication, production authorization and lawyer usefulness remain open.
+
+## Reproduce
+
+From this directory with modern Node.js run `node replay.cjs`. The script loads the local modules, regenerates all rows, and compares the four saved JSON receipts. No package installation or network service is required. The implementation and checks ran in hosted V8. The Node filesystem entry point and repository Python wrappers require a separate environment. Earlier edition CI results belong to their own commits.
+
+For the next blind trial, hold out new case families and writers, include unrelated high-overlap documents, missing roles, appealed decisions and access restrictions. Freeze an equally tuned keyword abstention comparator. Record first usable passage, missed matches, review time and exposure violations. Have practice counsel grade unseen results before deployment.

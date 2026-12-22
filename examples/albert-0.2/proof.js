@@ -100,7 +100,9 @@ function prove(query, ledger, allow = () => false) {
   }
   if (rulings.some(f=>f.outcome !== query.outcome)) return {status:"conflict", evidence:[]};
   const citation = f=>({
-    relation:f.id, source:f.source, version:f.version, start:f.start, quote:f.quote
+    relation:f.id, source:f.source, version:f.version, start:f.start, quote:f.quote,
+    effective:f.effective, recorded:f.recorded, reviewer:f.reviewer,
+    ...(applied.includes(f) ? {action:f.action,changedRelation:f.relation} : {type:f.type,outcome:f.outcome})
   });
   return {status:"supported", evidence:relied.filter(f=>!applied.includes(f)).map(citation),
     history:applied.map(citation)};

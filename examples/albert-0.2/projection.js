@@ -5,17 +5,18 @@ function answerGraph(query, ledger, allow) {
   const iri = value => "urn:albert:example:" + encodeURIComponent(value);
   const terms = "urn:albert:field:";
   const nodes = [...answer.evidence,...answer.history].map(cite=>{
-    const fact = [...ledger.facts,...ledger.changes].find(f=>f.id===cite.relation &&
-      f.source===cite.source && f.version===cite.version);
-    const node = {"@id":iri(fact.id), "@type":[iri(fact.type || "change")]};
+    const isChange = answer.history.includes(cite);
+    // Project only the immutable scalar values returned by the evidence check.
+    const fact = {...query,...cite,id: cite.relation};
+    const node = {"@id":iri(fact.id), "@type":[iri(isChange ? "change" : fact.type)]};
     for (const name of [...identityFields,"effective","recorded","reviewer","version","quote","start"]) {
       node[terms+name] = [{"@value":fact[name]}];
     }
     node["http://www.w3.org/ns/prov#wasDerivedFrom"] =
       [{"@id":iri(JSON.stringify([cite.source,cite.version]))}];
-    if (fact.type === "ruling") node[terms+"outcome"] = [{"@value":fact.outcome}];
-    if (fact.relation) {
-      node[terms+"changes"] = [{"@id":iri(fact.relation)}];
+    if (!isChange && fact.type === "ruling") node[terms+"outcome"] = [{"@value":fact.outcome}];
+    if (isChange) {
+      node[terms+"changes"] = [{"@id":iri(fact.changedRelation)}];
       node[terms+"action"] = [{"@value":fact.action}];
     }
     return node;
@@ -36,6 +37,9 @@ function projectionChecks() {
   check("deny without a policy",answerGraph(query,ledger)["@graph"].length===0);
   const row = ledger.facts[1];
   const original = ledger.sources[1];
+  ledger.facts.unshift({...row,state:"candidate",outcome:"denied",quote:"Unreviewed candidate data"});
+  check("duplicate candidate cannot replace reviewed graph", JSON.stringify(answerGraph(query,ledger,ok))===JSON.stringify(graph));
+  ledger.facts.shift();
   check("suggested fact is provisional",suggest(row.quote).state==="candidate");
   check("reject quoted or attributed ruling",suggest("Counsel argues: "+row.quote)===null);
   row.state="candidate";
@@ -56,6 +60,9 @@ function projectionChecks() {
   notice.effective=change.effective="2026-06-08";
   check("sourced change retained",prove(query,ledger,ok).history[0].relation==="review1");
   check("change in graph",answerGraph(query,ledger,ok)["@graph"].length===3);
+  const historyNode = answerGraph(query,ledger,ok)["@graph"].find(n=>n["@id"].endsWith(":review1"));
+  check("typed change without inherited outcome",historyNode["@type"][0]==="urn:albert:example:change" &&
+    !Object.hasOwn(historyNode,"urn:albert:field:outcome"));
   ledger.sources[2].effective="2026-06-09";
   check("vacatur predates operative source",prove(query,ledger,ok).status==="conflict");
   ledger.sources[2].effective=opposite.effective;
