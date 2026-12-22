@@ -4,6 +4,10 @@
 
 [Explore with an AI](AI_START_HERE.md) · [Vocabulary and roles](VOCABULARY.md) · [QA and blind comparison](QA.md) · [Browse four worked examples](examples.json)
 
+## Which instruction applies?
+
+[Compare three assignments from the same carrier](assignment-review.md). A Road chronology has a different limit from Yard. Missing dates put the comparison on hold. Review who can instruct counsel, what a reader may see, and why none of the examples authorizes work.
+
 ## Who is the client when the carrier pays?
 
 [Follow a trucking defense](INSURANCE.md) from appointment to settlement review. Compare two firms, an employee and a disputed additional insured. Then [trace the bill and retainer](FINANCE.md). See how $40 of unapplied carrier cash can coexist with a $40 open invoice.

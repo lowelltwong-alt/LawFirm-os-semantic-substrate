@@ -1,5 +1,7 @@
 # What Albert 0.2 tested
 
+[Assignment prerequisite](assignment-review.md) · [323 additional checks](assignment.json) · [Mutation and access tests](assignment-checks.js). This separate suite leaves the existing 400 ranking keys and eleven prior receipts unchanged.
+
 The [panel](panel.js) was [frozen](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/commit/b89e915d94687b0d3e15431a4b37a065c9fade83) by a separate agent. The ranking developer received the interface only. [The five methods were locked](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/commit/e90627dc4cb930652c8a3a63fdb9db855a5eaf13) before the evaluator opened the panel. The custodian independently recounted results. Future runs on these public keys are regressions. Use unseen families to measure future improvements.
 
 ## Insurance defense and firm operations
@@ -57,6 +59,6 @@ Removing the two tags changed two hybrid top-five lists, zero first hits and zer
 
 ## Reproduce
 
-From this directory with modern Node.js run `node replay.cjs`. The script loads the local modules, regenerates all rows, and compares eleven saved JSON receipts. No package installation or network service is required. The implementation and checks ran in hosted V8. The [first GitHub native run](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/51071427916/job/157692720636) matched all four receipts, with 221 candidate and 217 dated baseline pytest passes and one warning each. Both AI entry checks passed. The separate repository drift check failed on two top-level JSON arrays. We wrapped both in a rows object and updated the replay. Verify the latest branch run for the final result. Earlier edition CI results belong to their own commits.
+From this directory with modern Node.js run `node replay.cjs`. The script loads the local modules, regenerates all rows, and compares twelve saved JSON receipts using a separate assignment seal book. No package installation or network service is required. The implementation and checks ran in hosted V8. The [first GitHub native run](https://github.com/lowelltwong-alt/LawFirm-os-semantic-substrate/actions/runs/51071427916/job/157692720636) matched all four receipts, with 221 candidate and 217 dated baseline pytest passes and one warning each. Both AI entry checks passed. The separate repository drift check failed on two top-level JSON arrays. We wrapped both in a rows object and updated the replay. Verify the latest branch run for the final result. Earlier edition CI results belong to their own commits.
 
 For the next blind trial, hold out new case families and writers, include unrelated high-overlap documents, missing roles, appealed decisions and access restrictions. Freeze an equally tuned keyword abstention comparator. Record first usable passage, missed matches, review time and exposure violations. Have practice counsel grade unseen results before deployment.
