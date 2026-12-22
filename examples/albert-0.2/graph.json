@@ -1,4 +1,15 @@
 {
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-graph/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-graph",
+    "version": "v1"
+  },
   "@graph": [
     {
       "@id": "urn:albert:example:representation1",
