@@ -262,10 +262,10 @@
   ],
   "graph": {
     "graphChecks": 150,
-    "mappingChecks": 195,
+    "mappingChecks": 225,
     "fixtures": 15,
     "graphDesigns": 10,
-    "mappingDesigns": 13
+    "mappingDesigns": 15
   },
   "projection": [
     "one role and one ruling",
@@ -277,6 +277,8 @@
     "earlier vacatur cannot erase conflict",
     "sourced change retained",
     "change in graph",
+    "vacatur predates operative source",
+    "reviewer whitespace",
     "duplicate change ID"
   ]
 }

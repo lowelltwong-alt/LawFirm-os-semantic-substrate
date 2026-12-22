@@ -69,7 +69,7 @@ function graphChecks() {
   function isoDay(day) {
     return new Date(Date.UTC(2026, 0, day)).toISOString();
   }
-  const counts = { graphChecks: 0, mappingChecks: 0, fixtures: 15, graphDesigns: 10, mappingDesigns: 13 };
+  const counts = { graphChecks: 0, mappingChecks: 0, fixtures: 15, graphDesigns: 10, mappingDesigns: 15 };
   function check(group, label, condition) {
     if (!condition) fail(group + ": " + label);
     counts[group]++;
@@ -124,6 +124,18 @@ function graphChecks() {
       { ...base, version: 3, recorded: isoDay(24), effective: isoDay(26), status: "withdrawn", target: null }
     ];
     function resolve(history, source, effectiveAt, knownAt, maxVersion = Infinity) {
+      try {
+        requireTime(effectiveAt);
+        requireTime(knownAt);
+        for (const row of history.filter(row=>row.source === source)) {
+          requireTime(row.effective);
+          requireTime(row.recorded);
+          requireIri(row.id);
+          if (row.status === "active") requireIri(row.target);
+        }
+      } catch (error) {
+        return {reason:"invalid", target:null, diagnostic:error.message};
+      }
       const available = history.filter(revision => revision.source === source
         && revision.version <= maxVersion && revision.recorded <= knownAt && revision.effective <= effectiveAt);
       const versions = new Set();
@@ -152,6 +164,8 @@ function graphChecks() {
       assert("competing revisions", resolve(history,source,cutoff,isoDay(22)).reason === "ambiguous");
     }
     assert("unapproved status", resolve([{...revisions[0], status:"pending"}],source,before,before).reason === "invalid");
+    assert("empty date",resolve([{...revisions[0],effective:""}],source,before,before).reason==="invalid");
+    assert("boolean target",resolve([{...revisions[0],target:true}],source,before,before).reason==="invalid");
     assert("original mapping", equal(resolve(revisions, source, before, before), old));
     assert("upgrade effective earlier than recorded", equal(resolve(revisions, source, cutoff, cutoff), old));
     assert("upgrade visible after recording", equal(resolve(revisions, source, cutoff, isoDay(22)), revised));

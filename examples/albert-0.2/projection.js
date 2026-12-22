@@ -56,6 +56,12 @@ function projectionChecks() {
   notice.effective=change.effective="2026-06-08";
   check("sourced change retained",prove(query,ledger,ok).history[0].relation==="review1");
   check("change in graph",answerGraph(query,ledger,ok)["@graph"].length===3);
+  ledger.sources[2].effective="2026-06-09";
+  check("vacatur predates operative source",prove(query,ledger,ok).status==="conflict");
+  ledger.sources[2].effective=opposite.effective;
+  change.reviewer=change.author+" ";
+  check("reviewer whitespace",prove(query,ledger,ok).status==="conflict");
+  change.reviewer="KM";
   ledger.changes.push({...change});
   check("duplicate change ID",prove(query,ledger,ok).status==="unverified");
   return checks;

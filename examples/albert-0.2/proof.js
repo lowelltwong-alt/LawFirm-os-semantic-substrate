@@ -3,6 +3,10 @@
 const identityFields = ["firm", "client", "engagement", "proceeding", "target", "issue", "role"];
 const outcomePairs = {granted:"denied", denied:"granted", sustained:"overruled", overruled:"sustained"};
 const nonempty = value => typeof value === "string" && value.trim().length > 0;
+function independentReview(row) {
+  const valid = id => typeof id === "string" && /^[A-Za-z0-9_-]+$/.test(id);
+  return valid(row.author) && valid(row.reviewer) && row.author.toLowerCase() !== row.reviewer.toLowerCase();
+}
 function day(value) {
   return typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) &&
     Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value;
@@ -38,7 +42,7 @@ function current(record, query) {
 function admissible(query, fact, sources, allow) {
   if (!fact || !sameScope(query, fact) || !current(fact, query) ||
       ![fact.id, fact.source, fact.version].every(nonempty) ||
-      fact.state !== "reviewed" || fact.reviewer === fact.author ||
+      fact.state !== "reviewed" || !independentReview(fact) ||
       !nonempty(fact.reviewer) || !nonempty(fact.author)) return false;
   const matches = sources.filter(s => s.id === fact.source && s.version === fact.version);
   if (matches.length !== 1) return false;
@@ -52,11 +56,13 @@ function admissible(query, fact, sources, allow) {
   return suggest(fact.quote)?.outcome === fact.outcome;
 }
 function effectiveChange(change, fact, query, sources, allow) {
+  const original = sources.find(s=>s.id === fact.source && s.version === fact.version);
+  if (!original || change.effective < original.effective) return false;
   const role = fact.type === "representation";
   if (change.relation !== fact.id || !sameScope(change, fact) || !current(change,query) ||
       change.effective < fact.effective || change.state !== "reviewed" ||
       ![change.id,change.source,change.version,change.author,change.reviewer].every(nonempty) ||
-      change.author === change.reviewer ||
+      !independentReview(change) ||
       !(role ? ["withdrawn","superseded"] : ["vacated","superseded"]).includes(change.action)) return false;
   const matches = sources.filter(s=>s.id === change.source && s.version === change.version);
   const source = matches[0];
