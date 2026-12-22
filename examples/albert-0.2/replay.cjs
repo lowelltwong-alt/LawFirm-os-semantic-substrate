@@ -6,7 +6,7 @@ const assert = require("node:assert/strict");
 function read(name) {
   return fs.readFileSync(path.join(__dirname,name),"utf8");
 }
-const source = ["proof.js","graph.js","panel.js","ranking.js","independent.js","matrix.js","projection.js","evaluate.js","relationships.js","defense-example.js","insurance-checks.js","independent-insurance.js","litigation.js","finance.js","insurance-review.js"].map(read).join("\n");
+const source = ["proof.js","graph.js","panel.js","ranking.js","independent.js","matrix.js","projection.js","evaluate.js","relationships.js","defense-example.js","insurance-checks.js","independent-insurance.js","litigation.js","finance.js","insurance-review.js","operations.js","retainers.js","remittance.js"].map(read).join("\n");
 const run = Function(source + "\nconst result=evaluateAlbert(); return {...insuranceReview(),results:{rows:result.rows},summary:summarize(result),checks:verifyAlbert(),graph:answerGraph(fixture(1).query,fixture(1).ledger,()=>true)};");
 function addressFor(name) {
   const address_struct = {environment:"example",authority_zone:"public",layer:"retrieval",

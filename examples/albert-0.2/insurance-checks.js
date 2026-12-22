@@ -1,10 +1,17 @@
 // Screen recorded facts for human review. No output permits a financial or legal action.
+function demandLine(d) {
+  return JSON.stringify([...insuranceScope.map(k=>d[k]),d.actor,d.party,d.cents,d.currency,d.expires,d.release]);
+}
 function demandReview(q,book,allow,demand) {
   const missing={status:"review",reason:"incomplete-or-inaccessible"};
   if (!demand || q?.predicate!=="maySettle" || !Number.isSafeInteger(demand.cents) ||
       demand.cents<0 || !day(demand.expires) || !tripId(demand.source) ||
       !insuranceScope.every(k=>q[k]===demand[k]) || demand.party!==q.to ||
       demand.actor!==q.from || demand.release!=="single-party") return missing;
+  const records=book?.demands?.filter(d=>d.tenant===q.tenant && d.id===demand.source) || [];
+  if (records.length!==1 || records[0].access!=="allowed" || records[0].review!=="reviewed" ||
+      !current(records[0],q) || records[0].text!==demandLine(demand) ||
+      typeof allow!=="function" || allow(records[0],q)!==true) return missing;
   const authority=tripEvidence(q,book,allow);
   if (authority.status!=="supported") return missing;
   const cap=authority.evidence[0];
@@ -23,20 +30,22 @@ function relationshipReview(q,book,allow) {
   // Explicit, scoped client and adversity assertions are review signals, never clearance.
   if (q?.predicate!=="represents" || !tripShape(q,book?.parties)) return ["review-scope"];
   const flags=new Set(["human-conflict-review"]);
+  const relied=[];
   for (const row of book.rows) {
     if (row.tenant!==q.tenant || row.firm!==q.firm || row.purpose!==q.purpose ||
         ![row.from,row.to].includes(q.to)) continue;
     const ask={...q,...Object.fromEntries(insuranceKey.map(key=>[key,row[key]]))};
     const result=tripEvidence(ask,book,allow);
+    if (["supported","conflict"].includes(result.status)) relied.push([ask,result.status]);
     if (result.status==="conflict") flags.add("conflicting-records");
     if (result.status!=="supported") continue;
-    if (row.predicate==="represents") flags.add(row.engagement===q.engagement &&
-      row.proceeding===q.proceeding ? "client-in-scope":"other-representation");
+    if (row.predicate==="represents") flags.add(tripMatch(row,q) ? "client-in-scope":"other-representation");
     if (["formerClient","adverseTo","positionAdverse","reservedRights","conflictsWith",
       "controlsReservedIssue","jointDefenseMember","exposureAboveLimits"].includes(row.predicate)) {
       flags.add(row.predicate);
     }
   }
+  if (relied.some(([request,status])=>tripEvidence(request,book,allow).status!==status)) return ["human-conflict-review"];
   return [...flags].sort();
 }
 function tripChecks() {
@@ -73,7 +82,16 @@ function tripChecks() {
   const authority=ask("authority");
   const demand={...authority,source:"DemandLetter",release:"single-party",actor:"Carrier",party:"MotorCo",
     cents:25000000,currency:"USD",expires:"2026-05-31"};
-  const screen=changes=>demandReview(authority,book,yes,{...demand,...changes}).reason;
+  const original={id:demand.source,tenant:demand.tenant,access:"allowed",review:"reviewed",
+    effective:"2026-05-01",recorded:"2026-05-02",text:demandLine(demand)};
+  book.demands=[original];
+  verify("fabricated demand rejected",demandReview(authority,book,yes,{...demand,source:"Invented"}).reason==="incomplete-or-inaccessible");
+  verify("changed terms rejected",demandReview(authority,book,yes,{...demand,cents:1}).reason==="incomplete-or-inaccessible");
+  const screen=changes=>{
+    const version={...demand,...changes};
+    book.demands=[{...original,text:demandLine(version)}];
+    return demandReview(authority,book,yes,version).reason;
+  };
   verify("consent required but missing",screen({})==="consent-unconfirmed");
   add("authorized","MotorCo","consentGiven","Carrier",{item:"Demand-1"});
   verify("exact limit stays in review",screen({}).startsWith("within-recorded"));
@@ -90,10 +108,25 @@ function tripChecks() {
   verify("joint clients represented independently",status("dual")==="supported" && status("dual-insured")==="supported");
   verify("other work and adverse party flagged",["other-representation","adverseTo","formerClient","reservedRights"].every(x=>flags.includes(x)));
   verify("no restricted signals",relationshipReview(ask("rep"),book,()=>false).length===1);
+  for (const field of ["claim","policy","item","issue"]) {
+    const other=ask("rep",{[field]:field==="policy"?"Umbrella":"Other"});
+    verify("scope review "+field,!relationshipReview(other,book,yes).includes("client-in-scope"));
+  }
+  let revoked=false;
+  const reviewed=relationshipReview(ask("rep"),book,source=>{
+    if (source.id==="S-reserved") revoked=true;
+    return source.id!=="S-rep" || !revoked;
+  });
+  verify("remove revoked review signal",!reviewed.includes("client-in-scope"));
   const graph=tripGraph([ask("rep"),ask("nonclient"),ask("issuer"),ask("named"),ask("funding"),ask("appointment")],book,yes);
   verify("negative edge retains polarity",graph["@graph"].some(node=>node["urn:albert:insurance:field:status"][0]["@value"]==="negated"));
   verify("mixed principal query rejected",tripGraph([ask("rep"),ask("pay",{user:"Other"})],book,yes)["@graph"].length===0);
   verify("revocation removes graph and counts",tripGraph([ask("rep")],book,()=>false)["@graph"].length===0);
+  verify("snapshot dates stay distinct",tripGraph([ask("rep"),ask("rep",{knownBy:"2026-07-01"})],book,yes)["@graph"].length===0);
+  const references=tripGraph([ask("rep"),ask("dual-insured")],book,yes)["@graph"];
+  const roleKey="urn:albert:insurance:field:item";
+  verify("same item name distinct engagements",references.length===2 &&
+    references[0][roleKey][0]["@id"]!==references[1][roleKey][0]["@id"]);
   const work=fixture(2);
   const joint=insuranceExample();
   joint.book.parties.push({tenant:"Demo",id:work.query.firm,kind:"firm"},{tenant:"Demo",id:work.query.client,kind:"organization"});

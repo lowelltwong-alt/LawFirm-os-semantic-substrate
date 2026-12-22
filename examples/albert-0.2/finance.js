@@ -48,7 +48,7 @@ function feeReport(input,request,allow) {
       allow(request)!==true || !Array.isArray(rows) || !Array.isArray(people) ||
       !current(plan,request) || plan.review!=="reviewed" || plan.basis!=="netCollectedFees" ||
       ![plan.source,plan.id,plan.version,time.source,time.timekeeper].every(tripId)) return review;
-  if (!current(time,request) || !people.every(p=>tripId(p?.id) && Array.isArray(p.functions)) ||
+  if (!nonempty(time.work) || !current(time,request) || !people.every(p=>tripId(p?.id) && Array.isArray(p.functions)) ||
       new Set(people.map(p=>p.id)).size!==people.length || time.activity!=="A102" ||
       time.task!=="L330" || time.activitySchedule!=="LOC-2013" || time.taskSchedule!=="ABA-litigation-1997" ||
       time.format!=="LEDES-1998B" || time.clientGuidelines!=="Demo-v1") return review;
@@ -72,7 +72,7 @@ function feeReport(input,request,allow) {
   const sources=new Set(["Roster",time.source,plan.source]);
   let previous=0;
   for (const row of live) {
-    if (!Number.isSafeInteger(row.sequence) || row.sequence<=previous || row.category!=="legalFee" ||
+    if (Object.hasOwn(row,"fundsKind") || !Number.isSafeInteger(row.sequence) || row.sequence<=previous || row.category!=="legalFee" ||
         sources.has(row.source) || !authentic(row.source,row) || row.effective<time.effective) return review;
     sources.add(row.source);
     previous=row.sequence;
@@ -117,7 +117,7 @@ function feeReport(input,request,allow) {
     credit.push({person:share.person,role:share.role,cents:Math.floor(netCollected*share.bps/10000)});
   }
   if (assigned!==10000 || allow(request)!==true) return review;
-  return {status:"illustrative",worked,...totals,netCollected,open,credit,
+  return {status:"illustrative",netReceipts:[...paid.values()],unrestoredReduction:totals.reduced-totals.restored,worked,...totals,netCollected,open,credit,
     unallocatedRounding:netCollected-credit.reduce((sum,c)=>sum+c.cents,0),
     plan:plan.id,version:plan.version,sources:[time.source,plan.source,...live.map(r=>r.source)]};
 }
@@ -134,6 +134,9 @@ function financeChecks() {
   check("write-down before invoice",report.submitted===40000);
   check("reduction and partial appeal",report.reduced-report.restored===3000);
   check("two payers and reversal",report.netCollected===24000 && report.open===13000);
+  check("carrier and insured net receipts",report.netReceipts[0].payer==="Carrier" && report.netReceipts[0].balance===19000 &&
+    report.netReceipts[1].payer==="MotorCo" && report.netReceipts[1].balance===5000);
+  check("unrestored reduction remains visible",report.unrestoredReduction===3000 && report.writeOff===0);
   check("credit reconciles",report.credit[0].cents===14400 && report.credit[1].cents===9600);
   check("associate work separate from origination",!report.credit.some(c=>c.person==="Jo"));
   check("historical cutoff",feeReport(example,{...request,knownBy:"2026-02-05"},()=>true).netCollected===20000);
@@ -163,6 +166,7 @@ function financeChecks() {
     check(name,feeReport(x,request,()=>true).status==="review");
   }
   for (const [name,change] of Object.entries({
+    noNarrative:x=>delete x.time.work,conflictingFunds:x=>x.rows[4].fundsKind="trust",
     unknownPayer:x=>x.rows[4].payer="TPA",nullRole:x=>x.people[1].functions=null,
     invalidPlan:x=>x.plan.shares[0].bps=5999,duplicatePerson:x=>x.people.push({...x.people[0]}),
     wrongAdjustment:x=>x.rows[3].adjusts="Unrelated",trust:x=>x.rows[4].category="settlement",

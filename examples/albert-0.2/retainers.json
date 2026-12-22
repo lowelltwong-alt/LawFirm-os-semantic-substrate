@@ -1,0 +1,784 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-retainers/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-retainers",
+    "version": "v1"
+  },
+  "examples": {
+    "card": {
+      "terms": {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "client": "MotorCo",
+        "payer": "Parent",
+        "owner": "MotorCo",
+        "refundRecipient": "MotorCo",
+        "currency": "USD",
+        "proceeding": "Tort",
+        "policy": "Primary",
+        "claim": "Injury",
+        "issue": "Liability",
+        "instrument": "Instrument1",
+        "lot": "Lot1",
+        "method": "card",
+        "kind": "advanceFees",
+        "agreement": "Agreement-v1",
+        "jurisdiction": "DemoRules",
+        "review": "reviewed",
+        "route": "trust",
+        "thirdPartyReview": "approved",
+        "availabilityDisclosure": false,
+        "processorDebits": "operating"
+      },
+      "result": {
+        "status": "illustrative",
+        "authorized": 500000,
+        "captured": 500000,
+        "received": 0,
+        "cleared": 500000,
+        "earned": 125000,
+        "transferred": 125000,
+        "expenses": 0,
+        "disputed": 50000,
+        "refunded": 325000,
+        "fees": 15000,
+        "returned": 0,
+        "held": 50000,
+        "operatingReceipt": 125000
+      }
+    },
+    "check": {
+      "terms": {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "client": "MotorCo",
+        "payer": "Parent",
+        "owner": "MotorCo",
+        "refundRecipient": "MotorCo",
+        "currency": "USD",
+        "proceeding": "Tort",
+        "policy": "Primary",
+        "claim": "Injury",
+        "issue": "Liability",
+        "instrument": "Instrument1",
+        "lot": "Lot1",
+        "method": "check",
+        "kind": "advanceFees",
+        "agreement": "Agreement-v1",
+        "jurisdiction": "DemoRules",
+        "review": "reviewed",
+        "route": "trust",
+        "thirdPartyReview": "approved",
+        "availabilityDisclosure": false,
+        "processorDebits": "operating"
+      },
+      "result": {
+        "status": "illustrative",
+        "authorized": 0,
+        "captured": 0,
+        "received": 500000,
+        "cleared": 500000,
+        "earned": 125000,
+        "transferred": 125000,
+        "expenses": 0,
+        "disputed": 50000,
+        "refunded": 325000,
+        "fees": 0,
+        "returned": 0,
+        "held": 50000,
+        "operatingReceipt": 125000
+      }
+    },
+    "ACH": {
+      "terms": {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "client": "MotorCo",
+        "payer": "Parent",
+        "owner": "MotorCo",
+        "refundRecipient": "MotorCo",
+        "currency": "USD",
+        "proceeding": "Tort",
+        "policy": "Primary",
+        "claim": "Injury",
+        "issue": "Liability",
+        "instrument": "Instrument1",
+        "lot": "Lot1",
+        "method": "ACH",
+        "kind": "advanceFees",
+        "agreement": "Agreement-v1",
+        "jurisdiction": "DemoRules",
+        "review": "reviewed",
+        "route": "trust",
+        "thirdPartyReview": "approved",
+        "availabilityDisclosure": false,
+        "processorDebits": "operating"
+      },
+      "result": {
+        "status": "illustrative",
+        "authorized": 0,
+        "captured": 0,
+        "received": 500000,
+        "cleared": 500000,
+        "earned": 125000,
+        "transferred": 125000,
+        "expenses": 0,
+        "disputed": 50000,
+        "refunded": 325000,
+        "fees": 0,
+        "returned": 0,
+        "held": 50000,
+        "operatingReceipt": 125000
+      }
+    },
+    "wire": {
+      "terms": {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "client": "MotorCo",
+        "payer": "Parent",
+        "owner": "MotorCo",
+        "refundRecipient": "MotorCo",
+        "currency": "USD",
+        "proceeding": "Tort",
+        "policy": "Primary",
+        "claim": "Injury",
+        "issue": "Liability",
+        "instrument": "Instrument1",
+        "lot": "Lot1",
+        "method": "wire",
+        "kind": "advanceFees",
+        "agreement": "Agreement-v1",
+        "jurisdiction": "DemoRules",
+        "review": "reviewed",
+        "route": "trust",
+        "thirdPartyReview": "approved",
+        "availabilityDisclosure": false,
+        "processorDebits": "operating"
+      },
+      "result": {
+        "status": "illustrative",
+        "authorized": 0,
+        "captured": 0,
+        "received": 500000,
+        "cleared": 500000,
+        "earned": 125000,
+        "transferred": 125000,
+        "expenses": 0,
+        "disputed": 50000,
+        "refunded": 325000,
+        "fees": 0,
+        "returned": 0,
+        "held": 50000,
+        "operatingReceipt": 125000
+      }
+    }
+  },
+  "checks": [
+    "authorization is not receipt",
+    "card pending",
+    "card cleared in full",
+    "card earning separate from transfer",
+    "card disputed balance retained",
+    "card no use of disputed cents",
+    "check pending",
+    "check cleared in full",
+    "check earning separate from transfer",
+    "check disputed balance retained",
+    "check no use of disputed cents",
+    "ACH pending",
+    "ACH cleared in full",
+    "ACH earning separate from transfer",
+    "ACH disputed balance retained",
+    "ACH no use of disputed cents",
+    "wire pending",
+    "wire cleared in full",
+    "wire earning separate from transfer",
+    "wire disputed balance retained",
+    "wire no use of disputed cents",
+    "chargeback after transfer",
+    "processor targets trust",
+    "gross amount reduced by processor",
+    "wrong refund payee",
+    "payer approval absent",
+    "chargeback debit in operating needs reconciliation",
+    "unknown source lot",
+    "duplicate receipt",
+    "unearned draw",
+    "cost payment from fee advance",
+    "carrier pays claimant directly",
+    "reviewed availability",
+    "missing availability disclosure",
+    "cost voucher",
+    "returned check",
+    "flatFee requires terms review",
+    "retainer requires terms review",
+    "wrong refund instrument",
+    "wrong refund method",
+    "wrong refund capture",
+    "wrong recipient with valid reference",
+    "wrong debit account",
+    "valid single earned",
+    "duplicate earned",
+    "valid single expense",
+    "duplicate expense",
+    "valid single dispute",
+    "duplicate dispute",
+    "valid single refund",
+    "duplicate refund",
+    "unmatched return {}",
+    "unmatched return {\"debitAccount\":\"operating\",\"reverses\":\"R\"}",
+    "unmatched return {\"debitAccount\":\"trust\",\"reverses\":\"Other\"}",
+    "third party owner without approval",
+    "fee exceeds capture",
+    "receipt access revoked",
+    "separate lot graph facts",
+    "lot payer is not automatically owner",
+    "no inference across lots",
+    "lot roles confirmed separately",
+    "refund recipient disputed",
+    "rewritten terms"
+  ],
+  "graph": {
+    "@graph": [
+      {
+        "@id": "urn:albert:insurance:Demo:relation:third-party-advance:2026-05-30:2026-06-30",
+        "@type": [
+          "urn:albert:insurance:RelationshipAssertion"
+        ],
+        "urn:albert:insurance:field:tenant": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+          }
+        ],
+        "urn:albert:insurance:field:firm": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Defense"
+          }
+        ],
+        "urn:albert:insurance:field:matter": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+          }
+        ],
+        "urn:albert:insurance:field:engagement": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+          }
+        ],
+        "urn:albert:insurance:field:proceeding": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+          }
+        ],
+        "urn:albert:insurance:field:jurisdiction": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:DemoRules"
+          }
+        ],
+        "urn:albert:insurance:field:policy": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Primary"
+          }
+        ],
+        "urn:albert:insurance:field:claim": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+          }
+        ],
+        "urn:albert:insurance:field:issue": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+          }
+        ],
+        "urn:albert:insurance:field:purpose": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+          }
+        ],
+        "urn:albert:insurance:field:item": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Lot1"
+          }
+        ],
+        "urn:albert:insurance:field:from": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Parent"
+          }
+        ],
+        "urn:albert:insurance:field:predicate": [
+          {
+            "@id": "urn:albert:insurance:property:fundedLot"
+          }
+        ],
+        "urn:albert:insurance:field:to": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Lot1"
+          }
+        ],
+        "http://www.w3.org/ns/prov#wasDerivedFrom": [
+          {
+            "@id": "urn:albert:insurance:Demo:source:S-third-party-advance:v1"
+          }
+        ],
+        "urn:albert:insurance:field:id": [
+          {
+            "@value": "third-party-advance"
+          }
+        ],
+        "urn:albert:insurance:field:source": [
+          {
+            "@value": "S-third-party-advance"
+          }
+        ],
+        "urn:albert:insurance:field:version": [
+          {
+            "@value": "v1"
+          }
+        ],
+        "urn:albert:insurance:field:quote": [
+          {
+            "@value": "third-party-advance | Demo | Defense | Collision | Truck-defense | Tort | DemoRules | Primary | Injury | Liability | Finance | Lot1 | Parent | fundedLot | Lot1 | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+          }
+        ],
+        "urn:albert:insurance:field:effective": [
+          {
+            "@value": "2026-01-01"
+          }
+        ],
+        "urn:albert:insurance:field:recorded": [
+          {
+            "@value": "2026-01-02"
+          }
+        ],
+        "urn:albert:insurance:field:reviewer": [
+          {
+            "@value": "Partner"
+          }
+        ],
+        "urn:albert:insurance:field:status": [
+          {
+            "@value": "supported"
+          }
+        ],
+        "urn:albert:insurance:field:asOf": [
+          {
+            "@value": "2026-05-30"
+          }
+        ],
+        "urn:albert:insurance:field:knownBy": [
+          {
+            "@value": "2026-06-30"
+          }
+        ]
+      },
+      {
+        "@id": "urn:albert:insurance:Demo:relation:ownership:2026-05-30:2026-06-30",
+        "@type": [
+          "urn:albert:insurance:RelationshipAssertion"
+        ],
+        "urn:albert:insurance:field:tenant": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+          }
+        ],
+        "urn:albert:insurance:field:firm": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Defense"
+          }
+        ],
+        "urn:albert:insurance:field:matter": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+          }
+        ],
+        "urn:albert:insurance:field:engagement": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+          }
+        ],
+        "urn:albert:insurance:field:proceeding": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+          }
+        ],
+        "urn:albert:insurance:field:jurisdiction": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:DemoRules"
+          }
+        ],
+        "urn:albert:insurance:field:policy": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Primary"
+          }
+        ],
+        "urn:albert:insurance:field:claim": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+          }
+        ],
+        "urn:albert:insurance:field:issue": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+          }
+        ],
+        "urn:albert:insurance:field:purpose": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+          }
+        ],
+        "urn:albert:insurance:field:item": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Lot1"
+          }
+        ],
+        "urn:albert:insurance:field:from": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+          }
+        ],
+        "urn:albert:insurance:field:predicate": [
+          {
+            "@id": "urn:albert:insurance:property:ownsBalance"
+          }
+        ],
+        "urn:albert:insurance:field:to": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Lot1"
+          }
+        ],
+        "http://www.w3.org/ns/prov#wasDerivedFrom": [
+          {
+            "@id": "urn:albert:insurance:Demo:source:S-ownership:v1"
+          }
+        ],
+        "urn:albert:insurance:field:id": [
+          {
+            "@value": "ownership"
+          }
+        ],
+        "urn:albert:insurance:field:source": [
+          {
+            "@value": "S-ownership"
+          }
+        ],
+        "urn:albert:insurance:field:version": [
+          {
+            "@value": "v1"
+          }
+        ],
+        "urn:albert:insurance:field:quote": [
+          {
+            "@value": "ownership | Demo | Defense | Collision | Truck-defense | Tort | DemoRules | Primary | Injury | Liability | Finance | Lot1 | MotorCo | ownsBalance | Lot1 | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+          }
+        ],
+        "urn:albert:insurance:field:effective": [
+          {
+            "@value": "2026-01-01"
+          }
+        ],
+        "urn:albert:insurance:field:recorded": [
+          {
+            "@value": "2026-01-02"
+          }
+        ],
+        "urn:albert:insurance:field:reviewer": [
+          {
+            "@value": "Partner"
+          }
+        ],
+        "urn:albert:insurance:field:status": [
+          {
+            "@value": "supported"
+          }
+        ],
+        "urn:albert:insurance:field:asOf": [
+          {
+            "@value": "2026-05-30"
+          }
+        ],
+        "urn:albert:insurance:field:knownBy": [
+          {
+            "@value": "2026-06-30"
+          }
+        ]
+      },
+      {
+        "@id": "urn:albert:insurance:Demo:relation:refund-direction:2026-05-30:2026-06-30",
+        "@type": [
+          "urn:albert:insurance:RelationshipAssertion"
+        ],
+        "urn:albert:insurance:field:tenant": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+          }
+        ],
+        "urn:albert:insurance:field:firm": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Defense"
+          }
+        ],
+        "urn:albert:insurance:field:matter": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+          }
+        ],
+        "urn:albert:insurance:field:engagement": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+          }
+        ],
+        "urn:albert:insurance:field:proceeding": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+          }
+        ],
+        "urn:albert:insurance:field:jurisdiction": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:DemoRules"
+          }
+        ],
+        "urn:albert:insurance:field:policy": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Primary"
+          }
+        ],
+        "urn:albert:insurance:field:claim": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+          }
+        ],
+        "urn:albert:insurance:field:issue": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+          }
+        ],
+        "urn:albert:insurance:field:purpose": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+          }
+        ],
+        "urn:albert:insurance:field:item": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Lot1"
+          }
+        ],
+        "urn:albert:insurance:field:from": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+          }
+        ],
+        "urn:albert:insurance:field:predicate": [
+          {
+            "@id": "urn:albert:insurance:property:refundRecipient"
+          }
+        ],
+        "urn:albert:insurance:field:to": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Lot1"
+          }
+        ],
+        "http://www.w3.org/ns/prov#wasDerivedFrom": [
+          {
+            "@id": "urn:albert:insurance:Demo:source:S-refund-direction:v1"
+          }
+        ],
+        "urn:albert:insurance:field:id": [
+          {
+            "@value": "refund-direction"
+          }
+        ],
+        "urn:albert:insurance:field:source": [
+          {
+            "@value": "S-refund-direction"
+          }
+        ],
+        "urn:albert:insurance:field:version": [
+          {
+            "@value": "v1"
+          }
+        ],
+        "urn:albert:insurance:field:quote": [
+          {
+            "@value": "refund-direction | Demo | Defense | Collision | Truck-defense | Tort | DemoRules | Primary | Injury | Liability | Finance | Lot1 | MotorCo | refundRecipient | Lot1 | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+          }
+        ],
+        "urn:albert:insurance:field:effective": [
+          {
+            "@value": "2026-01-01"
+          }
+        ],
+        "urn:albert:insurance:field:recorded": [
+          {
+            "@value": "2026-01-02"
+          }
+        ],
+        "urn:albert:insurance:field:reviewer": [
+          {
+            "@value": "Partner"
+          }
+        ],
+        "urn:albert:insurance:field:status": [
+          {
+            "@value": "supported"
+          }
+        ],
+        "urn:albert:insurance:field:asOf": [
+          {
+            "@value": "2026-05-30"
+          }
+        ],
+        "urn:albert:insurance:field:knownBy": [
+          {
+            "@value": "2026-06-30"
+          }
+        ]
+      },
+      {
+        "@id": "urn:albert:insurance:Demo:relation:custody:2026-05-30:2026-06-30",
+        "@type": [
+          "urn:albert:insurance:RelationshipAssertion"
+        ],
+        "urn:albert:insurance:field:tenant": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+          }
+        ],
+        "urn:albert:insurance:field:firm": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Defense"
+          }
+        ],
+        "urn:albert:insurance:field:matter": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+          }
+        ],
+        "urn:albert:insurance:field:engagement": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+          }
+        ],
+        "urn:albert:insurance:field:proceeding": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+          }
+        ],
+        "urn:albert:insurance:field:jurisdiction": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:DemoRules"
+          }
+        ],
+        "urn:albert:insurance:field:policy": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Primary"
+          }
+        ],
+        "urn:albert:insurance:field:claim": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+          }
+        ],
+        "urn:albert:insurance:field:issue": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+          }
+        ],
+        "urn:albert:insurance:field:purpose": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+          }
+        ],
+        "urn:albert:insurance:field:item": [
+          {
+            "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Lot1"
+          }
+        ],
+        "urn:albert:insurance:field:from": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:Lot1"
+          }
+        ],
+        "urn:albert:insurance:field:predicate": [
+          {
+            "@id": "urn:albert:insurance:property:heldFor"
+          }
+        ],
+        "urn:albert:insurance:field:to": [
+          {
+            "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+          }
+        ],
+        "http://www.w3.org/ns/prov#wasDerivedFrom": [
+          {
+            "@id": "urn:albert:insurance:Demo:source:S-custody:v1"
+          }
+        ],
+        "urn:albert:insurance:field:id": [
+          {
+            "@value": "custody"
+          }
+        ],
+        "urn:albert:insurance:field:source": [
+          {
+            "@value": "S-custody"
+          }
+        ],
+        "urn:albert:insurance:field:version": [
+          {
+            "@value": "v1"
+          }
+        ],
+        "urn:albert:insurance:field:quote": [
+          {
+            "@value": "custody | Demo | Defense | Collision | Truck-defense | Tort | DemoRules | Primary | Injury | Liability | Finance | Lot1 | Lot1 | heldFor | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+          }
+        ],
+        "urn:albert:insurance:field:effective": [
+          {
+            "@value": "2026-01-01"
+          }
+        ],
+        "urn:albert:insurance:field:recorded": [
+          {
+            "@value": "2026-01-02"
+          }
+        ],
+        "urn:albert:insurance:field:reviewer": [
+          {
+            "@value": "Partner"
+          }
+        ],
+        "urn:albert:insurance:field:status": [
+          {
+            "@value": "supported"
+          }
+        ],
+        "urn:albert:insurance:field:asOf": [
+          {
+            "@value": "2026-05-30"
+          }
+        ],
+        "urn:albert:insurance:field:knownBy": [
+          {
+            "@value": "2026-06-30"
+          }
+        ]
+      }
+    ]
+  }
+}

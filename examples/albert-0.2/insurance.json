@@ -11,6 +11,41 @@
     "version": "v1"
   },
   "relationships": {
+    "fundedLot": [
+      "party",
+      "lot",
+      "receipt"
+    ],
+    "ownsBalance": [
+      "party",
+      "lot",
+      "agreement"
+    ],
+    "refundRecipient": [
+      "party",
+      "lot",
+      "refundReview"
+    ],
+    "heldFor": [
+      "lot",
+      "party",
+      "ledger"
+    ],
+    "approvedTransfer": [
+      "person",
+      "lot",
+      "approval"
+    ],
+    "disputedBalance": [
+      "party",
+      "lot",
+      "objection"
+    ],
+    "processesFor": [
+      "organization",
+      "firm",
+      "processorAgreement"
+    ],
     "clientOriginator": [
       "person",
       "party",
@@ -423,6 +458,8 @@
     "different issue",
     "different purpose",
     "different item",
+    "fabricated demand rejected",
+    "changed terms rejected",
     "consent required but missing",
     "exact limit stays in review",
     "one cent over",
@@ -435,9 +472,16 @@
     "joint clients represented independently",
     "other work and adverse party flagged",
     "no restricted signals",
+    "scope review claim",
+    "scope review policy",
+    "scope review item",
+    "scope review issue",
+    "remove revoked review signal",
     "negative edge retains polarity",
     "mixed principal query rejected",
     "revocation removes graph and counts",
+    "snapshot dates stay distinct",
+    "same item name distinct engagements",
     "reviewed engagement and order",
     "prevent cross-claim order"
   ],

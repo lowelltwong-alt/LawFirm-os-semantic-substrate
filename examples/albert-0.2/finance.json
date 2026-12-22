@@ -283,6 +283,17 @@
   },
   "report": {
     "status": "illustrative",
+    "netReceipts": [
+      {
+        "payer": "Carrier",
+        "balance": 19000
+      },
+      {
+        "payer": "MotorCo",
+        "balance": 5000
+      }
+    ],
+    "unrestoredReduction": 3000,
     "worked": 45000,
     "writeDown": 5000,
     "submitted": 40000,
@@ -325,6 +336,8 @@
     "write-down before invoice",
     "reduction and partial appeal",
     "two payers and reversal",
+    "carrier and insured net receipts",
+    "unrestored reduction remains visible",
     "credit reconciles",
     "associate work separate from origination",
     "historical cutoff",
@@ -351,6 +364,8 @@
     "forgedReceipt",
     "roster",
     "restricted",
+    "noNarrative",
+    "conflictingFunds",
     "unknownPayer",
     "nullRole",
     "invalidPlan",

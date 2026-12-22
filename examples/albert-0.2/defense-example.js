@@ -8,7 +8,7 @@ function insuranceExample() {
     firm:["Defense","Coverage","Independent","Personal"],
     organization:["MotorCo","Carrier","Excess","Broker","TPA","Audit","Parent","Shipper"],
     person:["Driver","Plaintiff","Adjuster","Counsel","Officer","Pat","Lee","Sam","Jo","Robin","Kai"],
-    policy:["Primary","Umbrella"]
+    lot:["Lot1","Lot2"],policy:["Primary","Umbrella"]
   };
   for (const [kind,names] of Object.entries(register)) {
     for (const id of names) book.parties.push({id,tenant:scope.tenant,kind});
@@ -57,6 +57,11 @@ function insuranceExample() {
   add("responsible","Sam","responsibleLawyer","MotorCo",finance);
   add("work","Jo","timekeeperFor","MotorCo",finance);
   add("research","Jo","researchFor","MotorCo",finance);
+  const lot={purpose:"Finance",item:"Lot1",jurisdiction:"DemoRules"};
+  add("third-party-advance","Parent","fundedLot","Lot1",lot);
+  add("ownership","MotorCo","ownsBalance","Lot1",lot);
+  add("refund-direction","MotorCo","refundRecipient","Lot1",lot);
+  add("custody","Lot1","heldFor","MotorCo",lot);
   return {query,book,add};
 }
 function tripRequest(example,id,overrides={}) {

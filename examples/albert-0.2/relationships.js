@@ -5,6 +5,13 @@ const insuranceScope = ["tenant","firm","matter","engagement","proceeding","juri
   "policy","claim","issue","purpose","item"];
 const insuranceKey = [...insuranceScope,"from","predicate","to"];
 const insuranceTerms = {
+  fundedLot: ["party","lot","receipt"],
+  ownsBalance: ["party","lot","agreement"],
+  refundRecipient: ["party","lot","refundReview"],
+  heldFor: ["lot","party","ledger"],
+  approvedTransfer: ["person","lot","approval"],
+  disputedBalance: ["party","lot","objection"],
+  processesFor: ["organization","firm","processorAgreement"],
   clientOriginator: ["person","party","creditPlan"],
   matterOriginator: ["person","party","creditPlan"],
   relationshipPartner: ["person","party","staffing"],
@@ -98,7 +105,8 @@ function tripShape(q, parties) {
       : found[0].kind===kind);
   };
   const [left,right] = insuranceTerms[q.predicate];
-  return matches(q.firm,"firm") && matches(q.policy,"policy") && matches(q.from,left) && matches(q.to,right) &&
+  return (left!=="lot" || q.item===q.from) && (right!=="lot" || q.item===q.to) &&
+    matches(q.firm,"firm") && matches(q.policy,"policy") && matches(q.from,left) && matches(q.to,right) &&
     (left!=="firm" || q.from===q.firm) && (right!=="firm" || q.to===q.firm) &&
     (left!=="policy" || q.from===q.policy) && (right!=="policy" || left==="policy" || q.to===q.policy);
 }
@@ -172,13 +180,16 @@ function tripGraph(requests,book,allow) {
     if (!["supported","negated"].includes(answer.status)) continue;
     rendered.push({q,answer});
     for (const proof of answer.evidence) {
-      const id=iri(q.tenant,"relation",proof.id);
+      const id=iri(q.tenant,"relation",proof.id,q.asOf,q.knownBy);
       const node={"@id":id,"@type":[iri("RelationshipAssertion")]};
       for (const field of insuranceKey) {
-        node[ns+field]=[{"@id":iri(q.tenant,["from","to","firm","policy"].includes(field)?"entity":field,q[field])}];
+        const global=["from","to","firm","policy"].includes(field);
+        const scope=global ? [q.tenant,"entity"] : field==="predicate" ? ["property"] :
+          [q.tenant,q.matter,q.engagement,q.proceeding,q.claim,field];
+        node[ns+field]=[{"@id":iri(...scope,q[field])}];
       }
       node["http://www.w3.org/ns/prov#wasDerivedFrom"]=[{"@id":iri(q.tenant,"source",proof.source,proof.version)}];
-      for (const [key,value] of Object.entries({...proof,status:answer.status})) {
+      for (const [key,value] of Object.entries({...proof,status:answer.status,asOf:q.asOf,knownBy:q.knownBy})) {
         if (value!=null) node[ns+key]=[{"@value":value}];
       }
       if (nodes.has(id) && JSON.stringify(nodes.get(id))!==JSON.stringify(node)) return {"@graph":[]};

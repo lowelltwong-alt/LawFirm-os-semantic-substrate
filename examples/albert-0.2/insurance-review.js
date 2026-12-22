@@ -5,6 +5,8 @@ function insuranceReview() {
   const {checks,graph,flags}=tripChecks();
   const finance=financeChecks();
   const {register,...example}=finance.example;
-  return {insurance:{relationships:insuranceTerms,checks,flags,independent},
+  const operations=operationChecks();
+  const cross=insuranceCrossChecks();
+  return {remittance:cashChecks(),retainers:fundsChecks(),operations:{...operations,cross},insurance:{relationships:insuranceTerms,checks,flags,independent},
     "insurance-graph":graph,litigation,finance:{...finance,example}};
 }

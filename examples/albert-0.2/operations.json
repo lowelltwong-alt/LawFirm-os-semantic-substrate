@@ -1,0 +1,1154 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-operations/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-operations",
+    "version": "v1"
+  },
+  "catalog": [
+    {
+      "area": "businessDevelopment",
+      "owner": "relationship partner",
+      "precursor": "panel admission",
+      "decision": "new engagement"
+    },
+    {
+      "area": "intake",
+      "owner": "intake coordinator",
+      "precursor": "assignment received",
+      "decision": "client identity confirmed"
+    },
+    {
+      "area": "risk",
+      "owner": "conflicts partner",
+      "precursor": "names searched",
+      "decision": "conflict cleared"
+    },
+    {
+      "area": "staffing",
+      "owner": "practice lead",
+      "precursor": "associate assigned",
+      "decision": "authority to sign"
+    },
+    {
+      "area": "budget",
+      "owner": "pricing analyst",
+      "precursor": "carrier budget accepted",
+      "decision": "professional judgment approved"
+    },
+    {
+      "area": "docket",
+      "owner": "docket clerk",
+      "precursor": "complaint filed",
+      "decision": "service confirmed"
+    },
+    {
+      "area": "research",
+      "owner": "associate",
+      "precursor": "research billed",
+      "decision": "memo approved"
+    },
+    {
+      "area": "records",
+      "owner": "records lead",
+      "precursor": "claim closed",
+      "decision": "hold released"
+    },
+    {
+      "area": "vendor",
+      "owner": "litigation support",
+      "precursor": "vendor retained",
+      "decision": "export approved"
+    },
+    {
+      "area": "discovery",
+      "owner": "paralegal",
+      "precursor": "responses drafted",
+      "decision": "responses served"
+    },
+    {
+      "area": "witness",
+      "owner": "deposition coordinator",
+      "precursor": "employee appeared",
+      "decision": "corporate designation"
+    },
+    {
+      "area": "experts",
+      "owner": "expert coordinator",
+      "precursor": "consultant retained",
+      "decision": "testimony authorized"
+    },
+    {
+      "area": "reporting",
+      "owner": "defense counsel",
+      "precursor": "report due",
+      "decision": "recipient approved"
+    },
+    {
+      "area": "coverage",
+      "owner": "coverage lawyer",
+      "precursor": "rights reserved",
+      "decision": "independent counsel required"
+    },
+    {
+      "area": "settlement",
+      "owner": "claims examiner",
+      "precursor": "authority requested",
+      "decision": "settlement accepted"
+    },
+    {
+      "area": "excess",
+      "owner": "coverage team",
+      "precursor": "notice sent",
+      "decision": "layer attached"
+    },
+    {
+      "area": "trust",
+      "owner": "trust accountant",
+      "precursor": "funds received",
+      "decision": "distribution approved"
+    },
+    {
+      "area": "collections",
+      "owner": "cash application",
+      "precursor": "invoice accepted",
+      "decision": "cash matched"
+    },
+    {
+      "area": "appeal",
+      "owner": "appellate counsel",
+      "precursor": "judgment entered",
+      "decision": "appeal engagement opened"
+    },
+    {
+      "area": "KM",
+      "owner": "knowledge manager",
+      "precursor": "matter searchable",
+      "decision": "precedent approved for reuse"
+    },
+    {
+      "area": "IT",
+      "owner": "access administrator",
+      "precursor": "search deindexed",
+      "decision": "cached preview cleared"
+    },
+    {
+      "area": "offboarding",
+      "owner": "HR",
+      "precursor": "team membership ended",
+      "decision": "downstream access revoked"
+    },
+    {
+      "area": "training",
+      "owner": "professional development",
+      "precursor": "CLE attended",
+      "decision": "trial experience established"
+    },
+    {
+      "area": "payroll",
+      "owner": "compensation committee",
+      "precursor": "credit recorded",
+      "decision": "compensation earned"
+    },
+    {
+      "area": "closure",
+      "owner": "responsible partner",
+      "precursor": "final invoice issued",
+      "decision": "file return completed"
+    }
+  ],
+  "checks": [
+    "businessDevelopment with only near misses",
+    "businessDevelopment exact receipt",
+    "intake with only near misses",
+    "intake exact receipt",
+    "risk with only near misses",
+    "risk exact receipt",
+    "staffing with only near misses",
+    "staffing exact receipt",
+    "budget with only near misses",
+    "budget exact receipt",
+    "docket with only near misses",
+    "docket exact receipt",
+    "research with only near misses",
+    "research exact receipt",
+    "records with only near misses",
+    "records exact receipt",
+    "vendor with only near misses",
+    "vendor exact receipt",
+    "discovery with only near misses",
+    "discovery exact receipt",
+    "witness with only near misses",
+    "witness exact receipt",
+    "experts with only near misses",
+    "experts exact receipt",
+    "reporting with only near misses",
+    "reporting exact receipt",
+    "coverage with only near misses",
+    "coverage exact receipt",
+    "settlement with only near misses",
+    "settlement exact receipt",
+    "excess with only near misses",
+    "excess exact receipt",
+    "trust with only near misses",
+    "trust exact receipt",
+    "collections with only near misses",
+    "collections exact receipt",
+    "appeal with only near misses",
+    "appeal exact receipt",
+    "KM with only near misses",
+    "KM exact receipt",
+    "IT with only near misses",
+    "IT exact receipt",
+    "offboarding with only near misses",
+    "offboarding exact receipt",
+    "training with only near misses",
+    "training exact receipt",
+    "payroll with only near misses",
+    "payroll exact receipt",
+    "closure with only near misses",
+    "closure exact receipt"
+  ],
+  "cross": {
+    "checks": [
+      "finance view has seven distinct relations",
+      "clientOriginator linked to roster and evidence",
+      "matterOriginator linked to roster and evidence",
+      "timekeeper is not the billing lawyer",
+      "billing view inaccessible to ordinary reader",
+      "reserved issue control requires review",
+      "reservation does not imply waiver",
+      "provisional client has no graph entry",
+      "invoice access is recipient specific",
+      "reporting approval cannot override source restrictions",
+      "mid-render revocation",
+      "malformed settlement currency"
+    ],
+    "financeGraph": {
+      "@graph": [
+        {
+          "@id": "urn:albert:insurance:Demo:relation:origin-client:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Pat"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:clientOriginator"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-origin-client:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "origin-client"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-origin-client"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "origin-client | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Pat | clientOriginator | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        },
+        {
+          "@id": "urn:albert:insurance:Demo:relation:origin-matter:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Lee"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:matterOriginator"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-origin-matter:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "origin-matter"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-origin-matter"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "origin-matter | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Lee | matterOriginator | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        },
+        {
+          "@id": "urn:albert:insurance:Demo:relation:billing:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Lee"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:billingLawyer"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-billing:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "billing"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-billing"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "billing | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Lee | billingLawyer | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        },
+        {
+          "@id": "urn:albert:insurance:Demo:relation:supervisor:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Sam"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:supervises"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Jo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-supervisor:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "supervisor"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-supervisor"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "supervisor | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Sam | supervises | Jo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        },
+        {
+          "@id": "urn:albert:insurance:Demo:relation:responsible:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Sam"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:responsibleLawyer"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-responsible:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "responsible"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-responsible"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "responsible | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Sam | responsibleLawyer | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        },
+        {
+          "@id": "urn:albert:insurance:Demo:relation:work:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Jo"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:timekeeperFor"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-work:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "work"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-work"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "work | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Jo | timekeeperFor | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        },
+        {
+          "@id": "urn:albert:insurance:Demo:relation:research:2026-05-30:2026-06-30",
+          "@type": [
+            "urn:albert:insurance:RelationshipAssertion"
+          ],
+          "urn:albert:insurance:field:tenant": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:tenant:Demo"
+            }
+          ],
+          "urn:albert:insurance:field:firm": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Defense"
+            }
+          ],
+          "urn:albert:insurance:field:matter": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:matter:Collision"
+            }
+          ],
+          "urn:albert:insurance:field:engagement": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:engagement:Truck-defense"
+            }
+          ],
+          "urn:albert:insurance:field:proceeding": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:proceeding:Tort"
+            }
+          ],
+          "urn:albert:insurance:field:jurisdiction": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:jurisdiction:FL"
+            }
+          ],
+          "urn:albert:insurance:field:policy": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Primary"
+            }
+          ],
+          "urn:albert:insurance:field:claim": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:claim:Injury"
+            }
+          ],
+          "urn:albert:insurance:field:issue": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:issue:Liability"
+            }
+          ],
+          "urn:albert:insurance:field:purpose": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:purpose:Finance"
+            }
+          ],
+          "urn:albert:insurance:field:item": [
+            {
+              "@id": "urn:albert:insurance:Demo:Collision:Truck-defense:Tort:Injury:item:Line-1"
+            }
+          ],
+          "urn:albert:insurance:field:from": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:Jo"
+            }
+          ],
+          "urn:albert:insurance:field:predicate": [
+            {
+              "@id": "urn:albert:insurance:property:researchFor"
+            }
+          ],
+          "urn:albert:insurance:field:to": [
+            {
+              "@id": "urn:albert:insurance:Demo:entity:MotorCo"
+            }
+          ],
+          "http://www.w3.org/ns/prov#wasDerivedFrom": [
+            {
+              "@id": "urn:albert:insurance:Demo:source:S-research:v1"
+            }
+          ],
+          "urn:albert:insurance:field:id": [
+            {
+              "@value": "research"
+            }
+          ],
+          "urn:albert:insurance:field:source": [
+            {
+              "@value": "S-research"
+            }
+          ],
+          "urn:albert:insurance:field:version": [
+            {
+              "@value": "v1"
+            }
+          ],
+          "urn:albert:insurance:field:quote": [
+            {
+              "@value": "research | Demo | Defense | Collision | Truck-defense | Tort | FL | Primary | Injury | Liability | Finance | Line-1 | Jo | researchFor | MotorCo | yes | 2026-01-01 | 2026-01-02 | - | - | - | - | v1"
+            }
+          ],
+          "urn:albert:insurance:field:effective": [
+            {
+              "@value": "2026-01-01"
+            }
+          ],
+          "urn:albert:insurance:field:recorded": [
+            {
+              "@value": "2026-01-02"
+            }
+          ],
+          "urn:albert:insurance:field:reviewer": [
+            {
+              "@value": "Partner"
+            }
+          ],
+          "urn:albert:insurance:field:status": [
+            {
+              "@value": "supported"
+            }
+          ],
+          "urn:albert:insurance:field:asOf": [
+            {
+              "@value": "2026-05-30"
+            }
+          ],
+          "urn:albert:insurance:field:knownBy": [
+            {
+              "@value": "2026-06-30"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
