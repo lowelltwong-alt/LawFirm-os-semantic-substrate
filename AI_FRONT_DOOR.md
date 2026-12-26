@@ -1,5 +1,7 @@
 # AI Front Door
 
+**[Albert Taxonomy 0.2.1 reliability candidate](examples/albert-0.2.1/README.md)** · [AI guide](examples/albert-0.2.1/AI_START_HERE.md) · [Testing and limitations](examples/albert-0.2.1/QA.md)
+
 <!-- BEGIN DIGITAL_ASSET_DIRECTORY_ENROLLMENT -->
 ## Digital Asset Directory Enrollment
 
