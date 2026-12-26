@@ -45,7 +45,7 @@ jobs:
           name: fmg-release-snapshot-0.1.0-poc
           path: release-snapshots/0.1.0-poc
       - name: Compare the dated base and candidate with identical pinned SALI inputs
-        if: always() && github.event_name == 'push' && (github.ref == 'refs/heads/codex/albert-qa-audit-20261203' || github.ref == 'refs/heads/codex/albert-0.2')
+        if: always() && github.event_name == 'push' && (github.ref == 'refs/heads/codex/albert-qa-audit-20261203' || github.ref == 'refs/heads/codex/albert-0.2' || github.ref == 'refs/heads/codex/albert-0.2.1')
         env:
           LAWFIRM_TAXONOMY_SALI_OWL: ${{ github.workspace }}/docs/legal-taxonomy-km-review-2026-12-01/upstream/LMSS.owl
         run: |
@@ -110,7 +110,7 @@ jobs:
           # Prepare public inputs above; run tests with no external network or
           # inherited credentials. Do not skip a failed check on either arm.
           sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" \
-            env -i "PATH=$PATH" "HOME=$comparison/home" "LANG=C.UTF-8" \
+            env -i "GITHUB_REF=$GITHUB_REF" "PATH=$PATH" "HOME=$comparison/home" "LANG=C.UTF-8" \
             "LAWFIRM_TAXONOMY_SALI_OWL=$LAWFIRM_TAXONOMY_SALI_OWL" LFOS_INTEGRATED_WORKSPACE=1 \
             "$(command -v python)" - "$base" "$candidate" <<'PY'
           import os, pathlib, socket, subprocess, sys
@@ -134,6 +134,8 @@ jobs:
           replay = pathlib.Path(sys.argv[2]) / "examples/albert-0.2/replay.cjs"
           if replay.is_file():
               subprocess.run(["node", str(replay)], check=True)
+          if os.environ.get("GITHUB_REF") == "refs/heads/codex/albert-0.2.1" or (replay.parent.parent / "albert-0.2.1").exists():
+              subprocess.run(["node", str(replay.parent.parent / "albert-0.2.1/replay.cjs")], check=True)
           if failed:
               raise SystemExit(1)
           PY
