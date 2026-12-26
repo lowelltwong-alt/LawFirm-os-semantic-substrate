@@ -45,7 +45,7 @@ jobs:
           name: fmg-release-snapshot-0.1.0-poc
           path: release-snapshots/0.1.0-poc
       - name: Compare the dated base and candidate with identical pinned SALI inputs
-        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/codex/albert-qa-audit-20261203'
+        if: always() && github.event_name == 'push' && (github.ref == 'refs/heads/codex/albert-qa-audit-20261203' || github.ref == 'refs/heads/codex/albert-0.2')
         env:
           LAWFIRM_TAXONOMY_SALI_OWL: ${{ github.workspace }}/docs/legal-taxonomy-km-review-2026-12-01/upstream/LMSS.owl
         run: |
@@ -131,6 +131,9 @@ jobs:
                   if result.returncode:
                       print(result.stdout, flush=True)
                       failed.append((label, check))
+          replay = pathlib.Path(sys.argv[2]) / "examples/albert-0.2/replay.cjs"
+          if replay.is_file():
+              subprocess.run(["node", str(replay)], check=True)
           if failed:
               raise SystemExit(1)
           PY

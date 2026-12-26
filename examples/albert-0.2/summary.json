@@ -1,0 +1,293 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-summary/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-summary",
+    "version": "v1"
+  },
+  "metrics": {
+    "bm25": {
+      "answerable": 320,
+      "hitAt1": 0.753125,
+      "precisionAt5": 0.23750000000000115,
+      "recallAt5": 1,
+      "mrr": 0.8554687500000003,
+      "expectedNoMatch": 80,
+      "predictedNoMatch": 0,
+      "correctNoMatch": 0,
+      "missedAt1": 79,
+      "abstainedOnAnswerable": 0
+    },
+    "passage_bm25": {
+      "answerable": 320,
+      "hitAt1": 0.740625,
+      "precisionAt5": 0.23750000000000115,
+      "recallAt5": 1,
+      "mrr": 0.8492187500000004,
+      "expectedNoMatch": 80,
+      "predictedNoMatch": 0,
+      "correctNoMatch": 0,
+      "missedAt1": 83,
+      "abstainedOnAnswerable": 0
+    },
+    "semantic": {
+      "answerable": 320,
+      "hitAt1": 0.303125,
+      "precisionAt5": 0.20500000000000082,
+      "recallAt5": 0.8671875,
+      "mrr": 0.49954317461845144,
+      "expectedNoMatch": 80,
+      "predictedNoMatch": 0,
+      "correctNoMatch": 0,
+      "missedAt1": 223,
+      "abstainedOnAnswerable": 0
+    },
+    "hybrid": {
+      "answerable": 320,
+      "hitAt1": 0.63125,
+      "precisionAt5": 0.23750000000000115,
+      "recallAt5": 1,
+      "mrr": 0.7681770833333331,
+      "expectedNoMatch": 80,
+      "predictedNoMatch": 0,
+      "correctNoMatch": 0,
+      "missedAt1": 118,
+      "abstainedOnAnswerable": 0
+    },
+    "grounded": {
+      "answerable": 320,
+      "hitAt1": 0.809375,
+      "precisionAt5": 0.18437500000000062,
+      "recallAt5": 0.778125,
+      "mrr": 0.809375,
+      "expectedNoMatch": 80,
+      "predictedNoMatch": 141,
+      "correctNoMatch": 80,
+      "missedAt1": 61,
+      "abstainedOnAnswerable": 61
+    }
+  },
+  "groups": {
+    "property subrogation": {
+      "answerable": 16,
+      "keywordFirst": 11,
+      "structuredFirst": 13,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 3
+    },
+    "directors and officers": {
+      "answerable": 16,
+      "keywordFirst": 11,
+      "structuredFirst": 10,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 6
+    },
+    "maritime defense": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 14,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 2,
+      "falseEmpty": 2
+    },
+    "workers compensation": {
+      "answerable": 16,
+      "keywordFirst": 13,
+      "structuredFirst": 15,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 0,
+      "falseEmpty": 1
+    },
+    "municipal liability": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 14,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 0,
+      "falseEmpty": 2
+    },
+    "hospitality defense": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 13,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 0,
+      "falseEmpty": 3
+    },
+    "professional liability": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 13,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 3
+    },
+    "auto defense": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 14,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 2
+    },
+    "products liability": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 13,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 0,
+      "falseEmpty": 3
+    },
+    "cyber liability": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 15,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 0,
+      "falseEmpty": 1
+    },
+    "medical malpractice": {
+      "answerable": 16,
+      "keywordFirst": 13,
+      "structuredFirst": 11,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 5
+    },
+    "premises liability": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 13,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 2,
+      "falseEmpty": 3
+    },
+    "employment defense": {
+      "answerable": 16,
+      "keywordFirst": 13,
+      "structuredFirst": 10,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 2,
+      "falseEmpty": 6
+    },
+    "trucking defense": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 14,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 2,
+      "falseEmpty": 2
+    },
+    "insurance fraud": {
+      "answerable": 16,
+      "keywordFirst": 13,
+      "structuredFirst": 14,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 2
+    },
+    "environmental defense": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 12,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 4
+    },
+    "retail defense": {
+      "answerable": 16,
+      "keywordFirst": 13,
+      "structuredFirst": 15,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 2,
+      "falseEmpty": 1
+    },
+    "nursing home defense": {
+      "answerable": 16,
+      "keywordFirst": 12,
+      "structuredFirst": 13,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 2,
+      "falseEmpty": 3
+    },
+    "coverage litigation": {
+      "answerable": 16,
+      "keywordFirst": 11,
+      "structuredFirst": 12,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 1,
+      "falseEmpty": 4
+    },
+    "construction defect": {
+      "answerable": 16,
+      "keywordFirst": 11,
+      "structuredFirst": 11,
+      "noAnswer": 4,
+      "correctEmpty": 4,
+      "partialMiss": 0,
+      "falseEmpty": 5
+    }
+  },
+  "missing": 85,
+  "recovered": 85,
+  "unsupported": 0,
+  "ablation": {
+    "hybrid": {
+      "top1Changed": [],
+      "top5Changed": [
+        "Q1227",
+        "Q1397"
+      ],
+      "withoutTagsMetrics": {
+        "answerable": 320,
+        "hitAt1": 0.63125,
+        "precisionAt5": 0.23750000000000115,
+        "recallAt5": 1,
+        "mrr": 0.7681770833333331,
+        "expectedNoMatch": 80,
+        "predictedNoMatch": 0,
+        "correctNoMatch": 0
+      }
+    },
+    "grounded": {
+      "top1Changed": [],
+      "top5Changed": [],
+      "withoutTagsMetrics": {
+        "answerable": 320,
+        "hitAt1": 0.809375,
+        "precisionAt5": 0.18437500000000062,
+        "recallAt5": 0.778125,
+        "mrr": 0.809375,
+        "expectedNoMatch": 80,
+        "predictedNoMatch": 141,
+        "correctNoMatch": 80
+      }
+    }
+  }
+}

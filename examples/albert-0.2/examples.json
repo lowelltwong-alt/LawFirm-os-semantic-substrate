@@ -1,0 +1,631 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-examples/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-examples",
+    "version": "v1"
+  },
+  "rows": [
+    {
+      "query": {
+        "id": "Q1271",
+        "text": "In Florida, for a fire in a laundry room, which orders granted the motion by Delta Assurance to exclude fire origin testimony?",
+        "tags": [
+          "property subrogation",
+          "Florida"
+        ],
+        "where": {
+          "subject": "Delta Assurance",
+          "issue": "exclude fire origin testimony",
+          "outcome": "granted",
+          "kind": "order",
+          "role": "movant"
+        }
+      },
+      "row": {
+        "id": "Q1271",
+        "practice": "property subrogation",
+        "expected": [
+          "D1044"
+        ],
+        "bm25": [
+          "D1193",
+          "D1044",
+          "D1538",
+          "D1334",
+          "D1136"
+        ],
+        "passage_bm25": [
+          "D1193",
+          "D1044",
+          "D1538",
+          "D1334",
+          "D1136"
+        ],
+        "semantic": [
+          "D1136",
+          "D1193",
+          "D1538",
+          "D1334",
+          "D1044"
+        ],
+        "hybrid": [
+          "D1193",
+          "D1538",
+          "D1044",
+          "D1136",
+          "D1334"
+        ],
+        "grounded": [
+          "D1044"
+        ]
+      },
+      "documents": [
+        {
+          "id": "D1136",
+          "text": "Florida | property subrogation | a fire in a laundry room. Joint hearing order. The motion by Delta Assurance to extend the discovery deadline was granted. The motion by Northwind Assurance to exclude fire origin testimony was denied.",
+          "tags": [
+            "property subrogation",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Delta Assurance",
+              "issue": "extend the discovery deadline",
+              "outcome": "granted",
+              "role": "movant"
+            },
+            {
+              "subject": "Northwind Assurance",
+              "issue": "exclude fire origin testimony",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1538",
+          "text": "Florida | property subrogation | a fire in a laundry room. Order. Delta Assurance opposed the motion to exclude fire origin testimony, which the court denied. Separately, the court denied the request by Delta Assurance to extend the discovery deadline.",
+          "tags": [
+            "property subrogation",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Delta Assurance",
+              "issue": "exclude fire origin testimony",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "respondent"
+            },
+            {
+              "subject": "Delta Assurance",
+              "issue": "extend the discovery deadline",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1334",
+          "text": "Florida | property subrogation | a fire in a laundry room. Motion. Delta Assurance asks the court to exclude fire origin testimony. Counsel requests that the motion be granted. No disposition yet.",
+          "tags": [
+            "property subrogation",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Delta Assurance",
+              "issue": "exclude fire origin testimony",
+              "outcome": "pending",
+              "kind": "motion",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1193",
+          "text": "Florida | property subrogation | a fire in a laundry room. Order. The court denied the motion by Delta Assurance to exclude fire origin testimony.",
+          "tags": [
+            "property subrogation",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Delta Assurance",
+              "issue": "exclude fire origin testimony",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1044",
+          "text": "Florida | property subrogation | a fire in a laundry room. Reconsideration order. On renewal, the motion of Delta Assurance to exclude fire origin testimony was granted.",
+          "tags": [
+            "property subrogation",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Delta Assurance",
+              "issue": "exclude fire origin testimony",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "Q1377",
+        "text": "In Florida, for an incident at a water plant, which orders denied a motion to limit the scope of municipal discovery that Elm Services opposed?",
+        "tags": [
+          "municipal liability",
+          "Florida"
+        ],
+        "where": {
+          "subject": "Elm Services",
+          "issue": "limit the scope of municipal discovery",
+          "outcome": "denied",
+          "kind": "order",
+          "role": "respondent"
+        }
+      },
+      "row": {
+        "id": "Q1377",
+        "practice": "municipal liability",
+        "expected": [
+          "D1712"
+        ],
+        "bm25": [
+          "D1712",
+          "D1324",
+          "D1305",
+          "D1220",
+          "D1476"
+        ],
+        "passage_bm25": [
+          "D1712",
+          "D1324",
+          "D1305",
+          "D1220",
+          "D1476"
+        ],
+        "semantic": [
+          "D1712",
+          "D1476",
+          "D1324",
+          "D1305",
+          "D1220"
+        ],
+        "hybrid": [
+          "D1712",
+          "D1324",
+          "D1305",
+          "D1220",
+          "D1476"
+        ],
+        "grounded": []
+      },
+      "documents": [
+        {
+          "id": "D1712",
+          "text": "Florida | municipal liability | an incident at a water plant. Order. Counsel for Elm Services opposed the motion to limit the scope of municipal discovery. The court denied that motion.",
+          "tags": [
+            "municipal liability",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Elm Services",
+              "issue": "limit the scope of municipal discovery",
+              "kind": "order",
+              "role": "respondent"
+            }
+          ]
+        },
+        {
+          "id": "D1220",
+          "text": "Florida | municipal liability | an incident at a water plant. Motion. Elm Services asks the court to limit the scope of municipal discovery. Counsel requests that the motion be granted. No disposition yet.",
+          "tags": [
+            "municipal liability",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Elm Services",
+              "issue": "limit the scope of municipal discovery",
+              "outcome": "pending",
+              "kind": "motion",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1476",
+          "text": "Florida | municipal liability | an incident at a water plant. Joint hearing order. The motion by Elm Services to extend the discovery deadline was denied. The motion by Northwind Services to limit the scope of municipal discovery was granted.",
+          "tags": [
+            "municipal liability",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Elm Services",
+              "issue": "extend the discovery deadline",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            },
+            {
+              "subject": "Northwind Services",
+              "issue": "limit the scope of municipal discovery",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1305",
+          "text": "Florida | municipal liability | an incident at a water plant. Order. Elm Services opposed the motion to limit the scope of municipal discovery, which the court granted. Separately, the court granted the request by Elm Services to extend the discovery deadline.",
+          "tags": [
+            "municipal liability",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Elm Services",
+              "issue": "limit the scope of municipal discovery",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "respondent"
+            },
+            {
+              "subject": "Elm Services",
+              "issue": "extend the discovery deadline",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1324",
+          "text": "Florida | municipal liability | an incident at a water plant. Order. The court granted the motion by Elm Services to limit the scope of municipal discovery.",
+          "tags": [
+            "municipal liability",
+            "Florida"
+          ],
+          "facts": [
+            {
+              "subject": "Elm Services",
+              "issue": "limit the scope of municipal discovery",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "Q1134",
+        "text": "In Illinois, for an altercation during a charity auction, can you pull the orders that granted a motion to strike the punitive damages demand filed by Firth Resorts?",
+        "tags": [
+          "hospitality defense",
+          "Illinois"
+        ],
+        "where": {
+          "subject": "Firth Resorts",
+          "issue": "strike the punitive damages demand",
+          "outcome": "granted",
+          "kind": "order",
+          "role": "movant"
+        }
+      },
+      "row": {
+        "id": "Q1134",
+        "practice": "hospitality defense",
+        "expected": [],
+        "bm25": [
+          "D1582",
+          "D1296",
+          "D1939",
+          "D1537",
+          "D1777"
+        ],
+        "passage_bm25": [
+          "D1582",
+          "D1296",
+          "D1939",
+          "D1537",
+          "D1777"
+        ],
+        "semantic": [
+          "D1582",
+          "D1537",
+          "D1777",
+          "D1296",
+          "D1939"
+        ],
+        "hybrid": [
+          "D1582",
+          "D1296",
+          "D1939",
+          "D1537",
+          "D1777"
+        ],
+        "grounded": []
+      },
+      "documents": [
+        {
+          "id": "D1296",
+          "text": "Illinois | hospitality defense | an altercation during a charity auction. Order. The court denied the motion by Firth Resorts to strike the punitive damages demand.",
+          "tags": [
+            "hospitality defense",
+            "Illinois"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Resorts",
+              "issue": "strike the punitive damages demand",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1582",
+          "text": "Illinois | hospitality defense | an altercation during a charity auction. Order. Counsel for Firth Resorts opposed the motion to strike the punitive damages demand. The court granted that motion.",
+          "tags": [
+            "hospitality defense",
+            "Illinois"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Resorts",
+              "issue": "strike the punitive damages demand",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "respondent"
+            }
+          ]
+        },
+        {
+          "id": "D1537",
+          "text": "Illinois | hospitality defense | an altercation during a charity auction. Joint hearing order. The motion by Firth Resorts to extend the discovery deadline was granted. The motion by Northwind Resorts to strike the punitive damages demand was denied.",
+          "tags": [
+            "hospitality defense",
+            "Illinois"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Resorts",
+              "issue": "extend the discovery deadline",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "movant"
+            },
+            {
+              "subject": "Northwind Resorts",
+              "issue": "strike the punitive damages demand",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1777",
+          "text": "Illinois | hospitality defense | an altercation during a charity auction. Order. Firth Resorts opposed the motion to strike the punitive damages demand, which the court denied. Separately, the court denied the request by Firth Resorts to extend the discovery deadline.",
+          "tags": [
+            "hospitality defense",
+            "Illinois"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Resorts",
+              "issue": "strike the punitive damages demand",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "respondent"
+            },
+            {
+              "subject": "Firth Resorts",
+              "issue": "extend the discovery deadline",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1939",
+          "text": "Illinois | hospitality defense | an altercation during a charity auction. Motion. Firth Resorts asks the court to strike the punitive damages demand. Counsel requests that the motion be granted. No disposition yet.",
+          "tags": [
+            "hospitality defense",
+            "Illinois"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Resorts",
+              "issue": "strike the punitive damages demand",
+              "outcome": "pending",
+              "kind": "motion",
+              "role": "movant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "Q1173",
+        "text": "In Texas, for a delay in diagnosing an embolism, can you pull the orders that denied a motion to strike the standard of care affidavit filed by Firth Health?",
+        "tags": [
+          "medical malpractice",
+          "Texas"
+        ],
+        "where": {
+          "subject": "Firth Health",
+          "issue": "strike the standard of care affidavit",
+          "outcome": "denied",
+          "kind": "order",
+          "role": "movant"
+        }
+      },
+      "row": {
+        "id": "Q1173",
+        "practice": "medical malpractice",
+        "expected": [
+          "D1173",
+          "D1629"
+        ],
+        "bm25": [
+          "D1629",
+          "D1173",
+          "D1422",
+          "D1552",
+          "D1882"
+        ],
+        "passage_bm25": [
+          "D1629",
+          "D1173",
+          "D1422",
+          "D1552",
+          "D1882"
+        ],
+        "semantic": [
+          "D1882",
+          "D1552",
+          "D1629",
+          "D1161",
+          "D1263"
+        ],
+        "hybrid": [
+          "D1629",
+          "D1173",
+          "D1552",
+          "D1882",
+          "D1422"
+        ],
+        "grounded": [
+          "D1173"
+        ]
+      },
+      "documents": [
+        {
+          "id": "D1422",
+          "text": "Texas | medical malpractice | a delay in diagnosing an embolism. Motion. Firth Health asks the court to strike the standard of care affidavit. Counsel requests that the motion be granted. No disposition yet.",
+          "tags": [
+            "medical malpractice",
+            "Texas"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Health",
+              "issue": "strike the standard of care affidavit",
+              "outcome": "pending",
+              "kind": "motion",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1882",
+          "text": "Texas | medical malpractice | a delay in diagnosing an embolism. Joint hearing order. The motion by Firth Health to extend the discovery deadline was granted. The motion by Northwind Health to strike the standard of care affidavit was denied.",
+          "tags": [
+            "medical malpractice",
+            "Texas"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Health",
+              "issue": "extend the discovery deadline",
+              "outcome": "granted",
+              "kind": "order",
+              "role": "movant"
+            },
+            {
+              "subject": "Northwind Health",
+              "issue": "strike the standard of care affidavit",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1173",
+          "text": "Texas | medical malpractice | a delay in diagnosing an embolism. Supplemental order. As to the second count, the motion to strike the standard of care affidavit filed by Firth Health was denied.",
+          "tags": [
+            "medical malpractice",
+            "Texas"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Health",
+              "issue": "strike the standard of care affidavit",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1552",
+          "text": "Texas | medical malpractice | a delay in diagnosing an embolism. Order. Firth Health opposed the motion to strike the standard of care affidavit, which the court denied. Separately, the court denied the request by Firth Health to extend the discovery deadline.",
+          "tags": [
+            "medical malpractice",
+            "Texas"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Health",
+              "issue": "strike the standard of care affidavit",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "respondent"
+            },
+            {
+              "subject": "Firth Health",
+              "issue": "extend the discovery deadline",
+              "outcome": "denied",
+              "kind": "order",
+              "role": "movant"
+            }
+          ]
+        },
+        {
+          "id": "D1629",
+          "text": "Texas | medical malpractice | a delay in diagnosing an embolism. Order. The court denied the motion by Firth Health to strike the standard of care affidavit.",
+          "tags": [
+            "medical malpractice",
+            "Texas"
+          ],
+          "facts": [
+            {
+              "subject": "Firth Health",
+              "issue": "strike the standard of care affidavit",
+              "outcome": "denied",
+              "kind": "order"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-graph/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-graph",
+    "version": "v1"
+  },
+  "@graph": [
+    {
+      "@id": "urn:albert:example:representation1",
+      "@type": [
+        "urn:albert:example:representation"
+      ],
+      "urn:albert:field:firm": [
+        {
+          "@value": "F1"
+        }
+      ],
+      "urn:albert:field:client": [
+        {
+          "@value": "C1"
+        }
+      ],
+      "urn:albert:field:engagement": [
+        {
+          "@value": "E1"
+        }
+      ],
+      "urn:albert:field:proceeding": [
+        {
+          "@value": "P1"
+        }
+      ],
+      "urn:albert:field:target": [
+        {
+          "@value": "Objection-1"
+        }
+      ],
+      "urn:albert:field:issue": [
+        {
+          "@value": "Count-1"
+        }
+      ],
+      "urn:albert:field:role": [
+        {
+          "@value": "respondent"
+        }
+      ],
+      "urn:albert:field:effective": [
+        {
+          "@value": "2026-06-01"
+        }
+      ],
+      "urn:albert:field:recorded": [
+        {
+          "@value": "2026-06-05"
+        }
+      ],
+      "urn:albert:field:reviewer": [
+        {
+          "@value": "KM"
+        }
+      ],
+      "urn:albert:field:version": [
+        {
+          "@value": "1"
+        }
+      ],
+      "urn:albert:field:quote": [
+        {
+          "@value": "F1 represents C1 as respondent in P1 under E1."
+        }
+      ],
+      "urn:albert:field:start": [
+        {
+          "@value": 0
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:example:%5B%22source-representation1%22%2C%221%22%5D"
+        }
+      ]
+    },
+    {
+      "@id": "urn:albert:example:ruling1",
+      "@type": [
+        "urn:albert:example:ruling"
+      ],
+      "urn:albert:field:firm": [
+        {
+          "@value": "F1"
+        }
+      ],
+      "urn:albert:field:client": [
+        {
+          "@value": "C1"
+        }
+      ],
+      "urn:albert:field:engagement": [
+        {
+          "@value": "E1"
+        }
+      ],
+      "urn:albert:field:proceeding": [
+        {
+          "@value": "P1"
+        }
+      ],
+      "urn:albert:field:target": [
+        {
+          "@value": "Objection-1"
+        }
+      ],
+      "urn:albert:field:issue": [
+        {
+          "@value": "Count-1"
+        }
+      ],
+      "urn:albert:field:role": [
+        {
+          "@value": "respondent"
+        }
+      ],
+      "urn:albert:field:effective": [
+        {
+          "@value": "2026-06-01"
+        }
+      ],
+      "urn:albert:field:recorded": [
+        {
+          "@value": "2026-06-05"
+        }
+      ],
+      "urn:albert:field:reviewer": [
+        {
+          "@value": "KM"
+        }
+      ],
+      "urn:albert:field:version": [
+        {
+          "@value": "1"
+        }
+      ],
+      "urn:albert:field:quote": [
+        {
+          "@value": "Court sustained Objection-1 on Count-1 for C1 in P1."
+        }
+      ],
+      "urn:albert:field:start": [
+        {
+          "@value": 0
+        }
+      ],
+      "http://www.w3.org/ns/prov#wasDerivedFrom": [
+        {
+          "@id": "urn:albert:example:%5B%22source-ruling1%22%2C%221%22%5D"
+        }
+      ],
+      "urn:albert:field:outcome": [
+        {
+          "@value": "sustained"
+        }
+      ]
+    }
+  ]
+}

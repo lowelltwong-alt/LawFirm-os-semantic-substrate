@@ -1,0 +1,384 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-finance/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-finance",
+    "version": "v1"
+  },
+  "example": {
+    "scope": {
+      "tenant": "Demo",
+      "firm": "Defense",
+      "matter": "Collision",
+      "engagement": "Truck-defense",
+      "proceeding": "Tort",
+      "client": "MotorCo",
+      "invoice": "Bill-1",
+      "line": "Line-1",
+      "currency": "USD"
+    },
+    "time": {
+      "tenant": "Demo",
+      "firm": "Defense",
+      "matter": "Collision",
+      "engagement": "Truck-defense",
+      "proceeding": "Tort",
+      "client": "MotorCo",
+      "invoice": "Bill-1",
+      "line": "Line-1",
+      "currency": "USD",
+      "effective": "2026-01-28",
+      "recorded": "2026-01-29",
+      "source": "T1",
+      "timekeeper": "Jo",
+      "minutes": 90,
+      "rateCentsPerHour": 30000,
+      "task": "L330",
+      "activity": "A102",
+      "taskSchedule": "ABA-litigation-1997",
+      "activitySchedule": "LOC-2013",
+      "clientGuidelines": "Demo-v1",
+      "format": "LEDES-1998B",
+      "work": "Research admissibility of prior deposition testimony"
+    },
+    "rows": [
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Prebill",
+        "type": "writeDown",
+        "cents": 5000,
+        "payer": null,
+        "reverses": null,
+        "sequence": 1,
+        "category": "legalFee",
+        "adjusts": null,
+        "effective": "2026-02-01",
+        "recorded": "2026-02-01",
+        "source": "Proof-Prebill"
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Invoice",
+        "type": "submitted",
+        "cents": 40000,
+        "payer": null,
+        "reverses": null,
+        "sequence": 2,
+        "category": "legalFee",
+        "adjusts": null,
+        "effective": "2026-02-02",
+        "recorded": "2026-02-02",
+        "source": "Proof-Invoice"
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Review",
+        "type": "reduced",
+        "cents": 5000,
+        "payer": null,
+        "reverses": null,
+        "sequence": 3,
+        "category": "legalFee",
+        "adjusts": null,
+        "effective": "2026-02-03",
+        "recorded": "2026-02-03",
+        "source": "Proof-Review"
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Appeal",
+        "type": "restored",
+        "cents": 2000,
+        "payer": null,
+        "reverses": null,
+        "sequence": 4,
+        "category": "legalFee",
+        "adjusts": "Review",
+        "effective": "2026-02-04",
+        "recorded": "2026-02-04",
+        "source": "Proof-Appeal"
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Receipt1",
+        "type": "collected",
+        "cents": 20000,
+        "payer": "Carrier",
+        "reverses": null,
+        "sequence": 5,
+        "category": "legalFee",
+        "adjusts": null,
+        "effective": "2026-02-05",
+        "recorded": "2026-02-05",
+        "source": "Proof-Receipt1"
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Receipt2",
+        "type": "collected",
+        "cents": 5000,
+        "payer": "MotorCo",
+        "reverses": null,
+        "sequence": 6,
+        "category": "legalFee",
+        "adjusts": null,
+        "effective": "2026-02-06",
+        "recorded": "2026-02-06",
+        "source": "Proof-Receipt2"
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "engagement": "Truck-defense",
+        "proceeding": "Tort",
+        "client": "MotorCo",
+        "invoice": "Bill-1",
+        "line": "Line-1",
+        "currency": "USD",
+        "id": "Receipt3",
+        "type": "reversed",
+        "cents": 1000,
+        "payer": "Carrier",
+        "reverses": "Receipt1",
+        "sequence": 7,
+        "category": "legalFee",
+        "adjusts": null,
+        "effective": "2026-02-07",
+        "recorded": "2026-02-07",
+        "source": "Proof-Receipt3"
+      }
+    ],
+    "plan": {
+      "tenant": "Demo",
+      "firm": "Defense",
+      "matter": "Collision",
+      "engagement": "Truck-defense",
+      "proceeding": "Tort",
+      "client": "MotorCo",
+      "invoice": "Bill-1",
+      "line": "Line-1",
+      "currency": "USD",
+      "id": "DemoPlan",
+      "version": "v1",
+      "effective": "2026-01-01",
+      "recorded": "2026-01-03",
+      "basis": "netCollectedFees",
+      "source": "Approved-demo-split",
+      "review": "reviewed",
+      "shares": [
+        {
+          "person": "Pat",
+          "role": "clientOriginator",
+          "bps": 6000
+        },
+        {
+          "person": "Lee",
+          "role": "matterOriginator",
+          "bps": 4000
+        }
+      ]
+    },
+    "people": [
+      {
+        "id": "Pat",
+        "title": "partner",
+        "functions": [
+          "clientOriginator",
+          "relationshipPartner"
+        ]
+      },
+      {
+        "id": "Lee",
+        "title": "partner",
+        "functions": [
+          "matterOriginator",
+          "billingLawyer"
+        ]
+      },
+      {
+        "id": "Sam",
+        "title": "partner",
+        "functions": [
+          "responsibleLawyer",
+          "supervisor"
+        ]
+      },
+      {
+        "id": "Jo",
+        "title": "associate",
+        "functions": [
+          "researcher",
+          "workingTimekeeper"
+        ]
+      },
+      {
+        "id": "Robin",
+        "title": "paralegal",
+        "functions": [
+          "discoveryCoordinator"
+        ]
+      },
+      {
+        "id": "Kai",
+        "title": "billingSpecialist",
+        "functions": [
+          "submitter"
+        ]
+      }
+    ]
+  },
+  "report": {
+    "status": "illustrative",
+    "netReceipts": [
+      {
+        "payer": "Carrier",
+        "balance": 19000
+      },
+      {
+        "payer": "MotorCo",
+        "balance": 5000
+      }
+    ],
+    "unrestoredReduction": 3000,
+    "worked": 45000,
+    "writeDown": 5000,
+    "submitted": 40000,
+    "reduced": 5000,
+    "restored": 2000,
+    "collected": 25000,
+    "reversed": 1000,
+    "writeOff": 0,
+    "netCollected": 24000,
+    "open": 13000,
+    "credit": [
+      {
+        "person": "Pat",
+        "role": "clientOriginator",
+        "cents": 14400
+      },
+      {
+        "person": "Lee",
+        "role": "matterOriginator",
+        "cents": 9600
+      }
+    ],
+    "unallocatedRounding": 0,
+    "plan": "DemoPlan",
+    "version": "v1",
+    "sources": [
+      "T1",
+      "Approved-demo-split",
+      "Proof-Prebill",
+      "Proof-Invoice",
+      "Proof-Review",
+      "Proof-Appeal",
+      "Proof-Receipt1",
+      "Proof-Receipt2",
+      "Proof-Receipt3"
+    ]
+  },
+  "checks": [
+    "90 minutes at USD 300/hour",
+    "write-down before invoice",
+    "reduction and partial appeal",
+    "two payers and reversal",
+    "carrier and insured net receipts",
+    "unrestored reduction remains visible",
+    "credit reconciles",
+    "associate work separate from origination",
+    "historical cutoff",
+    "duplicate",
+    "wrongMatter",
+    "wrongCurrency",
+    "unearned",
+    "wrongPayer",
+    "overReversal",
+    "unallocated",
+    "overallocated",
+    "unsupportedBasis",
+    "candidate",
+    "wrongRole",
+    "unmatchedReceipt",
+    "overpayment",
+    "wrongLine",
+    "missingProof",
+    "trustMoney",
+    "expense",
+    "invalidTime",
+    "forgedTime",
+    "forgedPlan",
+    "forgedReceipt",
+    "roster",
+    "restricted",
+    "noNarrative",
+    "conflictingFunds",
+    "unknownPayer",
+    "nullRole",
+    "invalidPlan",
+    "duplicatePerson",
+    "wrongAdjustment",
+    "trust",
+    "badActivity",
+    "lateTime",
+    "interimOverpayment",
+    "sameSequence",
+    "same day sequence independent of labels",
+    "null input",
+    "access revoked",
+    "ordinary KM reader"
+  ]
+}

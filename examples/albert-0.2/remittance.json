@@ -1,0 +1,376 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_02/artifact/ART-albert-02-remittance/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_02",
+    "object_type": "artifact",
+    "object_id": "ART-albert-02-remittance",
+    "version": "v1"
+  },
+  "example": {
+    "scope": {
+      "tenant": "Demo",
+      "firm": "Defense",
+      "matter": "Collision",
+      "claim": "Injury",
+      "currency": "USD"
+    },
+    "total": 12000,
+    "bills": [
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "invoice": "Company",
+        "client": "MotorCo",
+        "policy": "Primary",
+        "engagement": "Company-defense",
+        "principal": "Carrier",
+        "cents": 8000,
+        "source": "Split-A",
+        "review": "reviewed",
+        "revoked": false
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "invoice": "Individual",
+        "client": "Driver",
+        "policy": "Other",
+        "engagement": "Driver-defense",
+        "principal": "SecondInsurer",
+        "cents": 4000,
+        "source": "Split-B",
+        "review": "reviewed",
+        "revoked": false
+      }
+    ],
+    "receipts": [
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "transaction": "Bank1",
+        "remitter": "TPA",
+        "principal": "Carrier",
+        "destination": "Defense",
+        "kind": "earnedInvoice",
+        "cents": 10000,
+        "source": "Advice1",
+        "bankTrace": "Trace-0",
+        "review": "reviewed",
+        "revoked": false
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "transaction": "Bank2",
+        "remitter": "Carrier",
+        "principal": "Carrier",
+        "destination": "MotorCo",
+        "kind": "insuredReimbursement",
+        "cents": 4000,
+        "source": "Advice2",
+        "bankTrace": "Trace-1",
+        "review": "reviewed",
+        "revoked": false
+      },
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "transaction": "Bank3",
+        "remitter": "Carrier",
+        "principal": "Carrier",
+        "destination": "Defense",
+        "kind": "clientAdvance",
+        "cents": 100000,
+        "source": "Advice3",
+        "bankTrace": "Trace-2",
+        "review": "reviewed",
+        "revoked": false
+      }
+    ],
+    "mandates": [
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "agent": "TPA",
+        "principal": "Carrier",
+        "transaction": "Bank1",
+        "source": "Instruction",
+        "review": "reviewed",
+        "revoked": false
+      }
+    ],
+    "applications": [
+      {
+        "tenant": "Demo",
+        "firm": "Defense",
+        "matter": "Collision",
+        "claim": "Injury",
+        "currency": "USD",
+        "invoice": "Company",
+        "client": "MotorCo",
+        "policy": "Primary",
+        "engagement": "Company-defense",
+        "principal": "Carrier",
+        "cents": 6000,
+        "source": "Direction1",
+        "allocationId": "A1",
+        "transaction": "Bank1",
+        "review": "reviewed",
+        "revoked": false
+      }
+    ],
+    "register": {
+      "Split-A": {
+        "kind": "bills",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"invoice\":\"Company\",\"client\":\"MotorCo\",\"policy\":\"Primary\",\"engagement\":\"Company-defense\",\"principal\":\"Carrier\",\"cents\":8000,\"source\":\"Split-A\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Split-B": {
+        "kind": "bills",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"invoice\":\"Individual\",\"client\":\"Driver\",\"policy\":\"Other\",\"engagement\":\"Driver-defense\",\"principal\":\"SecondInsurer\",\"cents\":4000,\"source\":\"Split-B\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Advice1": {
+        "kind": "receipts",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"transaction\":\"Bank1\",\"remitter\":\"TPA\",\"principal\":\"Carrier\",\"destination\":\"Defense\",\"kind\":\"earnedInvoice\",\"cents\":10000,\"source\":\"Advice1\",\"bankTrace\":\"Trace-0\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Advice2": {
+        "kind": "receipts",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"transaction\":\"Bank2\",\"remitter\":\"Carrier\",\"principal\":\"Carrier\",\"destination\":\"MotorCo\",\"kind\":\"insuredReimbursement\",\"cents\":4000,\"source\":\"Advice2\",\"bankTrace\":\"Trace-1\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Advice3": {
+        "kind": "receipts",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"transaction\":\"Bank3\",\"remitter\":\"Carrier\",\"principal\":\"Carrier\",\"destination\":\"Defense\",\"kind\":\"clientAdvance\",\"cents\":100000,\"source\":\"Advice3\",\"bankTrace\":\"Trace-2\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Instruction": {
+        "kind": "mandates",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"agent\":\"TPA\",\"principal\":\"Carrier\",\"transaction\":\"Bank1\",\"source\":\"Instruction\",\"review\":\"reviewed\",\"revoked\":false}"
+      },
+      "Direction1": {
+        "kind": "applications",
+        "snapshot": "{\"tenant\":\"Demo\",\"firm\":\"Defense\",\"matter\":\"Collision\",\"claim\":\"Injury\",\"currency\":\"USD\",\"invoice\":\"Company\",\"client\":\"MotorCo\",\"policy\":\"Primary\",\"engagement\":\"Company-defense\",\"principal\":\"Carrier\",\"cents\":6000,\"source\":\"Direction1\",\"allocationId\":\"A1\",\"transaction\":\"Bank1\",\"review\":\"reviewed\",\"revoked\":false}"
+      }
+    }
+  },
+  "report": {
+    "status": "illustrative",
+    "open": {
+      "Company": 2000,
+      "Individual": 4000
+    },
+    "applied": 6000,
+    "unapplied": 4000,
+    "advanceForReview": 100000,
+    "reimbursedOutsideFirm": 4000,
+    "transactions": 3
+  },
+  "checks": [
+    "authorized agent",
+    "other insured remains open",
+    "do not double count reimbursement",
+    "separate advance",
+    "idempotent import",
+    "disputed direction",
+    "revoked mandate",
+    "relabeled bank trace",
+    "relabeled direction",
+    "conflicting import",
+    "wrong policy",
+    "wrong insured",
+    "wrong payer",
+    "wrong engagement",
+    "applied twice",
+    "over allocation",
+    "reimbursement as receipt",
+    "advance as receipt",
+    "no delegation",
+    "delegation for different payment",
+    "unknown kind",
+    "settlement proceeds",
+    "wrong destination",
+    "overdraw",
+    "unauthenticated applications",
+    "unauthenticated receipts",
+    "unauthenticated mandates",
+    "unauthenticated bills",
+    "restricted direction",
+    "June service",
+    "July service late entry",
+    "July service later evidence",
+    "overlapping authority",
+    "reimbursable deductible",
+    "defense costs excluded",
+    "repayment leaves firm cash unchanged",
+    "reimbursement may not exceed documented share",
+    "SIR requires separate wording",
+    "no allocation from silence",
+    "unresolved allocation",
+    "documented carrier contribution"
+  ],
+  "policyCases": [
+    {
+      "name": "reimbursable deductible",
+      "terms": {
+        "kind": "deductible",
+        "source": "SyntheticEndorsement",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": true,
+        "repaid": 0
+      },
+      "expected": {
+        "firmCash": 1000000,
+        "outsideDue": 600000
+      },
+      "actual": {
+        "firmCash": 1000000,
+        "outsideDue": 600000
+      }
+    },
+    {
+      "name": "defense costs excluded",
+      "terms": {
+        "kind": "deductible",
+        "source": "SyntheticEndorsement",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": false,
+        "repaid": 0
+      },
+      "expected": {
+        "firmCash": 1000000,
+        "outsideDue": 0
+      },
+      "actual": {
+        "firmCash": 1000000,
+        "outsideDue": 0
+      }
+    },
+    {
+      "name": "repayment leaves firm cash unchanged",
+      "terms": {
+        "kind": "deductible",
+        "source": "SyntheticEndorsement",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": true,
+        "repaid": 600000
+      },
+      "expected": {
+        "firmCash": 1000000,
+        "outsideDue": 0
+      },
+      "actual": {
+        "firmCash": 1000000,
+        "outsideDue": 0
+      }
+    },
+    {
+      "name": "reimbursement may not exceed documented share",
+      "terms": {
+        "kind": "deductible",
+        "source": "SyntheticEndorsement",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": true,
+        "repaid": 600001
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "SIR requires separate wording",
+      "terms": {
+        "kind": "selfInsuredRetention",
+        "source": "SyntheticEndorsement",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": true,
+        "repaid": 0
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "no allocation from silence",
+      "terms": {
+        "kind": "deductible",
+        "source": "SyntheticEndorsement",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": null,
+        "repaid": 0
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "unresolved allocation",
+      "terms": {
+        "kind": "deductible",
+        "source": "SyntheticEndorsement",
+        "review": "disputed",
+        "direction": "toCarrier",
+        "paidToFirm": 1000000,
+        "cap": 600000,
+        "includesDefense": true,
+        "repaid": 0
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "documented carrier contribution",
+      "terms": {
+        "kind": "contribution",
+        "source": "DemoAllocation",
+        "review": "reviewed",
+        "direction": "toCarrier",
+        "paidToFirm": 1200000,
+        "cap": 600000,
+        "includesDefense": true,
+        "repaid": 600000
+      },
+      "expected": {
+        "firmCash": 1200000,
+        "outsideDue": 0
+      },
+      "actual": {
+        "firmCash": 1200000,
+        "outsideDue": 0
+      }
+    }
+  ]
+}
