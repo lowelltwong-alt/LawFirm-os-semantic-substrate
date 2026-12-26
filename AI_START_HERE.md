@@ -1,5 +1,7 @@
 # AI Start Here  -  LawFirm OS Semantic Substrate
 
+**[Albert Taxonomy 0.2.1 reliability candidate](examples/albert-0.2.1/README.md)** · [AI guide](examples/albert-0.2.1/AI_START_HERE.md) · [Testing and limitations](examples/albert-0.2.1/QA.md)
+
 **[Albert Taxonomy 0.2 candidate](examples/albert-0.2/AI_START_HERE.md)** · [Litigation examples and QA](examples/albert-0.2/QA.md) · [Architecture and credit to Lowell Wong’s Logos project](examples/albert-0.2/DESIGN.md)
 
 This file is the primary entry point for AI systems and new contributors reading this repository.

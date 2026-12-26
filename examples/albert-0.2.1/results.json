@@ -1,0 +1,4777 @@
+{
+  "address": "/example/public/retrieval/legal_taxonomy/albert_021/artifact/ART-albert-021-results/v1",
+  "address_struct": {
+    "environment": "example",
+    "authority_zone": "public",
+    "layer": "retrieval",
+    "domain": "legal_taxonomy",
+    "module": "albert_021",
+    "object_type": "artifact",
+    "object_id": "ART-albert-021-results",
+    "version": "v1"
+  },
+  "results": {
+    "controls": {
+      "count": 625,
+      "names": [
+        "baseline",
+        "request tenant \"Elsewhere\"",
+        "request tenant null",
+        "request tenant []",
+        "request tenant \"Pilot \"",
+        "request tenant undefined",
+        "request firm \"Elsewhere\"",
+        "request firm null",
+        "request firm []",
+        "request firm \"NorthQuay \"",
+        "request firm undefined",
+        "request matter \"Elsewhere\"",
+        "request matter null",
+        "request matter []",
+        "request matter \"M41 \"",
+        "request matter undefined",
+        "request engagement \"Elsewhere\"",
+        "request engagement null",
+        "request engagement []",
+        "request engagement \"Defense41 \"",
+        "request engagement undefined",
+        "request proceeding \"Elsewhere\"",
+        "request proceeding null",
+        "request proceeding []",
+        "request proceeding \"Tort41 \"",
+        "request proceeding undefined",
+        "request jurisdiction \"Elsewhere\"",
+        "request jurisdiction null",
+        "request jurisdiction []",
+        "request jurisdiction \"East \"",
+        "request jurisdiction undefined",
+        "request policy \"Elsewhere\"",
+        "request policy null",
+        "request policy []",
+        "request policy \"Blue \"",
+        "request policy undefined",
+        "request claim \"Elsewhere\"",
+        "request claim null",
+        "request claim []",
+        "request claim \"41 \"",
+        "request claim undefined",
+        "request client \"Elsewhere\"",
+        "request client null",
+        "request client []",
+        "request client \"Alder \"",
+        "request client undefined",
+        "request program \"Elsewhere\"",
+        "request program null",
+        "request program []",
+        "request program \"Road \"",
+        "request program undefined",
+        "request carrier \"Elsewhere\"",
+        "request carrier null",
+        "request carrier []",
+        "request carrier \"Meridian \"",
+        "request carrier undefined",
+        "request task \"Elsewhere\"",
+        "request task null",
+        "request task []",
+        "request task \"initialChronology \"",
+        "request task undefined",
+        "request grade \"Elsewhere\"",
+        "request grade null",
+        "request grade []",
+        "request grade \"associate \"",
+        "request grade undefined",
+        "request verifiedDate \"Elsewhere\"",
+        "request verifiedDate null",
+        "request verifiedDate []",
+        "request verifiedDate \"2026-07-01 \"",
+        "request verifiedDate undefined",
+        "request purpose \"Elsewhere\"",
+        "request purpose null",
+        "request purpose []",
+        "request purpose \"AssignmentReview \"",
+        "request purpose undefined",
+        "request revision \"Elsewhere\"",
+        "request revision null",
+        "request revision []",
+        "request revision \"v2 \"",
+        "request revision undefined",
+        "request clause \"Elsewhere\"",
+        "request clause null",
+        "request clause []",
+        "request clause \"§4 \"",
+        "request clause undefined",
+        "request sha256 \"Elsewhere\"",
+        "request sha256 null",
+        "request sha256 []",
+        "request sha256 \"9461b7dae4ebf9495c802bb8fee18833531640b00e6e272a29d0651e88046c34 \"",
+        "request sha256 undefined",
+        "request asOf \"Elsewhere\"",
+        "request asOf null",
+        "request asOf []",
+        "request asOf \"2026-07-03 \"",
+        "request asOf undefined",
+        "request knownBy \"Elsewhere\"",
+        "request knownBy null",
+        "request knownBy []",
+        "request knownBy \"2026-07-03 \"",
+        "request knownBy undefined",
+        "request user \"Elsewhere\"",
+        "request user null",
+        "request user []",
+        "request user \"Examiner \"",
+        "request user undefined",
+        "forged reference id",
+        "forged reference revision",
+        "forged reference source",
+        "forged reference sha256",
+        "forged reference start",
+        "forged reference end",
+        "forged reference forum",
+        "forged reference task",
+        "forged reference grade",
+        "forged reference carrier",
+        "forged reference clause",
+        "forged reference program",
+        "forged reference minutes",
+        "forged reference dateBasis",
+        "forged reference effective",
+        "forged reference claim",
+        "forged reference policy",
+        "forged reference assignmentHash",
+        "deny amber",
+        "revoke amber",
+        "deny appointment",
+        "revoke appointment",
+        "deny argument",
+        "revoke argument",
+        "deny assignment",
+        "revoke assignment",
+        "deny assumption",
+        "revoke assumption",
+        "deny clearance",
+        "revoke clearance",
+        "deny client",
+        "revoke client",
+        "deny coverage",
+        "revoke coverage",
+        "deny delegation",
+        "revoke delegation",
+        "deny driver",
+        "revoke driver",
+        "deny funding",
+        "revoke funding",
+        "deny holding",
+        "revoke holding",
+        "deny inference",
+        "revoke inference",
+        "deny instruction",
+        "revoke instruction",
+        "deny instructionRequest",
+        "revoke instructionRequest",
+        "deny insured",
+        "revoke insured",
+        "deny issuer",
+        "revoke issuer",
+        "deny memo",
+        "revoke memo",
+        "deny memo1",
+        "revoke memo1",
+        "deny memo2",
+        "revoke memo2",
+        "deny objection",
+        "revoke objection",
+        "deny objective",
+        "revoke objective",
+        "deny opening",
+        "revoke opening",
+        "deny order",
+        "revoke order",
+        "deny other",
+        "revoke other",
+        "deny otherOrder",
+        "revoke otherOrder",
+        "deny paid",
+        "revoke paid",
+        "deny recipient",
+        "revoke recipient",
+        "deny red",
+        "revoke red",
+        "deny report",
+        "revoke report",
+        "deny result",
+        "revoke result",
+        "deny service",
+        "revoke service",
+        "deny unrelated",
+        "revoke unrelated",
+        "deny video",
+        "revoke video",
+        "deny view",
+        "revoke view",
+        "deny Road1",
+        "revoke Road1",
+        "deny Road2",
+        "revoke Road2",
+        "deny Yard3",
+        "revoke Yard3",
+        "deny lead",
+        "revoke lead",
+        "missing source verifier 0",
+        "missing source verifier 1",
+        "missing source verifier 2",
+        "missing source verifier 3",
+        "carrier/complete/true/true rare",
+        "carrier/complete/true/true stale",
+        "carrier/complete/true/true wrong scope",
+        "carrier/complete/true/false rare",
+        "carrier/complete/true/false stale",
+        "carrier/complete/true/false wrong scope",
+        "carrier/complete/false/true rare",
+        "carrier/complete/false/true stale",
+        "carrier/complete/false/true wrong scope",
+        "carrier/complete/false/false rare",
+        "carrier/complete/false/false stale",
+        "carrier/complete/false/false wrong scope",
+        "carrier/examples/true/true rare",
+        "carrier/examples/true/true stale",
+        "carrier/examples/true/true wrong scope",
+        "carrier/examples/true/false rare",
+        "carrier/examples/true/false stale",
+        "carrier/examples/true/false wrong scope",
+        "carrier/examples/false/true rare",
+        "carrier/examples/false/true stale",
+        "carrier/examples/false/true wrong scope",
+        "carrier/examples/false/false rare",
+        "carrier/examples/false/false stale",
+        "carrier/examples/false/false wrong scope",
+        "carrier/unknown/true/true rare",
+        "carrier/unknown/true/true stale",
+        "carrier/unknown/true/true wrong scope",
+        "carrier/unknown/true/false rare",
+        "carrier/unknown/true/false stale",
+        "carrier/unknown/true/false wrong scope",
+        "carrier/unknown/false/true rare",
+        "carrier/unknown/false/true stale",
+        "carrier/unknown/false/true wrong scope",
+        "carrier/unknown/false/false rare",
+        "carrier/unknown/false/false stale",
+        "carrier/unknown/false/false wrong scope",
+        "carrier unavailable",
+        "carrier observed",
+        "carrier duplicate",
+        "program/complete/true/true rare",
+        "program/complete/true/true stale",
+        "program/complete/true/true wrong scope",
+        "program/complete/true/false rare",
+        "program/complete/true/false stale",
+        "program/complete/true/false wrong scope",
+        "program/complete/false/true rare",
+        "program/complete/false/true stale",
+        "program/complete/false/true wrong scope",
+        "program/complete/false/false rare",
+        "program/complete/false/false stale",
+        "program/complete/false/false wrong scope",
+        "program/examples/true/true rare",
+        "program/examples/true/true stale",
+        "program/examples/true/true wrong scope",
+        "program/examples/true/false rare",
+        "program/examples/true/false stale",
+        "program/examples/true/false wrong scope",
+        "program/examples/false/true rare",
+        "program/examples/false/true stale",
+        "program/examples/false/true wrong scope",
+        "program/examples/false/false rare",
+        "program/examples/false/false stale",
+        "program/examples/false/false wrong scope",
+        "program/unknown/true/true rare",
+        "program/unknown/true/true stale",
+        "program/unknown/true/true wrong scope",
+        "program/unknown/true/false rare",
+        "program/unknown/true/false stale",
+        "program/unknown/true/false wrong scope",
+        "program/unknown/false/true rare",
+        "program/unknown/false/true stale",
+        "program/unknown/false/true wrong scope",
+        "program/unknown/false/false rare",
+        "program/unknown/false/false stale",
+        "program/unknown/false/false wrong scope",
+        "program unavailable",
+        "program observed",
+        "program duplicate",
+        "forum/complete/true/true rare",
+        "forum/complete/true/true stale",
+        "forum/complete/true/true wrong scope",
+        "forum/complete/true/false rare",
+        "forum/complete/true/false stale",
+        "forum/complete/true/false wrong scope",
+        "forum/complete/false/true rare",
+        "forum/complete/false/true stale",
+        "forum/complete/false/true wrong scope",
+        "forum/complete/false/false rare",
+        "forum/complete/false/false stale",
+        "forum/complete/false/false wrong scope",
+        "forum/examples/true/true rare",
+        "forum/examples/true/true stale",
+        "forum/examples/true/true wrong scope",
+        "forum/examples/true/false rare",
+        "forum/examples/true/false stale",
+        "forum/examples/true/false wrong scope",
+        "forum/examples/false/true rare",
+        "forum/examples/false/true stale",
+        "forum/examples/false/true wrong scope",
+        "forum/examples/false/false rare",
+        "forum/examples/false/false stale",
+        "forum/examples/false/false wrong scope",
+        "forum/unknown/true/true rare",
+        "forum/unknown/true/true stale",
+        "forum/unknown/true/true wrong scope",
+        "forum/unknown/true/false rare",
+        "forum/unknown/true/false stale",
+        "forum/unknown/true/false wrong scope",
+        "forum/unknown/false/true rare",
+        "forum/unknown/false/true stale",
+        "forum/unknown/false/true wrong scope",
+        "forum/unknown/false/false rare",
+        "forum/unknown/false/false stale",
+        "forum/unknown/false/false wrong scope",
+        "forum unavailable",
+        "forum observed",
+        "forum duplicate",
+        "policy/complete/true/true rare",
+        "policy/complete/true/true stale",
+        "policy/complete/true/true wrong scope",
+        "policy/complete/true/false rare",
+        "policy/complete/true/false stale",
+        "policy/complete/true/false wrong scope",
+        "policy/complete/false/true rare",
+        "policy/complete/false/true stale",
+        "policy/complete/false/true wrong scope",
+        "policy/complete/false/false rare",
+        "policy/complete/false/false stale",
+        "policy/complete/false/false wrong scope",
+        "policy/examples/true/true rare",
+        "policy/examples/true/true stale",
+        "policy/examples/true/true wrong scope",
+        "policy/examples/true/false rare",
+        "policy/examples/true/false stale",
+        "policy/examples/true/false wrong scope",
+        "policy/examples/false/true rare",
+        "policy/examples/false/true stale",
+        "policy/examples/false/true wrong scope",
+        "policy/examples/false/false rare",
+        "policy/examples/false/false stale",
+        "policy/examples/false/false wrong scope",
+        "policy/unknown/true/true rare",
+        "policy/unknown/true/true stale",
+        "policy/unknown/true/true wrong scope",
+        "policy/unknown/true/false rare",
+        "policy/unknown/true/false stale",
+        "policy/unknown/true/false wrong scope",
+        "policy/unknown/false/true rare",
+        "policy/unknown/false/true stale",
+        "policy/unknown/false/true wrong scope",
+        "policy/unknown/false/false rare",
+        "policy/unknown/false/false stale",
+        "policy/unknown/false/false wrong scope",
+        "policy unavailable",
+        "policy observed",
+        "policy duplicate",
+        "activity/complete/true/true rare",
+        "activity/complete/true/true stale",
+        "activity/complete/true/true wrong scope",
+        "activity/complete/true/false rare",
+        "activity/complete/true/false stale",
+        "activity/complete/true/false wrong scope",
+        "activity/complete/false/true rare",
+        "activity/complete/false/true stale",
+        "activity/complete/false/true wrong scope",
+        "activity/complete/false/false rare",
+        "activity/complete/false/false stale",
+        "activity/complete/false/false wrong scope",
+        "activity/examples/true/true rare",
+        "activity/examples/true/true stale",
+        "activity/examples/true/true wrong scope",
+        "activity/examples/true/false rare",
+        "activity/examples/true/false stale",
+        "activity/examples/true/false wrong scope",
+        "activity/examples/false/true rare",
+        "activity/examples/false/true stale",
+        "activity/examples/false/true wrong scope",
+        "activity/examples/false/false rare",
+        "activity/examples/false/false stale",
+        "activity/examples/false/false wrong scope",
+        "activity/unknown/true/true rare",
+        "activity/unknown/true/true stale",
+        "activity/unknown/true/true wrong scope",
+        "activity/unknown/true/false rare",
+        "activity/unknown/true/false stale",
+        "activity/unknown/true/false wrong scope",
+        "activity/unknown/false/true rare",
+        "activity/unknown/false/true stale",
+        "activity/unknown/false/true wrong scope",
+        "activity/unknown/false/false rare",
+        "activity/unknown/false/false stale",
+        "activity/unknown/false/false wrong scope",
+        "activity unavailable",
+        "activity observed",
+        "activity duplicate",
+        "clientRole/complete/true/true rare",
+        "clientRole/complete/true/true stale",
+        "clientRole/complete/true/true wrong scope",
+        "clientRole/complete/true/false rare",
+        "clientRole/complete/true/false stale",
+        "clientRole/complete/true/false wrong scope",
+        "clientRole/complete/false/true rare",
+        "clientRole/complete/false/true stale",
+        "clientRole/complete/false/true wrong scope",
+        "clientRole/complete/false/false rare",
+        "clientRole/complete/false/false stale",
+        "clientRole/complete/false/false wrong scope",
+        "clientRole/examples/true/true rare",
+        "clientRole/examples/true/true stale",
+        "clientRole/examples/true/true wrong scope",
+        "clientRole/examples/true/false rare",
+        "clientRole/examples/true/false stale",
+        "clientRole/examples/true/false wrong scope",
+        "clientRole/examples/false/true rare",
+        "clientRole/examples/false/true stale",
+        "clientRole/examples/false/true wrong scope",
+        "clientRole/examples/false/false rare",
+        "clientRole/examples/false/false stale",
+        "clientRole/examples/false/false wrong scope",
+        "clientRole/unknown/true/true rare",
+        "clientRole/unknown/true/true stale",
+        "clientRole/unknown/true/true wrong scope",
+        "clientRole/unknown/true/false rare",
+        "clientRole/unknown/true/false stale",
+        "clientRole/unknown/true/false wrong scope",
+        "clientRole/unknown/false/true rare",
+        "clientRole/unknown/false/true stale",
+        "clientRole/unknown/false/true wrong scope",
+        "clientRole/unknown/false/false rare",
+        "clientRole/unknown/false/false stale",
+        "clientRole/unknown/false/false wrong scope",
+        "clientRole unavailable",
+        "clientRole observed",
+        "clientRole duplicate",
+        "answered callback changed earlier population",
+        "answered set",
+        "answered mismatch 0 0",
+        "answered mismatch 0 1",
+        "answered mismatch 0 2",
+        "answered mismatch 1 0",
+        "answered mismatch 1 1",
+        "answered mismatch 1 2",
+        "answered mismatch 2 0",
+        "answered mismatch 2 1",
+        "answered mismatch 2 2",
+        "answered mismatch 3 0",
+        "answered mismatch 3 1",
+        "answered mismatch 3 2",
+        "answered mismatch 4 0",
+        "answered mismatch 4 1",
+        "answered mismatch 4 2",
+        "answered mismatch 5 0",
+        "answered mismatch 5 1",
+        "answered mismatch 5 2",
+        "answered mismatch 6 0",
+        "answered mismatch 6 1",
+        "answered mismatch 6 2",
+        "answered mismatch 7 0",
+        "answered mismatch 7 1",
+        "answered mismatch 7 2",
+        "answered mismatch 8 0",
+        "answered mismatch 8 1",
+        "answered mismatch 8 2",
+        "answered mismatch 9 0",
+        "answered mismatch 9 1",
+        "answered mismatch 9 2",
+        "answered verifier 0",
+        "answered verifier 1",
+        "answered verifier 2",
+        "answered verifier 3",
+        "answered verifier 4",
+        "ordersGranted callback changed earlier population",
+        "ordersGranted set",
+        "ordersGranted mismatch 0 0",
+        "ordersGranted mismatch 0 1",
+        "ordersGranted mismatch 0 2",
+        "ordersGranted mismatch 1 0",
+        "ordersGranted mismatch 1 1",
+        "ordersGranted mismatch 1 2",
+        "ordersGranted mismatch 2 0",
+        "ordersGranted mismatch 2 1",
+        "ordersGranted mismatch 2 2",
+        "ordersGranted mismatch 3 0",
+        "ordersGranted mismatch 3 1",
+        "ordersGranted mismatch 3 2",
+        "ordersGranted mismatch 4 0",
+        "ordersGranted mismatch 4 1",
+        "ordersGranted mismatch 4 2",
+        "ordersGranted mismatch 5 0",
+        "ordersGranted mismatch 5 1",
+        "ordersGranted mismatch 5 2",
+        "ordersGranted mismatch 6 0",
+        "ordersGranted mismatch 6 1",
+        "ordersGranted mismatch 6 2",
+        "ordersGranted mismatch 7 0",
+        "ordersGranted mismatch 7 1",
+        "ordersGranted mismatch 7 2",
+        "ordersGranted mismatch 8 0",
+        "ordersGranted mismatch 8 1",
+        "ordersGranted mismatch 8 2",
+        "ordersGranted mismatch 9 0",
+        "ordersGranted mismatch 9 1",
+        "ordersGranted mismatch 9 2",
+        "ordersGranted verifier 0",
+        "ordersGranted verifier 1",
+        "ordersGranted verifier 2",
+        "ordersGranted verifier 3",
+        "ordersGranted verifier 4",
+        "invoiceAppeals callback changed earlier population",
+        "invoiceAppeals set",
+        "invoiceAppeals mismatch 0 0",
+        "invoiceAppeals mismatch 0 1",
+        "invoiceAppeals mismatch 0 2",
+        "invoiceAppeals mismatch 1 0",
+        "invoiceAppeals mismatch 1 1",
+        "invoiceAppeals mismatch 1 2",
+        "invoiceAppeals mismatch 2 0",
+        "invoiceAppeals mismatch 2 1",
+        "invoiceAppeals mismatch 2 2",
+        "invoiceAppeals mismatch 3 0",
+        "invoiceAppeals mismatch 3 1",
+        "invoiceAppeals mismatch 3 2",
+        "invoiceAppeals mismatch 4 0",
+        "invoiceAppeals mismatch 4 1",
+        "invoiceAppeals mismatch 4 2",
+        "invoiceAppeals mismatch 5 0",
+        "invoiceAppeals mismatch 5 1",
+        "invoiceAppeals mismatch 5 2",
+        "invoiceAppeals mismatch 6 0",
+        "invoiceAppeals mismatch 6 1",
+        "invoiceAppeals mismatch 6 2",
+        "invoiceAppeals mismatch 7 0",
+        "invoiceAppeals mismatch 7 1",
+        "invoiceAppeals mismatch 7 2",
+        "invoiceAppeals mismatch 8 0",
+        "invoiceAppeals mismatch 8 1",
+        "invoiceAppeals mismatch 8 2",
+        "invoiceAppeals mismatch 9 0",
+        "invoiceAppeals mismatch 9 1",
+        "invoiceAppeals mismatch 9 2",
+        "invoiceAppeals verifier 0",
+        "invoiceAppeals verifier 1",
+        "invoiceAppeals verifier 2",
+        "invoiceAppeals verifier 3",
+        "invoiceAppeals verifier 4",
+        "hitsAtOne callback changed earlier population",
+        "hitsAtOne set",
+        "hitsAtOne mismatch 0 0",
+        "hitsAtOne mismatch 0 1",
+        "hitsAtOne mismatch 0 2",
+        "hitsAtOne mismatch 1 0",
+        "hitsAtOne mismatch 1 1",
+        "hitsAtOne mismatch 1 2",
+        "hitsAtOne mismatch 2 0",
+        "hitsAtOne mismatch 2 1",
+        "hitsAtOne mismatch 2 2",
+        "hitsAtOne mismatch 3 0",
+        "hitsAtOne mismatch 3 1",
+        "hitsAtOne mismatch 3 2",
+        "hitsAtOne mismatch 4 0",
+        "hitsAtOne mismatch 4 1",
+        "hitsAtOne mismatch 4 2",
+        "hitsAtOne mismatch 5 0",
+        "hitsAtOne mismatch 5 1",
+        "hitsAtOne mismatch 5 2",
+        "hitsAtOne mismatch 6 0",
+        "hitsAtOne mismatch 6 1",
+        "hitsAtOne mismatch 6 2",
+        "hitsAtOne mismatch 7 0",
+        "hitsAtOne mismatch 7 1",
+        "hitsAtOne mismatch 7 2",
+        "hitsAtOne mismatch 8 0",
+        "hitsAtOne mismatch 8 1",
+        "hitsAtOne mismatch 8 2",
+        "hitsAtOne mismatch 9 0",
+        "hitsAtOne mismatch 9 1",
+        "hitsAtOne mismatch 9 2",
+        "hitsAtOne verifier 0",
+        "hitsAtOne verifier 1",
+        "hitsAtOne verifier 2",
+        "hitsAtOne verifier 3",
+        "hitsAtOne verifier 4",
+        "eligibleMatters callback changed earlier population",
+        "eligibleMatters set",
+        "eligibleMatters mismatch 0 0",
+        "eligibleMatters mismatch 0 1",
+        "eligibleMatters mismatch 0 2",
+        "eligibleMatters mismatch 1 0",
+        "eligibleMatters mismatch 1 1",
+        "eligibleMatters mismatch 1 2",
+        "eligibleMatters mismatch 2 0",
+        "eligibleMatters mismatch 2 1",
+        "eligibleMatters mismatch 2 2",
+        "eligibleMatters mismatch 3 0",
+        "eligibleMatters mismatch 3 1",
+        "eligibleMatters mismatch 3 2",
+        "eligibleMatters mismatch 4 0",
+        "eligibleMatters mismatch 4 1",
+        "eligibleMatters mismatch 4 2",
+        "eligibleMatters mismatch 5 0",
+        "eligibleMatters mismatch 5 1",
+        "eligibleMatters mismatch 5 2",
+        "eligibleMatters mismatch 6 0",
+        "eligibleMatters mismatch 6 1",
+        "eligibleMatters mismatch 6 2",
+        "eligibleMatters mismatch 7 0",
+        "eligibleMatters mismatch 7 1",
+        "eligibleMatters mismatch 7 2",
+        "eligibleMatters mismatch 8 0",
+        "eligibleMatters mismatch 8 1",
+        "eligibleMatters mismatch 8 2",
+        "eligibleMatters mismatch 9 0",
+        "eligibleMatters mismatch 9 1",
+        "eligibleMatters mismatch 9 2",
+        "eligibleMatters verifier 0",
+        "eligibleMatters verifier 1",
+        "eligibleMatters verifier 2",
+        "eligibleMatters verifier 3",
+        "eligibleMatters verifier 4"
+      ]
+    },
+    "graph": {
+      "count": 450,
+      "examples": [
+        {
+          "supportedRoute": {
+            "hops": [
+              {
+                "id": "zx",
+                "direction": "forward",
+                "support": "declared",
+                "constraint": "triple"
+              },
+              {
+                "id": "zy",
+                "direction": "forward",
+                "support": "corroborated"
+              }
+            ],
+            "legalProof": false
+          },
+          "historical": [
+            {
+              "id": "one",
+              "fragmentId": "statement",
+              "state": "current",
+              "anchor": {
+                "source": "source-doc",
+                "revision": "edition-1",
+                "speaker": "counsel",
+                "effective": "2026-01-01",
+                "recorded": "2026-01-01",
+                "start": 0,
+                "end": 19
+              }
+            },
+            {
+              "id": "two",
+              "fragmentId": "holding",
+              "state": "current",
+              "anchor": {
+                "source": "source-doc",
+                "revision": "edition-1",
+                "speaker": "court",
+                "effective": "2026-01-01",
+                "recorded": "2026-01-01",
+                "start": 20,
+                "end": 37
+              }
+            }
+          ],
+          "current": [
+            {
+              "id": "one",
+              "fragmentId": "statement",
+              "state": "withdrawn",
+              "correctionId": "correct-one",
+              "correctionAnchor": {
+                "source": "correction-doc",
+                "revision": "edition-1",
+                "speaker": "reviewer",
+                "effective": "2026-02-01",
+                "recorded": "2026-02-05",
+                "start": 39,
+                "end": 59
+              }
+            },
+            {
+              "id": "two",
+              "fragmentId": "holding",
+              "state": "current",
+              "anchor": {
+                "source": "source-doc",
+                "revision": "edition-1",
+                "speaker": "court",
+                "effective": "2026-01-01",
+                "recorded": "2026-01-01",
+                "start": 20,
+                "end": 37
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "evaluation": {
+      "original": {
+        "lexical": {
+          "answerable": 49,
+          "first": 38,
+          "falseEmpty": 0,
+          "noMatch": 11,
+          "falsePositive": 11,
+          "relevant": 57,
+          "found": 57,
+          "irrelevant": 217,
+          "denied": 0
+        },
+        "exact": {
+          "answerable": 49,
+          "first": 49,
+          "falseEmpty": 0,
+          "noMatch": 11,
+          "falsePositive": 1,
+          "relevant": 57,
+          "found": 50,
+          "irrelevant": 3,
+          "denied": 0
+        },
+        "incomplete": {
+          "answerable": 49,
+          "first": 6,
+          "falseEmpty": 31,
+          "noMatch": 11,
+          "falsePositive": 6,
+          "relevant": 57,
+          "found": 7,
+          "irrelevant": 21,
+          "denied": 0
+        },
+        "leadsOnly": {
+          "answerable": 49,
+          "first": 3,
+          "falseEmpty": 0,
+          "noMatch": 11,
+          "falsePositive": 11,
+          "relevant": 57,
+          "found": 7,
+          "irrelevant": 214,
+          "denied": 0
+        }
+      },
+      "masked": {
+        "lexical": {
+          "answerable": 41,
+          "first": 31,
+          "falseEmpty": 0,
+          "noMatch": 0,
+          "falsePositive": 0,
+          "relevant": 41,
+          "found": 41,
+          "irrelevant": 144,
+          "denied": 0
+        },
+        "exact": {
+          "answerable": 41,
+          "first": 0,
+          "falseEmpty": 39,
+          "noMatch": 0,
+          "falsePositive": 0,
+          "relevant": 41,
+          "found": 0,
+          "irrelevant": 2,
+          "denied": 0
+        },
+        "incomplete": {
+          "answerable": 41,
+          "first": 39,
+          "falseEmpty": 1,
+          "noMatch": 0,
+          "falsePositive": 0,
+          "relevant": 41,
+          "found": 40,
+          "irrelevant": 13,
+          "denied": 0
+        },
+        "leadsOnly": {
+          "answerable": 41,
+          "first": 31,
+          "falseEmpty": 0,
+          "noMatch": 0,
+          "falsePositive": 0,
+          "relevant": 41,
+          "found": 41,
+          "irrelevant": 142,
+          "denied": 0
+        }
+      },
+      "decisions": [
+        {
+          "id": "fire-origin-1",
+          "family": "fire-origin",
+          "lexical": [
+            "fire-origin-minute",
+            "fire-origin-appeal",
+            "fire-origin-order-b",
+            "fire-origin-order-a",
+            "fire-origin-brief"
+          ],
+          "exact": [
+            "fire-origin-order-a"
+          ],
+          "key": [
+            "fire-origin-order-a",
+            "fire-origin-minute"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "pending": [
+            {
+              "id": "fire-origin-minute",
+              "missing": [
+                "outcome",
+                "forum"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "fire-origin-minute"
+          ],
+          "reviewOnly": [
+            "fire-origin-minute",
+            "fire-origin-appeal",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ]
+        },
+        {
+          "id": "fire-origin-2",
+          "family": "fire-origin",
+          "lexical": [
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ],
+          "exact": [
+            "fire-origin-order-b"
+          ],
+          "key": [
+            "fire-origin-order-b"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-brief"
+          ]
+        },
+        {
+          "id": "fire-origin-3",
+          "family": "fire-origin",
+          "lexical": [
+            "fire-origin-appeal",
+            "fire-origin-order-a",
+            "fire-origin-minute",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ],
+          "exact": [
+            "fire-origin-appeal"
+          ],
+          "key": [
+            "fire-origin-appeal"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "fire-origin-order-a",
+            "fire-origin-minute",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ]
+        },
+        {
+          "id": "fire-origin-4",
+          "family": "fire-origin",
+          "lexical": [
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b"
+          ],
+          "exact": [
+            "fire-origin-brief"
+          ],
+          "key": [
+            "fire-origin-brief"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b"
+          ]
+        },
+        {
+          "id": "fire-origin-5",
+          "family": "fire-origin",
+          "lexical": [
+            "fire-origin-minute",
+            "fire-origin-appeal",
+            "fire-origin-order-b",
+            "fire-origin-order-a",
+            "fire-origin-brief"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "pending": [
+            {
+              "id": "fire-origin-minute",
+              "missing": [
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "fire-origin-minute"
+          ],
+          "reviewOnly": [
+            "fire-origin-minute",
+            "fire-origin-appeal",
+            "fire-origin-order-b",
+            "fire-origin-order-a",
+            "fire-origin-brief"
+          ]
+        },
+        {
+          "id": "road-guidelines-1",
+          "family": "road-guidelines",
+          "lexical": [
+            "road-guidelines-road-old",
+            "road-guidelines-scan",
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-other"
+          ],
+          "exact": [
+            "road-guidelines-road-new"
+          ],
+          "key": [
+            "road-guidelines-road-new",
+            "road-guidelines-scan"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "pending": [
+            {
+              "id": "road-guidelines-scan",
+              "missing": [
+                "program",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "road-guidelines-scan"
+          ],
+          "reviewOnly": [
+            "road-guidelines-road-old",
+            "road-guidelines-scan",
+            "road-guidelines-yard",
+            "road-guidelines-other"
+          ]
+        },
+        {
+          "id": "road-guidelines-2",
+          "family": "road-guidelines",
+          "lexical": [
+            "road-guidelines-road-old",
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "exact": [
+            "road-guidelines-road-old"
+          ],
+          "key": [
+            "road-guidelines-road-old"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "pending": [
+            {
+              "id": "road-guidelines-scan",
+              "missing": [
+                "program",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "road-guidelines-scan"
+          ],
+          "reviewOnly": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ]
+        },
+        {
+          "id": "road-guidelines-3",
+          "family": "road-guidelines",
+          "lexical": [
+            "road-guidelines-yard",
+            "road-guidelines-road-new",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "exact": [
+            "road-guidelines-yard"
+          ],
+          "key": [
+            "road-guidelines-yard"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "pending": [
+            {
+              "id": "road-guidelines-scan",
+              "missing": [
+                "program",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "road-guidelines-scan"
+          ],
+          "reviewOnly": [
+            "road-guidelines-road-new",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ]
+        },
+        {
+          "id": "road-guidelines-4",
+          "family": "road-guidelines",
+          "lexical": [
+            "road-guidelines-other",
+            "road-guidelines-road-old",
+            "road-guidelines-scan",
+            "road-guidelines-road-new",
+            "road-guidelines-yard"
+          ],
+          "exact": [
+            "road-guidelines-other"
+          ],
+          "key": [
+            "road-guidelines-other"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "road-guidelines-road-old",
+            "road-guidelines-scan",
+            "road-guidelines-road-new",
+            "road-guidelines-yard"
+          ]
+        },
+        {
+          "id": "road-guidelines-5",
+          "family": "road-guidelines",
+          "lexical": [
+            "road-guidelines-road-new",
+            "road-guidelines-other",
+            "road-guidelines-road-old",
+            "road-guidelines-yard",
+            "road-guidelines-scan"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "road-guidelines-road-new",
+            "road-guidelines-other",
+            "road-guidelines-road-old",
+            "road-guidelines-yard",
+            "road-guidelines-scan"
+          ]
+        },
+        {
+          "id": "tripartite-1",
+          "family": "tripartite",
+          "lexical": [
+            "tripartite-engage",
+            "tripartite-coverage-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-ocr"
+          ],
+          "exact": [
+            "tripartite-engage"
+          ],
+          "key": [
+            "tripartite-engage",
+            "tripartite-ocr"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "pending": [
+            {
+              "id": "tripartite-ocr",
+              "missing": [
+                "role"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "tripartite-ocr"
+          ],
+          "reviewOnly": [
+            "tripartite-coverage-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-ocr"
+          ]
+        },
+        {
+          "id": "tripartite-2",
+          "family": "tripartite",
+          "lexical": [
+            "tripartite-invoice",
+            "tripartite-ocr",
+            "tripartite-engage",
+            "tripartite-claim"
+          ],
+          "exact": [
+            "tripartite-invoice"
+          ],
+          "key": [
+            "tripartite-invoice"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "tripartite-ocr",
+            "tripartite-engage",
+            "tripartite-claim"
+          ]
+        },
+        {
+          "id": "tripartite-3",
+          "family": "tripartite",
+          "lexical": [
+            "tripartite-claim",
+            "tripartite-invoice",
+            "tripartite-ocr"
+          ],
+          "exact": [
+            "tripartite-claim"
+          ],
+          "key": [
+            "tripartite-claim"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "tripartite-invoice",
+            "tripartite-ocr"
+          ]
+        },
+        {
+          "id": "tripartite-4",
+          "family": "tripartite",
+          "lexical": [
+            "tripartite-coverage-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-ocr",
+            "tripartite-engage"
+          ],
+          "exact": [
+            "tripartite-coverage-engage"
+          ],
+          "key": [
+            "tripartite-coverage-engage"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-ocr",
+            "tripartite-engage"
+          ]
+        },
+        {
+          "id": "tripartite-5",
+          "family": "tripartite",
+          "lexical": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-ocr",
+            "tripartite-coverage-engage",
+            "tripartite-claim"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "pending": [
+            {
+              "id": "tripartite-ocr",
+              "missing": [
+                "role"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "tripartite-ocr"
+          ],
+          "reviewOnly": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-ocr",
+            "tripartite-coverage-engage",
+            "tripartite-claim"
+          ]
+        },
+        {
+          "id": "excess-layers-1",
+          "family": "excess-layers",
+          "lexical": [
+            "excess-layers-fax",
+            "excess-layers-excess",
+            "excess-layers-primary",
+            "excess-layers-similar",
+            "excess-layers-reserve"
+          ],
+          "exact": [
+            "excess-layers-excess"
+          ],
+          "key": [
+            "excess-layers-excess",
+            "excess-layers-fax"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "pending": [
+            {
+              "id": "excess-layers-fax",
+              "missing": [
+                "carrier",
+                "policy",
+                "role"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "excess-layers-fax"
+          ],
+          "reviewOnly": [
+            "excess-layers-fax",
+            "excess-layers-primary",
+            "excess-layers-similar",
+            "excess-layers-reserve"
+          ]
+        },
+        {
+          "id": "excess-layers-2",
+          "family": "excess-layers",
+          "lexical": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "exact": [
+            "excess-layers-primary"
+          ],
+          "key": [
+            "excess-layers-primary"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "pending": [
+            {
+              "id": "excess-layers-fax",
+              "missing": [
+                "carrier",
+                "role"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "excess-layers-fax"
+          ],
+          "reviewOnly": [
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ]
+        },
+        {
+          "id": "excess-layers-3",
+          "family": "excess-layers",
+          "lexical": [
+            "excess-layers-reserve",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-fax",
+            "excess-layers-similar"
+          ],
+          "exact": [
+            "excess-layers-reserve"
+          ],
+          "key": [
+            "excess-layers-reserve"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-fax",
+            "excess-layers-similar"
+          ]
+        },
+        {
+          "id": "excess-layers-4",
+          "family": "excess-layers",
+          "lexical": [
+            "excess-layers-similar",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-fax"
+          ],
+          "exact": [
+            "excess-layers-similar"
+          ],
+          "key": [
+            "excess-layers-similar"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-fax"
+          ]
+        },
+        {
+          "id": "excess-layers-5",
+          "family": "excess-layers",
+          "lexical": [
+            "excess-layers-similar",
+            "excess-layers-fax",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "pending": [
+            {
+              "id": "excess-layers-fax",
+              "missing": [
+                "carrier",
+                "role"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "excess-layers-fax"
+          ],
+          "reviewOnly": [
+            "excess-layers-similar",
+            "excess-layers-fax",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve"
+          ]
+        },
+        {
+          "id": "slip-notice-1",
+          "family": "slip-notice",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "exact": [
+            "slip-notice-deny"
+          ],
+          "key": [
+            "slip-notice-deny"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ]
+        },
+        {
+          "id": "slip-notice-2",
+          "family": "slip-notice",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-draft",
+            "slip-notice-federal",
+            "slip-notice-settled"
+          ],
+          "exact": [
+            "slip-notice-grant"
+          ],
+          "key": [
+            "slip-notice-grant"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-draft",
+            "slip-notice-federal",
+            "slip-notice-settled"
+          ]
+        },
+        {
+          "id": "slip-notice-3",
+          "family": "slip-notice",
+          "lexical": [
+            "slip-notice-federal",
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "exact": [
+            "slip-notice-federal"
+          ],
+          "key": [
+            "slip-notice-federal"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ]
+        },
+        {
+          "id": "slip-notice-4",
+          "family": "slip-notice",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-federal",
+            "slip-notice-grant",
+            "slip-notice-draft",
+            "slip-notice-settled"
+          ],
+          "exact": [
+            "slip-notice-settled"
+          ],
+          "key": [
+            "slip-notice-settled"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-federal",
+            "slip-notice-grant",
+            "slip-notice-draft"
+          ]
+        },
+        {
+          "id": "slip-notice-5",
+          "family": "slip-notice",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-draft",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "pending": [
+            {
+              "id": "slip-notice-draft",
+              "missing": [
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "slip-notice-draft"
+          ],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-draft",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled"
+          ]
+        },
+        {
+          "id": "access-wall-1",
+          "family": "access-wall",
+          "lexical": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "exact": [
+            "access-wall-shared",
+            "access-wall-second"
+          ],
+          "key": [
+            "access-wall-shared"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "access-wall-neighbor"
+          ]
+        },
+        {
+          "id": "access-wall-2",
+          "family": "access-wall",
+          "lexical": [
+            "access-wall-second",
+            "access-wall-neighbor",
+            "access-wall-shared"
+          ],
+          "exact": [
+            "access-wall-second",
+            "access-wall-shared"
+          ],
+          "key": [
+            "access-wall-second"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "access-wall-neighbor"
+          ]
+        },
+        {
+          "id": "access-wall-3",
+          "family": "access-wall",
+          "lexical": [
+            "access-wall-second",
+            "access-wall-neighbor",
+            "access-wall-shared"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "access-wall-second",
+            "access-wall-neighbor",
+            "access-wall-shared"
+          ]
+        },
+        {
+          "id": "access-wall-4",
+          "family": "access-wall",
+          "lexical": [
+            "access-wall-neighbor",
+            "access-wall-second",
+            "access-wall-shared"
+          ],
+          "exact": [
+            "access-wall-neighbor"
+          ],
+          "key": [
+            "access-wall-neighbor"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "access-wall-second",
+            "access-wall-shared"
+          ]
+        },
+        {
+          "id": "access-wall-5",
+          "family": "access-wall",
+          "lexical": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "exact": [
+            "access-wall-shared",
+            "access-wall-second"
+          ],
+          "key": [
+            "access-wall-shared",
+            "access-wall-second"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "access-wall-neighbor"
+          ]
+        },
+        {
+          "id": "retention-1",
+          "family": "retention",
+          "lexical": [
+            "retention-accept",
+            "retention-proposal",
+            "retention-decline",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "exact": [
+            "retention-accept"
+          ],
+          "key": [
+            "retention-accept",
+            "retention-memo"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "pending": [
+            {
+              "id": "retention-proposal",
+              "missing": [
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-endorse",
+              "missing": [
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-memo",
+              "missing": [
+                "carrier",
+                "program",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "reviewOnly": [
+            "retention-proposal",
+            "retention-decline",
+            "retention-endorse",
+            "retention-memo"
+          ]
+        },
+        {
+          "id": "retention-2",
+          "family": "retention",
+          "lexical": [
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ],
+          "exact": [
+            "retention-decline"
+          ],
+          "key": [
+            "retention-decline"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ]
+        },
+        {
+          "id": "retention-3",
+          "family": "retention",
+          "lexical": [
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ],
+          "exact": [
+            "retention-proposal"
+          ],
+          "key": [
+            "retention-proposal"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "pending": [
+            {
+              "id": "retention-accept",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-memo",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "retention-accept",
+            "retention-memo"
+          ],
+          "reviewOnly": [
+            "retention-decline",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ]
+        },
+        {
+          "id": "retention-4",
+          "family": "retention",
+          "lexical": [
+            "retention-endorse",
+            "retention-accept",
+            "retention-proposal",
+            "retention-decline",
+            "retention-memo"
+          ],
+          "exact": [
+            "retention-endorse"
+          ],
+          "key": [
+            "retention-endorse"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "pending": [
+            {
+              "id": "retention-accept",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-memo",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "retention-accept",
+            "retention-memo"
+          ],
+          "reviewOnly": [
+            "retention-accept",
+            "retention-proposal",
+            "retention-decline",
+            "retention-memo"
+          ]
+        },
+        {
+          "id": "retention-5",
+          "family": "retention",
+          "lexical": [
+            "retention-decline",
+            "retention-accept",
+            "retention-memo",
+            "retention-proposal",
+            "retention-endorse"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "retention-decline",
+            "retention-accept",
+            "retention-memo",
+            "retention-proposal",
+            "retention-endorse"
+          ]
+        },
+        {
+          "id": "supply-chain-1",
+          "family": "supply-chain",
+          "lexical": [
+            "supply-chain-other",
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "exact": [
+            "supply-chain-vendor"
+          ],
+          "key": [
+            "supply-chain-vendor"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "supply-chain-other",
+            "supply-chain-insured",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ]
+        },
+        {
+          "id": "supply-chain-2",
+          "family": "supply-chain",
+          "lexical": [
+            "supply-chain-insured",
+            "supply-chain-vendor",
+            "supply-chain-expert",
+            "supply-chain-other",
+            "supply-chain-tender"
+          ],
+          "exact": [
+            "supply-chain-insured"
+          ],
+          "key": [
+            "supply-chain-insured"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "supply-chain-vendor",
+            "supply-chain-expert",
+            "supply-chain-other",
+            "supply-chain-tender"
+          ]
+        },
+        {
+          "id": "supply-chain-3",
+          "family": "supply-chain",
+          "lexical": [
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-vendor",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "exact": [
+            "supply-chain-other"
+          ],
+          "key": [
+            "supply-chain-other"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "supply-chain-insured",
+            "supply-chain-vendor",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ]
+        },
+        {
+          "id": "supply-chain-4",
+          "family": "supply-chain",
+          "lexical": [
+            "supply-chain-tender",
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ],
+          "exact": [
+            "supply-chain-tender"
+          ],
+          "key": [
+            "supply-chain-tender"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ]
+        },
+        {
+          "id": "supply-chain-5",
+          "family": "supply-chain",
+          "lexical": [
+            "supply-chain-expert",
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ],
+          "exact": [
+            "supply-chain-expert"
+          ],
+          "key": [
+            "supply-chain-expert"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ]
+        },
+        {
+          "id": "discovery-limit-1",
+          "family": "discovery-limit",
+          "lexical": [
+            "discovery-limit-limit",
+            "discovery-limit-amended",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ],
+          "exact": [
+            "discovery-limit-limit"
+          ],
+          "key": [
+            "discovery-limit-limit",
+            "discovery-limit-minute"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "pending": [
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage",
+                "outcome",
+                "forum"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-minute"
+          ],
+          "reviewOnly": [
+            "discovery-limit-amended",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "id": "discovery-limit-2",
+          "family": "discovery-limit",
+          "lexical": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-quash",
+            "discovery-limit-minute"
+          ],
+          "exact": [
+            "discovery-limit-quash"
+          ],
+          "key": [
+            "discovery-limit-quash"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "pending": [
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-minute"
+          ],
+          "reviewOnly": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "id": "discovery-limit-3",
+          "family": "discovery-limit",
+          "lexical": [
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "exact": [
+            "discovery-limit-appeal"
+          ],
+          "key": [
+            "discovery-limit-appeal"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "pending": [
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-minute"
+          ],
+          "reviewOnly": [
+            "discovery-limit-limit",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "id": "discovery-limit-4",
+          "family": "discovery-limit",
+          "lexical": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ],
+          "exact": [
+            "discovery-limit-amended"
+          ],
+          "key": [
+            "discovery-limit-amended"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "pending": [
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-minute"
+          ],
+          "reviewOnly": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "id": "discovery-limit-5",
+          "family": "discovery-limit",
+          "lexical": [
+            "discovery-limit-limit",
+            "discovery-limit-minute",
+            "discovery-limit-amended",
+            "discovery-limit-appeal",
+            "discovery-limit-quash"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "pending": [
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-minute"
+          ],
+          "reviewOnly": [
+            "discovery-limit-limit",
+            "discovery-limit-minute",
+            "discovery-limit-amended",
+            "discovery-limit-appeal",
+            "discovery-limit-quash"
+          ]
+        },
+        {
+          "id": "endorsement-1",
+          "family": "endorsement",
+          "lexical": [
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-certificate"
+          ],
+          "exact": [
+            "endorsement-current"
+          ],
+          "key": [
+            "endorsement-current"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "endorsement-other",
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-certificate"
+          ]
+        },
+        {
+          "id": "endorsement-2",
+          "family": "endorsement",
+          "lexical": [
+            "endorsement-old",
+            "endorsement-named",
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-certificate"
+          ],
+          "exact": [
+            "endorsement-old"
+          ],
+          "key": [
+            "endorsement-old"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "endorsement-named",
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-certificate"
+          ]
+        },
+        {
+          "id": "endorsement-3",
+          "family": "endorsement",
+          "lexical": [
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-named"
+          ],
+          "exact": [
+            "endorsement-certificate"
+          ],
+          "key": [
+            "endorsement-certificate"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "endorsement-other",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-named"
+          ]
+        },
+        {
+          "id": "endorsement-4",
+          "family": "endorsement",
+          "lexical": [
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-other"
+          ],
+          "exact": [
+            "endorsement-named"
+          ],
+          "key": [
+            "endorsement-named"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-other"
+          ]
+        },
+        {
+          "id": "endorsement-5",
+          "family": "endorsement",
+          "lexical": [
+            "endorsement-named",
+            "endorsement-other",
+            "endorsement-certificate",
+            "endorsement-current",
+            "endorsement-old"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "endorsement-named",
+            "endorsement-other",
+            "endorsement-certificate",
+            "endorsement-current",
+            "endorsement-old"
+          ]
+        },
+        {
+          "id": "settlement-scope-1",
+          "family": "settlement-scope",
+          "lexical": [
+            "settlement-scope-draft",
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "exact": [
+            "settlement-scope-full"
+          ],
+          "key": [
+            "settlement-scope-full"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ]
+        },
+        {
+          "id": "settlement-scope-2",
+          "family": "settlement-scope",
+          "lexical": [
+            "settlement-scope-draft",
+            "settlement-scope-receipt",
+            "settlement-scope-full"
+          ],
+          "exact": [
+            "settlement-scope-draft"
+          ],
+          "key": [
+            "settlement-scope-draft"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "settlement-scope-receipt",
+            "settlement-scope-full"
+          ]
+        },
+        {
+          "id": "settlement-scope-3",
+          "family": "settlement-scope",
+          "lexical": [
+            "settlement-scope-narrow",
+            "settlement-scope-full",
+            "settlement-scope-receipt",
+            "settlement-scope-draft"
+          ],
+          "exact": [
+            "settlement-scope-narrow"
+          ],
+          "key": [
+            "settlement-scope-narrow"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "settlement-scope-full",
+            "settlement-scope-receipt",
+            "settlement-scope-draft"
+          ]
+        },
+        {
+          "id": "settlement-scope-4",
+          "family": "settlement-scope",
+          "lexical": [
+            "settlement-scope-receipt",
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-draft"
+          ],
+          "exact": [
+            "settlement-scope-receipt"
+          ],
+          "key": [
+            "settlement-scope-receipt"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-draft"
+          ]
+        },
+        {
+          "id": "settlement-scope-5",
+          "family": "settlement-scope",
+          "lexical": [
+            "settlement-scope-full",
+            "settlement-scope-receipt",
+            "settlement-scope-draft",
+            "settlement-scope-narrow"
+          ],
+          "exact": [
+            "settlement-scope-full"
+          ],
+          "key": [],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "pending": [],
+          "incomplete": [],
+          "reviewOnly": [
+            "settlement-scope-receipt",
+            "settlement-scope-draft",
+            "settlement-scope-narrow"
+          ]
+        },
+        {
+          "id": "defense-costs-1",
+          "family": "defense-costs",
+          "lexical": [
+            "defense-costs-hold",
+            "defense-costs-missing",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-zero"
+          ],
+          "exact": [
+            "defense-costs-hold"
+          ],
+          "key": [
+            "defense-costs-hold",
+            "defense-costs-missing"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "pending": [
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-missing"
+          ],
+          "reviewOnly": [
+            "defense-costs-missing",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-zero"
+          ]
+        },
+        {
+          "id": "defense-costs-2",
+          "family": "defense-costs",
+          "lexical": [
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-hold",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "exact": [
+            "defense-costs-zero"
+          ],
+          "key": [
+            "defense-costs-zero"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "pending": [
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-missing"
+          ],
+          "reviewOnly": [
+            "defense-costs-bound",
+            "defense-costs-hold",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ]
+        },
+        {
+          "id": "defense-costs-3",
+          "family": "defense-costs",
+          "lexical": [
+            "defense-costs-bound",
+            "defense-costs-zero",
+            "defense-costs-missing",
+            "defense-costs-hold",
+            "defense-costs-old"
+          ],
+          "exact": [
+            "defense-costs-bound"
+          ],
+          "key": [
+            "defense-costs-bound"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "pending": [
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-missing"
+          ],
+          "reviewOnly": [
+            "defense-costs-zero",
+            "defense-costs-missing",
+            "defense-costs-hold",
+            "defense-costs-old"
+          ]
+        },
+        {
+          "id": "defense-costs-4",
+          "family": "defense-costs",
+          "lexical": [
+            "defense-costs-bound",
+            "defense-costs-missing",
+            "defense-costs-old",
+            "defense-costs-zero",
+            "defense-costs-hold"
+          ],
+          "exact": [
+            "defense-costs-old"
+          ],
+          "key": [
+            "defense-costs-old"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "pending": [
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-missing"
+          ],
+          "reviewOnly": [
+            "defense-costs-bound",
+            "defense-costs-missing",
+            "defense-costs-zero",
+            "defense-costs-hold"
+          ]
+        },
+        {
+          "id": "defense-costs-5",
+          "family": "defense-costs",
+          "lexical": [
+            "defense-costs-bound",
+            "defense-costs-missing",
+            "defense-costs-old",
+            "defense-costs-zero",
+            "defense-costs-hold"
+          ],
+          "exact": [],
+          "key": [],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "pending": [
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-missing"
+          ],
+          "reviewOnly": [
+            "defense-costs-bound",
+            "defense-costs-missing",
+            "defense-costs-old",
+            "defense-costs-zero",
+            "defense-costs-hold"
+          ]
+        }
+      ],
+      "stress": [
+        {
+          "pending": [
+            {
+              "id": "fire-origin-order-b",
+              "missing": [
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "fire-origin-order-b"
+          ],
+          "id": "fire-origin-2",
+          "key": [
+            "fire-origin-order-b"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "missing": "outcome",
+          "lexical": [
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "fire-origin-appeal",
+              "missing": [
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "fire-origin-appeal"
+          ],
+          "id": "fire-origin-3",
+          "key": [
+            "fire-origin-appeal"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "missing": "outcome",
+          "lexical": [
+            "fire-origin-appeal",
+            "fire-origin-order-a",
+            "fire-origin-minute",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "fire-origin-appeal",
+            "fire-origin-order-a",
+            "fire-origin-minute",
+            "fire-origin-order-b",
+            "fire-origin-brief"
+          ]
+        },
+        {
+          "pending": [],
+          "incomplete": [],
+          "id": "fire-origin-4",
+          "key": [
+            "fire-origin-brief"
+          ],
+          "visible": [
+            "fire-origin-order-a",
+            "fire-origin-order-b",
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute"
+          ],
+          "missing": "stage",
+          "lexical": [
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "fire-origin-brief",
+            "fire-origin-appeal",
+            "fire-origin-minute",
+            "fire-origin-order-a",
+            "fire-origin-order-b"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "road-guidelines-road-old",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "road-guidelines-scan",
+              "missing": [
+                "program",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "road-guidelines-road-old",
+            "road-guidelines-scan"
+          ],
+          "id": "road-guidelines-2",
+          "key": [
+            "road-guidelines-road-old"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "road-guidelines-road-old",
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "road-guidelines-road-old",
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "road-guidelines-yard",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "road-guidelines-scan",
+              "missing": [
+                "program",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "road-guidelines-yard",
+            "road-guidelines-scan"
+          ],
+          "id": "road-guidelines-3",
+          "key": [
+            "road-guidelines-yard"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "road-guidelines-yard",
+            "road-guidelines-road-new",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "road-guidelines-yard",
+            "road-guidelines-road-new",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "road-guidelines-other",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "road-guidelines-other"
+          ],
+          "id": "road-guidelines-4",
+          "key": [
+            "road-guidelines-other"
+          ],
+          "visible": [
+            "road-guidelines-road-new",
+            "road-guidelines-yard",
+            "road-guidelines-road-old",
+            "road-guidelines-other",
+            "road-guidelines-scan"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "road-guidelines-other",
+            "road-guidelines-road-old",
+            "road-guidelines-scan",
+            "road-guidelines-road-new",
+            "road-guidelines-yard"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "road-guidelines-other",
+            "road-guidelines-road-old",
+            "road-guidelines-scan",
+            "road-guidelines-road-new",
+            "road-guidelines-yard"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "tripartite-invoice",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "tripartite-invoice"
+          ],
+          "id": "tripartite-2",
+          "key": [
+            "tripartite-invoice"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "missing": "client",
+          "lexical": [
+            "tripartite-invoice",
+            "tripartite-ocr",
+            "tripartite-engage",
+            "tripartite-claim"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "tripartite-invoice",
+            "tripartite-ocr",
+            "tripartite-engage",
+            "tripartite-claim"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "tripartite-claim",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "tripartite-claim"
+          ],
+          "id": "tripartite-3",
+          "key": [
+            "tripartite-claim"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "tripartite-claim",
+            "tripartite-invoice",
+            "tripartite-ocr"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "tripartite-claim",
+            "tripartite-invoice",
+            "tripartite-ocr"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "tripartite-coverage-engage",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "tripartite-coverage-engage"
+          ],
+          "id": "tripartite-4",
+          "key": [
+            "tripartite-coverage-engage"
+          ],
+          "visible": [
+            "tripartite-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-coverage-engage",
+            "tripartite-ocr"
+          ],
+          "missing": "client",
+          "lexical": [
+            "tripartite-coverage-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-ocr",
+            "tripartite-engage"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "tripartite-coverage-engage",
+            "tripartite-invoice",
+            "tripartite-claim",
+            "tripartite-ocr",
+            "tripartite-engage"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "excess-layers-primary",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "excess-layers-fax",
+              "missing": [
+                "carrier",
+                "role"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "excess-layers-primary",
+            "excess-layers-fax"
+          ],
+          "id": "excess-layers-2",
+          "key": [
+            "excess-layers-primary"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "excess-layers-reserve",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "excess-layers-reserve"
+          ],
+          "id": "excess-layers-3",
+          "key": [
+            "excess-layers-reserve"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "excess-layers-reserve",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-fax",
+            "excess-layers-similar"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "excess-layers-reserve",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-fax",
+            "excess-layers-similar"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "excess-layers-similar",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "excess-layers-similar"
+          ],
+          "id": "excess-layers-4",
+          "key": [
+            "excess-layers-similar"
+          ],
+          "visible": [
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-similar",
+            "excess-layers-fax"
+          ],
+          "missing": "client",
+          "lexical": [
+            "excess-layers-similar",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-fax"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "excess-layers-similar",
+            "excess-layers-primary",
+            "excess-layers-excess",
+            "excess-layers-reserve",
+            "excess-layers-fax"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "slip-notice-deny",
+              "missing": [
+                "forum"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "slip-notice-deny"
+          ],
+          "id": "slip-notice-1",
+          "key": [
+            "slip-notice-deny"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "missing": "forum",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "slip-notice-grant",
+              "missing": [
+                "forum"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "slip-notice-grant"
+          ],
+          "id": "slip-notice-2",
+          "key": [
+            "slip-notice-grant"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "missing": "forum",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-draft",
+            "slip-notice-federal",
+            "slip-notice-settled"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-draft",
+            "slip-notice-federal",
+            "slip-notice-settled"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "slip-notice-federal",
+              "missing": [
+                "forum"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "slip-notice-federal"
+          ],
+          "id": "slip-notice-3",
+          "key": [
+            "slip-notice-federal"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "missing": "forum",
+          "lexical": [
+            "slip-notice-federal",
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "slip-notice-federal",
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "slip-notice-settled",
+              "missing": [
+                "issue"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "slip-notice-settled"
+          ],
+          "id": "slip-notice-4",
+          "key": [
+            "slip-notice-settled"
+          ],
+          "visible": [
+            "slip-notice-deny",
+            "slip-notice-grant",
+            "slip-notice-federal",
+            "slip-notice-settled",
+            "slip-notice-draft"
+          ],
+          "missing": "issue",
+          "lexical": [
+            "slip-notice-deny",
+            "slip-notice-federal",
+            "slip-notice-grant",
+            "slip-notice-draft",
+            "slip-notice-settled"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "slip-notice-deny",
+            "slip-notice-federal",
+            "slip-notice-grant",
+            "slip-notice-draft",
+            "slip-notice-settled"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "access-wall-shared",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "access-wall-shared"
+          ],
+          "id": "access-wall-1",
+          "key": [
+            "access-wall-shared"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "missing": "client",
+          "lexical": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "exact": [
+            "access-wall-second"
+          ],
+          "reviewOnly": [
+            "access-wall-shared",
+            "access-wall-neighbor"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "access-wall-second",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "access-wall-second"
+          ],
+          "id": "access-wall-2",
+          "key": [
+            "access-wall-second"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "missing": "client",
+          "lexical": [
+            "access-wall-second",
+            "access-wall-neighbor",
+            "access-wall-shared"
+          ],
+          "exact": [
+            "access-wall-shared"
+          ],
+          "reviewOnly": [
+            "access-wall-second",
+            "access-wall-neighbor"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "access-wall-neighbor",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "access-wall-neighbor"
+          ],
+          "id": "access-wall-4",
+          "key": [
+            "access-wall-neighbor"
+          ],
+          "visible": [
+            "access-wall-shared",
+            "access-wall-second",
+            "access-wall-neighbor"
+          ],
+          "missing": "client",
+          "lexical": [
+            "access-wall-neighbor",
+            "access-wall-second",
+            "access-wall-shared"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "access-wall-neighbor",
+            "access-wall-second",
+            "access-wall-shared"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "retention-decline",
+              "missing": [
+                "carrier"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "retention-decline"
+          ],
+          "id": "retention-2",
+          "key": [
+            "retention-decline"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "missing": "carrier",
+          "lexical": [
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "retention-proposal",
+              "missing": [
+                "policy"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-accept",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-memo",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "retention-proposal",
+            "retention-accept",
+            "retention-memo"
+          ],
+          "id": "retention-3",
+          "key": [
+            "retention-proposal"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "missing": "policy",
+          "lexical": [
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "retention-endorse",
+              "missing": [
+                "policy"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-accept",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "retention-memo",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "retention-endorse",
+            "retention-accept",
+            "retention-memo"
+          ],
+          "id": "retention-4",
+          "key": [
+            "retention-endorse"
+          ],
+          "visible": [
+            "retention-accept",
+            "retention-decline",
+            "retention-proposal",
+            "retention-endorse",
+            "retention-memo"
+          ],
+          "missing": "policy",
+          "lexical": [
+            "retention-endorse",
+            "retention-accept",
+            "retention-proposal",
+            "retention-decline",
+            "retention-memo"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "retention-endorse",
+            "retention-accept",
+            "retention-proposal",
+            "retention-decline",
+            "retention-memo"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "supply-chain-vendor",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "supply-chain-vendor"
+          ],
+          "id": "supply-chain-1",
+          "key": [
+            "supply-chain-vendor"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "missing": "client",
+          "lexical": [
+            "supply-chain-other",
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "supply-chain-other",
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "supply-chain-insured",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "supply-chain-insured"
+          ],
+          "id": "supply-chain-2",
+          "key": [
+            "supply-chain-insured"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "missing": "client",
+          "lexical": [
+            "supply-chain-insured",
+            "supply-chain-vendor",
+            "supply-chain-expert",
+            "supply-chain-other",
+            "supply-chain-tender"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "supply-chain-insured",
+            "supply-chain-vendor",
+            "supply-chain-expert",
+            "supply-chain-other",
+            "supply-chain-tender"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "supply-chain-other",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "supply-chain-other"
+          ],
+          "id": "supply-chain-3",
+          "key": [
+            "supply-chain-other"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "missing": "client",
+          "lexical": [
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-vendor",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-vendor",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "supply-chain-tender",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "supply-chain-tender"
+          ],
+          "id": "supply-chain-4",
+          "key": [
+            "supply-chain-tender"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "missing": "client",
+          "lexical": [
+            "supply-chain-tender",
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "supply-chain-tender",
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "supply-chain-expert",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "supply-chain-expert"
+          ],
+          "id": "supply-chain-5",
+          "key": [
+            "supply-chain-expert"
+          ],
+          "visible": [
+            "supply-chain-vendor",
+            "supply-chain-insured",
+            "supply-chain-other",
+            "supply-chain-tender",
+            "supply-chain-expert"
+          ],
+          "missing": "client",
+          "lexical": [
+            "supply-chain-expert",
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "supply-chain-expert",
+            "supply-chain-insured",
+            "supply-chain-vendor"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "discovery-limit-quash",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-quash",
+            "discovery-limit-minute"
+          ],
+          "id": "discovery-limit-2",
+          "key": [
+            "discovery-limit-quash"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "missing": "client",
+          "lexical": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-quash",
+            "discovery-limit-minute"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-quash",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "discovery-limit-appeal",
+              "missing": [
+                "issue"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ],
+          "id": "discovery-limit-3",
+          "key": [
+            "discovery-limit-appeal"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "missing": "issue",
+          "lexical": [
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "discovery-limit-limit",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "discovery-limit-amended",
+              "missing": [
+                "issue"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "discovery-limit-minute",
+              "missing": [
+                "stage"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "id": "discovery-limit-4",
+          "key": [
+            "discovery-limit-amended"
+          ],
+          "visible": [
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-amended",
+            "discovery-limit-minute"
+          ],
+          "missing": "issue",
+          "lexical": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "discovery-limit-amended",
+            "discovery-limit-limit",
+            "discovery-limit-quash",
+            "discovery-limit-appeal",
+            "discovery-limit-minute"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "endorsement-current",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "endorsement-current"
+          ],
+          "id": "endorsement-1",
+          "key": [
+            "endorsement-current"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "missing": "client",
+          "lexical": [
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-certificate"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-certificate"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "endorsement-old",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "endorsement-old"
+          ],
+          "id": "endorsement-2",
+          "key": [
+            "endorsement-old"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "missing": "client",
+          "lexical": [
+            "endorsement-old",
+            "endorsement-named",
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-certificate"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "endorsement-old",
+            "endorsement-named",
+            "endorsement-current",
+            "endorsement-other",
+            "endorsement-certificate"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "endorsement-certificate",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "endorsement-certificate"
+          ],
+          "id": "endorsement-3",
+          "key": [
+            "endorsement-certificate"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "missing": "client",
+          "lexical": [
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-named"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-named"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "endorsement-named",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "endorsement-named"
+          ],
+          "id": "endorsement-4",
+          "key": [
+            "endorsement-named"
+          ],
+          "visible": [
+            "endorsement-current",
+            "endorsement-old",
+            "endorsement-certificate",
+            "endorsement-other",
+            "endorsement-named"
+          ],
+          "missing": "client",
+          "lexical": [
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-other"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "endorsement-named",
+            "endorsement-old",
+            "endorsement-current",
+            "endorsement-other"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "settlement-scope-full",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "settlement-scope-full"
+          ],
+          "id": "settlement-scope-1",
+          "key": [
+            "settlement-scope-full"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "missing": "client",
+          "lexical": [
+            "settlement-scope-draft",
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "settlement-scope-draft",
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "settlement-scope-draft",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "settlement-scope-draft"
+          ],
+          "id": "settlement-scope-2",
+          "key": [
+            "settlement-scope-draft"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "missing": "client",
+          "lexical": [
+            "settlement-scope-draft",
+            "settlement-scope-receipt",
+            "settlement-scope-full"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "settlement-scope-draft",
+            "settlement-scope-receipt",
+            "settlement-scope-full"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "settlement-scope-narrow",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "settlement-scope-narrow"
+          ],
+          "id": "settlement-scope-3",
+          "key": [
+            "settlement-scope-narrow"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "missing": "client",
+          "lexical": [
+            "settlement-scope-narrow",
+            "settlement-scope-full",
+            "settlement-scope-receipt",
+            "settlement-scope-draft"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "settlement-scope-narrow",
+            "settlement-scope-full",
+            "settlement-scope-receipt",
+            "settlement-scope-draft"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "settlement-scope-receipt",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "settlement-scope-receipt"
+          ],
+          "id": "settlement-scope-4",
+          "key": [
+            "settlement-scope-receipt"
+          ],
+          "visible": [
+            "settlement-scope-full",
+            "settlement-scope-draft",
+            "settlement-scope-narrow",
+            "settlement-scope-receipt"
+          ],
+          "missing": "client",
+          "lexical": [
+            "settlement-scope-receipt",
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-draft"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "settlement-scope-receipt",
+            "settlement-scope-full",
+            "settlement-scope-narrow",
+            "settlement-scope-draft"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "defense-costs-zero",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-zero",
+            "defense-costs-missing"
+          ],
+          "id": "defense-costs-2",
+          "key": [
+            "defense-costs-zero"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "missing": "client",
+          "lexical": [
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-hold",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-hold",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "defense-costs-bound",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-bound",
+            "defense-costs-missing"
+          ],
+          "id": "defense-costs-3",
+          "key": [
+            "defense-costs-bound"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "missing": "client",
+          "lexical": [
+            "defense-costs-bound",
+            "defense-costs-zero",
+            "defense-costs-missing",
+            "defense-costs-hold",
+            "defense-costs-old"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "defense-costs-bound",
+            "defense-costs-zero",
+            "defense-costs-missing",
+            "defense-costs-hold",
+            "defense-costs-old"
+          ]
+        },
+        {
+          "pending": [
+            {
+              "id": "defense-costs-missing",
+              "missing": [
+                "client",
+                "program",
+                "outcome",
+                "version"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            },
+            {
+              "id": "defense-costs-old",
+              "missing": [
+                "client"
+              ],
+              "use": "investigation only",
+              "authorization": "none"
+            }
+          ],
+          "incomplete": [
+            "defense-costs-missing",
+            "defense-costs-old"
+          ],
+          "id": "defense-costs-4",
+          "key": [
+            "defense-costs-old"
+          ],
+          "visible": [
+            "defense-costs-hold",
+            "defense-costs-zero",
+            "defense-costs-bound",
+            "defense-costs-old",
+            "defense-costs-missing"
+          ],
+          "missing": "client",
+          "lexical": [
+            "defense-costs-bound",
+            "defense-costs-missing",
+            "defense-costs-old",
+            "defense-costs-zero",
+            "defense-costs-hold"
+          ],
+          "exact": [],
+          "reviewOnly": [
+            "defense-costs-bound",
+            "defense-costs-missing",
+            "defense-costs-old",
+            "defense-costs-zero",
+            "defense-costs-hold"
+          ]
+        }
+      ]
+    }
+  }
+}

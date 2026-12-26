@@ -1,5 +1,7 @@
 # LawFirm OS Semantic Substrate
 
+**[Albert Taxonomy 0.2.1 reliability candidate](examples/albert-0.2.1/README.md)** · [AI guide](examples/albert-0.2.1/AI_START_HERE.md) · [Testing and limitations](examples/albert-0.2.1/QA.md)
+
 **[Albert Taxonomy 0.2 candidate](examples/albert-0.2/README.md)** · [Litigation examples and QA](examples/albert-0.2/QA.md) · [Architecture and credit to Lowell Wong’s Logos project](examples/albert-0.2/DESIGN.md)
 
 Canonical machine name: `LawFirm-os-semantic-substrate`. Human label: Law Firm OS Semantic Substrate. Sibling repos and authority order across repos are defined in `governance/CROSS_REPO_MAP.md`.
